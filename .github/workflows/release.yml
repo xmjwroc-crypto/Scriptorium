@@ -1,0 +1,88 @@
+name: Wydanie (Windows + macOS + Linux)
+
+# Uruchamiany ręcznie: Actions -> "Wydanie" -> Run workflow.
+# Buduje podpisane instalatory z numerem wersji z src-tauri/tauri.conf.json,
+# tworzy szkic wydania "vX.Y.Z" i dołącza pliki oraz latest.json (potrzebny do aktualizacji z poziomu programu).
+# Gdy wszystkie 3 zadania się skończą, wydanie trzeba opublikować ręcznie (Releases -> Edit -> Publish release).
+# Baza podstawowa (biblia_base.db) jest pobierana z Release o tagu "data".
+on:
+  workflow_dispatch:
+
+jobs:
+  create-release:
+    runs-on: ubuntu-22.04
+    permissions:
+      contents: write
+    outputs:
+      release_id: ${{ steps.mk.outputs.release_id }}
+      version: ${{ steps.mk.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: mk
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VER=$(node -p "require('./src-tauri/tauri.conf.json').version")
+          echo "version=$VER" >> "$GITHUB_OUTPUT"
+          ID=$(gh api -X POST "repos/$GITHUB_REPOSITORY/releases" \
+            -f tag_name="v$VER" -f name="Scriptorium $VER" \
+            -f body="Nowa wersja Scriptorium $VER. Zainstaluj plik odpowiedni dla swojego systemu albo zaktualizuj program z poziomu okna O programie." \
+            -F draft=true -F prerelease=false --jq .id)
+          echo "release_id=$ID" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: create-release
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: windows-latest
+            args: "--bundles nsis"
+          - platform: macos-latest
+            args: "--target universal-apple-darwin"
+          - platform: ubuntu-22.04
+            args: ""
+    runs-on: ${{ matrix.platform }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pakiety systemowe (Linux)
+        if: matrix.platform == 'ubuntu-22.04'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev build-essential curl wget file libxdo-dev libssl-dev libayatana-appindicator3-dev librsvg2-dev patchelf xdg-utils
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.platform == 'macos-latest' && 'aarch64-apple-darwin,x86_64-apple-darwin' || '' }}
+
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
+      - name: Pobierz bazę podstawową z Release "data"
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p src-tauri/resources
+          gh release download data --repo "$GITHUB_REPOSITORY" --pattern biblia_base.db --dir src-tauri/resources --clobber
+          ls -la src-tauri/resources
+
+      - run: npm ci
+
+      - uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+        with:
+          releaseId: ${{ needs.create-release.outputs.release_id }}
+          args: ${{ matrix.args }}
