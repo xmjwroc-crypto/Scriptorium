@@ -7,6 +7,9 @@ import { describeMorph } from "./morph";
 import SettingsDialog from "./SettingsDialog";
 import PackageMaker from "./PackageMaker";
 import AboutDialog from "./AboutDialog";
+import Pomoce from "./Pomoce";
+import ErrorBoundary from "./ErrorBoundary";
+import { UpdateBanner } from "./Updater";
 import { sanitizeHtml } from "./sanitize";
 import { PSA_BW, gToMt, mtSegments, segWhere } from "./psalms";
 import Splash from "./Splash";
@@ -75,6 +78,7 @@ type Tip = { x: number; y: number; tr: Translation; tok: Token };
 // Proste ikony (piktogramy) wstążki
 const ICONS: Record<string, string> = {
   home: "M3 11l9-7 9 7M5 10v10h5v-6h4v6h5V10",
+  map: "M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14",
   book: "M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2zM4 20a2 2 0 0 0 2 2h13v-4",
   scroll: "M7 4h11a2 2 0 0 1 2 2v1H9v11a2 2 0 0 1-4 0V6a2 2 0 0 1 2-2zM9 7v11a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-1",
   gear: "M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM19 12l2-1-2-4-2 1a7 7 0 0 0-2-1l-.5-2h-4L10 7a7 7 0 0 0-2 1L6 7l-2 4 2 1a7 7 0 0 0 0 2l-2 1 2 4 2-1a7 7 0 0 0 2 1l.5 2h4l.5-2a7 7 0 0 0 2-1l2 1 2-4-2-1a7 7 0 0 0 0-2z",
@@ -206,7 +210,7 @@ function Tokens({ tr, text, toks, selId, onHover, onLeave, onPick }: TokensProps
   );
 }
 
-export default function App() {
+function AppInner() {
   const searchRef = useRef<ImperativePanelHandle>(null);
   const analysisRef = useRef<ImperativePanelHandle>(null);
   const dbRef = useRef<Database | null>(null);
@@ -251,6 +255,7 @@ export default function App() {
   const [commAuthor, setCommAuthor] = useState("");
   const [commOpen, setCommOpen] = useState(true);
   const [aboutOpen, setAboutOpen] = useState(false);
+  const [pomoceOpen, setPomoceOpen] = useState(false);
   const [aboutDict, setAboutDict] = useState<string | null>(null);
   const [dictBusy, setDictBusy] = useState(false);
   const [dictMsg, setDictMsg] = useState("");
@@ -280,7 +285,8 @@ export default function App() {
   const [settings, setSettings] = useState<Settings>(loadSettings);
   const [settingsOpen, setSettingsOpen] = useState(false);
   useEffect(() => saveSettings(settings), [settings]);
-  const fallbackOf = (sc: Script) => (sc === "lat" ? "serif" : sc === "grc" ? "serif" : "serif");
+  // ostatnia rezerwa: czcionki dołączone do programu (hebrajski z samogłoskami i akcentami, polytoniczna greka)
+  const fallbackOf = (sc: Script) => (sc === "he" ? '"Scriptorium Hebrew", serif' : sc === "grc" ? '"Scriptorium Greek", serif' : "serif");
   const cssFont = (sc: Script, family: string) => cssFamily(family, fallbackOf(sc));
   const changeZoom = (d: number) =>
     setSettings((st) => ({ ...st, zoom: Math.round(Math.min(ZOOM_MAX, Math.max(ZOOM_MIN, st.zoom + d)) * 10) / 10 }));
@@ -463,22 +469,25 @@ export default function App() {
   useEffect(() => {
     const db = dbRef.current;
     if (!ready || !db) return;
+    let stale = false;
     const inList = navIds ? `AND translation_id IN (${navKey})` : "";
     if (bookId === psaId) {
       db.select<{ x: number }[]>(`SELECT 1 AS x FROM verses WHERE book_id = $1 AND chapter = 151 ${inList} LIMIT 1`, [bookId])
-        .then((r) => setChapterCount(r.length ? 151 : 150))
-        .catch((e) => setError(String(e)));
-      return;
+        .then((r) => !stale && setChapterCount(r.length ? 151 : 150))
+        .catch((e) => !stale && setError(String(e)));
+      return () => { stale = true; };
     }
     db.select<{ m: number }[]>(`SELECT MAX(chapter) AS m FROM verses WHERE book_id = $1 ${inList}`, [bookId])
-      .then((r) => setChapterCount(r[0]?.m ?? 1))
-      .catch((e) => setError(String(e)));
+      .then((r) => !stale && setChapterCount(r[0]?.m ?? 1))
+      .catch((e) => !stale && setError(String(e)));
+    return () => { stale = true; };
   }, [ready, bookId, navKey, psaId]);
 
   // 3. Zmiana rozdziału: ile ma wersetów
   useEffect(() => {
     const db = dbRef.current;
     if (!ready || !db) return;
+    let stale = false;
     const gset = new Set(gIds);
     const psa = bookId === psaId;
     const idsN = navIds && psa ? navIds.filter((id) => !gset.has(id)) : navIds;
@@ -497,14 +506,16 @@ export default function App() {
         .then((r) => Math.max(0, ...r.map((x) => gToMt(x.chapter, x.m)[1]))));
     }
     Promise.all(jobs)
-      .then((v) => setVerseCount(Math.max(1, ...v)))
-      .catch((e) => setError(String(e)));
+      .then((v) => !stale && setVerseCount(Math.max(1, ...v)))
+      .catch((e) => !stale && setError(String(e)));
+    return () => { stale = true; };
   }, [ready, bookId, chapter, navKey, psaId, gIds]);
 
   // 4. Pobranie tekstu (i słów z analizą) do wyświetlenia
   useEffect(() => {
     const db = dbRef.current;
     if (!ready || !db) return;
+    let stale = false;   // odpowiedź na wcześniejsze zapytanie nie może nadpisać nowszej (np. po zmianie księgi przy wyborze przekładu)
     // wybrane przekłady oraz przekład do widoku całego rozdziału (liczby z bazy, więc bezpieczne)
     const whole = apoId != null;     // apokryf: cały tekst dzieła naraz
     const wanted = whole ? [apoId as number] : primaryId != null ? [...new Set([...active, primaryId])] : active;
@@ -578,13 +589,15 @@ export default function App() {
           );
           for (const k of keys) lexCache.current[k] = null;
           for (const e of got) lexCache.current[e.strong] = e;
-          setLexVer((v) => v + 1);
+          if (!stale) setLexVer((v) => v + 1);
         }
+        if (stale) return;
         setRows(r);
         setTokens(t);
         setError("");
       })
-      .catch((e) => setError(String(e)));
+      .catch((e) => !stale && setError(String(e)));
+    return () => { stale = true; };
   }, [ready, bookId, mode === "continuous" ? 0 : chapter, mode === "verse" ? verse : 0, mode, active, translations, primaryId, apoId, gIds, psaId]);
 
   // 4b. Hasła klikniętego słowa we wszystkich włączonych słownikach (ładowane na żądanie)
@@ -1235,6 +1248,7 @@ export default function App() {
           >×</button>
         </div>
       )}
+      <UpdateBanner />
       {migError && (
         <div className="migbanner">
           {migError} <button className="linkbtn" onClick={() => setMigError(null)}>Zamknij</button>
@@ -1286,6 +1300,7 @@ export default function App() {
           >
             <Ico n="dict" /> Słowniki i komentarze
           </button>
+          <button className="tab" onClick={() => setPomoceOpen(true)}><Ico n="map" /> Pomoce</button>
           <button className="tab" onClick={() => setSettingsOpen(true)}><Ico n="gear" /> Ustawienia</button>
           <button className="tab" onClick={() => { setAboutDict(null); setAboutOpen(true); }}>O programie</button>
           <span className="tabspacer" />
@@ -2035,9 +2050,18 @@ export default function App() {
           onDictsChanged={reloadDicts}
         />
       )}
+      {pomoceOpen && <Pomoce onClose={() => setPomoceOpen(false)} />}
       {settingsOpen && (
         <SettingsDialog settings={settings} onChange={setSettings} onClose={() => setSettingsOpen(false)} cssFont={cssFont} />
       )}
     </div>
+  );
+}
+
+export default function App() {
+  return (
+    <ErrorBoundary>
+      <AppInner />
+    </ErrorBoundary>
   );
 }

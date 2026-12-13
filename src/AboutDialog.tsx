@@ -1,10 +1,12 @@
 import { useCallback, useEffect, useState } from "react";
 import type Database from "@tauri-apps/plugin-sql";
 import { invoke } from "@tauri-apps/api/core";
+import { getVersion } from "@tauri-apps/api/app";
+import { UpdateButton } from "./Updater";
 import { removeDict } from "./modules";
 
 const APP_NAME = "Scriptorium";
-const APP_VERSION = "0.2.0";   // przy zmianie wersji w tauri.conf.json zmień też tutaj
+const APP_VERSION_FALLBACK = "?";   // właściwy numer program czyta z tauri.conf.json
 
 type Tr = { code: string; name: string; license: string | null; private: number };
 type Dict = {
@@ -22,6 +24,8 @@ type Props = {
 };
 
 export default function AboutDialog({ db, focusDict, onClose, onDictsChanged }: Props) {
+  const [appVersion, setAppVersion] = useState(APP_VERSION_FALLBACK);
+  useEffect(() => { getVersion().then(setAppVersion).catch(() => { /* ignoruj */ }); }, []);
   const [wipe, setWipe] = useState(false);
   const [wipeErr, setWipeErr] = useState("");
   async function wipeAll() {
@@ -98,7 +102,8 @@ export default function AboutDialog({ db, focusDict, onClose, onDictsChanged }: 
           <button className="btn" onClick={onClose}>Zamknij</button>
         </div>
         <div className="about-body">
-          <h2 className="about-title">{APP_NAME} <span className="muted">wersja {APP_VERSION}</span></h2>
+          <h2 className="about-title">{APP_NAME} <span className="muted">wersja {appVersion}</span></h2>
+          <UpdateButton />
           <p>
             Program do studiowania Biblii w językach oryginalnych i przekładach.<br />
             Autor programu: <strong>ks. Marcin Januszkiewicz</strong>, diecezja świdnicka.
@@ -219,6 +224,8 @@ export default function AboutDialog({ db, focusDict, onClose, onDictsChanged }: 
             publicznej (Wujek, Gdańska, Cylkow, Wulgata) pochodzą z publicznie dostępnych źródeł. Dziękuję twórcom
             projektów Open Scriptures, MorphGNT, STEPBible (Tyndale House), CenterBLC i wszystkim, którzy udostępnili
             swoje dane na wolnych licencjach.
+            Czcionki dołączone do programu: Noto Serif Hebrew (Google) i Gentium Plus (SIL International),
+            na licencji SIL Open Font License 1.1.
           </p>
 
           <h3>Usuwanie danych programu</h3>

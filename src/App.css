@@ -1,3 +1,22 @@
+/* Czcionki dołączone do programu (SIL OFL 1.1) - dzięki nim hebrajski i polytoniczna greka wyglądają tak samo
+   na każdym systemie, także na Linuksie bez zainstalowanych czcionek biblijnych. Użyte jako ostatnia rezerwa. */
+@font-face { font-family: "Scriptorium Hebrew"; font-weight: 400; font-display: swap;
+  src: url(/fonts/noto-serif-hebrew-hebrew-400-normal.woff2) format("woff2");
+  unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F; }
+@font-face { font-family: "Scriptorium Hebrew"; font-weight: 700; font-display: swap;
+  src: url(/fonts/noto-serif-hebrew-hebrew-700-normal.woff2) format("woff2");
+  unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F; }
+@font-face { font-family: "Scriptorium Greek"; font-weight: 400; font-display: swap;
+  src: url(/fonts/gentium-plus-greek-400-normal.woff2) format("woff2");
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF; }
+@font-face { font-family: "Scriptorium Greek"; font-weight: 400; font-display: swap;
+  src: url(/fonts/gentium-plus-greek-ext-400-normal.woff2) format("woff2"); unicode-range: U+1F00-1FFF; }
+@font-face { font-family: "Scriptorium Greek"; font-weight: 700; font-display: swap;
+  src: url(/fonts/gentium-plus-greek-700-normal.woff2) format("woff2");
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF; }
+@font-face { font-family: "Scriptorium Greek"; font-weight: 700; font-display: swap;
+  src: url(/fonts/gentium-plus-greek-ext-700-normal.woff2) format("woff2"); unicode-range: U+1F00-1FFF; }
+
 /* Motywy: jasny (domyślny) i ciemny */
 :root {
   --bg: #e9ecf1; --surface: #fff; --surface2: #f1f3f7; --hover: #e6e9ef; --active: #e3ebf6;
@@ -54,8 +73,8 @@ select.btn:disabled { opacity: .5; cursor: default; }
 .line { display: flex; gap: 14px; align-items: baseline; padding: 10px 0; border-bottom: 1px solid var(--hover); }
 .tag { flex: 0 0 48px; font-size: 12px; font-weight: 600; color: var(--accent); }
 .txt { flex: 1; font-size: calc(var(--lat-size, 18) * var(--zoom, 1) * 1px); line-height: 1.6; font-family: var(--lat-fam, "Source Serif 4", Georgia, serif); color: var(--lat-color, #1d2330); }
-.txt-he, .chapter.txt-he { font-size: calc(var(--he-size, 28) * var(--zoom, 1) * 1px); line-height: 1.9; font-family: var(--he-fam, "SBL Hebrew", serif); color: var(--he-color, #1d2330); }
-.txt-grc, .chapter.txt-grc { font-size: calc(var(--grc-size, 20) * var(--zoom, 1) * 1px); font-family: var(--grc-fam, "SBL Greek", serif); color: var(--grc-color, #1d2330); }
+.txt-he, .chapter.txt-he { font-size: calc(var(--he-size, 28) * var(--zoom, 1) * 1px); line-height: 1.9; font-family: var(--he-fam, "SBL Hebrew", "Scriptorium Hebrew", serif); color: var(--he-color, #1d2330); }
+.txt-grc, .chapter.txt-grc { font-size: calc(var(--grc-size, 20) * var(--zoom, 1) * 1px); font-family: var(--grc-fam, "SBL Greek", "Scriptorium Greek", serif); color: var(--grc-color, #1d2330); }
 
 .vblock { padding: 6px 0 10px; border-bottom: 2px solid var(--line); }
 .vhead { font-size: 12px; font-weight: 600; color: var(--muted); margin-top: 6px; }
@@ -93,7 +112,7 @@ mark { background: var(--highlight); border-radius: 3px; padding: 0 2px; }
 .tip { position: fixed; transform: translateX(-50%); z-index: 50; max-width: 300px; pointer-events: none;
        background: #1d2330; color: #fff; font-family: Inter, "Segoe UI", sans-serif; font-size: 12px;
        line-height: 1.4; padding: 6px 10px; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
-.tip-head { font-weight: 600; font-size: 13px; margin-bottom: 2px; font-family: "SBL Greek", "Times New Roman", serif; }
+.tip-head { font-weight: 600; font-size: 13px; margin-bottom: 2px; font-family: "SBL Greek", "Times New Roman", "Scriptorium Greek", serif; }
 
 /* Panel analizy */
 .big-word { font-size: 2.6em; line-height: 1.4; margin-bottom: 2px; }
@@ -104,7 +123,7 @@ mark { background: var(--highlight); border-radius: 3px; padding: 0 2px; }
 .an .code { font-family: Consolas, monospace; font-size: .92em; color: var(--muted); }
 
 .translit { font-size: 1.08em; color: var(--muted); font-style: italic; margin-bottom: 4px; }
-.tip-he { font-family: "SBL Hebrew", "Times New Roman", serif; font-size: 16px; }
+.tip-he { font-family: "SBL Hebrew", "Times New Roman", "Scriptorium Hebrew", serif; font-size: 16px; }
 .tip-tr { font-family: Inter, "Segoe UI", sans-serif; font-size: 12px; font-weight: 400; opacity: .8; font-style: italic; }
 .tip-gloss { font-size: 12px; }
 .tip-morph { font-size: 11px; opacity: .75; margin-top: 2px; }
@@ -426,3 +445,42 @@ table.lic tr.editing { background: var(--surface2); }
 .psanote { position: relative; padding-right: 34px; }
 .psaclose { position: absolute; right: 8px; top: 1px; border: 0; background: transparent; color: inherit; font-size: 18px; line-height: 1; cursor: pointer; }
 .psaclose:hover { color: #b42318; }
+
+/* Pomoce: mapy i model 3D */
+.modal.pomoce { width: min(1280px, 96vw); height: 92vh; max-height: 92vh; }
+.pomoce-nav { width: 210px; gap: 12px; overflow: auto; }
+.pomoce-group { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); padding: 4px 10px; }
+.pomoce-nav .navitem { display: block; width: 100%; }
+.pomoce-main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.pomoce-bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 14px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.pomoce-zoom { display: flex; gap: 4px; flex-wrap: wrap; }
+.pomoce-zoom .btn.on { background: var(--active); color: var(--accent); font-weight: 600; }
+.pomoce-frame { flex: 1; width: 100%; border: 0; background: var(--surface); min-height: 0; }
+.pomoce-img { flex: 1; min-height: 0; background: var(--surface2); }
+.pomoce-img.fit { display: flex; align-items: center; justify-content: center; padding: 10px; overflow: hidden; }
+.pomoce-img.zoomed { overflow: auto; cursor: grab; }
+.pomoce-img img { display: block; user-select: none; }
+
+/* Pomoce: miary i wagi */
+.pomoce-scroll { flex: 1; min-height: 0; overflow: auto; padding: 10px 18px 20px; }
+.miary-calc { display: flex; gap: 14px; flex-wrap: wrap; align-items: flex-end; position: sticky; top: -10px; background: var(--surface); padding: 10px 0; z-index: 1; }
+.miary-q { flex: 1; min-width: 240px; display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted); }
+.miary-wage { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted); }
+.miary-calc input { border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; font-size: 16px; background: var(--surface); color: var(--text); }
+.miary-wage input { width: 90px; }
+.miary-res { display: flex; gap: 12px; flex-wrap: wrap; margin: 6px 0 10px; }
+.miary-card { flex: 1; min-width: 260px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--active); padding: 10px 14px; }
+.miary-big { font-size: 24px; font-weight: 600; color: var(--accent); margin: 2px 0 4px; }
+.miary-card ul { margin: 0 0 4px; padding-left: 18px; font-size: 14px; }
+.miary h3 { margin: 20px 0 6px; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.miary-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.miary-table th { text-align: left; font-size: 12px; color: var(--muted); padding: 5px 8px; border-bottom: 1px solid var(--line); }
+.miary-table td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.miary-table tbody tr { cursor: pointer; }
+.miary-table tbody tr:hover { background: var(--hover); }
+
+/* Aktualizacje */
+.updbanner { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; background: var(--active); color: var(--text); border-bottom: 1px solid var(--line-strong); padding: 8px 14px; font-size: 13px; }
+.updbtns { display: flex; gap: 8px; }
+.upderr { color: #b42318; }
+.updrow { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }

@@ -259,6 +259,8 @@ pub fn run() {
         .plugin(tauri_plugin_sql::Builder::new().build())
         .plugin(tauri_plugin_opener::init())
         .plugin(tauri_plugin_dialog::init())
+        .plugin(tauri_plugin_updater::Builder::new().build())
+        .plugin(tauri_plugin_process::init())
         .invoke_handler(tauri::generate_handler![get_db_path, pending_migration, finish_migration, delete_app_data, pick_scrmod, pick_scrdict, read_scrmod, pick_rtf, pick_save_scrmod, read_bytes, write_file])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");
