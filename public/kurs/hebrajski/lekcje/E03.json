@@ -1,0 +1,232 @@
+{
+ "id": "E03",
+ "par": "§31",
+ "tytul": "Sufiksy zaimkowe przy czasowniku",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §31, s. 79–82",
+ "strony": [
+  89,
+  90,
+  91,
+  92
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "skan",
+   "x": "<b>Sufiksy czasownika przy Hiph'il</b> — tabela: perfectum, imperfectum, bezokolicznik construct, imiesłów, rozkaźnik (osoby 1 wsp., 2 m., 2 ż., 3 m., 3 ż. l. poj. i mn.) — Formy hebrajskie — zob. skan obok.",
+   "s": 89
+  },
+  {
+   "t": "p",
+   "x": "Sufiksy zaimkowe przy czasowniku wyrażają niemal zawsze dopełnienie bliższe, czyli biernik, rzadko dalsze (celownik).",
+   "s": 89
+  },
+  {
+   "t": "p",
+   "x": "Sufiksy nie wyrażają czynności zwrotnej; nie można przez sufiks wyrazić „zabiłem siebie”. Trzeba użyć albo czasownika zwrotnego, albo czasownika prostego z jakąś omówieniem „siebie”.",
+   "s": 89
+  },
+  {
+   "t": "p",
+   "x": "Wystarczą następujące zasady:",
+   "s": 90
+  },
+  {
+   "t": "p",
+   "x": "<b>1.</b> Przed sufiksami formy czasownikowe zmienione lub starte zostają przywrócone: 3 ż. l. poj. <i>-āh</i> staje się <i>-ath</i> (§16 Rem. b); 2 ż. l. poj. <i>t</i> staje się <i>ti</i>, a 2 m. l. mn. <i>-tem</i> staje się <i>-tum</i> (§12 Rem. b), przy czym słabe <i>m</i> zanika.",
+   "s": 90
+  },
+  {
+   "t": "p",
+   "x": "<b>2.</b> Formy czasownikowe kończące się samogłoską dołączają sufiksy w ich najkrótszej postaci spółgłoskowej (<i>nī, kā, kh, w (ō), hū, hā, m, n…</i>, §12) bezpośrednio do końcówki samogłoskowej.",
+   "s": 90
+  },
+  {
+   "t": "p",
+   "x": "<b>3.</b> W formach bez widocznej końcówki samogłoskowej używa się samogłoski pomocniczej:",
+   "s": 90
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1) Sufiksy <i>kā, kem, ken</i> — jak w rzeczownikach — zredukowały samogłoskę pomocniczą do zwykłej szewy (§19).",
+    "2) Wszystkie inne sufiksy mają pełną samogłoskę. Otóż czasownik miał pierwotnie trzy samogłoski, zarówno w perfectum, jak w imperfectum. W perfectum samogłoską końcową było <i>a</i>, a więc przy sufiksach do perfectum samogłoską pomocniczą jest <i>a</i>.",
+    "3) W imperfectum jakiś bardziej nieokreślony dźwięk kończył formę (być może <i>e</i> lub <i>u</i>) i ten pojawia się jako <i>e</i> z sufiksami do imperfectum. Rozkaźnik idzie za imperfectum.",
+    "4) Bezokolicznik construct przyjmuje sufiksy rzeczownika."
+   ],
+   "s": 90
+  },
+  {
+   "t": "p",
+   "x": "<b>4. Wpływ sufiksów na poprzedzające samogłoski.</b>",
+   "s": 90
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1) Perfectum Qal wszystkich form oraz imperfectum i rozkaźnik Qal na <i>a</i> idą za wyrazami pierwszej deklinacji, zachowując samogłoskę tonową i tracąc przedtonową, gdy jest zmienna (§18). W otwartych sylabach przedtonowych <i>a</i> przechodzi w <i>ᵊ</i> (§6.2).",
+    "2) Bezokolicznik construct i rozkaźnik Qal idą za drugą deklinacją, przy czym forma <i>qᵉṭol</i> jest segolatem klasy trzeciej. (Rozkaźnik o formie <i>qᵉṭal</i> idzie za pierwszą deklinacją.)",
+    "3) Wszystkie pozostałe części czasownika (kończące się na <i>e</i> lub <i>o</i>) idą za werbalnym prawem fleksji, tzn. przy dodatkach samogłoskowych tracą samogłoskę tonową i można powiedzieć, że idą za trzecią deklinacją (§30)."
+   ],
+   "s": 90
+  },
+  {
+   "t": "p",
+   "x": "<b>5.</b> W imperfectum między akcentowaną samogłoską pomocniczą a sufiksami <i>nī, nū</i> 1. osoby, <i>hū, hā</i> 3. osoby l. poj. i <i>kā</i> (pauzalne <i>ekā</i>) 2. os. m. l. poj. często wstawia się literę <i>n</i> o sile wskazującej; jej zlanie się ze spółgłoską sufiksu daje formy <i>-ennī (-annī), -ennū, -ennāh, -ekkā</i> (zamiast <i>-enhū, -enhā, -enkā</i>). Czasem występują formy, w których zlanie <i>n</i> z następną literą jeszcze nie nastąpiło.",
+   "s": 91
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a. O perfectum.</b> Zob. uwagi o sufiksach rzeczownika (§19). W 3 ż. l. poj. końcówka <i>-ath</i> zachowuje akcent z wyjątkiem sufiksów ciężkich. Sufiks 2 ż. l. poj. jest częściej <i>-ekh</i>; por. Sdz 4,20; 1 Sm 25,32; Ez 27,26; Mi 4,9 z Iz 54,6; 60,9. W 3 m. l. mn. — Wj 15,10; 23,31. Raz 3 m. l. poj. zamiast zwykłej formy: Ez 43,20.",
+   "s": 91
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b. O imperfectum.</b> W imperfectum i częściach pokrewnych dźwięki <i>-ennī, -ennū</i> 1. os. oraz <i>-em, -en</i> 3. os. mogą w pauzie lub pod szczególnymi wpływami fonetycznymi przejść w <i>-annī, -annū, -am, -an</i> (zob. §10.5 Rem.), por. Rdz 19,19; 29,32; Wj 29,30; Pwt 7,15. Sufiks 3 m. l. mn. w <i>-ūm</i>: Wj 15,7.9 itd.; Ps 2,5; 21,10.13 itd. Przykłady <i>-ennī (-annī)</i>: Rdz 27,19.31; Jr 50,44; <i>-ekkā</i>: Rdz 26,3; 49,25; <i>-ennū</i>: Rdz 9,5; 28,22; 49,9.19; por. 3,15; <i>-ennāh</i>: Rdz 31,39; 6,16; 13,15; 15,8; Oz 2,5. W niektórych przypadkach <i>n</i> nie jest asymilowane (Jr 22,24; Wj 15,2; Pwt 32,10). W innych przypadkach podstawą formy jest liczba mnoga na <i>-ūn</i> (Prz 1,28; Ps 63,4; Iz 60,7; Jr 2,24; 5,22; por. Hi 19,2). 2 i 3 os. l. mn. ż. przyjmują z sufiksami formę 2 m. l. mn. (Jr 2,19).",
+   "s": 91
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. c.</b> Bezokolicznik construct używa sufiksu czasownikowego 1. os. l. poj. dla wyrażenia dopełnienia „mnie”; w innych osobach używa się wyłącznie sufiksów rzeczownikowych dla wyrażenia zarówno dopełnienia, jak podmiotu („jego” i „jego”). Sufiksy imiesłowu są także rzeczownikowe, choć w liczbie pojedynczej imiesłowów w poezji występują też czasownikowe (odnośnik — zob. skan s. 81). Bezokolicznik construct z sufiksami <i>kā, kem, ken</i> bywa czasem w innej formie samogłoskowej (Rdz 2,17; 3,5; por. Pwt 27,4; 29,11; zapis — zob. skan). Bezokolicznik „leżeć” odmienia się według §29 Rem. a (Rdz 19,33).",
+   "s": 91
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. d.</b> Wskazujące <i>n</i> bywa czasem widoczne w rozkaźniku, a może jeden raz w perfectum i imiesłowie (Rdz 30,6). Można powtórzyć (przypis s. 17), że z sufiksami pierwsza sylaba bezokolicznika construct jest półotwarta; przyimek <i>l</i> natomiast tak ściśle się z nim łączy, że zwykle tworzy sylabę zamkniętą. Rozkaźnik jest również półotwarty.",
+   "s": 91
+  },
+  {
+   "t": "p",
+   "x": "<b>Przykłady z przyimkami i spójnikami (s. 81; formy hebrajskie — zob. skan):</b> „gdy strzegł” / „gdy człowiek strzegł”; „zanim strzegł mnie”; „zanim człowiek strzegł mnie”; „gdy ja strzegłem człowieka”; „aż będę strzegł człowieka”.",
+   "s": 91
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguła 1.</b> Bezokolicznik construct ma rząd swego czasownika i może przyjmować sufiksy i przedrostki. Zwykły porządek to: bezokolicznik, podmiot, dopełnienie.",
+   "s": 92
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguła 2.</b> Zamiast bezokolicznika construct z przyimkiem można użyć formy skończonej ze spójnikowym wyrażeniem utworzonym z przyimka i zaimka względnego.¹",
+   "s": 92
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Przyimki są właściwie rzeczownikami w stanie construct.",
+   "s": 92
+  },
+  {
+   "t": "nagl",
+   "x": "Ćwiczenie (do przetłumaczenia na hebrajski)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Zgromadziłem cię. Zgromadzę ją z krańców ziemi. A zachowasz mnie na twojej drodze. Strzeż go. Zanim ona strzegła człowieka. To są rodowody nieba i ziemi w dniu ich stworzenia (hiph.). Osądź mnie według mojej sprawiedliwości. Nie chowaj mnie w Egipcie, lecz położę się z moimi ojcami, a ty pochowasz mnie w ich grobie. Prowadź mnie ścieżką twoich przykazań, bo w niej mam upodobanie. Jehowa będzie cię strzegł od wszelkiego zła, będzie strzegł twej duszy. Czym jest człowiek, że o nim pamiętasz, albo syn człowieczy, że go nawiedzasz? Słowo twoje jest wypróbowane, a sługa twój je miłuje. Zanim wytępił wszelkie ciało wodami potopu. Obiecał wspomnieć o nim przed królem tej ziemi."
+   ],
+   "s": 92
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Co zwykle wyrażają sufiksy zaimkowe przy czasowniku?",
+   "opcje": [
+    "dopełnienie bliższe (biernik)",
+    "podmiot",
+    "stronę zwrotną"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy sufiksem można wyrazić czynność zwrotną („zabiłem siebie”)?",
+   "opcje": [
+    "Nie — trzeba czasownika zwrotnego lub omówienia",
+    "Tak, 1. os.",
+    "Tak, 3. os."
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z końcówką 3 ż. l. poj. <i>-āh</i> przed sufiksem?",
+   "opcje": [
+    "wraca do <i>-ath</i>",
+    "znika",
+    "staje się <i>-ūn</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka samogłoska pomocnicza występuje przy sufiksach do perfectum?",
+   "opcje": [
+    "<i>a</i>",
+    "<i>e</i>",
+    "<i>u</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "A przy sufiksach do imperfectum?",
+   "opcje": [
+    "<i>e</i>",
+    "<i>a</i>",
+    "<i>o</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie sufiksy przyjmuje bezokolicznik construct?",
+   "opcje": [
+    "rzeczownikowe (z wyjątkiem 1. os. „mnie”, gdzie używa się czasownikowego)",
+    "wyłącznie czasownikowe",
+    "żadne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką funkcję ma wstawiane <i>n</i> w imperfectum (zasada 5)?",
+   "opcje": [
+    "o sile wskazującej; daje formy typu <i>-ennī, -ennū</i>",
+    "oznacza liczbę mnogą",
+    "oznacza zaprzeczenie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Za którą deklinacją idzie perfectum Qal z sufiksami?",
+   "opcje": [
+    "za pierwszą",
+    "za drugą",
+    "za trzecią"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Za którą idzie bezokolicznik construct Qal z sufiksami?",
+   "opcje": [
+    "za drugą (segolat klasy trzeciej)",
+    "za pierwszą",
+    "za trzecią"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest zwykły porządek wyrazów przy bezokoliczniku construct?",
+   "opcje": [
+    "bezokolicznik – podmiot – dopełnienie",
+    "dopełnienie – bezokolicznik – podmiot",
+    "podmiot – dopełnienie – bezokolicznik"
+   ],
+   "ok": 0
+  }
+ ]
+}

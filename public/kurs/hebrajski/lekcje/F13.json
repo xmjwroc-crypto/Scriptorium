@@ -1,0 +1,171 @@
+{
+ "id": "F13",
+ "par": "§44",
+ "tytul": "Czasowniki Lamed He (Lamed Waw i Jod)",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §44, s. 110–112",
+ "strony": [
+  120,
+  121,
+  122,
+  123
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "<i>He</i> w tej klasie czasowników nie jest spółgłoską rdzenia, lecz zwykłym znakiem samogłoski (<i>vowel letter</i>). Pnie to właściwie ל״ו i ל״י, choć formy z <i>j</i> uzyskały taką przewagę, że dziś pozostało tylko kilka śladów pni z <i>w</i>.",
+   "s": 120
+  },
+  {
+   "t": "p",
+   "x": "<b>1.</b> Gdy trzecia spółgłoska rdzenia jest końcowa, zlewa się z samogłoską charakterystyczną i tworzy dźwięk, który we wszystkich przypadkach jest oddawany literą <i>he</i>, z wyjątkiem imiesłowu biernego Qal, w którym <i>jod</i> pisze się po <i>u</i>:",
+   "s": 120
+  },
+  {
+   "t": "lista",
+   "x": [
+    "a) ten dźwięk jest we wszystkich perfectach <i>ā</i>, qamec (§28.1);",
+    "b) w imperfectach i imiesłowach — szerokie <i>e</i>, segol (z <i>aj</i>);",
+    "c) w rozkaźnikach — bliższe <i>ē</i>, cere (z lżejszego <i>aj</i>);",
+    "d) w bezokolicznikach absolutnych — zwykła samogłoska czasownika regularnego;",
+    "e) w bezokolicznikach construct dodano żeńskie <i>t</i>, tworząc końcówkę <i>-ōth</i>."
+   ],
+   "s": 120
+  },
+  {
+   "t": "p",
+   "x": "<b>2.</b> Gdy trzecia spółgłoska rdzenia nie jest końcowa (przy dodatkach fleksyjnych):",
+   "s": 120
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1) Po spółgłosce bez samogłoski oddaje ona swoją samogłoskę spółgłosce i znika (§9.2) (albo, według innego ujęcia, ginie w następnej samogłosce).",
+    "2) Na końcu sylaby jest niema po poprzedzającej samogłosce (§9.1). Ponieważ ta samogłoska jest we wszystkich przypadkach <i>a</i>, powstaje dyftong <i>aj</i>:"
+   ],
+   "s": 120
+  },
+  {
+   "t": "lista",
+   "x": [
+    "a) ten <i>aj</i> najnaturalniej staje się <i>ē</i>, co przeważa wyłącznie w perfectach biernych, np. Pu'al;",
+    "b) lecz <i>ē</i> w często używanych częściach może się ścieńczyć do <i>ī</i>, co w perfectum Qal występuje wyłącznie, a w innych perfectach — na przemian z <i>ē</i>;",
+    "c) w sylabie akcentowanej przed <i>-nāh</i> imperfectum i rozkaźnika <i>aj</i> staje się <i>e</i> (segol)."
+   ],
+   "s": 121
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> Ślady form ל״ו można znaleźć w leksykonie lub konkordancji pod odpowiednimi pniami (kilka pni wymienionych w tekście — zob. skan s. 111).",
+   "s": 121
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> 3 ż. l. poj. bywa czasem dłuższa, lecz zwykle przyjmuje drugą żeńską końcówkę, jak w paradygmacie (Kpł 25,21; 26,34; Jr 13,19). Bezokolicznik absolutny bywa czasem zapisywany inaczej (Rdz 26,28). Bezokolicznik construct czasem nie ma żeńskiej końcówki, rzadko jest zapisywany w inny sposób (Rdz 48,11; 50,20; 31,28). Końcówkę <i>-ōth</i> można także tłumaczyć jako z <i>-wath</i> lub <i>-yath</i>.",
+   "s": 121
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. c.</b> Ścieńczenie <i>ē</i> do <i>ī</i> jest, jak się mówi, powszechne przed <i>-nū</i> 1 l. mn. i niemal powszechne przed <i>-tem</i> 2 l. mn. Trzecia spółgłoska rdzenia (<i>jod</i>) okazjonalnie pozostaje spółgłoską, zwłaszcza w pauzie i przed końcówką <i>-ūn</i>. Czasownik „pokłonić się” tworzy bardzo częsty Hithpa'el (Rdz 18,2; l. mn. 42,6 itd.).",
+   "s": 121
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. d.</b> W perfectach z vav konwersywnym akcent zwykle nie jest przesuwany (zob. skan). O sufiksach — zob. następny paragraf i paradygmat.",
+   "s": 121
+  },
+  {
+   "t": "p",
+   "x": "<b>Słówka (s. 111):</b> być; budować; objawić, otworzyć; czynić; przykryć (Pi.); widzieć; nabyć; pomnożyć się; być płodnym; liczyć; pić; rozkazać (Pi.); płakać; począć; panować; zgładzić; wstąpić; uderzyć (Hiph.). Przykład: „rozkazał człowiekowi jeść” / „… nie jeść” (formy hebrajskie — zob. skan).",
+   "s": 121
+  },
+  {
+   "t": "przyp",
+   "x": "Przypis: Formy tej klasy wyrazów najłatwiej chyba wyjaśnić na pozór założeniem, że pnie są trójspółgłoskowe z słabą literą <i>w</i> lub <i>j</i> jako trzecią spółgłoską; wyjaśnienie nie różni się istotnie, jeśli uzna się pnie za dwuspółgłoskowe z końcówką samogłoskową. Formy, w których <i>j</i> jest ruchome, trzeba uznać za wtórne, a na pierwszym założeniu — za resztki pierwotnych formacji. To samo można powiedzieć jak w przypisie o czasownikach ע״ו, §40. (Dodatkowo: gdy litera jest pisana dwa razy i pierwsza z nich ma szewę wokalną, w najlepszych wydaniach pisze się ją z chatef patach; wyraz z §49 jest wyjątkiem.)",
+   "s": 122
+  },
+  {
+   "t": "nagl",
+   "x": "Ćwiczenie (do przetłumaczenia na hebrajski; część hebrajska — zob. skan s. 112)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Oto spuszczam deszcz na ziemię i zgładzę wszystko, co uczyniłem, z powierzchni ziemi. Oto twoja służąca jest w twojej ręce, uczyń jej to, co dobre w twoich oczach. I przestali budować miasto. I jego synowie wzięli szatę i przykryli nagość swego ojca, a nagości swego ojca nie widzieli. Nie mogę nic uczynić, dopóki tam nie przyjdziesz. I wody bardzo się pomnożyły, a arka płynęła po powierzchni wód, a szczyty gór były pokryte. Rozkazałem ci nie jeść z drzewa, które jest pośrodku ogrodu, abyś nie umarł. Bo ty, Panie Zastępów, Boże Izraela, otworzyłeś ucho swego sługi, mówiąc: Dom ci zbuduję. I wypuścił gołębicę, aby zobaczyć, czy wody zmalały z powierzchni ziemi. I stało się, gdy ją zobaczył, że rozdarł swe szaty i rzekł: Biada, córko moja, bardzo mnie poniżyłaś, bo otworzyłem usta przed Panem i nie mogę się cofnąć. I rzekł do synów Izraela: Wieczorem poznacie, że Jehowa wyprowadził was z ziemi Egiptu, a rano zobaczycie chwałę Pana."
+   ],
+   "s": 122
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest <i>he</i> w czasownikach Lamed He?",
+   "opcje": [
+    "znakiem samogłoski, nie spółgłoską rdzenia",
+    "spółgłoską rdzenia",
+    "przyrostkiem żeńskim"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie są właściwe pnie tych czasowników?",
+   "opcje": [
+    "ל״ו i ל״י",
+    "ל״א",
+    "ע״ע"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka samogłoska jest w perfectach (końcowa trzecia spółgłoska)?",
+   "opcje": [
+    "<i>ā</i> (qamec)",
+    "<i>e</i> (segol)",
+    "<i>ē</i> (cere)"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka samogłoska jest w imperfectach i imiesłowach?",
+   "opcje": [
+    "szerokie <i>e</i> (segol)",
+    "<i>ā</i>",
+    "<i>ō</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka samogłoska jest w rozkaźnikach?",
+   "opcje": [
+    "bliższe <i>ē</i> (cere)",
+    "segol",
+    "qamec"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z bezokolicznikiem construct?",
+   "opcje": [
+    "dodaje się żeńskie <i>t</i> (końcówka <i>-ōth</i>)",
+    "traci się <i>he</i>",
+    "przyjmuje <i>ayim</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z <i>ē</i> przed <i>-nū</i> 1 l. mn.?",
+   "opcje": [
+    "ścieńcza się do <i>ī</i>",
+    "pozostaje bez zmian",
+    "staje się <i>ō</i>"
+   ],
+   "ok": 0
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "id": "A08",
+ "par": "§8",
+ "tytul": "Gardłowe",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §8, s. 21–23",
+ "strony": [
+  31,
+  32,
+  33
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "Litery <h>ע ח ה א</h> nazywa się <b>gardłowymi</b>. Można by je nazwać „dyszącymi” (<i>spirituals</i>), bo ściśle biorąc są oddechami. <h>ע</h> jest mocniejszym dźwiękiem tego samego rodzaju co <h>א</h>, a <h>ח</h> — mocniejszym dźwiękiem tego samego rodzaju co <h>ה</h>. Te dwie ostatnie są literami znacznie mocniejszymi niż dwie pierwsze. Będąc tylko oddechami, litery te dość mocno zbliżają się do samogłosek, a ta słabość mocy spółgłoskowej powoduje następujące osobliwości:",
+   "s": 31
+  },
+  {
+   "t": "p",
+   "x": "<b>1.</b> Gardłowe lubią mieć wokół siebie, zwłaszcza przed sobą, samogłoski gardłowe, czyli samogłoski <i>a</i>; a końcowa gardłowa musi być poprzedzona przez pathah lub qamec.",
+   "s": 31
+  },
+  {
+   "t": "p",
+   "x": "<b>Pathah furtivum (ukradkowe).</b> Każda krótka samogłoska przed końcową gardłową staje się pathah; a między każdą samogłoską długą (inną niż qamec) a końcową gardłową „wkrada się” w wymowie dźwięk krótkiego <i>a</i>. To krótkie <i>a</i> nazywa się więc pathah furtivum. (Przykłady hebrajskie — zob. skan s. 21.)",
+   "s": 31
+  },
+  {
+   "t": "p",
+   "x": "<b>2.</b> Gardłowe nie mogą brać szewy prostej wokalnej; wymagają szew złożonych. W wielu przypadkach nie lubią też szewy prostej niemej, wolą złożoną. (Przykłady — zob. skan s. 21.)",
+   "s": 31
+  },
+  {
+   "t": "p",
+   "x": "<b>3.</b> Litera gardłowa „punktuje” siebie i spółgłoskę poprzedzającą: to znaczy gardłowa z chatef zamienia poprzedzającą szewę prostą wokalną na krótką samogłoskę odpowiadającą chatef. (Przykład — zob. skan s. 21.)",
+   "s": 31
+  },
+  {
+   "t": "p",
+   "x": "<b>4.</b> Gardłowe nie mogą być podwojone. W tej osobliwości resz zgadza się z gardłowymi. Dlatego krótka samogłoska, która stałaby przed gardłową, gdyby była ona podwojona (§7.3 Rem.), wpada do sylaby otwartej przed niepodwojoną literą i staje się odpowiednią samogłoską długą tonową (§5.3; §6, tabela b, c). (Przykłady — zob. skan s. 21–22.)",
+   "s": 31
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> (O pkt 1.) Samogłoski ostre <i>i, u</i>, wypadające przed gardłowymi nie końcowymi, bywają zwykle obniżane do <i>e, o</i>, jako bliższych dźwiękowi <i>a</i> (§6.3 tabela d). Obniżenie zdarza się mniej regularnie, gdy samogłoski następują po gardłowej. Litera <h>א</h> (będąc także spoczynkową, zob. §9.1 Rem. a) jest wyjęta spod tej reguły. Litera <h>ר</h> często zgadza się z <h>ע ח ה</h> w żądaniu pathah przed sobą, gdy jest końcowa, ale nie podlega regule pathah furtivum.",
+   "s": 32
+  },
+  {
+   "t": "uwaga",
+   "x": "Znak pathah furtivum pisze się pod końcową gardłową, ale dźwięk słychać przed nią, np. <i>rū-aḥ</i> (duch). Pathah furtivum nie liczy się jako samogłoska i oczywiście znika, gdy gardłowa przestaje być końcowa. (Przykłady — zob. skan s. 22.)",
+   "s": 32
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> (O pkt 2.) Zdecydowanie najczęstszym chatef jest chatef pathah. Początkowe <h>א</h> lubi chatef seghol tuż przed akcentem, ale w oddaleniu od akcentu wraca do chatef pathah. Chatef, który zajmuje miejsce szewy niemej, zawsze odpowiada poprzedzającej samogłosce krótkiej. Druga połowa reguły dotyczy głównie sylab nie stojących pod akcentem, a proces ułatwia prawo opisane w Rem. a, wedle którego gardłowa obniża <i>i, u</i> do <i>e, o</i>. Ta łagodniejsza wymowa ujawnia się głównie przy słabych gardłowych <h>א ע</h>; mocniejsze <h>ה ח</h> często zachowują szewę prostą niemą.",
+   "s": 32
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. c.</b> (O pkt 3.) Ta reguła i druga połowa reguły 2 naprawdę idą razem i można je ścisnąć w jedną, słowami dawnych gramatyk: <i>„littera gutturalis punctat se et praecedentem”</i> („litera gardłowa punktuje siebie i poprzedzającą”) i na odwrót. Słowa <i>vice versa</i> tworzą drugą połowę reguły 2. Reguła 3 stosuje się w dużej mierze do przedrostków.",
+   "s": 32
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. d.</b> (O pkt 4.) Ponieważ przyczyna wywołująca w tym przypadku długość tonową jest stała, samogłoska jest niezmienna. Przed mocniejszymi gardłowymi <h>ה ח</h> bardzo często zachowuje się samogłoskę krótką, a czasem nawet przed słabszymi <h>ע א</h>. Aby zapobiec zaniedbaniu szczególnego nacisku krótkiej samogłoski w tym przypadku, często oznacza się ją metheg (Rem. d, s. 17).¹ W kilku przypadkach <h>ר</h> przyjmuje daghesz forte (odnośniki — zob. skan s. 23). W pozostałych samogłoska jest jednolicie wydłużana przed nim. Wskazuje to prawdopodobnie na podwójny sposób wymowy resz.",
+   "s": 32
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Gdy krótka samogłoska pozostaje przed gardłową, mówi się wówczas — w języku wielu gramatyków — że D. forte jest „domyślne” w gardłowej (<i>D. forte implicitum</i>). Punktacja jednak zdaje się traktować krótką samogłoskę jako tworzącą sylabę otwartą (np. Iz 1,4; So 1,17). W kilku przypadkach, gdy charakterystyczne podwojenie nie jest pominięte, mocna gardłowa dopuszcza przed sobą samogłoskę krótką (przykłady — zob. skan s. 23).",
+   "s": 33
+  },
+  {
+   "t": "skan",
+   "x": "Ćwiczenie z podręcznika „popraw następujące wyrazy” (s. 23): wyrazy hebrajskie do poprawienia wg reguł o gardłowych — zob. skan.",
+   "s": 33
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Które litery nazywa się gardłowymi?",
+   "opcje": [
+    "<h>ע ח ה א</h>",
+    "<h>ב ג ד כ פ ת</h>",
+    "<h>ו י ס צ</h>",
+    "<h>מ נ ל ר</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Przed którą samogłoską końcowa gardłowa musi być poprzedzona?",
+   "opcje": [
+    "pathah lub qamec",
+    "cere lub cholem",
+    "hireq lub qibbuc",
+    "szewą"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co to jest pathah furtivum?",
+   "opcje": [
+    "krótkie <i>a</i>, które „wkrada się” między długą samogłoskę a końcową gardłową",
+    "samogłoska na początku wyrazu",
+    "znak akcentu",
+    "szewa złożona"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy gardłowe mogą brać szewę prostą wokalną?",
+   "opcje": [
+    "Nie — wymagają szew złożonych",
+    "Tak, zawsze",
+    "Tylko na końcu wyrazu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy gardłowe mogą być podwojone (daghesz forte)?",
+   "opcje": [
+    "Nie",
+    "Tak",
+    "Tylko <h>ע</h>"
+   ],
+   "ok": 0,
+   "wyj": "Podobnie jak gardłowe zachowuje się resz (Rem. d)."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co się dzieje z krótką samogłoską, która stałaby przed podwojoną gardłową, skoro gardłowa nie może być podwojona?",
+   "opcje": [
+    "wpada do sylaby otwartej i staje się odpowiednią długą tonową",
+    "znika",
+    "zamienia się w szewę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Która litera zgadza się z gardłowymi w niemożności podwojenia?",
+   "opcje": [
+    "<h>ר</h> (resz)",
+    "<h>ב</h>",
+    "<h>ל</h>",
+    "<h>מ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które z chatef jest zdecydowanie najczęstsze?",
+   "opcje": [
+    "chatef pathah",
+    "chatef seghol",
+    "chatef qamec"
+   ],
+   "ok": 0
+  }
+ ]
+}

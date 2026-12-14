@@ -1,0 +1,181 @@
+{
+ "id": "A05",
+ "par": "§5",
+ "tytul": "Zasady sylaby. Czytanie",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §5, s. 11–13",
+ "strony": [
+  23,
+  24,
+  25
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "1. Hebrajski jest językiem silnie akcentowanym, a <b>akcent</b> (ton) w znacznej mierze rządzi rozmaitymi zmianami samogłosek w języku. Akcent pada zwykle na ostatnią sylabę wyrazu; w pewnych przypadkach może paść na przedostatnią.¹",
+   "s": 23
+  },
+  {
+   "t": "p",
+   "x": "2. <b>Rodzaje sylab.</b> Sylaba kończąca się samogłoską nazywa się <b>otwartą</b>; kończąca się spółgłoską — <b>zamkniętą</b>. Każda sylaba musi zawierać samogłoskę, a szewy, czyli dźwięki niewyraźne, nie są dostatecznie samogłoskowe, by tworzyć sylaby.²",
+   "s": 23
+  },
+  {
+   "t": "p",
+   "x": "3. <b>Samogłoska sylaby.</b> Samogłoska sylaby otwartej jest długa; może być krótka, jeśli ma akcent. Samogłoska sylaby zamkniętej jest krótka; może być długa, jeśli ma akcent.",
+   "s": 23
+  },
+  {
+   "t": "p",
+   "x": "4. Innym, niezbyt rzadkim rodzajem sylaby jest <b>półotwarta</b>. Ma ona krótką nieakcentowaną samogłoskę, ale spółgłoska, która naturalnie by ją zamykała, jest wymawiana z lekkim dźwiękiem samogłoskowym po sobie, więc „zawisa” luźno między tą sylabą a następną; np. <i>hiqtol</i>, „w zabijaniu”, co nie jest ani <i>biq-tol</i>, ani <i>bi-qᵒtōl</i>. Sylaby półotwarte są zwykle skutkiem zmian fleksyjnych lub złożenia (§6.2 d).",
+   "s": 23
+  },
+  {
+   "t": "p",
+   "x": "5. <b>Początek sylaby.</b> Każda sylaba musi zaczynać się spółgłoską. Żadna sylaba nie może zaczynać się więcej niż dwiema spółgłoskami. Gdy sylaba zaczyna się dwiema spółgłoskami, muszą je rozdzielać lekki dźwięk samogłoskowy oznaczony szewą prostą lub złożoną, postawioną pod pierwszą z nich, np. <i>qᵊtal</i>, <i>ḥălōmī</i> („mój sen”). Miejsce szewy wokalnej, prostej lub złożonej, jest więc pod pierwszą z dwóch spółgłosek rozpoczynających sylabę.",
+   "s": 23
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Rozumie się, że ton, czyli akcent, jest naciskiem głosu, a sylaba tonowa — sylabą wyrazu, na którą pada nacisk; np. w rzeczowniku <i>présent</i> pierwsza sylaba jest tonowa, a w czasowniku <i>to presént</i> — ostatnia. — ² Zauważ, że w hebrajskim mówimy o samogłoskach długich i krótkich, ale nie o sylabach długich i krótkich; sylaba jest otwarta albo zamknięta.",
+   "s": 23
+  },
+  {
+   "t": "p",
+   "x": "6. <b>Koniec sylaby.</b> Sylaba może kończyć się samogłoską lub spółgłoską, czyli być otwarta albo zamknięta (pkt 2). Tylko sylaba końcowa wyrazu może kończyć się więcej niż jedną spółgłoską, i to nie więcej niż dwiema, które nie mogą być literą podwojoną.",
+   "s": 24
+  },
+  {
+   "t": "p",
+   "x": "Szewa prosta niema stawiana jest pod spółgłoską kończącą sylabę, jeśli ta spółgłoska jest wymawiana i nie jest ostatnią literą wyrazu, np. <i>miq-ṭāl</i>. Spółgłoska niewymawiana (tj. spoczynkowa) nie bierze szewy, np. <i>rē-shith</i>; nie bierze jej też pojedyncza spółgłoska końcowa, z wyjątkiem kaph, które bierze szewę w swoim łonie (<i>lākh</i> bez szewy, ale kaph z szewą w innych przypadkach); natomiast dwie wymawiane spółgłoski na końcu wyrazu obie biorą szewę, np. <i>qosht, yashq</i>.",
+   "s": 24
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Reguła stawiania szewy.</b> Reguły z pkt 5 i 6 o szewie (prostej i złożonej) można streścić tak: szewę (prostą lub złożoną) stawia się pod każdą spółgłoską bez własnej pełnej samogłoski, jeśli spółgłoska jest wymawiana (nie spoczynkowa) i nie jest jedyną końcową literą wyrazu. Gdy wyraz kończą dwie spółgłoski, druga ma szewę tylko wtedy, gdy ma ją pierwsza (wg pierwszej części reguły), np. <i>qosht</i>, ale <i>liq-rath</i>.",
+   "s": 24
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> (O pkt 1.) Jeśli akcent pada na przedostatnią sylabę, to albo nieakcentowana końcowa, albo akcentowana przedostatnia musi być otwarta.",
+   "s": 24
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> (O pkt 3.) Samogłoski <i>i</i> i <i>u</i> nie mogą stać w sylabie zamkniętej przed dwiema spółgłoskami, nawet z akcentem. Z drugiej strony, akcent poboczny <b>metheg</b> (§10.2) ma taki sam wpływ na sylabę jak akcent główny.¹ (¹ O krótkiej samogłosce przed gardłowymi zob. §8.4 Rem.)",
+   "s": 24
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. c.</b> (O pkt 5.) Jest jeden przypadek sylaby zaczynającej się samogłoską: gdy spójnik waw jest punktowany <i>u</i> (§15). Języki semickie wykazują jednak skłonność do wymawiania <i>w</i>, <i>y</i> jako <i>u</i>, <i>i</i> nawet na początku wyrazów.",
+   "s": 24
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. d.</b> (O pkt 6.) Podwojona litera wypadająca na końcu wyrazu staje się pojedyncza. Wynika to ze ściśle fonetycznego charakteru wokalizacji (zob. §7.3 Rem.), ponieważ prawdziwa podwojona litera z konieczności wymaga samogłoski po sobie. Są być może dwa wyjątki: <i>ʼatt</i> („ty”, f.) i <i>nātatt</i> („dałaś”, f.). Według niektórych wydań wyłączone z ostatniej części reguły jest 2. os. f. perfectu czasowników lamed aleph i lamed he (odnośniki — zob. skan s. 12–13). W kilku wyrazach aleph jest zbędne (nie wymawia się go). Jeśli wyraz kończy się dwiema wymawianymi spółgłoskami, druga musi być zwarta, czyli jedną z liter <i>b g d k p t q</i>. Wyrazy kończące się dwiema spółgłoskami są rzadkie i w większości skrócone lub obce.",
+   "s": 25
+  },
+  {
+   "t": "skan",
+   "x": "Przykłady podziału na sylaby i ćwiczenia z podręcznika (s. 13): wyrazy hebrajskie rozpisane na sylaby oraz ćwiczenie „napisz po angielsku, dzieląc na sylaby” i „napisz po hebrajsku” — zob. skan. W ćwiczeniu szewa prosta nie jest zaznaczona w zapisie łacińskim; akcent, jeśli nie zaznaczono, pada na ostatnią sylabę.",
+   "s": 25
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Sylaba kończąca się samogłoską to sylaba…",
+   "opcje": [
+    "otwarta",
+    "zamknięta",
+    "półotwarta",
+    "akcentowana"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Sylaba kończąca się spółgłoską to sylaba…",
+   "opcje": [
+    "zamknięta",
+    "otwarta",
+    "półotwarta"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Na którą sylabę pada zwykle akcent w hebrajskim wyrazie?",
+   "opcje": [
+    "na ostatnią",
+    "na pierwszą",
+    "na przedostatnią zawsze"
+   ],
+   "ok": 0,
+   "wyj": "Zwykle na ostatnią; w pewnych przypadkach na przedostatnią."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest samogłoska sylaby otwartej (reguła ogólna)?",
+   "opcje": [
+    "długa (może być krótka, jeśli ma akcent)",
+    "zawsze krótka",
+    "niewyraźna"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest samogłoska sylaby zamkniętej (reguła ogólna)?",
+   "opcje": [
+    "krótka (może być długa, jeśli ma akcent)",
+    "zawsze długa",
+    "zawsze niewyraźna"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym musi zaczynać się każda sylaba?",
+   "opcje": [
+    "spółgłoską",
+    "samogłoską",
+    "szewą",
+    "akcentem"
+   ],
+   "ok": 0,
+   "wyj": "Wyjątek: spójnik waw punktowany <i>u</i> (§15) — zob. Rem. c."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Ile spółgłosek może maksymalnie rozpoczynać sylabę?",
+   "opcje": [
+    "dwie",
+    "jedna",
+    "trzy"
+   ],
+   "ok": 0,
+   "wyj": "Gdy są dwie, rozdziela je szewa pod pierwszą."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z podwojoną literą na końcu wyrazu?",
+   "opcje": [
+    "staje się pojedyncza",
+    "zostaje podwojona",
+    "zmienia się w szewę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Pod którą spółgłoską stawia się szewę niemą?",
+   "opcje": [
+    "pod spółgłoską kończącą sylabę, jeśli jest wymawiana i nie stoi na końcu wyrazu",
+    "pod każdą ostatnią spółgłoską wyrazu",
+    "pod każdą spółgłoską spoczynkową"
+   ],
+   "ok": 0
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "id": "A09",
+ "par": "§9",
+ "tytul": "Litery spoczynkowe",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §9, s. 23–24",
+ "strony": [
+  33,
+  34,
+  35
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "Litery <h>ו י ה א</h> (<b>spoczynkowe</b>, <i>quiescent</i>) okazują ten sam rodzaj słabości, jaki mają w angielskim litery <i>h, w, y</i> odpowiadające trzem z nich: często zlewają się rozmaicie z otaczającymi dźwiękami samogłoskowymi.¹",
+   "s": 33
+  },
+  {
+   "t": "p",
+   "x": "<b>1.</b> Są prawdziwymi spółgłoskami na początku sylaby, ale na końcu sylaby po pełnej samogłosce zwykle rezygnują ze swej mocy spółgłoskowej i są ciche; np. <i>ʼā-mar</i>, ale <i>yō-mar</i>. Gdy są ciche, nie zmieniają dźwięku poprzedzającej samogłoski, choć często ją wydłużają, zwłaszcza jeśli należy do pierwszej lub trzeciej klasy. Szewy nie stawia się pod cichą spółgłoską (§5.6).",
+   "s": 33
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Fakty podane w pkt 1 wystarczą do ćwiczenia; pkt 2, 3, 4 lepiej pominąć i przeczytać dopiero, gdy się do nich odwołuje.",
+   "s": 33
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> Litera <h>א</h> może być cicha po każdym dźwięku samogłoskowym, zarówno w środku, jak i na końcu wyrazu. Litera <h>ה</h> jest cicha być może w parze przypadków w środku wyrazu, a na końcu jest zwykłym znakiem dźwięku samogłoskowego (§2.3).",
+   "s": 34
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> Litera <h>ו</h> jest cicha po dźwiękach <i>o</i> i <i>u</i> (trzecia klasa) i zwykle po dźwięku <i>a</i> (pierwsza klasa), z którym zlewa się, tworząc dyftong <i>ô</i> (§2.1.3). W kilku przypadkach <h>ו</h> jest spółgłoskowe po dźwięku <i>a</i>, np. w sufiksalnej formie wymawianej <i>-āv</i> (§19), jak w <i>sū-sāv</i>. Po samogłoskach drugiej klasy (<i>i, e</i>) <h>ו</h> jest wymawiane, np. <i>zīv</i>.",
+   "s": 34
+  },
+  {
+   "t": "uwaga",
+   "x": "Litera <h>י</h> jest cicha po dźwiękach <i>i</i> i <i>e</i> (druga klasa) i zwykle po dźwięku <i>a</i>, z którym łączy się, tworząc dyftong <i>ê</i> (§2.1.3). W kilku przypadkach <h>י</h> jest spółgłoskowe po <i>a</i>, np. w sufiksalnej formie wymawianej <i>-ay</i> (§19). Po samogłoskach trzeciej klasy (<i>o, u</i>) <h>י</h> jest wymawiane, np. <i>hōy</i>, <i>gᵊ-lū-yy</i>.",
+   "s": 34
+  },
+  {
+   "t": "przyp",
+   "x": "<b>2.</b> Nawet na początku sylaby, bezpośrednio po spółgłosce, te litery z trudem się utrzymują: zwykle oddają swą samogłoskę poprzedzającej spółgłosce bez samogłoski i spoczywają po samogłosce, którą oddały, albo nawet całkiem wypadają z formy, np. <i>yaqwim = ya-qim</i>, <i>yaqwum = ya-qum</i>, <i>hushwab = hu-shab</i>, <i>yehaqtil = yaqtil</i>, <i>rāʼshim = rāshim</i>. (Transliteracje wg rozpoznanego tekstu; porównaj ze skanem s. 24.) <b>3.</b> Gdy litery <i>w, y</i> stoją między dwiema samogłoskami, wiele razy giną w strumieniu otaczających je dźwięków: znikają, a dwie samogłoski są reprezentowane przez tę jedną, która jako charakterystyczna dla formy była silniejsza, na ogół późniejszą z dwóch; albo dwie samogłoski zlewają się i tworzą nowy dźwięk. Tak <i>qawam = qum</i>, <i>mawet = meth</i>, <i>qanwum = qum</i>. <b>4.</b> Jedna ze słabych liter <i>w, y</i> może zmienić się w drugą pod wpływem silnej poprzedzającej samogłoski charakterystycznej, która chce się utrzymać: słaba litera przechodzi w jednorodną z samogłoską, np. <i>yiwrash = yiyrash = yī-rash</i>.",
+   "s": 34
+  },
+  {
+   "t": "skan",
+   "x": "Ćwiczenie z podręcznika „wymów i zapisz na sylaby” (s. 24): wyrazy hebrajskie — zob. skan.",
+   "s": 34
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Które litery nazywa się spoczynkowymi (cichymi)?",
+   "opcje": [
+    "<h>ו י ה א</h>",
+    "<h>ב ג ד כ פ ת</h>",
+    "<h>ע ח</h>",
+    "<h>ס צ ק ר</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Kiedy litery spoczynkowe są prawdziwymi spółgłoskami?",
+   "opcje": [
+    "na początku sylaby",
+    "na końcu sylaby po pełnej samogłosce",
+    "nigdy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co zwykle dzieje się z nimi na końcu sylaby po pełnej samogłosce?",
+   "opcje": [
+    "tracą moc spółgłoskową i są ciche",
+    "podwajają się",
+    "zamieniają w szewę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy pod cichą spółgłoską stawia się szewę?",
+   "opcje": [
+    "Nie",
+    "Tak",
+    "Tylko pod <h>א</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Która litera może być cicha po KAŻDYM dźwięku samogłoskowym?",
+   "opcje": [
+    "<h>א</h>",
+    "<h>ו</h>",
+    "<h>י</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Po jakich samogłoskach <h>ו</h> jest cicha?",
+   "opcje": [
+    "po <i>o</i> i <i>u</i> oraz zwykle po <i>a</i>",
+    "po <i>i</i> i <i>e</i>",
+    "nigdy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Po jakich samogłoskach <h>י</h> jest cicha?",
+   "opcje": [
+    "po <i>i</i> i <i>e</i> oraz zwykle po <i>a</i>",
+    "po <i>o</i> i <i>u</i>",
+    "nigdy"
+   ],
+   "ok": 0
+  }
+ ]
+}

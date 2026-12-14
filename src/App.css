@@ -484,3 +484,94 @@ table.lic tr.editing { background: var(--surface2); }
 .updbtns { display: flex; gap: 8px; }
 .upderr { color: #b42318; }
 .updrow { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+/* Pomoce: kursy (Kurs.tsx) */
+.kurs { flex: 1; min-height: 0; display: flex; }
+.kurs-toc { width: 270px; flex: 0 0 270px; border-right: 1px solid var(--line); background: var(--surface2); overflow: auto; padding: 8px; display: flex; flex-direction: column; gap: 2px; }
+.kurs-toc .navitem { display: block; width: 100%; font-size: 12.5px; line-height: 1.3; }
+.kurs-chk { display: inline-block; width: 14px; color: var(--accent); }
+.kurs-prog { padding: 10px 6px 4px; }
+.kurs-main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.kurs-bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 14px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.kurs-bar-btns { display: flex; gap: 6px; flex-wrap: wrap; }
+.kurs-status.niesprawdzona { color: #a15c00; }
+.kurs-status.sprawdzona { color: #1a7f37; font-weight: 600; }
+.kurs-body { flex: 1; min-height: 0; display: flex; }
+.kurs-scroll { flex: 1; min-width: 0; overflow: auto; padding: 14px 22px 30px; }
+.kurs-art { max-width: 760px; margin: 0 auto; font-size: 15px; line-height: 1.6; }
+.kurs-art p { margin: 8px 0; }
+.kurs-h { margin: 18px 0 4px; font-size: 15px; color: var(--accent); }
+.kurs-he { font-family: var(--he-fam, "SBL Hebrew", "Scriptorium Hebrew", serif); font-size: 1.35em; line-height: 1.4; unicode-bidi: isolate; }
+.kurs-tag { display: inline-block; font-size: 10.5px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); margin-right: 8px; }
+.kurs-uwaga, .kurs-przyp, .kurs-skan, .kurs-red { margin: 8px 0; padding: 8px 12px; border-radius: 6px; font-size: 14px; }
+.kurs-uwaga { background: var(--surface2); border-left: 3px solid var(--line-strong); }
+.kurs-przyp { background: var(--surface2); border-left: 3px solid var(--line); color: var(--muted); font-size: 13px; }
+.kurs-skan { background: var(--active); border-left: 3px solid var(--accent); }
+.kurs-red { background: #fff8e6; border: 1px dashed #d9a441; color: #5c4200; }
+[data-theme="dark"] .kurs-red { background: #3a2f12; color: #f0d9a0; border-color: #8a6b1f; }
+.kurs-tab-wrap { margin: 10px 0; overflow-x: auto; }
+.kurs-tab-opis { font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+.kurs-tab { border-collapse: collapse; font-size: 14px; }
+.kurs-tab th { text-align: left; font-size: 12px; color: var(--muted); padding: 4px 10px; border-bottom: 1px solid var(--line-strong); }
+.kurs-tab td { padding: 4px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.kurs-rules { background: var(--surface2); border: 1px solid var(--line); border-radius: 8px; padding: 6px 16px; margin: 12px 0 16px; max-width: 760px; font-size: 14px; line-height: 1.55; }
+.kurs-err { color: #b42318; padding: 14px; }
+.kurs-end { margin-top: 22px; display: flex; gap: 10px; align-items: center; }
+.kurs-scan { width: min(46%, 560px); flex: 0 0 min(46%, 560px); border-left: 1px solid var(--line); display: flex; flex-direction: column; background: var(--surface2); }
+.kurs-scan-bar { display: flex; justify-content: space-between; align-items: center; padding: 6px 10px; border-bottom: 1px solid var(--line); }
+.kurs-scan-img { flex: 1; min-height: 0; overflow: auto; background: #fff; }
+.kurs-scan-img img { display: block; width: 100%; height: auto; user-select: none; }
+[data-theme="dark"] .kurs-scan-img img { filter: invert(.88) hue-rotate(180deg); }
+
+/* ćwiczenia */
+.kurs-cw { margin-top: 28px; border-top: 2px solid var(--line); padding-top: 6px; }
+.kurs-cw h3 { margin: 10px 0 4px; }
+.kurs-cw h4 { margin: 16px 0 6px; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.kurs-red-note { background: #fff8e6; border: 1px dashed #d9a441; color: #5c4200; padding: 6px 10px; border-radius: 6px; font-size: 13px; margin: 6px 0 10px; }
+[data-theme="dark"] .kurs-red-note { background: #3a2f12; color: #f0d9a0; border-color: #8a6b1f; }
+.kurs-cwp { font-size: 14px; background: var(--surface2); padding: 6px 10px; border-radius: 6px; margin-bottom: 8px; }
+.kq-wrap { display: flex; gap: 8px; margin: 12px 0; }
+.kq-num { font-weight: 600; color: var(--accent); min-width: 22px; }
+.kq { flex: 1; }
+.kq-pyt { margin-bottom: 6px; }
+.kq-opcje { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
+.kq-opt { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 6px 12px; cursor: pointer; font-size: 14px; color: var(--text); text-align: left; min-width: 120px; }
+.kq-opt:hover:not(:disabled) { background: var(--hover); }
+.kq-opt.sel { background: var(--active); border-color: var(--accent); }
+.kq-opt.ok { background: #e3f4e7; border-color: #3f9b5a; color: #14532d; }
+.kq-opt.bad { background: #fde8e6; border-color: #d4574a; color: #7a1d14; }
+[data-theme="dark"] .kq-opt.ok { background: #1c3a26; color: #bfe8cb; }
+[data-theme="dark"] .kq-opt.bad { background: #43211d; color: #f3c3bd; }
+.kq-wyj { margin-top: 6px; font-size: 13.5px; }
+.kq-wyj.ok { color: #1a7f37; } .kq-wyj.bad { color: #b42318; }
+.kq-wpisz { display: flex; gap: 6px; }
+.kq-wpisz input { border: 1px solid var(--line); border-radius: 6px; padding: 7px 10px; font-size: 15px; background: var(--surface); color: var(--text); min-width: 220px; }
+.kq-para { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 520px; }
+.kq-para > div { display: flex; flex-direction: column; gap: 4px; }
+.kq-para .kq-opt { width: 100%; }
+.kq-summary { margin-top: 14px; padding: 10px 14px; background: var(--active); border-radius: 8px; display: flex; gap: 14px; align-items: center; }
+.kfisz-card { display: flex; align-items: center; justify-content: center; width: 260px; min-height: 120px; font-size: 20px; background: var(--surface); border: 1px solid var(--line-strong); border-radius: 10px; cursor: pointer; color: var(--text); padding: 12px; text-align: center; }
+.kfisz-card .kurs-he { font-size: 2.2em; }
+.kfisz-bar { display: flex; gap: 10px; align-items: center; margin-top: 8px; }
+.kq-opt .kurs-he, .kurs-tab .kurs-he { font-size: 1.6em; }
+
+/* Mapa miejsc biblijnych */
+.modal.miejsca { width: min(1180px, 96vw); height: 88vh; }
+.miejsca-body { display: flex; flex: 1; min-height: 0; }
+.miejsca-map { position: relative; flex: 1; min-width: 0; background: #cfe3f1; }
+.miejsca-map svg { width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
+.m-sea { fill: #cfe3f1; }
+.m-land { fill: #efe9d6; stroke: #b8ae8f; stroke-width: .8; }
+.m-river { fill: none; stroke: #7fb0d4; stroke-width: 1.6; }
+.m-pin circle { fill: #c0392b; stroke: #fff; stroke-width: 2; }
+.m-pin .m-halo { fill: rgba(192,57,43,.2); stroke: none; }
+.m-pin text { font: 700 15px sans-serif; fill: #222; paint-order: stroke; stroke: #fff; stroke-width: 4px; }
+.m-other { cursor: pointer; }
+.m-other circle { fill: #5b6b86; stroke: #fff; stroke-width: 1; }
+.m-other text { font: 11px sans-serif; fill: #333; paint-order: stroke; stroke: #fff; stroke-width: 3px; }
+.miejsca-ctl { position: absolute; left: 10px; top: 10px; display: flex; gap: 6px; align-items: center; background: rgba(255,255,255,.85); padding: 4px 6px; border-radius: 6px; }
+.miejsca-attr { position: absolute; right: 8px; bottom: 6px; font-size: 10px; color: #444; background: rgba(255,255,255,.7); padding: 1px 5px; border-radius: 4px; }
+.miejsca-side { width: 270px; border-left: 1px solid var(--line); padding: 12px 14px; overflow: auto; background: var(--surface); }
+.miejsca-side h4 { margin: 14px 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.miejsca-side .btn { margin: 0 4px 4px 0; }
+.miejsca-refs { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 13px; }

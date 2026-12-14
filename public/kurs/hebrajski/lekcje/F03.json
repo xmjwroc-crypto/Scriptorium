@@ -1,0 +1,111 @@
+{
+ "id": "F03",
+ "par": "§34",
+ "tytul": "Czasowniki Pe gardłowe",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §34, s. 85–86",
+ "strony": [
+  95,
+  96
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "Zob. reguły dla gardłowych, §8.",
+   "s": 95
+  },
+  {
+   "t": "p",
+   "x": "<b>1.</b> Według 2. reguły gardłowa wymaga chatefu zamiast prostej szewy wokalnej (2 l. mn. perfectum, rozkaźnik, bezokolicznik construct Qal).",
+   "s": 95
+  },
+  {
+   "t": "p",
+   "x": "<b>2.</b> Według 1. reguły (Rem. a) <i>i</i> przed gardłową przechodzi w <i>e</i>, a według 2. reguły krótka samogłoska powtarza się pod gardłową w chatefie jej odpowiadającym. (Przykłady: Hiph'il, perfectum i bezokolicznik Hiph'il, imperfectum Qal — zob. skan s. 85.)",
+   "s": 95
+  },
+  {
+   "t": "p",
+   "x": "<b>3.</b> Według 4. reguły gardłowa nie może być podwojona, lecz pozostając pojedynczą, powoduje, że poprzedzająca krótka samogłoska staje się swoją długą tonową (części pokrewne imperfectum Niph'al).",
+   "s": 95
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> W czasownikach czynnych (imperfectum na <i>o</i>) przy przedrostku pojawia się pierwotne <i>a</i> (Uwaga, s. 59), a <i>i</i> w czasownikach stanu. Przy początkowym <i>ʼAleph</i> <i>i</i> pojawia się nawet w imperfectum na <i>o</i>; ale przy szybkiej wymowie (daleko od akcentu) dźwięki te przechodzą w inne (Rdz 27,41).",
+   "s": 95
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> Mocniejsze gardłowe, choć zawsze obniżają samogłoskę (<i>i, u</i> do <i>e, o</i>), często zachowują prostą szewę na końcu sylaby, np. „będzie mądry”. Wyjątkowo <i>a</i> pojawia się w Niph'al (Rdz 31,27). Należy zwrócić uwagę na sylaby półotwarte w tym czasowniku, np. w formach kończących się na <i>a, i, u</i> (§6.2 d, e; por. Uwaga, s. 17).",
+   "s": 95
+  },
+  {
+   "t": "p",
+   "x": "<b>Słówka (s. 86):</b> śnić; opuścić; stać; zabić; usunąć się / wycofać; kochać; brać.",
+   "s": 96
+  },
+  {
+   "t": "nagl",
+   "x": "Ćwiczenie (do przetłumaczenia na hebrajski; część hebrajska — zob. skan s. 86)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Abraham ujrzał barana schwytanego za rogi. I będzie żałoba w wszystkich winnicach, bo przejdę pośrodku ciebie, mówi Jehowa. Nie przechodźcie przez rzekę, abyście nie zostali pobici przed waszymi wrogami. Jehowa nie pozwoli im przejść rzeki. Nasza ziemia nie będzie uprawiana, bo nasi wrogowie staną pośrodku niej. Pozwól mi przejść rzekę, abym dał temu ludowi w dziedzictwo ziemię, którą Jehowa przysiągł ich ojcom dać im. Bileam rzekł do oślicy: Gdyby miecz był w mojej ręce, bo teraz zabiłbym cię. Powiedzieli mu: Aby cię związać, zeszliśmy, aby dać cię w ręce twoich wrogów. I lud służył Jehowie po wszystkie dni Jozuego i po wszystkie dni starszych, którzy przedłużyli dni po Jozuem. I przeprowadził swoje dzieci (dalszy ciąg zdania — zob. skan)."
+   ],
+   "s": 96
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Czego wymaga gardłowa zamiast prostej szewy wokalnej?",
+   "opcje": [
+    "chatefu",
+    "samogłoski długiej",
+    "daghesz forte"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z <i>i</i> przed gardłową?",
+   "opcje": [
+    "przechodzi w <i>e</i>",
+    "przechodzi w <i>u</i>",
+    "znika"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego krótka samogłoska staje się długą tonową przed gardłową w Niph'al?",
+   "opcje": [
+    "bo gardłowa nie może być podwojona",
+    "bo ma akcent",
+    "bo jest ostatnia"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co powtarza się pod gardłową?",
+   "opcje": [
+    "krótka samogłoska w odpowiadającym chatefie",
+    "samogłoska długa",
+    "szewa niema"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co robią mocniejsze gardłowe na końcu sylaby (Rem. b)?",
+   "opcje": [
+    "często zachowują prostą szewę",
+    "zawsze mają chatef",
+    "zawsze zamieniają się w <i>ʼ</i>"
+   ],
+   "ok": 0
+  }
+ ]
+}

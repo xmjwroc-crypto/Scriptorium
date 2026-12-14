@@ -1,0 +1,489 @@
+{
+ "id": "B03",
+ "par": "§13",
+ "tytul": "Zaimki wskazujące, względny i pytający",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §13, s. 33–35",
+ "strony": [
+  43,
+  44,
+  45
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "1. Zaimki wskazujące"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "m. „ten”",
+     "<h>זֶה</h>",
+     "<h>אֵלֶּה</h> (wsp.) — „ci, te”"
+    ],
+    [
+     "ż. „ta”",
+     "<h>זֹאת</h>",
+     "<h>אֵלֶּה</h>"
+    ],
+    [
+     "m. „tamten”",
+     "<h>הוּא</h>",
+     "<h>הֵם</h>, <h>הֵמָּה</h> — „tamci”"
+    ],
+    [
+     "ż. „tamta”",
+     "<h>הִיא</h>",
+     "<h>הֵן</h>, <h>הֵנָּה</h> — „tamte”"
+    ],
+    [
+     "„owy, ów” (m.)",
+     "<h>הַלָּזֶה</h>",
+     "(brak formy)"
+    ]
+   ],
+   "opis": "Zaimki wskazujące (s. 33). Formy „owy” (ż. i wsp.) — zob. skan. ",
+   "s": 43
+  },
+  {
+   "t": "nagl",
+   "x": "2. Zaimek względny"
+  },
+  {
+   "t": "p",
+   "x": "Zaimek względny to <h>אֲשֶׁר</h> „który, która, które”; jest niezmienny dla wszystkich rodzajów, liczb i przypadków.",
+   "s": 43
+  },
+  {
+   "t": "nagl",
+   "x": "3. Zaimek pytający"
+  },
+  {
+   "t": "p",
+   "x": "Zaimkiem pytającym jest <h>מִי</h> „kto?” dla osób i <h>מָה</h> „co?” dla rzeczy; oba wyrazy są nieodmienne.",
+   "s": 43
+  },
+  {
+   "t": "p",
+   "x": "Ponieważ nacisk pytania nie spoczywa na zaimku pytającym, przesuwa się na następny wyraz (§7, przyp. b), a <h>מָה</h> przyjmuje <i>punktację wskazującą</i> zupełnie jak rodzajnik (§11):",
+   "s": 43
+  },
+  {
+   "t": "lista",
+   "x": [
+    "przed niegardłowymi: pathah i daghesz (np. „co to jest?”);",
+    "przed <h>א</h> i <h>ר</h>: qamec (np. „co to są?”);",
+    "przed innymi gardłowymi: pathah (np. „co to jest?” z zaimkiem <h>הוּא</h>);",
+    "przed gardłowymi z qamecem: seghol (np. „co uczynił?”)."
+   ],
+   "s": 43
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> Żeńska forma zaimka „ten” bywa czasem pisana inaczej (zob. skan s. 33), przy czym końcówka żeńska <i>th</i> jest zmiękczona, jak w rzeczownikach (§16 Rem. b). Krótsza liczba mnoga występuje osiem razy w Pięcioksięgu i w 1 Krn 20,8. Jedna z form jest częściej używana jako względna; por. użycie angielskiego <i>that</i> i niemieckiego <i>der</i>. Dla <i>z</i>, czyli <i>ds</i>, por. <i>d, th</i> w <i>the, this, that, der, dieser</i>.",
+   "s": 43
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> Krótsza forma zaimka względnego, <h>שֶׁ</h>, jest dołączana niedzielnie do wyrazów, głównie z daghesz forte w następnej spółgłosce (przykłady — zob. skan s. 33).",
+   "s": 43
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. c.</b> W punktowaniu <i>mah</i> maqqef nie zawsze jest wstawiony. Punktacja z seghol występuje w innych przypadkach niż wskazano. Czasem <h>מָה</h> łączy się z następnym wyrazem: „co wy macie…?” (Iz 3,15; Wj 4,2).",
+   "s": 44
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Hebrajski",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<h>מֶלֶךְ</h>",
+     "król"
+    ],
+    [
+     "<h>רֹאשׁ</h>",
+     "głowa"
+    ],
+    [
+     "<h>יֶלֶד</h>",
+     "chłopiec, dziecko"
+    ],
+    [
+     "<h>יְהוָה</h>",
+     "Jehowa¹"
+    ],
+    [
+     "<h>בָּרָא</h>",
+     "stworzyć"
+    ],
+    [
+     "<h>קָרָא</h>",
+     "wołać, nazwać"
+    ],
+    [
+     "<h>יָלַד</h>",
+     "urodzić"
+    ],
+    [
+     "<h>שָׁפַךְ</h>",
+     "wylać"
+    ],
+    [
+     "<h>לָקַח</h>",
+     "wziąć"
+    ],
+    [
+     "<h>שָׁמַע</h>",
+     "usłyszeć"
+    ],
+    [
+     "<h>אָמַר</h>",
+     "powiedzieć"
+    ],
+    [
+     "<h>בָּא</h>",
+     "przyjść"
+    ],
+    [
+     "<h>יָשַׁב</h>",
+     "siedzieć"
+    ],
+    [
+     "<h>לֹא</h>",
+     "nie"
+    ],
+    [
+     "<h>מָה</h>",
+     "jakże!"
+    ],
+    [
+     "<h>אֶל־</h>",
+     "do, ku"
+    ]
+   ],
+   "opis": "Słówka z s. 34. ",
+   "s": 44
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Za to imię czytelnik podstawiał <h>אֲדֹנָי</h> („Pan”), którego samogłoski stoją w tekście. Możliwe, że wymawiano je <i>Yah-weh</i>.",
+   "s": 45
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem.</b> Pierwiastek czasownika to 3. os. lp perfectum, np. <i>bārā</i> „stworzył”, <i>lāqaḥ</i> „wziął”, a nie bezokolicznik.",
+   "s": 44
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Szyk",
+    "Hebrajski",
+    "Polski"
+   ],
+   "w": [
+    [
+     "zaimek + rzeczownik",
+     "<h>זֶה הָאִישׁ</h>",
+     "To jest ten człowiek."
+    ],
+    [
+     "zaimek + rzeczownik + przymiotnik",
+     "<h>זֶה הָאִישׁ הַטּוֹב</h>",
+     "To jest ten dobry człowiek."
+    ],
+    [
+     "rzeczownik + zaimek wskazujący",
+     "<h>הָאִישׁ הַזֶּה</h>",
+     "Ten człowiek."
+    ],
+    [
+     "rzeczownik + przymiotnik + zaimek",
+     "<h>הָאִישׁ הַטּוֹב הַזֶּה</h>",
+     "Ten dobry człowiek."
+    ]
+   ],
+   "opis": "Przykłady z s. 34. ",
+   "s": 44
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguła 1.</b> Zaimki wskazujące „ten, tamten” mogą być zaimkami lub przymiotnikami. Gdy są zaimkami, nie przyjmują rodzajnika, a szyk jest taki jak w angielskim. Gdy są przymiotnikami, ich rzeczownik jest określony i zgadzają się z nim wg Reguły 1 z §11. Przy innym przymiotniku zaimek wskazujący stoi na końcu.",
+   "s": 44
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Hebrajski",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<h>שָׁמַע הַיֶּלֶד</h>",
+     "Chłopiec usłyszał."
+    ],
+    [
+     "<h>לֹא שָׁמַע הַיֶּלֶד</h>",
+     "Chłopiec nie usłyszał."
+    ],
+    [
+     "<h>לֹא שָׁמַע הַיֶּלֶד אֶת־הַקּוֹל</h>",
+     "Chłopiec nie usłyszał głosu."
+    ]
+   ],
+   "opis": "Przykłady z s. 34. ",
+   "s": 44
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguła 2.</b> Mianownik, o ile nie jest podkreślony, zwykle następuje po czasowniku.¹",
+   "s": 44
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguła 3.</b> Określony biernik, w rzeczownikach i zaimkach, gdy jest bezpośrednio rządzony przez czasownik czynny, jest zwykle poprzedzony partykułą <h>אֵת</h> (<i>ʼēth</i>).²",
+   "s": 44
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguła 4.</b> Przeczenie stoi bezpośrednio przed czasownikiem lub orzecznikiem.",
+   "s": 44
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Zdania są dwojakiego rodzaju: <b>werbalne</b> — mające na orzeczenie czasownik w formie osobowej, i <b>nominalne</b> — mające jakikolwiek inny rodzaj orzeczenia. Szyk zdania werbalnego to: czasownik, podmiot; w nominalnym: podmiot, orzeczenie (por. wyjątek w §11, Reguła 2). — ² Zaimek <i>mah</i> „co” nie bierze <h>אֵת</h>.",
+   "s": 44
+  },
+  {
+   "t": "skan",
+   "x": "Ćwiczenie z podręcznika (s. 35): zdania hebrajskie do przetłumaczenia na angielski (zob. skan) oraz zdania do przetłumaczenia na hebrajski — poniżej.",
+   "s": 45
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Kim są ci? Czym jesteście? Kto jest tamta kobieta? Jestem wielkim królem, który jest nad ziemią. Tamten dzień. To jest dobra głowa. To jest ta dobra głowa. Ta głowa jest dobra. Ta dobra głowa.",
+    "To jest zły chłopiec, który wylał wodę na ziemię. Ta kobieta. Co uczynił człowiek? Ta góra jest bardzo wysoka. Czym są te? To są niebiosa i ziemia, które Bóg stworzył tego dnia. To jest mądry król. Ta dotkliwa choroba. Siedział nad tamtymi wodami. Jakże wielki jest ten pałac!"
+   ],
+   "s": 45
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "para",
+   "pyt": "Dopasuj zaimki wskazujące do znaczeń.",
+   "pary": [
+    [
+     "<h>זֶה</h>",
+     "ten (m.)"
+    ],
+    [
+     "<h>זֹאת</h>",
+     "ta (ż.)"
+    ],
+    [
+     "<h>אֵלֶּה</h>",
+     "ci / te"
+    ],
+    [
+     "<h>הוּא</h>",
+     "tamten"
+    ],
+    [
+     "<h>הִיא</h>",
+     "tamta"
+    ]
+   ]
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest zaimek względny „który, która, które”?",
+   "opcje": [
+    "<h>אֲשֶׁר</h> — niezmienny",
+    "<h>זֶה</h>",
+    "<h>מִי</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które słowo pytające dotyczy osób?",
+   "opcje": [
+    "<h>מִי</h> („kto?”)",
+    "<h>מָה</h> („co?”)"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które słowo pytające dotyczy rzeczy?",
+   "opcje": [
+    "<h>מָה</h> („co?”)",
+    "<h>מִי</h> („kto?”)"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy <h>מִי</h> i <h>מָה</h> się odmieniają?",
+   "opcje": [
+    "Nie, są nieodmienne",
+    "Tak, według rodzaju",
+    "Tak, według liczby"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Szyk zdania werbalnego to…",
+   "opcje": [
+    "czasownik, podmiot",
+    "podmiot, czasownik",
+    "podmiot, orzeczenie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Szyk zdania nominalnego to…",
+   "opcje": [
+    "podmiot, orzeczenie",
+    "czasownik, podmiot",
+    "orzeczenie, podmiot"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka partykuła poprzedza zwykle określony biernik po czasowniku czynnym?",
+   "opcje": [
+    "<h>אֵת</h>",
+    "<h>אֶל</h>",
+    "<h>עַל</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Gdzie stoi przeczenie?",
+   "opcje": [
+    "bezpośrednio przed czasownikiem lub orzecznikiem",
+    "na końcu zdania",
+    "po podmiocie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj czasowniki do znaczeń.",
+   "pary": [
+    [
+     "<h>בָּרָא</h>",
+     "stworzyć"
+    ],
+    [
+     "<h>שָׁמַע</h>",
+     "usłyszeć"
+    ],
+    [
+     "<h>אָמַר</h>",
+     "powiedzieć"
+    ],
+    [
+     "<h>לָקַח</h>",
+     "wziąć"
+    ],
+    [
+     "<h>יָשַׁב</h>",
+     "siedzieć"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj słówka.",
+   "pary": [
+    [
+     "<h>מֶלֶךְ</h>",
+     "król"
+    ],
+    [
+     "<h>רֹאשׁ</h>",
+     "głowa"
+    ],
+    [
+     "<h>יֶלֶד</h>",
+     "chłopiec"
+    ],
+    [
+     "<h>לֹא</h>",
+     "nie"
+    ],
+    [
+     "<h>בָּא</h>",
+     "przyjść"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<h>בָּרָא</h>",
+   "stworzyć"
+  ],
+  [
+   "<h>קָרָא</h>",
+   "wołać, nazwać"
+  ],
+  [
+   "<h>יָלַד</h>",
+   "urodzić"
+  ],
+  [
+   "<h>שָׁפַךְ</h>",
+   "wylać"
+  ],
+  [
+   "<h>לָקַח</h>",
+   "wziąć"
+  ],
+  [
+   "<h>שָׁמַע</h>",
+   "usłyszeć"
+  ],
+  [
+   "<h>אָמַר</h>",
+   "powiedzieć"
+  ],
+  [
+   "<h>בָּא</h>",
+   "przyjść"
+  ],
+  [
+   "<h>יָשַׁב</h>",
+   "siedzieć"
+  ],
+  [
+   "<h>מֶלֶךְ</h>",
+   "król"
+  ],
+  [
+   "<h>רֹאשׁ</h>",
+   "głowa"
+  ],
+  [
+   "<h>יֶלֶד</h>",
+   "chłopiec"
+  ]
+ ]
+}

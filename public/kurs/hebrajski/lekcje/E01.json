@@ -1,0 +1,202 @@
+{
+ "id": "E01",
+ "par": "§29",
+ "tytul": "Druga deklinacja (segolaty)",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §29, s. 73–77",
+ "strony": [
+  83,
+  84,
+  85,
+  86,
+  87
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "<b>1.</b> Wyrazy objęte pierwszą deklinacją to głównie wyrazy konkretne, podobne w formie do perfectum czasowników. Bardzo duża klasa rzeczowników ma natomiast pokrewieństwo formy z imperfectum, to znaczy z rzeczownikiem abstrakcyjnym leżącym u podstaw tej formy. Są więc one same głównie rzeczownikami abstrakcyjnymi. Są właściwie jednosylabowe, lecz wymawia się je i pisze jako dwusylabowe przez wsunięcie samogłoski „wkradającej się” (<i>furtive</i>) między dwie ostatnie spółgłoski. (Tabela trzech klas — A, I, U — w formach: pierwotnej, pod akcentem i obecnej — zob. skan s. 73.)",
+   "s": 83
+  },
+  {
+   "t": "p",
+   "x": "Są to wyrazy jednosylabowe z krótką samogłoską jednej z trzech klas po pierwszej spółgłosce rdzenia. Pod akcentem samogłoski <i>i, o</i> stają się <i>e, o</i> (§6.2), a kilka wyrazów pozostało w tym stanie (przykłady: „dolina”, „nard”, „prawda” — formy hebrajskie zob. skan s. 74). Jednak, jak w innych językach,¹ istniała naturalna tendencja do rozdzielania dwóch końcowych spółgłosek samogłoską wkradającą się i lekkie <i>e</i> (segol) wsunęło się po drugiej literze. Wyrazy stały się więc dwusylabowe, choć sylaba akcentowana pozostała ta sama, teraz przedostatnia. Wkradające się <i>e</i> przez swego rodzaju przyciąganie obniżyło też pierwotne <i>a</i> klasy pierwszej do <i>e</i>. Forma rozszerzona wyrazów pojawia się więc tylko wtedy, gdy trzecia litera jest końcowa.",
+   "s": 84
+  },
+  {
+   "t": "p",
+   "x": "Mniejsza liczba wyrazów miała krótką samogłoskę po drugiej spółgłosce, jak <i>qtal, qtil, qtol</i>, pod akcentem <i>qtal, qtel, qtol</i>. Formy te zachowują głównie czasowniki i wchodzą one w imperfectum i części pokrewne.",
+   "s": 84
+  },
+  {
+   "t": "p",
+   "x": "Od wkradającego się segola wyrazy te często nazywa się <b>segolatami</b>, a według klasy ich pierwotnej krótkiej samogłoski <i>a, i, o</i> — segolatami klasy pierwszej, drugiej lub trzeciej. Przy słabych literach segole mogą być zatarte, ale niezmiennym znakiem tej klasy jest <b>akcent na przedostatniej sylabie</b>.",
+   "s": 84
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Por. angielskie <i>alarm</i> i <i>alarum</i>; gaelickie <i>tarbh</i> = <i>tarabh</i>; holenderskie <i>Delft</i> = <i>De-left</i> itd.",
+   "s": 84
+  },
+  {
+   "t": "nagl",
+   "x": "Reguły deklinacji"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1) Stan construct jest oczywiście taki sam jak absolutny.",
+    "2) Z wszystkimi dodatkami fleksyjnymi z wyjątkiem liczby mnogiej wyraz występuje w swej pierwotnej formie jednosylabowej: <i>qatl, qitl, qotl</i>.",
+    "3) Liczba mnoga, męska i żeńska, przybiera formę wyrazu pierwszej deklinacji z przedtonowym <i>a</i>: <i>qᵉṭālīm, qᵉṭālōth</i>, jakby od formy <i>qtal</i>. Gdy przedtonowe <i>a</i> zanika, powraca pierwotna samogłoska: <i>qatlē, qitlē</i> itd."
+   ],
+   "s": 84
+  },
+  {
+   "t": "skan",
+   "x": "<b>Paradygmat segolatów</b> klasy A (król), I (księga), U (poranek): absolutny, construct, z sufiksami lekkimi i ciężkimi, dual, liczba mnoga, forma żeńska — Formy hebrajskie — zob. skan obok.",
+   "s": 85
+  },
+  {
+   "t": "p",
+   "x": "<b>2. Formy żeńskie o końcówce segolatowej.</b> Według §16 Rem. b żeński tworzy się często przez zwykłe dodanie <i>t</i> do męskiego. Najłatwiej to zrobić, gdy męski kończy się samogłoską albo pojedynczą spółgłoską poprzedzoną długą tonową samogłoską; bywa to jednak czynione nawet wtedy, gdy poprzedza czysta długa samogłoska. Wyrazy kończą się wtedy dwiema spółgłoskami i ściągają długie samogłoski męskiej do odpowiadających im krótkich, z tym że nawet <i>ē</i> przechodzi w <i>a</i>; w ten sposób powstają formy końcowe takie jak <i>qatl, qitl, qotl</i>, które dokładnie tak jak tamte, gdy są bez dodatków fleksyjnych, rozkładają się na wyrazy dwusylabowe. (Tabela przykładów — zob. skan s. 75.)",
+   "s": 85
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. Wiele z tych wyrazów ma żeński o bardziej zwykłej formie i ta jest zwykle używana w absolutnym.",
+    "2. Forma segolatowa jest zwykle używana w construct i z sufiksami, a czasem także w absolutnym; niektóre wyrazy wydają się używać tylko formy segolatowej.",
+    "3. Na ogół liczby mnogie tworzy się regularnie od zwykłego żeńskiego albo od tego, czym byłby zwykły żeński, gdyby się go spotykało. W konsekwencji trzeba uważnie zwracać uwagę na pierwotny męski."
+   ],
+   "s": 86
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> Według §22 (Uwaga) segolaty klasy pierwszej, z dźwiękiem <i>a</i>, pochodzą od czasowników przechodnich, a te z <i>i, o</i> — od nieprzechodnich. Prawo to nie dotyczy bezokoliczników, które kończą się jak ich imperfectum i w których samogłoska charakterystyczna stała w związku z przedrostkiem (§22 Uwaga, s. 59). W wielu rzeczownikach klasy pierwszej i we wszystkich bezokolicznikach formy <i>qtal</i> samogłoska <i>a</i> została ścieńczona do <i>i</i>, a formy odmienione pokrywają się z formami klasy drugiej. Niektóre wyrazy mają obie samogłoski. Zob. Dodatkowe uwagi do drugiej deklinacji.",
+   "s": 86
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> Zamiast <i>i</i> bywa czasem <i>e</i>, a zamiast <i>o</i> także <i>u</i>.",
+   "s": 86
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. c.</b> Porównaj dual w construct z liczbą mnogą w construct: ta druga ma sylabę półotwartą (§6.2 e). Dual ma jednak czasem przedtonowe <i>a</i>, jak liczba mnoga.",
+   "s": 86
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. d.</b> Wyraz „miedź” (<i>nᵉḥōsheth</i>) pokazuje, że końcówka <i>t</i> przesuwa akcent tak samo jak <i>āh</i> (<i>ath</i>), której jest więc prawdopodobnie skróceniem.",
+   "s": 86
+  },
+  {
+   "t": "p",
+   "x": "<b>Słówka (s. 76; formy hebrajskie — zob. skan):</b> sprawiedliwość, dolina, ucho, kolano, obraz, stopa, wielkość, droga, klepisko, wnętrze (środek), ślub, dziewczyna, winnica, srebro, mądrość, dusza, pamięć, okup, plemię, pokarm, róg, świętość, płaszcz, królestwo, wojna, mamka, służąca.",
+   "s": 86
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: „święta góra”, „moja święta góra”; „bożek ze srebra”, „mój bożek ze srebra”; „jego broń wojenna”.",
+   "s": 86
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguła.</b> Sufiks określający wyrażenie złożone dołącza się do ostatniego wyrazu tego wyrażenia.",
+   "s": 86
+  },
+  {
+   "t": "nagl",
+   "x": "Ćwiczenie (do przetłumaczenia na hebrajski)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Mój król. Nasi królowie. Jego księgi. Jej sprawiedliwość. Nasze kolana (dual). Twoje stopy (dual). Nasz róg. Ich srebro. Moja droga jest ukryta przed moim Bogiem. Bo wszelkie ciało zepsuło swą drogę na ziemi. I Bóg stworzył człowieka na swój obraz, na obraz Boży go stworzył. A wasze drogi nie są moimi drogami. I cały lud upadł na kolana przed swoim królem. Niech twoja służebnica przemówi do uszu króla. Ja ustanowiłem mego króla na Syjonie, mojej świętej górze. Bóg króluje nad narodami, Bóg zasiada na swym świętym tronie. Oblicze Jehowy jest przeciw niegodziwym, aby wytępić ich pamięć z ziemi. A teraz, mieszkańcu Jerozolimy i mężu Judy, rozsądźcie między mną a moją winnicą.",
+    "Jej płaszcz. Jej pani. Jego królestwo jest królestwem wiecznym (królestwem wieczności). I ukryli chłopca i jego mamkę przed obliczem królowej. Odetnę ich łuk i całą ich broń wojenną."
+   ],
+   "s": 87
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest cecha rozpoznawcza segolatów?",
+   "opcje": [
+    "akcent na przedostatniej sylabie",
+    "akcent na ostatniej sylabie",
+    "brak samogłoski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Skąd pochodzi nazwa „segolat”?",
+   "opcje": [
+    "od wkradającego się segola (<i>e</i>) między dwie końcowe spółgłoski",
+    "od gardłowych",
+    "od nazwy znaku akcentu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką formę mają segolaty z wszystkimi dodatkami z wyjątkiem liczby mnogiej?",
+   "opcje": [
+    "pierwotną formę jednosylabową (<i>qatl, qitl, qotl</i>)",
+    "formę dwusylabową",
+    "formę z <i>ō</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak tworzy się liczbę mnogą segolatów?",
+   "opcje": [
+    "jak w pierwszej deklinacji, z przedtonowym <i>a</i> (<i>qᵉṭālīm</i>)",
+    "przez dodanie <i>ayim</i>",
+    "bez zmiany"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym były przeważnie wyrazy pierwszej deklinacji, a czym drugiej?",
+   "opcje": [
+    "pierwszej — konkretne (jak perfectum), drugiej — głównie abstrakcyjne (jak imperfectum)",
+    "odwrotnie",
+    "obie konkretne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co mówi Rem. a o klasach segolatów?",
+   "opcje": [
+    "klasa z <i>a</i> pochodzi od czasowników przechodnich, z <i>i, o</i> od nieprzechodnich",
+    "wszystkie od przechodnich",
+    "wszystkie od nieprzechodnich"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Do którego wyrazu wyrażenia złożonego dołącza się sufiks?",
+   "opcje": [
+    "do ostatniego",
+    "do pierwszego",
+    "do środkowego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakiej formy żeńskiej używa się zwykle w absolutnym?",
+   "opcje": [
+    "zwykłej (nie segolatowej)",
+    "segolatowej",
+    "żadnej"
+   ],
+   "ok": 0
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "id": "F05",
+ "par": "§36",
+ "tytul": "Czasowniki ʻAjin gardłowe",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §36, s. 88–90",
+ "strony": [
+  98,
+  99,
+  100
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "<b>1.</b> 1) Według 1. reguły gardłowych gardłowa woli dźwięk <i>a</i>; dlatego imperfectum i rozkaźnik Qal, a bardzo często także perfectum Pi'el, kończą się na <i>a</i>, a nawet inne części mogą mieć <i>a</i> zamiast <i>e</i>.",
+   "s": 98
+  },
+  {
+   "t": "p",
+   "x": "2) Według 2. reguły gardłowa musi mieć chatef jako samogłoskę niewyraźną; przy końcówkach <i>a, i, u</i> środkowa gardłowa jest więc punktowana chatef patach.",
+   "s": 98
+  },
+  {
+   "t": "p",
+   "x": "3) Według 4. reguły gardłowa nie może być podwojona, więc Pi'el, Pu'al i Hithpa'el muszą pomijać daghesz w środkowej spółgłosce rdzenia. Poprzedzająca samogłoska staje się zawsze długą tonową przed Resz, i zwykle przed <i>ʼAleph</i>; przy pozostałych zwykle pozostaje (<i>i, u</i> nie obniżają się do <i>e, o</i> przed wirtualnie podwojoną gardłową).",
+   "s": 98
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> Forma rozkaźnika Qal w <i>a</i> wynika z 3. reguły gardłowych. Krótka samogłoska w Pi'el itd. jest rzadka przy <i>ʼAleph</i>; użycie waha się przy <i>ʻAjin</i>, które jednak przyjmuje <i>o</i> w Pu'al (Ps 118,12; Ez 23,3). Z sufiksami: imperfectum itd., rozkaźnik — §31.4.1.",
+   "s": 98
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> W czasownikach z Resz w środku druga spółgłoska rdzenia przyjmuje chatef zamiast prostej szewy. Pu'al jednego z tych czasowników nie występuje w częściach ilustrujących osobliwość.",
+   "s": 99
+  },
+  {
+   "t": "p",
+   "x": "<b>2. Rzeczowniki od czasowników ʻAjin gardłowych.</b> Pierwsza, druga i trzecia deklinacja — przykłady: „młodzieniec”, „strach”, „dzieło”, „szerokość”, „kapłan”. W drugiej deklinacji forma <i>naʻar</i> odpowiada formie regularnej; dlatego nie ma segolatów klasy drugiej ze środkową gardłową. Segole występują w dwóch wyrazach: „chleb” i „łono”. Forma ze środkową gardłową jest zwykła przy słabszych gardłowych (§8.2), przy mocniejszych pozostaje prosta szewa, jak w „mój strach” itd. (Formy — zob. skan s. 89.)",
+   "s": 99
+  },
+  {
+   "t": "nagl",
+   "x": "Ćwiczenie (do przetłumaczenia na hebrajski; część hebrajska — zob. skan s. 89–90)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Za rzekami Kusz. Nasze stopy będą stać w twoich (ż.) bramach, Jeruzalem. I kapłani wołali do Jehowy: Służyliśmy Baalowi. Będziesz miłował Jehowę, swego Boga, i jemu będziesz służył. Odcięta jest (hoph.) ofiara i ofiara płynna; kapłani, słudzy (part.) Jehowy, płaczą. Wasi ojcowie wołali do mnie i mówili: Zginiemy od przemocy naszych wrogów. Błogosław, duszo moja, Jehowę, i nie zapominaj wszystkich jego dobrodziejstw. I rzekła do swego męża: Wypędź tę służącą i jej syna. I zapomnieli Jehowy, a on sprzedał ich w rękę ich wrogów i walczyli przeciw nim. I wzięli sobie żony ze wszystkich, które wybrali. I pobłogosławię (kohort.) tych, którzy cię błogosławią (part.)."
+   ],
+   "s": 100
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jakiego dźwięku wymaga środkowa gardłowa według 1. reguły?",
+   "opcje": [
+    "<i>a</i>",
+    "<i>i</i>",
+    "<i>u</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest punktowana środkowa gardłowa przy końcówkach <i>a, i, u</i>?",
+   "opcje": [
+    "chatef patach",
+    "szewą niemą",
+    "daghesz"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z daghesz w Pi'el, Pu'al, Hithpa'el przy środkowej gardłowej?",
+   "opcje": [
+    "jest pomijany (gardłowa nie może być podwojona)",
+    "jest podwojony",
+    "przechodzi w mappiq"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Przed którą literą poprzedzająca samogłoska zawsze staje się długą tonową?",
+   "opcje": [
+    "Resz",
+    "Chet",
+    "<i>ʻAjin</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy istnieją segolaty klasy drugiej ze środkową gardłową?",
+   "opcje": [
+    "Nie",
+    "Tak, zawsze",
+    "Tylko w liczbie mnogiej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które dwa wyrazy zachowują segole (§36.2)?",
+   "opcje": [
+    "„chleb” i „łono”",
+    "„król” i „księga”",
+    "„syn” i „imię”"
+   ],
+   "ok": 0
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "F01",
+ "par": "§32",
+ "tytul": "Czasowniki nieregularne (słabe): nazewnictwo",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §32, s. 82–83",
+ "strony": [
+  92,
+  93
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "<b>1.</b> Czasownik <i>pāʻal</i> „czynić” służył jako paradygmat dawnym gramatykom. Ponieważ pierwsza litera tego czasownika jest <i>Pe</i>, pierwszą literę każdego czasownika nazwano jego <i>Pe</i>, a podobnie drugą jego <i>ʻAjin</i>, a trzecią jego <i>Lamed</i>. Ten sposób oznaczania stosuje się w czasownikach słabych.",
+   "s": 92
+  },
+  {
+   "t": "p",
+   "x": "<b>Czasownik słaby</b> jest to czasownik, który ma jedną lub więcej z trzech liter pnia będącą literą słabą. Słabymi literami są <b>gardłowe</b>, <b>spoczynkowe</b> (quiescents) i <b>Nun</b> (zapis liter — zob. skan s. 83). Tak więc czasownik z Nun na początku nazywa się czasownikiem <i>Pe Nun</i>; czasownik z Jod na początku — <i>Pe Jod</i>; czasownik z Waw w środku — <i>ʻAjin Waw</i>; czasownik z gardłową na końcu — <i>Lamed gardłowy</i> i tak dalej.",
+   "s": 93
+  },
+  {
+   "t": "p",
+   "x": "Litery <i>ʼAleph</i> i <i>He</i>, będąc gardłowymi na początku wyrazu, a spoczynkowymi na końcu, mają podwójne nazewnictwo; tak więc czasownik z <i>he</i> na końcu nazywa się <i>Lamed He</i>. W kilku czasownikach <i>ʼAleph</i> jako pierwsza spółgłoska rdzenia jest spoczynkowe — te nazywa się czasownikami <i>Pe ʼAleph</i>. Jeśli czasownik ma więcej niż jedną literę słabą, nazywa się go według wszystkich klas, których osobliwości dzieli; np. czasownik z Jod na początku i z <i>he</i> na końcu to czasownik <i>Pe Jod i Lamed He</i>. Czasownik, w którym druga i trzecia litera są takie same, nazywa się <i>czasownikiem Podwójnym ʻAjin</i>.",
+   "s": 93
+  },
+  {
+   "t": "skan",
+   "x": "Ćwiczenie z s. 83: lista form hebrajskich do „przetłumacz i dokonaj analizy” — zob. skan.",
+   "s": 93
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "para",
+   "pyt": "Dopasuj nazwę litery do jej miejsca w rdzeniu trójspółgłoskowym.",
+   "pary": [
+    [
+     "Pe",
+     "pierwsza litera rdzenia"
+    ],
+    [
+     "ʻAjin",
+     "druga litera rdzenia"
+    ],
+    [
+     "Lamed",
+     "trzecia litera rdzenia"
+    ]
+   ]
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie litery tworzą grupę słabych liter według Davidsona?",
+   "opcje": [
+    "gardłowe, spoczynkowe i Nun",
+    "wszystkie spółgłoski",
+    "tylko gardłowe"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest czasownik słaby?",
+   "opcje": [
+    "czasownikiem, który ma w rdzeniu przynajmniej jedną literę słabą",
+    "każdym czasownikiem w Niph'al",
+    "czasownikiem bez imiesłowu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się czasownik, w którym druga i trzecia litera są takie same?",
+   "opcje": [
+    "Podwójny ʻAjin",
+    "Lamed He",
+    "Pe Nun"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego ʼAleph i He mają podwójne nazewnictwo?",
+   "opcje": [
+    "są gardłowymi na początku wyrazu, a spoczynkowymi na końcu",
+    "bo są samogłoskami",
+    "bo są podwajane"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czasownik Pe Jod i Lamed He to:",
+   "opcje": [
+    "czasownik z Jod na początku i he na końcu",
+    "czasownik z Jod na końcu",
+    "czasownik bez Jod"
+   ],
+   "ok": 0
+  }
+ ]
+}

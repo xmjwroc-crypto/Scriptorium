@@ -1,0 +1,164 @@
+{
+ "id": "D08",
+ "par": "§28",
+ "tytul": "Szkieletowy paradygmat czasownika regularnego",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §28, s. 72–73",
+ "strony": [
+  82,
+  83
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "skan",
+   "x": "<b>Szkieletowy paradygmat czasownika regularnego</b> — siedem form (Qal, Niph., Pi'el, Pu'al, Hithp., Hiph., Hoph.) × perfectum, imperfectum, rozkaźnik, bezokolicznik construct i absolutny, imiesłowy czynny i bierny. Tabela zawiera tylko formy hebrajskie — zob. skan; nie przepisywano jej.",
+   "s": 82
+  },
+  {
+   "t": "p",
+   "x": "<b>1.</b> Nazwy Niph'al, Pi'el itd. wskazują, jakie samogłoski mają czasowniki w perfectum tych części. Samogłoska <i>i</i> w pierwszej sylabie Pi'el i Hiph'il jest ścieńczonym <i>a</i>, co ujawnia się we wszystkich częściach po perfectum; nawet <i>e</i> i <i>i</i> drugiej sylaby zdają się pochodzić od <i>a</i>.",
+   "s": 82
+  },
+  {
+   "t": "p",
+   "x": "<b>2.</b> Imperfectum można uważać za część regulującą rozkaźnik i bezokolicznik construct, a te trzy części kończą się tak samo; po Niph'al zgadza się z nimi także imiesłów. Imperfectum kończy się jak perfectum po Niph'al; w Niph'al kończy się na <i>e</i>.¹",
+   "s": 82
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Od tej reguły, że imperfectum, rozkaźnik i bezokolicznik construct kończą się tak samo, są wyjątki: po pierwsze znany wyjątek Qal czasowników nieprzechodnich, w których bezokolicznik construct zwykle przyjmuje <i>o</i>, choć pozostałe dwie formy mają <i>a</i>; po drugie rozkaźnik Hiph'il zgadza się oczywiście nie ze zwykłym imperfectum, lecz z imperfectum w jussivie i kończy się na <i>e</i>. (Być może dla ucznia jest praktycznie prościej przyjąć za podstawę części po perfectum bezokolicznik construct; to, co powyżej powiedziano o imperfectum, można do niego zastosować.)",
+   "s": 82
+  },
+  {
+   "t": "p",
+   "x": "<b>3.</b> Bezokolicznik absolutny ma <i>o</i> w ostatniej sylabie, z wyjątkiem Hiph'il i Hoph'al, gdzie ma <i>e</i>; zob. jednak §26 Rem. a o bezokoliczniku absolutnym Pi'el.",
+   "s": 82
+  },
+  {
+   "t": "p",
+   "x": "<b>4.</b> Punktacja liter przedrostkowych imperfectum to <i>i</i> (lub <i>a</i>) w Qal, a gdzie indziej wokalna szewa. Jeśli część (forma) zaczyna się od <i>h</i>, litera przedrostkowa wypiera <i>h</i> i przejmuje jego samogłoskę (§9).",
+   "s": 82
+  },
+  {
+   "t": "p",
+   "x": "<b>5.</b> Strony bierne zwykle nie mają rozkaźnika.",
+   "s": 83
+  },
+  {
+   "t": "p",
+   "x": "<b>6.</b> Po Niph'al litera przedrostkowa imiesłowu to <i>m</i>, punktowane jak przedrostek imperfectum. To <i>m</i> jest być może zaimkiem <i>mi</i> „kto”, użytym względnie.",
+   "s": 83
+  },
+  {
+   "t": "p",
+   "x": "<b>7.</b> Wreszcie jest rzeczą dużej wagi, aby uczeń przed opuszczeniem czasownika regularnego dobrze zapamiętał następujące punkty: gdzie pierwsza spółgłoska rdzenia ma pod sobą wokalną szewę; gdzie druga spółgłoska ma wokalną szewę (wszystkie części z dodatkami samogłoskowymi <i>a, i, u</i>); gdzie pierwsza ma szewę niemą (na końcu sylaby: imperfectum Qal, perfectum, imiesłów Niph'al, całe Hiph'il i Hoph'al); gdzie pierwsza jest podwojona (imperfectum Niph'al i części pokrewne); gdzie druga jest podwojona (szczegóły — zob. skan s. 73). Te i podobne punkty mają wielkie znaczenie w czasownikach nieregularnych.",
+   "s": 83
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do jej opisu.",
+   "pary": [
+    [
+     "Qal",
+     "prosta czynna"
+    ],
+    [
+     "Niph'al",
+     "prosta zwrotna (zwykle bierna)"
+    ],
+    [
+     "Pi'el",
+     "intensywna czynna"
+    ],
+    [
+     "Pu'al",
+     "intensywna bierna"
+    ],
+    [
+     "Hithpa'el",
+     "intensywna zwrotna"
+    ],
+    [
+     "Hiph'il",
+     "kauzatywna czynna"
+    ],
+    [
+     "Hoph'al",
+     "kauzatywna bierna"
+    ]
+   ]
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co jest regulatorem końcówek rozkaźnika i bezokolicznika construct?",
+   "opcje": [
+    "imperfectum",
+    "perfectum",
+    "imiesłów"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką samogłoskę ma bezokolicznik absolutny w ostatniej sylabie (z wyjątkiem Hiph'il i Hoph'al)?",
+   "opcje": [
+    "<i>o</i>",
+    "<i>e</i>",
+    "<i>a</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką samogłoskę ma bezokolicznik absolutny w Hiph'il i Hoph'al?",
+   "opcje": [
+    "<i>e</i>",
+    "<i>o</i>",
+    "<i>u</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest punktowanie liter przedrostkowych imperfectum w Qal?",
+   "opcje": [
+    "<i>i</i> (lub <i>a</i>)",
+    "wokalna szewa",
+    "<i>o</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "A w pozostałych formach?",
+   "opcje": [
+    "wokalna szewa",
+    "<i>i</i>",
+    "<i>a</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy strony bierne mają rozkaźnik?",
+   "opcje": [
+    "Zwykle nie",
+    "Zawsze",
+    "Tylko Pu'al"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka litera poprzedza imiesłowy po Niph'al?",
+   "opcje": [
+    "<i>m</i>",
+    "<i>t</i>",
+    "<i>h</i>"
+   ],
+   "ok": 0
+  }
+ ]
+}

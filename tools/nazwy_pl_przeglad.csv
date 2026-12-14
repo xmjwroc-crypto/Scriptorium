@@ -1,0 +1,1230 @@
+﻿angielska;polska;pewność;forma_odgadnięta;pokrycie;precyzja;wersetów;przykłady
+Jerusalem;Jeruzalem;niska;tak;0.11;0.91;946;Josh.10.1 Josh.10.2 Josh.10.3
+Samaria 1;Gadiego;niska;tak;0.02;1.0;112;1Kgs.13.32 1Kgs.16.24 1Kgs.16.28
+Arabah;Araba;niska;tak;0.23;1.0;26;Deut.1.1 Deut.1.7 Deut.2.8
+Most Holy Place 2;Pańskiego;niska;tak;0.08;0.0;24;1Kgs.6.16 1Kgs.6.17 1Kgs.6.21
+Holy Place 2;Usuńcie;niska;tak;0.04;0.1;23;1Kgs.6.5 1Kgs.8.8 1Kgs.8.10
+Chaldea;Legna;niska;tak;0.05;1.0;21;Isa.23.13 Isa.47.1 Isa.47.5
+Red Sea 1;Jordanu Sichonowi;niska;tak;0.05;0.5;20;Exod.13.18 Exod.15.4 Exod.15.22
+Tarshish 1;Tyr Jęknijcie;niska;tak;0.06;1.0;16;2Chr.9.21 2Chr.20.36 2Chr.20.37
+Kidron;Dawid Ittajowi;niska;tak;0.07;1.0;14;2Sam.15.22 2Sam.15.23 1Kgs.2.37
+Samaria 2;Judea Galilea;niska;tak;0.08;1.0;13;Luke.17.11 John.4.4 John.4.5
+Tirzah;Tirsie;niska;tak;0.46;1.0;13;Josh.12.24 1Kgs.14.17 1Kgs.15.21
+Media;Media;niska;tak;0.36;1.0;11;Ezra.6.2 Esth.1.3 Esth.1.14
+Timnah 1;Timna;niska;tak;0.33;1.0;9;Josh.15.10 Josh.19.43 Judg.14.1
+Mesopotamia;Mezopotamia;niska;tak;0.29;1.0;7;Gen.24.10 Deut.23.4 Judg.3.8
+Athens;Atenach;niska;tak;0.33;1.0;6;Acts.17.15 Acts.17.16 Acts.17.21
+En-rogel;Adummim;niska;tak;0.33;1.0;6;Josh.15.7 Josh.18.16 Josh.18.17
+Kiriathaim 1;Kiriataim Sibma Seret-Haszszachar;niska;tak;0.2;1.0;5;Num.32.37 Josh.13.19 Jer.48.1
+Valley of Salt;Sela;niska;tak;0.2;1.0;5;2Sam.8.13 2Kgs.14.7 1Chr.18.12
+Water Gate;Wodna;niska;tak;0.4;1.0;5;Neh.3.26 Neh.8.1 Neh.8.3
+Alexandria;Libertynów;niska;tak;0.25;1.0;4;Acts.6.9 Acts.18.24 Acts.27.6
+Dung Gate;Smoczego;niska;tak;0.25;1.0;4;Neh.2.13 Neh.3.13 Neh.3.14
+Valley Gate;Smoczego;niska;tak;0.25;1.0;4;2Chr.26.9 Neh.2.13 Neh.2.15
+Akrabbim;Addarowi;niska;tak;0.33;0.5;3;Num.34.4 Josh.15.3 Judg.1.36
+Fountain Gate;Wodociągowego;niska;tak;0.33;1.0;3;Neh.2.14 Neh.3.15 Neh.12.37
+Kedesh 4;Saannaim;niska;tak;0.33;1.0;3;Judg.4.9 Judg.4.10 Judg.4.11
+Libya;Libia;niska;tak;0.33;1.0;3;Ezek.30.5 Nah.3.9 Acts.2.10
+Tamar 2;Chauranem;niska;tak;0.33;0.5;3;Ezek.47.18 Ezek.47.19 Ezek.48.28
+Tower of Shechem;Abimelekowi;niska;tak;0.67;0.03;3;Judg.9.46 Judg.9.47 Judg.9.49
+Uz;Aszkelon Gaza Ekron;niska;tak;0.33;1.0;3;Job.1.1 Jer.25.20 Lam.4.21
+Arabia 2;Arabia;niska;tak;1.0;0.17;2;Gal.1.17 Gal.4.25
+Baal-perazim;Baal-Perasim;niska;tak;1.0;0.07;2;2Sam.5.20 1Chr.14.11
+Beth-haccherem;Bet-Hakkerem;niska;tak;1.0;0.12;2;Neh.3.14 Jer.6.1
+Judea 2;Judzie;niska;tak;0.5;0.02;2;Ezra.5.8 Ezra.9.9
+King’s Valley;Kedorlaomerem;niska;tak;0.5;0.2;2;Gen.14.17 2Sam.18.18
+Kittim;Kittim;niska;tak;0.5;0.17;2;Num.24.24 Dan.11.30
+Sela 1;Edomitów;niska;tak;0.5;0.03;2;Judg.1.36 2Chr.25.12
+Terah;Terach;niska;tak;1.0;0.18;2;Num.33.27 Num.33.28
+Abel-shittim;Abel-Szittim;niska;tak;1.0;0.12;1;Num.33.49
+Ai 2;Milkom;niska;tak;1.0;0.12;1;Jer.49.3
+Aphekah;Janum Bet-Tappuach Afeka;niska;tak;1.0;1.0;1;Josh.15.53
+Baal-shalishah;Bożemu;niska;tak;1.0;0.06;1;2Kgs.4.42
+Beer-elim;Eglaim;niska;tak;1.0;1.0;1;Isa.15.8
+Berothai;Hadadezera Tebach;niska;tak;1.0;1.0;1;2Sam.8.8
+Bethany 2;Betania;niska;tak;1.0;0.08;1;John.1.28
+Beth-pazzez;Remet En-Gannim En-Chadda;niska;tak;1.0;1.0;1;Josh.19.21
+Chesalon;Jearim;niska;tak;1.0;1.0;1;Josh.15.10
+Chesulloth;Hakkesulot Szunem;niska;tak;1.0;1.0;1;Josh.19.18
+City of Salt;Nibszan Ir-Hammelach;niska;tak;1.0;1.0;1;Josh.15.62
+Debir 3;Betonim;niska;tak;1.0;1.0;1;Josh.13.26
+Dragon Spring;Smoczego;niska;tak;1.0;1.0;1;Neh.2.13
+Enam;Zanoach En-Gannim Tappuach;niska;tak;1.0;1.0;1;Josh.15.34
+En-haddah;Remet En-Gannim En-Chadda;niska;tak;1.0;1.0;1;Josh.19.21
+En-hazor;Kedesz Edrea En-Chasor;niska;tak;1.0;1.0;1;Josh.19.37
+Ephraim 2;Żydów;niska;tak;1.0;0.01;1;John.11.54
+Ephron 1;Neftoach;niska;tak;1.0;0.5;1;Josh.18.15
+Ephron 2;Jeszana;niska;tak;1.0;0.25;1;2Chr.13.19
+Gate of the Foundation;Pańskia;niska;tak;1.0;0.0;1;2Chr.23.5
+Gebal 2;Izmaelitami Moab;niska;tak;1.0;1.0;1;Ps.83.7
+Gederah 1;Szaaraim Aditaim Ha-gedera;niska;tak;1.0;1.0;1;Josh.15.36
+Gederah 3;Netaim;niska;tak;1.0;1.0;1;1Chr.4.23
+Gederothaim;Szaaraim Aditaim Ha-gedera;niska;tak;1.0;1.0;1;Josh.15.36
+Gibea;Madmanny Szewa;niska;tak;1.0;1.0;1;1Chr.2.49
+Gidom;Gideom;niska;tak;1.0;0.17;1;Judg.20.45
+Ham 1;Aszterot-Karnaim Zuzytów;niska;tak;1.0;1.0;1;Gen.14.5
+Hammath 1;Hassiddim Ser Chammat;niska;tak;1.0;1.0;1;Josh.19.35
+Hazer-hatticon;Berota Sibraim;niska;tak;1.0;1.0;1;Ezek.47.16
+Helkath-hazzurim;Polem;niska;tak;1.0;1.0;1;2Sam.2.16
+Hezron;Addarowi;niska;tak;1.0;0.5;1;Josh.15.3
+Horonaim 2;Absalom;niska;tak;1.0;0.01;1;2Sam.13.34
+Iim;Baala Ijjim Esem;niska;tak;1.0;1.0;1;Josh.15.29
+Jarmuth 2;En-Gannim;niska;tak;1.0;0.33;1;Josh.21.29
+Jezreel 1;Jizreel Jokdeam Zanoach;niska;tak;1.0;1.0;1;Josh.15.56
+Lehem;Jokim;niska;tak;1.0;1.0;1;1Chr.4.22
+Lower Pool;Dawidowego;niska;tak;1.0;0.0;1;Isa.22.9
+Machbenah;Madmanny Szewa;niska;tak;1.0;1.0;1;1Chr.2.49
+Mahaneh-dan 2;Kiriat-Jearim;niska;tak;1.0;0.02;1;Judg.18.12
+Mizpah 2;Peryzzytów Jebusytów;niska;tak;1.0;0.33;1;Josh.11.3
+Mount Ephron;Neftoach;niska;tak;1.0;0.5;1;Josh.15.9
+Mount Heres;Har-Cheres Ajjalonie;niska;tak;1.0;1.0;1;Judg.1.35
+Mount Jearim;Jearim;niska;tak;1.0;1.0;1;Josh.15.10
+Mount Perazim;Perasim;niska;tak;1.0;1.0;1;Isa.28.21
+Mount Seir 2;Jearim;niska;tak;1.0;1.0;1;Josh.15.10
+Mount Zemaraim;Semaraim;niska;tak;1.0;0.25;1;2Chr.13.4
+Muster Gate;Rewia;niska;tak;1.0;1.0;1;Neh.3.31
+Nahor;Aram-Naharaim;niska;tak;1.0;0.2;1;Gen.24.10
+Parah;Awwim Happara Ofra;niska;tak;1.0;1.0;1;Josh.18.23
+Racal;Kenitów;niska;tak;1.0;0.11;1;1Sam.30.29
+Ramath-mizpeh;Betonim;niska;tak;1.0;1.0;1;Josh.13.26
+Rimmon 3;Et-Kasim;niska;tak;1.0;1.0;1;Josh.19.13
+River 2;Ammawitów;niska;tak;1.0;1.0;1;Num.22.5
+Shaaraim 2;Bet-Markabot Chasar-Susim Bet-Birea;niska;tak;1.0;1.0;1;1Chr.4.31
+Sharon 2;Gileadzie Baszanie;niska;tak;1.0;1.0;1;1Chr.5.16
+Shaveh-kiriathaim;Aszterot-Karnaim Zuzytów;niska;tak;1.0;1.0;1;Gen.14.5
+Shebarim;Szebarim;niska;tak;1.0;0.08;1;Josh.7.5
+Tiphsah 2;Podówczas Menachem;niska;tak;1.0;1.0;1;2Kgs.15.16
+Valley of Gibeon;Perasim;niska;tak;1.0;1.0;1;Isa.28.21
+Valley of Hebron;Sychem;niska;tak;1.0;0.02;1;Gen.37.14
+Valley of Mizpeh;Misrefot-Maim;niska;tak;1.0;0.5;1;Josh.11.8
+Valley of Shaveh;Kedorlaomerem;niska;tak;1.0;0.2;1;Gen.14.17
+Valley of Zeboim;Seboim;niska;tak;1.0;0.14;1;1Sam.13.18
+Zanoah 2;Jizreel Jokdeam Zanoach;niska;tak;1.0;1.0;1;Josh.15.56
+Zereth-shahar;Kiriataim Sibma Seret-Haszszachar;niska;tak;1.0;1.0;1;Josh.13.19
+Ziddim;Hassiddim Ser Chammat;niska;tak;1.0;1.0;1;Josh.19.35
+Zimri;Media;niska;tak;1.0;0.25;1;Jer.25.25
+Zophim;Czatów;niska;tak;1.0;1.0;1;Num.23.14
+Egypt;Egiptu;niska;;0.39;0.95;654;Gen.12.10 Gen.12.11 Gen.12.14
+Babylon 1;Nabuchodonozor;niska;;0.19;0.64;296;2Kgs.17.24 2Kgs.17.30 2Kgs.20.12
+Moab 1;Moabu;niska;;0.45;0.85;161;Gen.36.35 Exod.15.15 Num.21.11
+Assyria;Asyria;niska;;0.23;0.91;141;Gen.2.14 Gen.10.11 Gen.25.18
+Edom;Edomu;niska;;0.32;0.79;107;Gen.32.3 Gen.36.9 Gen.36.16
+Ammon;Jefte;niska;;0.13;0.54;105;Gen.19.38 Num.21.24 Deut.2.19
+Syria 1;Aramu;niska;;0.49;0.9;89;Josh.1.4 Judg.10.6 2Sam.8.5
+Tyre;Tyru;niska;;0.39;0.81;64;Josh.19.29 2Sam.5.11 2Sam.24.7
+Midian;Gedeon;niska;;0.24;0.3;51;Gen.36.35 Exod.2.15 Exod.2.16
+Sodom;Gomory;niska;;0.42;0.95;50;Gen.10.19 Gen.13.10 Gen.13.12
+City of David;Millo;niska;;0.11;0.56;46;2Sam.5.7 2Sam.5.9 2Sam.6.10
+Nile;Nilu;niska;;0.33;0.88;45;Gen.41.1 Gen.41.2 Gen.41.3
+Euphrates;Eufrat;niska;;0.45;1.0;42;Gen.2.14 Gen.15.18 Gen.31.21
+Gath 1;Goliata;niska;;0.13;0.83;38;Josh.11.22 Josh.13.3 1Sam.5.8
+Great Sea;Asmon;niska;;0.06;0.67;36;Exod.23.31 Num.13.29 Num.34.5
+Ai 1;Aj Jozue;niska;;0.03;1.0;32;Gen.12.8 Gen.13.3 Josh.7.2
+Persia;Cyrusa;niska;;0.37;0.5;27;2Chr.36.20 2Chr.36.22 2Chr.36.23
+Dan;Lajisz;niska;;0.17;0.67;24;Gen.14.14 Josh.19.47 Judg.18.7
+Mount Zion;Syjon;niska;;0.83;0.12;23;2Kgs.19.31 Ps.48.2 Ps.48.11
+Philistia;Edomu Moabu;niska;;0.09;1.0;22;Exod.15.14 Judg.10.6 1Sam.31.9
+Salt Sea;Araby;niska;;0.24;0.45;21;Gen.14.3 Num.34.3 Num.34.12
+Ephesus;Efezu;niska;;0.4;1.0;20;Acts.18.19 Acts.18.21 Acts.18.24
+Mount of Olives;Betfage;niska;;0.17;1.0;18;2Sam.15.30 2Sam.15.32 2Sam.16.1
+East;Karkor;niska;;0.06;1.0;17;Gen.25.6 Gen.29.1 Num.23.7
+Elam;Elamu;niska;;0.38;1.0;16;Gen.14.1 Gen.14.9 Ezra.4.9
+Libnah 1;Libny;niska;;0.38;0.86;16;Josh.10.29 Josh.10.30 Josh.10.31
+Babylonia;Ararat Minni;niska;;0.07;1.0;15;Ezra.1.11 Ezra.2.1 Ezra.5.12
+Rome;Rzymu;niska;;0.33;1.0;15;Acts.2.10 Acts.18.2 Acts.19.21
+Cyprus;Cypru;niska;;0.33;1.0;12;Isa.23.1 Isa.23.12 Jer.2.10
+Valley of Hinnom;Hinnoma;niska;;0.42;1.0;12;Josh.15.8 Josh.18.16 2Kgs.23.10
+Aram;Bet-Rechob Danici;niska;;0.09;1.0;11;Num.23.7 Judg.18.7 Judg.18.28
+Mount Hor 1;Edom;niska;;0.2;0.07;10;Num.20.22 Num.20.23 Num.20.25
+North;Egiptu;niska;;0.1;0.0;10;Dan.11.6 Dan.11.7 Dan.11.8
+Sea of Galilee;Kinneret;niska;;0.3;0.5;10;Num.34.11 Josh.12.3 Josh.13.27
+Brook of Egypt;Asmon;niska;;0.22;0.67;9;Num.34.5 Josh.15.4 Josh.15.47
+Crete;Krety;niska;;0.33;1.0;9;Zeph.2.5 Acts.27.7 Acts.27.8
+Mount Tabor;Abinoama;niska;;0.22;0.5;9;Josh.19.22 Judg.4.6 Judg.4.12
+Jordan Valley;Kanaan Lot;niska;;0.12;1.0;8;Gen.13.10 Gen.13.11 Gen.13.12
+Memphis;Memfis;niska;;0.12;1.0;8;Isa.19.13 Jer.2.16 Jer.44.1
+Zin 1;Kadesz;niska;;0.62;0.15;8;Num.13.21 Num.20.1 Num.27.14
+Ar;Ar-Moab;niska;;0.29;1.0;7;Num.21.15 Num.21.28 Deut.2.9
+Azekah;Azeka;niska;;0.43;1.0;7;Josh.10.10 Josh.10.11 Josh.15.35
+Ethiopia;Etiop;niska;;0.43;0.5;7;2Sam.18.21 2Sam.18.31 Esth.1.1
+Greece;Grecji;niska;;0.14;1.0;7;Dan.8.21 Dan.10.20 Dan.11.2
+Lod;Lod Chadid;niska;;0.29;1.0;7;1Chr.8.12 Ezra.2.33 Neh.7.37
+Nob;Nob Anania;niska;;0.14;1.0;7;1Sam.21.1 1Sam.22.9 1Sam.22.11
+House of the Forest of Lebanon;Libanu;niska;;0.83;0.08;6;1Kgs.7.2 1Kgs.10.17 1Kgs.10.21
+Jebus;Jebus;niska;;1.0;0.15;6;Josh.18.16 Josh.18.28 Judg.19.10
+Luz 1;Betel;niska;;0.83;0.08;6;Gen.28.19 Gen.35.6 Gen.48.3
+Put;Put Meszek;niska;;0.17;1.0;6;Isa.66.19 Jer.46.9 Ezek.27.10
+Thebes;Egipt Sjene;niska;;0.17;1.0;6;Jer.46.25 Ezek.30.14 Ezek.30.15
+Corner Gate;Bet-Szemesz Joasz;niska;;0.2;1.0;5;2Kgs.14.13 2Chr.25.23 2Chr.26.9
+Jericho 2;Bartymeusz;niska;;0.2;1.0;5;Matt.20.29 Mark.10.46 Luke.10.30
+Mizpah 1;Mispa;niska;;1.0;0.12;5;Judg.10.17 Judg.11.11 Judg.11.29
+Ono;Lod Chadid;niska;;0.4;1.0;5;1Chr.8.12 Ezra.2.33 Neh.6.2
+Red Sea 2;Elat;niska;;0.4;0.33;5;Exod.23.31 Judg.11.16 1Kgs.9.26
+Tarshish 2;Hirama;niska;;0.2;0.05;5;1Kgs.10.22 1Kgs.22.48 Ps.48.7
+Valley of Jezreel;Jizreel;niska;;0.6;0.07;5;Josh.17.16 Judg.6.33 1Sam.31.7
+Ziph 1;Zif Jutta;niska;;0.2;1.0;5;Josh.15.55 1Sam.23.19 1Sam.23.24
+Asshur;Charan Kanne Edon;niska;;0.25;1.0;4;Num.24.22 Num.24.24 Ps.83.8
+Baal-meon;Nebo Baal-Meon;niska;;0.25;1.0;4;Num.32.38 Josh.13.17 1Chr.5.8
+Benjamin Gate;Jirijjasz;niska;;0.25;0.5;4;Jer.20.2 Jer.37.13 Jer.38.7
+Beth-arabah;Bet-Haaraba Middin Sekaka;niska;;0.25;1.0;4;Josh.15.6 Josh.15.61 Josh.18.18
+Beth-jeshimoth;Bet-Hajeszimot Baal-Meon;niska;;0.25;1.0;4;Num.33.49 Josh.12.3 Josh.13.20
+Beth-zur;Bet-Sur Soko Adullam;niska;;0.25;1.0;4;Josh.15.58 1Chr.2.45 2Chr.11.7
+Dor;Nafat;niska;;0.25;1.0;4;Josh.12.23 Josh.17.11 Judg.1.27
+East Gate;Kore;niska;;0.25;1.0;4;1Chr.26.14 2Chr.31.14 Neh.3.29
+Ephraim Gate;Bet-Szemesz Joasz;niska;;0.25;1.0;4;2Kgs.14.13 2Chr.25.23 Neh.8.16
+Ham 2;Egiptu Jakub;niska;;0.25;0.5;4;Ps.78.51 Ps.105.23 Ps.105.27
+Hazar-enan;Zifron;niska;;0.25;1.0;4;Num.34.9 Num.34.10 Ezek.47.17
+Kir 1;Kir Resina;niska;;0.25;1.0;4;2Kgs.16.9 Isa.22.6 Amos.1.5
+Mount Esau;Ezawa;niska;;1.0;0.1;4;Obad.1.8 Obad.1.9 Obad.1.19
+Philippi;Filippi;niska;;1.0;0.1;4;Acts.16.12 Acts.20.6 Phil.1.1
+Rimmon 1;Rimmon;niska;;0.75;0.19;4;Judg.20.45 Judg.20.47 Judg.21.13
+Salem;Melchizedek;niska;;0.5;0.17;4;Gen.14.18 Ps.76.2 Heb.7.1
+Sin;Dofka;niska;;0.25;0.5;4;Exod.16.1 Exod.17.1 Num.33.11
+Succoth 2;Sukkot;niska;;1.0;0.22;4;Exod.12.37 Exod.13.20 Num.33.5
+Tob;Maaki;niska;;0.5;0.2;4;Judg.11.3 Judg.11.5 2Sam.10.6
+Ur 1;Abrama Lota;niska;;0.25;1.0;4;Gen.11.28 Gen.11.31 Gen.15.7
+Way of the Red Sea;Seir;niska;;0.25;0.05;4;Num.14.25 Num.21.4 Deut.1.40
+Ahava;Ahawa;niska;;0.33;1.0;3;Ezra.8.15 Ezra.8.21 Ezra.8.31
+Azmaveth;Bet-Azmawet;niska;;0.67;0.12;3;Ezra.2.24 Neh.7.28 Neh.12.29
+Beth-aven 2;Bet-Awen;niska;;1.0;0.19;3;Hos.4.15 Hos.5.8 Hos.10.5
+Beth-hoglah;Bet-Chogla Emek-Kesis;niska;;0.33;1.0;3;Josh.15.6 Josh.18.19 Josh.18.21
+Beth-millo;Millo;niska;;0.67;0.22;3;Judg.9.6 Judg.9.20 2Kgs.12.20
+City of Palms 1;Soaru;niska;;0.33;0.17;3;Deut.34.3 Judg.3.13 2Chr.28.15
+Emmaus;Emaus;niska;;0.33;1.0;3;Luke.24.13 Luke.24.28 Luke.24.35
+Ephrath;Efrata Rachela;niska;;0.33;1.0;3;Gen.35.16 Gen.35.19 Gen.48.7
+Gebal 1;Gebal;niska;;0.33;0.5;3;Josh.13.5 1Kgs.5.18 Ezek.27.9
+Geliloth;Gelilot;niska;;0.33;1.0;3;Josh.18.17 Josh.22.10 Josh.22.11
+Hazor 5;Chasor;niska;;1.0;0.15;3;Jer.49.28 Jer.49.30 Jer.49.33
+Kedesh 1;Kedesz Chasor Gilead;niska;;0.33;1.0;3;Josh.12.22 Josh.21.32 2Kgs.15.29
+Kerioth;Kerijjot;niska;;0.33;1.0;3;Jer.48.24 Jer.48.41 Amos.2.2
+Maon;Maon Karmel Zif;niska;;0.33;1.0;3;Josh.15.55 Judg.10.12 1Sam.25.2
+Mount Ephraim;Karmelu;niska;;0.33;0.03;3;Jer.4.15 Jer.31.6 Jer.50.19
+Red Sea 3;Elim;niska;;0.33;0.25;3;Exod.10.19 Num.33.10 Num.33.11
+Rehob 3;Umma Afek;niska;;0.33;1.0;3;Josh.19.30 Josh.21.31 Judg.1.31
+Shepham;Haribla;niska;;0.33;1.0;3;Num.34.10 Num.34.11 1Chr.27.27
+Solomon’s Portico;Salomona;niska;;1.0;0.01;3;John.10.23 Acts.3.11 Acts.5.12
+Tema;Tema Buz;niska;;0.33;1.0;3;Job.6.19 Isa.21.14 Jer.25.23
+Upper Beth-horon;Szeera;niska;;0.33;1.0;3;Josh.16.5 1Chr.7.24 2Chr.8.5
+Valley of Elah;Achimeleka;niska;;0.33;0.03;3;1Sam.17.2 1Sam.17.19 1Sam.21.9
+Wilderness of Ziph;Zif Saul;niska;;0.33;1.0;3;1Sam.23.14 1Sam.23.15 1Sam.26.2
+Zaphon 2;Obrad;niska;;0.33;1.0;3;Job.26.7 Ps.48.2 Isa.14.13
+Ai 3;Betel;niska;;1.0;0.03;2;Ezra.2.28 Neh.7.32
+Baalath 2;Baalat;niska;;1.0;0.04;2;1Kgs.9.18 2Chr.8.6
+Baalath-beer;Baalat-Beer;niska;;1.0;0.04;2;Josh.19.8 1Chr.4.33
+Beth-eked;Jehu;niska;;0.5;0.02;2;2Kgs.10.12 2Kgs.10.14
+Ezel;Dawid;niska;;0.5;0.0;2;1Sam.20.19 1Sam.20.41
+Gath 3;Obed-Edoma;niska;;1.0;0.13;2;2Sam.6.10 1Chr.13.13
+Geba 3;Geba;niska;;1.0;0.13;2;2Kgs.23.8 Zech.14.10
+Gilgal 2;Gilgal;niska;;1.0;0.05;2;2Kgs.2.1 2Kgs.4.38
+Mount Nebo;Nebo;niska;;1.0;0.15;2;Deut.32.49 Deut.34.1
+Mount Paran;Paran;niska;;1.0;0.18;2;Deut.33.2 Hab.3.3
+Nebo 2;Nebo;niska;;1.0;0.15;2;Ezra.2.29 Neh.7.33
+New Gate;Gemariasza;niska;;0.5;0.2;2;Jer.26.10 Jer.36.10
+Rehob 1;Rechob;niska;;1.0;0.14;2;Num.13.21 2Sam.10.8
+Sheshach;Szeszak;niska;;1.0;0.14;2;Jer.25.26 Jer.51.41
+South 2;Salomona;niska;;1.0;0.01;2;Matt.12.42 Luke.11.31
+Tower of the Ovens;Pachat-Moaba;niska;;0.5;0.17;2;Neh.3.11 Neh.12.38
+Valley of Gerar;Geraru;niska;;0.5;0.1;2;Gen.26.17 Gen.26.19
+Abdon;Asera Miszeal Abdon;niska;;1.0;1.0;1;Josh.21.30
+Abel-keramim;Minnit;niska;;1.0;0.33;1;Judg.11.33
+Abiezer;Abiezera;niska;;1.0;0.1;1;Judg.8.2
+Adam;Sartan;niska;;1.0;0.25;1;Josh.3.16
+Adami-nekeb;Lakkum;niska;;1.0;1.0;1;Josh.19.33
+Adramyttium;Arystarch Macedończyk;niska;;1.0;0.5;1;Acts.27.2
+Aenon;Ainon;niska;;1.0;1.0;1;John.3.23
+Ahlab;Akko;niska;;1.0;1.0;1;Judg.1.31
+Aija;Geba Mikmas Ajja;niska;;1.0;1.0;1;Neh.11.31
+Aijalon 2;Elon Zabulonita;niska;;1.0;0.5;1;Judg.12.12
+Ain 1;Haribla;niska;;1.0;1.0;1;Num.34.11
+Ain 3;Jutta;niska;;1.0;0.5;1;Josh.21.16
+Alemeth;Chukok;niska;;1.0;1.0;1;1Chr.6.60
+Allon;Lakkum;niska;;1.0;1.0;1;Josh.19.33
+Allon-bacuth;Debora;niska;;1.0;0.1;1;Gen.35.8
+Aphek 1;Umma Afek;niska;;1.0;1.0;1;Josh.19.30
+Arab;Eszan;niska;;1.0;1.0;1;Josh.15.52
+Aram-naharaim;Miktam Dawidowy;niska;;1.0;0.5;1;Ps.60.1
+Aroer 3;Sifemot;niska;;1.0;1.0;1;1Sam.30.28
+Aroer 4;Asztarot Szama;niska;;1.0;1.0;1;1Chr.11.44
+Ashkenaz;Ararat Minni;niska;;1.0;1.0;1;Jer.51.27
+Ashnah 1;Szefeli Esztaol Sora;niska;;1.0;1.0;1;Josh.15.33
+Ataroth 3;Janocha;niska;;1.0;0.5;1;Josh.16.7
+Athach;Bor-Aszan;niska;;1.0;1.0;1;1Sam.30.30
+Aven;Bet-Awen;niska;;1.0;0.06;1;Hos.10.8
+Ayyah;Naaran;niska;;1.0;0.25;1;1Chr.7.28
+Baalath 1;Elteke Gibbeton Baalat;niska;;1.0;1.0;1;Josh.19.44
+Baale-judah;Baali;niska;;1.0;0.17;1;2Sam.6.2
+Baal-hamon;Baal-Hamon;niska;;1.0;0.03;1;Song.8.11
+Baal-hazor;Baal-Chasor;niska;;1.0;0.03;1;2Sam.13.23
+Baal-tamar;Baal-Tamar;niska;;1.0;0.03;1;Judg.20.33
+Babylon 2;Marek;niska;;1.0;0.33;1;1Pet.5.13
+Bealoth 2;Baana;niska;;1.0;0.17;1;1Kgs.4.16
+Beeroth Bene-jaakan;Jaakana;niska;;1.0;1.0;1;Deut.10.6
+Beeshterah;Golan;niska;;1.0;0.25;1;Josh.21.27
+Beth-arbel;Szalman;niska;;1.0;0.17;1;Hos.10.14
+Beth-ashbea;Leki Laedy;niska;;1.0;1.0;1;1Chr.4.21
+Beth-dagon 2;Neiel;niska;;1.0;1.0;1;Josh.19.27
+Bethel 2;Jattir;niska;;1.0;0.17;1;1Sam.30.27
+Beth-emek;Neiel;niska;;1.0;1.0;1;Josh.19.27
+Beth-ezel;Saananu;niska;;1.0;0.5;1;Mic.1.11
+Beth-gilgal;Azmawet;niska;;1.0;0.14;1;Neh.12.29
+Beth-haggan;Jibleam;niska;;1.0;0.2;1;2Kgs.9.27
+Bethlehem 2;Kattat Nahalal Szimron;niska;;1.0;1.0;1;Josh.19.15
+Beth-shemesh 2;Szachasima;niska;;1.0;0.5;1;Josh.19.22
+Beth-shittah;Tabbat;niska;;1.0;0.33;1;Judg.7.22
+Bozrah 2;Kerijjot;niska;;1.0;1.0;1;Jer.48.24
+Brook of the Arabah;Araby;niska;;1.0;0.09;1;Amos.6.14
+Buz;Dedan Tema Buz;niska;;1.0;1.0;1;Jer.25.23
+Cabul 1;Neiel;niska;;1.0;1.0;1;Josh.19.27
+Caleb Ephrathah;Chesrona Abijja;niska;;1.0;1.0;1;1Chr.2.24
+Calneh 1;Akkad;niska;;1.0;1.0;1;Gen.10.10
+Chephar-ammoni;Kefar-Haammonaj Haofni Geba;niska;;1.0;1.0;1;Josh.18.24
+Chesil;Eltolad Kesil Chorma;niska;;1.0;1.0;1;Josh.15.30
+Chezib;Kezib;niska;;1.0;1.0;1;Gen.38.5
+Chilmad;Charan Kanne Edon;niska;;1.0;1.0;1;Ezek.27.23
+Chisloth-tabor;Deberat;niska;;1.0;1.0;1;Josh.19.12
+Chitlish;Kabon Lachmas Kitlisz;niska;;1.0;1.0;1;Josh.15.40
+City of Destruction;Ir-Haheres;niska;;1.0;0.5;1;Isa.19.18
+City of Palms 2;Arad;niska;;1.0;0.5;1;Judg.1.16
+Cos;Rodos;niska;;1.0;1.0;1;Acts.21.1
+Cun;Hadadezera Tibchat;niska;;1.0;1.0;1;1Chr.18.8
+Cush 2;Gichon;niska;;1.0;0.17;1;Gen.2.13
+Cushan;Kuszanu;niska;;1.0;0.14;1;Hab.3.7
+Dalmatia;Tesaloniki Krescens;niska;;1.0;1.0;1;2Tim.4.10
+Debir 2;En-Rogel;niska;;1.0;1.0;1;Josh.15.7
+Dibon 2;Jekkabseel;niska;;1.0;1.0;1;Neh.11.25
+Dibon 3;Dimonu;niska;;1.0;0.5;1;Isa.15.9
+Dimnah;Nahalal;niska;;1.0;0.33;1;Josh.21.35
+Diviners’ Oak;Pępka;niska;;1.0;1.0;1;Judg.9.37
+Dumah 1;Eszan;niska;;1.0;1.0;1;Josh.15.52
+Dumah 2;Seiru;niska;;1.0;0.11;1;Isa.21.11
+Ebron;Abdon Rechob Chammon;niska;;1.0;1.0;1;Josh.19.28
+Elishah;Elisza;niska;;1.0;0.05;1;Ezek.27.7
+El-paran;Paran;niska;;1.0;0.09;1;Gen.14.6
+Eltekon;Maarat Bet-Anot Eltekon;niska;;1.0;1.0;1;Josh.15.59
+Ephah;Saby;niska;;1.0;0.06;1;Isa.60.6
+Ephraim 1;Baal-Chasor;niska;;1.0;0.03;1;2Sam.13.23
+Ether 2;Ain Rimmon Eter;niska;;1.0;1.0;1;Josh.19.7
+Galilee 2;Doru;niska;;1.0;0.5;1;Josh.12.23
+Gamad;Arwadu;niska;;1.0;0.25;1;Ezek.27.11
+Gareb;Goah;niska;;1.0;1.0;1;Jer.31.39
+Gate of the Guard;Seciny;niska;;1.0;0.5;1;Neh.12.39
+Gath-rimmon 2;Manassesa Tanak;niska;;1.0;1.0;1;Josh.21.25
+Geba 2;Gezer;niska;;1.0;0.07;1;2Sam.5.25
+Geba 4;Kefar-Haammonaj Haofni Geba;niska;;1.0;1.0;1;Josh.18.24
+Gebim;Madmena;niska;;1.0;0.5;1;Isa.10.31
+Gederah 2;Jiszmajasz;niska;;1.0;0.25;1;1Chr.12.4
+Gedor 2;Gedor;niska;;1.0;0.14;1;1Chr.4.39
+Gedor 4;Elkana Jiszszijasz Azareel;niska;;1.0;1.0;1;1Chr.12.7
+Gibeah 3;Pinchasa;niska;;1.0;0.04;1;Josh.24.33
+Gibeath-haaraloth;Aralot;niska;;1.0;1.0;1;Josh.5.3
+Gihon 1;Gichon;niska;;1.0;0.17;1;Gen.2.13
+Gilead 2;Gilead;niska;;1.0;0.01;1;Hos.6.8
+Gilgal 3;En-Rogel;niska;;1.0;1.0;1;Josh.15.7
+Gilgal 4;More;niska;;1.0;0.33;1;Deut.11.30
+Goiim 2;Doru;niska;;1.0;0.5;1;Josh.12.23
+Gomer;Togarmy;niska;;1.0;0.33;1;Ezek.38.6
+Gulloth-mayim;Negeb;niska;;1.0;0.03;1;Judg.1.15
+Gur;Jibleam;niska;;1.0;0.2;1;2Kgs.9.27
+Hadad-rimmon;Megiddo;niska;;1.0;0.08;1;Zech.12.11
+Hadashah;Senan Chadasza;niska;;1.0;1.0;1;Josh.15.37
+Haeleph;Sela-Haelef Jebus;niska;;1.0;1.0;1;Josh.18.28
+Halhul;Chalchul Bet-Sur Gedor;niska;;1.0;1.0;1;Josh.15.58
+Hammath 2;Jabbes Tireatyci Szimeatyci;niska;;1.0;1.0;1;1Chr.2.55
+Hammon 1;Abdon Rechob Chammon;niska;;1.0;1.0;1;Josh.19.28
+Hammoth-dor;Rakkat;niska;;1.0;0.5;1;Josh.21.32
+Hannathon;Channaton;niska;;1.0;0.33;1;Josh.19.14
+Harmon;Hermonu;niska;;1.0;0.06;1;Amos.4.3
+Harod 1;More;niska;;1.0;0.33;1;Judg.7.1
+Havilah 1;Piszon;niska;;1.0;1.0;1;Gen.2.11
+Havilah 2;Chawila;niska;;1.0;0.14;1;Gen.25.18
+Havilah 3;Chawila;niska;;1.0;0.14;1;1Sam.15.7
+Hazar-addar;Asmon;niska;;1.0;0.33;1;Num.34.4
+Hazazon-tamar 1;En-Miszpat;niska;;1.0;1.0;1;Gen.14.7
+Hazazon-tamar 2;Chaseson-Tamar;niska;;1.0;0.17;1;2Chr.20.2
+Helbah;Akko;niska;;1.0;1.0;1;Judg.1.31
+Helbon;Sachar;niska;;1.0;1.0;1;Ezek.27.18
+Helech;Arwadu;niska;;1.0;0.25;1;Ezek.27.11
+Heres;Chares;niska;;1.0;0.5;1;Judg.8.13
+Hereth;Dawid;niska;;1.0;0.0;1;1Sam.22.5
+Heshmon;Chasar-Gadda Cheszmon Bet-Pelet;niska;;1.0;1.0;1;Josh.15.27
+Hobah;Choby;niska;;1.0;1.0;1;Gen.14.15
+Horem;Bet-Anat Bet-Szemesz;niska;;1.0;1.0;1;Josh.19.38
+Hosah;Machaleb Akzib;niska;;1.0;1.0;1;Josh.19.29
+Hukkok;Aznot-Tabor;niska;;1.0;1.0;1;Josh.19.34
+Idalah;Kattat Nahalal Szimron;niska;;1.0;1.0;1;Josh.19.15
+Jabneel 2;Lakkum;niska;;1.0;1.0;1;Josh.19.33
+Japhia;Deberat;niska;;1.0;1.0;1;Josh.19.12
+Jokmeam 1;Achiluda Tanak Megiddo;niska;;1.0;1.0;1;1Kgs.4.12
+Joktheel 1;Dilan Mispe Jokteel;niska;;1.0;1.0;1;Josh.15.38
+Jotbah;Charusa;niska;;1.0;0.5;1;2Kgs.21.19
+Kadesh 2;Kadesz;niska;;1.0;0.03;1;2Sam.24.6
+Kanah 2;Abdon Rechob Chammon;niska;;1.0;1.0;1;Josh.19.28
+Kartan;Rakkat;niska;;1.0;0.5;1;Josh.21.32
+Kedesh-naphtali;Abinoama;niska;;1.0;0.25;1;Judg.4.6
+Kerioth-hezron;Chasor-Chadatta Keriot-Chesron;niska;;1.0;1.0;1;Josh.15.25
+Kiriath-huzoth;Kiriat-Chusot;niska;;1.0;0.02;1;Num.22.39
+Koa;Pekod Szoa;niska;;1.0;1.0;1;Ezek.23.23
+Lasha;Leszy;niska;;1.0;1.0;1;Gen.10.19
+Lower Gulloth;Negeb;niska;;1.0;0.03;1;Judg.1.15
+Maareh-geba;Baal-Tamar;niska;;1.0;0.03;1;Judg.20.33
+Mahalab;Machaleb Akzib;niska;;1.0;1.0;1;Josh.19.29
+Mahaneh-dan 1;Esztaol;niska;;1.0;0.12;1;Judg.13.25
+Manahath;Manachat;niska;;1.0;0.2;1;1Chr.8.6
+Mearah;Afeka;niska;;1.0;0.5;1;Josh.13.4
+Me-jarkon;Me-Hajjarkon Ha-rakkon;niska;;1.0;1.0;1;Josh.19.46
+Metheg-ammah;Dawid;niska;;1.0;0.0;1;2Sam.8.1
+Middle Gate;Sin-Magir Nebuszazban;niska;;1.0;1.0;1;Jer.39.3
+Migdal-el;Bet-Anat Bet-Szemesz;niska;;1.0;1.0;1;Josh.19.38
+Migdal-gad;Senan Chadasza;niska;;1.0;1.0;1;Josh.15.37
+Migron 2;Ajjat;niska;;1.0;1.0;1;Isa.10.28
+Minni;Ararat Minni;niska;;1.0;1.0;1;Jer.51.27
+Misgab;Cytadela;niska;;1.0;1.0;1;Jer.48.1
+Mizpeh 1;Hammispe Kefira Hammosa;niska;;1.0;1.0;1;Josh.18.26
+Mortar;Moździerza;niska;;1.0;1.0;1;Zeph.1.11
+Mount Baalah;Szikron;niska;;1.0;1.0;1;Josh.15.11
+Mount Baal-hermon;Sydończycy;niska;;1.0;0.07;1;Judg.3.3
+Mount Bashan;Salmon;niska;;1.0;0.12;1;Ps.68.15
+Mount Gilead;Gilead;niska;;1.0;0.01;1;Judg.7.3
+Mount Lebanon;Sydończycy;niska;;1.0;0.07;1;Judg.3.3
+Mount Moriah;Moria;niska;;1.0;0.5;1;2Chr.3.1
+Mount Zalmon;Salmon;niska;;1.0;0.12;1;Judg.9.48
+Mozah;Hammispe Kefira Hammosa;niska;;1.0;1.0;1;Josh.18.26
+Naarah;Janocha;niska;;1.0;0.5;1;Josh.16.7
+Nahaliel;Bamot;niska;;1.0;0.25;1;Num.21.19
+Nimrod;Jakuba;niska;;1.0;0.0;1;Mic.5.6
+Nobah 2;Jogbeha;niska;;1.0;1.0;1;Judg.8.11
+North Gate;Szelemiasza;niska;;1.0;0.07;1;1Chr.26.14
+Ophni;Kefar-Haammonaj Haofni Geba;niska;;1.0;1.0;1;Josh.18.24
+Pharpar;Abana;niska;;1.0;1.0;1;2Kgs.5.12
+Phoenix;Feniks;niska;;1.0;1.0;1;Acts.27.12
+Potsherd Gate;Harsit;niska;;1.0;1.0;1;Jer.19.2
+Raamah;Szeby;niska;;1.0;0.33;1;Ezek.27.22
+Rabbah 2;Rabba;niska;;1.0;0.08;1;Josh.15.60
+Rakkon;Me-Hajjarkon Ha-rakkon;niska;;1.0;1.0;1;Josh.19.46
+Ramah 2;Machaleb Akzib;niska;;1.0;1.0;1;Josh.19.29
+Ramah 3;Adama Ha-Rama Chasor;niska;;1.0;1.0;1;Josh.19.36
+Ramah 6;Rama;niska;;1.0;0.03;1;Josh.19.8
+Ramah 8;Gibea;niska;;1.0;0.02;1;1Sam.22.6
+Ramah 9;Zabdi;niska;;1.0;0.12;1;1Chr.27.27
+Ramoth 2;Jattir;niska;;1.0;0.17;1;1Sam.30.27
+Recah;Bet-Rafa Paseacha;niska;;1.0;1.0;1;1Chr.4.12
+Rehoboth 1;Rechobot;niska;;1.0;0.07;1;Gen.26.22
+Rhodes 2;Dedanu;niska;;1.0;0.09;1;Ezek.27.15
+Riblah 2;Haribla;niska;;1.0;1.0;1;Num.34.11
+Rock of Escape;Saul;niska;;1.0;0.01;1;1Sam.23.28
+Sahar;Sachar;niska;;1.0;1.0;1;Ezek.27.18
+Salmone;Knidos;niska;;1.0;1.0;1;Acts.27.7
+Samothrace;Odbiwszy;niska;;1.0;1.0;1;Acts.16.11
+Sea of Jazer;Jezer;niska;;1.0;0.33;1;Jer.48.32
+Sela 3;Córy Syjonu;niska;;1.0;0.12;1;Isa.16.1
+Sephar;Meszy;niska;;1.0;1.0;1;Gen.10.30
+Sepharad;Sarepty;niska;;1.0;0.25;1;Obad.1.20
+Serpent’s Stone;Zochelet;niska;;1.0;0.5;1;1Kgs.1.9
+Shahazumah;Szachasima;niska;;1.0;0.5;1;Josh.19.22
+Shallecheth;Chosy;niska;;1.0;0.5;1;1Chr.26.16
+Shaphir;Saananu;niska;;1.0;0.5;1;Mic.1.11
+Sheba 2;Beer-Szeba Szema Molada;niska;;1.0;1.0;1;Josh.19.2
+Shema;Amam Szema Molada;niska;;1.0;1.0;1;Josh.15.26
+Shen;Eben-Haezer;niska;;1.0;0.33;1;1Sam.7.12
+Shihor 2;Szichoru;niska;;1.0;0.25;1;Isa.23.3
+Shihor-libnath;Alammelek Amad Miszeal;niska;;1.0;1.0;1;Josh.19.26
+Silla;Joasza;niska;;1.0;0.02;1;2Kgs.12.20
+Socoh 2;Szamir Jattir Soko;niska;;1.0;1.0;1;Josh.15.48
+Socoh 3;Arubot;niska;;1.0;1.0;1;1Kgs.4.10
+South 1;Szefela;niska;;1.0;0.06;1;Zech.7.7
+South Gate;Obed-Edoma;niska;;1.0;0.07;1;1Chr.26.15
+Straight Street;Tarsu;niska;;1.0;0.25;1;Acts.9.11
+Suph;Paran Tofel Laban;niska;;1.0;1.0;1;Deut.1.1
+Tabbur-erez;Pępka;niska;;1.0;1.0;1;Judg.9.37
+Tabor 3;Betel;niska;;1.0;0.02;1;1Sam.10.3
+Tamar 1;Baalat;niska;;1.0;0.02;1;1Kgs.9.18
+The Lord Will Provide;Abraham;niska;;1.0;0.0;1;Gen.22.14
+Three Taverns;Forum Appiusza;niska;;1.0;1.0;1;Acts.28.15
+Timnah 2;Hakkain Gibea Timna;niska;;1.0;1.0;1;Josh.15.57
+Tochen;Etam Ain Rimmon;niska;;1.0;1.0;1;1Chr.4.32
+Trogyllium;Chios;niska;;1.0;1.0;1;Acts.20.15
+Upper Gulloth;Negeb;niska;;1.0;0.03;1;Judg.1.15
+Valley of Aijalon;Ajjalonu;niska;;1.0;0.1;1;Josh.10.12
+Valley of Aven;Awen;niska;;1.0;1.0;1;Amos.1.5
+Valley of Beracah;Beraka;niska;;1.0;1.0;1;2Chr.20.26
+Valley of Jericho;Soaru;niska;;1.0;0.17;1;Deut.34.3
+Valley of Sorek;Sorek;niska;;1.0;1.0;1;Judg.16.4
+Valley of Zephathah;Boże;niska;;1.0;0.0;1;2Chr.14.10
+Valley of Zered;Zared;niska;;1.0;0.33;1;Num.21.12
+Waters of Jericho;Jerycha;niska;;1.0;0.02;1;Josh.16.1
+West Gate;Chosy;niska;;1.0;0.5;1;1Chr.26.16
+Wildgoats’ Rocks;Engaddi;niska;;1.0;0.17;1;1Sam.24.2
+Yiron;Bet-Anat Bet-Szemesz;niska;;1.0;1.0;1;Josh.19.38
+Zererah;Tabbat;niska;;1.0;0.33;1;Judg.7.22
+Ziz;Jeruel;niska;;1.0;1.0;1;2Chr.20.16
+Zuph;Saul;niska;;1.0;0.01;1;1Sam.9.5
+Judea 1;Judea;wysoka;tak;0.73;0.93;52;Matt.2.1 Matt.2.5 Matt.2.22
+Susa;Suzie;wysoka;tak;0.85;0.94;20;Ezra.4.9 Neh.1.1 Esth.1.2
+Antioch 1;Antiochia;wysoka;tak;0.78;0.78;18;Acts.6.5 Acts.11.19 Acts.11.20
+Caesarea;Cezarea;srednia;tak;0.83;0.38;18;Acts.8.40 Acts.9.30 Acts.10.1
+Beyond the River;Transeufratea;wysoka;tak;0.88;1.0;16;Ezra.4.10 Ezra.4.11 Ezra.4.16
+Mahanaim;Machanaim;srednia;tak;0.71;0.42;14;Gen.32.2 Josh.13.26 Josh.13.30
+Syria 2;Syria;wysoka;tak;0.88;0.88;8;Matt.4.24 Luke.2.2 Acts.15.23
+Valley of Rephaim;Refaim;srednia;tak;1.0;0.4;8;Josh.15.8 Josh.18.16 2Sam.5.18
+Bahurim;Bachurim;wysoka;tak;0.86;0.86;7;2Sam.3.16 2Sam.16.5 2Sam.17.18
+Edrei 1;Edrea;wysoka;tak;1.0;0.88;7;Num.21.33 Deut.1.4 Deut.3.1
+Berea;Berea;srednia;tak;0.5;1.0;6;Acts.17.10 Acts.17.11 Acts.17.13
+Laodicea;Laodycea;wysoka;tak;1.0;1.0;6;Col.2.1 Col.4.13 Col.4.15
+Abarim;Abarim;wysoka;tak;1.0;0.83;5;Num.27.12 Num.33.47 Num.33.48
+Mount Gerizim;Garizim;wysoka;tak;0.8;1.0;5;Deut.11.29 Deut.27.12 Josh.8.33
+Pamphylia;Pamfilia;wysoka;tak;1.0;1.0;5;Acts.2.10 Acts.13.13 Acts.14.24
+Rephidim;Refidim;wysoka;tak;1.0;1.0;5;Exod.17.1 Exod.17.8 Exod.19.2
+Shittim;Szittim;wysoka;tak;0.8;0.8;5;Num.25.1 Josh.2.1 Josh.3.1
+Zeboiim;Seboim;wysoka;tak;0.8;0.57;5;Gen.10.19 Gen.14.2 Gen.14.8
+Arimathea;Arymatea;wysoka;tak;0.75;0.75;4;Matt.27.57 Mark.15.43 Luke.23.50
+Cana;Kanie Galilejskia;srednia;tak;0.5;1.0;4;John.2.1 John.2.11 John.4.46
+Fish Gate;Rybna;wysoka;tak;0.75;1.0;4;2Chr.33.14 Neh.3.3 Neh.12.39
+Italy;Italia;wysoka;tak;1.0;1.0;4;Acts.18.2 Acts.27.1 Acts.27.6
+Sheep Gate;Owcza;srednia;tak;0.5;1.0;4;Neh.3.1 Neh.3.32 Neh.12.39
+Tower of Hananel;Owcza;srednia;tak;0.5;1.0;4;Neh.3.1 Neh.12.39 Jer.31.38
+Baal-gad;Seirowi;wysoka;tak;0.67;1.0;3;Josh.11.17 Josh.12.7 Josh.13.5
+Ephes-dammim;Pas-Dammim;wysoka;tak;0.67;1.0;3;1Sam.17.1 2Sam.23.9 1Chr.11.13
+Harosheth-hagoyim;Charoszet-Haggoim;wysoka;tak;1.0;0.6;3;Judg.4.2 Judg.4.13 Judg.4.16
+Hena;Sefarwaim Heny;wysoka;tak;1.0;1.0;3;2Kgs.18.34 2Kgs.19.13 Isa.37.13
+Horse Gate;Końskia;wysoka;tak;1.0;1.0;3;2Chr.23.15 Neh.3.28 Jer.31.40
+Ivvah;Sefarwaim Heny;wysoka;tak;1.0;1.0;3;2Kgs.18.34 2Kgs.19.13 Isa.37.13
+Iye-abarim;Ijje-Haabarim;wysoka;tak;0.67;1.0;3;Num.21.11 Num.33.44 Num.33.45
+Phrygia;Frygia;wysoka;tak;1.0;1.0;3;Acts.2.10 Acts.16.6 Acts.18.23
+Tappuah 1;Tappuach;srednia;tak;1.0;0.43;3;Josh.12.17 Josh.16.8 Josh.17.8
+Valley of Siddim;Siddim;wysoka;tak;1.0;1.0;3;Gen.14.3 Gen.14.8 Gen.14.10
+Zanoah 1;Zanoach;wysoka;tak;1.0;0.6;3;Josh.15.34 Neh.3.13 Neh.11.30
+Addon;Tel-Melach Tel-Charsza Kerub;srednia;tak;1.0;1.0;2;Ezra.2.59 Neh.7.61
+Adummim;Adummim;srednia;tak;1.0;1.0;2;Josh.15.7 Josh.18.17
+Akeldama;Hakeldamach;srednia;tak;0.5;1.0;2;Matt.27.8 Acts.1.19
+Almon-diblathaim;Almon-Diblataim;srednia;tak;1.0;0.67;2;Num.33.46 Num.33.47
+Attalia;Attalia;srednia;tak;0.5;1.0;2;Acts.14.25 Acts.14.26
+Baal-peor;Baalem;srednia;tak;0.5;0.33;2;Deut.4.3 Hos.9.10
+Beth-marcaboth;Bet-Markabot Chasar-Susim Bet-Birea;srednia;tak;0.5;1.0;2;Josh.19.5 1Chr.4.31
+Bithynia;Bitynia;srednia;tak;1.0;1.0;2;Acts.16.7 1Pet.1.1
+Bochim;Bokim;srednia;tak;1.0;1.0;2;Judg.2.1 Judg.2.5
+Caesarea Philippi;Cezarea Filipowa;srednia;tak;1.0;1.0;2;Matt.16.13 Mark.8.27
+Calah;Kalach;srednia;tak;1.0;0.67;2;Gen.10.11 Gen.10.12
+Cenchreae;Kenchrach;srednia;tak;1.0;1.0;2;Acts.18.18 Rom.16.1
+Cherub;Tel-Melach Tel-Charsza Kerub;srednia;tak;1.0;1.0;2;Ezra.2.59 Neh.7.61
+Enaim;Enaim;srednia;tak;1.0;1.0;2;Gen.38.14 Gen.38.21
+En-gannim 2;En-Gannim;srednia;tak;1.0;0.67;2;Josh.19.21 Josh.21.29
+Gallim;Dawida Paltiemu;srednia;tak;0.5;1.0;2;1Sam.25.44 Isa.10.30
+Gate of Yeshanah;Jeszańska;srednia;tak;1.0;0.5;2;Neh.3.6 Neh.12.39
+Ge-harashim;Ge-Haraszim;srednia;tak;0.5;1.0;2;1Chr.4.14 Neh.11.35
+Gittaim;Gittaim;srednia;tak;1.0;1.0;2;2Sam.4.3 Neh.11.33
+Goshen 2;Goszen Szefela Araba;srednia;tak;0.5;1.0;2;Josh.10.41 Josh.11.16
+Hazar-susah;Chasar-Susim Bet-Birea Szaarim;srednia;tak;0.5;1.0;2;Josh.19.5 1Chr.4.31
+Immer;Tel-Melach Tel-Charsza Kerub;srednia;tak;1.0;1.0;2;Ezra.2.59 Neh.7.61
+India;India;srednia;tak;1.0;0.5;2;Esth.1.1 Esth.8.9
+Kedesh 5;Kedesz Edrea En-Chasor;srednia;tak;0.5;1.0;2;Josh.19.37 Josh.20.7
+Lycaonia;Likaonia;srednia;tak;0.5;1.0;2;Acts.14.6 Acts.14.11
+Misrephoth-maim;Misrefot-Maim;srednia;tak;1.0;1.0;2;Josh.11.8 Josh.13.6
+Mount Halak;Seirowi;srednia;tak;1.0;1.0;2;Josh.11.17 Josh.12.7
+Neah;Et-Kasim;srednia;tak;0.5;1.0;2;Josh.19.13 Josh.19.14
+Nephtoah;Neftoach;srednia;tak;1.0;1.0;2;Josh.15.9 Josh.18.15
+Nimrim;Nimrim;srednia;tak;1.0;1.0;2;Isa.15.6 Jer.48.34
+Ophrah 1;Awwim Happara Ofra;srednia;tak;0.5;1.0;2;Josh.18.23 1Sam.13.17
+Perez-uzzah;Uzza;srednia;tak;1.0;1.0;2;2Sam.6.8 1Chr.13.11
+Pethor;Ammawitów;srednia;tak;0.5;1.0;2;Num.22.5 Deut.23.4
+Philadelphia;Filadelfia;srednia;tak;1.0;1.0;2;Rev.1.11 Rev.3.7
+Pisidia;Pizydyjskia;srednia;tak;1.0;1.0;2;Acts.13.14 Acts.14.24
+Rehoboth 2;Rechobot Nadrzecznego;srednia;tak;0.5;1.0;2;Gen.36.37 1Chr.1.48
+River 3;Rechobot Nadrzecznego;srednia;tak;0.5;1.0;2;Gen.36.37 1Chr.1.48
+Rogelim;Machanaim Szobi;srednia;tak;0.5;1.0;2;2Sam.17.27 2Sam.19.31
+Sela 2;Sela;srednia;tak;0.5;1.0;2;2Kgs.14.7 Isa.42.11
+Shaaraim 1;Szaaraim;srednia;tak;1.0;0.67;2;Josh.15.36 1Sam.17.52
+Spain;Hiszpania;srednia;tak;1.0;1.0;2;Rom.15.24 Rom.15.28
+Tel-harsha;Tel-Melach Tel-Charsza Kerub;srednia;tak;1.0;1.0;2;Ezra.2.59 Neh.7.61
+Tel-melah;Tel-Melach Tel-Charsza Kerub;srednia;tak;1.0;1.0;2;Ezra.2.59 Neh.7.61
+Tigris;Tygrysem;srednia;tak;0.5;1.0;2;Gen.2.14 Dan.10.4
+Tower of the Hundred;Owcza;srednia;tak;1.0;1.0;2;Neh.3.1 Neh.12.39
+Valley of Lebanon;Seirowi;srednia;tak;1.0;1.0;2;Josh.11.17 Josh.12.7
+Zaanannim;Saannaim;srednia;tak;0.5;1.0;2;Josh.19.33 Judg.4.11
+Zin 2;Addarowi;srednia;tak;0.5;0.5;2;Num.34.4 Josh.15.3
+Abel-mizraim;Abel Misraim;srednia;tak;1.0;1.0;1;Gen.50.11
+Addar;Addarowi;srednia;tak;1.0;0.5;1;Josh.15.3
+Adithaim;Aditaim Ha-gedera Gederotaim;srednia;tak;1.0;1.0;1;Josh.15.36
+Adoraim;Adoraim Lakisz Azeka;srednia;tak;1.0;1.0;1;2Chr.11.9
+Amaw;Ammawitów;srednia;tak;1.0;1.0;1;Num.22.5
+Apollonia;Apolonia;srednia;tak;1.0;1.0;1;Acts.17.1
+Ashteroth-karnaim;Aszterot-Karnaim Zuzytów;srednia;tak;1.0;1.0;1;Gen.14.5
+Atharim;Atarim;srednia;tak;1.0;1.0;1;Num.21.1
+Avvim;Awwim Happara Ofra;srednia;tak;1.0;1.0;1;Josh.18.23
+Baalah 1;Baala Ijjim Esem;srednia;tak;1.0;1.0;1;Josh.15.29
+Berothah;Berota Sibraim;srednia;tak;1.0;1.0;1;Ezek.47.16
+Beth-anoth;Betlejem Peor Etam;srednia;tak;1.0;1.0;1;Josh.15.59
+Beth-biri;Bet-Markabot Chasar-Susim Bet-Birea;srednia;tak;1.0;1.0;1;1Chr.4.31
+Beth-diblathaim;Bet-Diblataim;srednia;tak;1.0;0.33;1;Jer.48.22
+Beth-gader;Bet-Lechem Charef;srednia;tak;1.0;1.0;1;1Chr.2.51
+Beth-tappuah;Bet-Tappuach Afeka;srednia;tak;1.0;1.0;1;Josh.15.53
+Betonim;Betonim;srednia;tak;1.0;1.0;1;Josh.13.26
+Colossae;Kolosach;srednia;tak;1.0;1.0;1;Col.1.2
+Ecbatana;Ekbatanie;srednia;tak;1.0;1.0;1;Ezra.6.2
+Edrei 2;Edrea En-Chasor;srednia;tak;1.0;1.0;1;Josh.19.37
+Eglaim;Eglaim;srednia;tak;1.0;1.0;1;Isa.15.8
+Elon;Elon Timna Ekron;srednia;tak;1.0;1.0;1;Josh.19.43
+Eneglaim;En-Eglaim;srednia;tak;1.0;1.0;1;Ezek.47.10
+En-gannim 1;En-Gannim Tappuach Ha-enam;srednia;tak;1.0;1.0;1;Josh.15.34
+Eth-kazin;Et-Kasim;srednia;tak;1.0;1.0;1;Josh.19.13
+Gibeath-elohim;Gibea Bożego;srednia;tak;1.0;1.0;1;1Sam.10.5
+Hakkephirim;Hakkefirim;srednia;tak;1.0;0.5;1;Neh.6.2
+Hapharaim;Chafaraim Szijon Anacharat;srednia;tak;1.0;1.0;1;Josh.19.19
+Hazor 4;Chasor Rama Gittaim;srednia;tak;1.0;1.0;1;Neh.11.33
+Idumea;Idumea;srednia;tak;1.0;1.0;1;Mark.3.8
+Illyricum;Illiria;srednia;tak;1.0;1.0;1;Rom.15.19
+Iphtah;Jiftach Aszna Nesib;srednia;tak;1.0;1.0;1;Josh.15.43
+Ituraea;Iturea;srednia;tak;1.0;1.0;1;Luke.3.1
+Janim;Janum Bet-Tappuach Afeka;srednia;tak;1.0;1.0;1;Josh.15.53
+Janoah 2;Janoach Kedesz Chasor;srednia;tak;1.0;1.0;1;2Kgs.15.29
+Jeshanah;Jeszana;srednia;tak;1.0;0.25;1;2Chr.13.19
+Jeshua;Jeszua Moladzie Bet-Pelet;srednia;tak;1.0;1.0;1;Neh.11.26
+Jokdeam;Jokdeam Zanoach;srednia;tak;1.0;1.0;1;Josh.15.56
+Karnaim;Karnaim;srednia;tak;1.0;1.0;1;Amos.6.13
+Kibzaim;Kibsaim;srednia;tak;1.0;1.0;1;Josh.21.22
+Lebaoth;Lebaot Szilchim En-Rimmon;srednia;tak;1.0;1.0;1;Josh.15.32
+Makaz;Makas Szaalbim Bet-Szemesz;srednia;tak;1.0;1.0;1;1Kgs.4.9
+Merathaim;Meratajim;srednia;tak;1.0;1.0;1;Jer.50.21
+Netaim;Netaim;srednia;tak;1.0;1.0;1;1Chr.4.23
+Nibshan;Nibszan Ir-Hammelach;srednia;tak;1.0;1.0;1;Josh.15.62
+Nobah 1;Nobach;srednia;tak;1.0;0.5;1;Num.32.42
+Nophah;Nofach;srednia;tak;1.0;1.0;1;Num.21.30
+Parvaim;Parwaim;srednia;tak;1.0;1.0;1;2Chr.3.6
+Pithom;Pitom;srednia;tak;1.0;1.0;1;Exod.1.11
+Ramah 7;Rama Gittaim;srednia;tak;1.0;1.0;1;Neh.11.33
+Ramathaim-zophim;Ramataim Sufita;srednia;tak;1.0;1.0;1;1Sam.1.1
+Rehoboth-Ir;Rechobot-Ir Kalach;srednia;tak;1.0;1.0;1;Gen.10.11
+Remeth;Remet En-Gannim En-Chadda;srednia;tak;1.0;1.0;1;Josh.19.21
+Salim;Salim;srednia;tak;1.0;1.0;1;John.3.23
+Shilhim;Szilchim En-Rimmon;srednia;tak;1.0;1.0;1;Josh.15.32
+Sibraim;Sibraim;srednia;tak;1.0;1.0;1;Ezek.47.16
+Syrtis;Syrta;srednia;tak;1.0;1.0;1;Acts.27.17
+Tappuah 2;Tappuach Ha-enam;srednia;tak;1.0;1.0;1;Josh.15.34
+Zeboim;Seboim Neballat;srednia;tak;1.0;1.0;1;Neh.11.34
+Zelzah;Selsach;srednia;tak;1.0;1.0;1;1Sam.10.2
+Zemaraim;Semaraim Betel;srednia;tak;1.0;1.0;1;Josh.18.22
+Jordan;Jordanu;wysoka;;0.78;0.9;201;Gen.32.10 Gen.50.10 Gen.50.11
+Zion;Syjonu;wysoka;;0.78;0.74;145;2Sam.5.7 1Kgs.8.1 2Kgs.19.21
+Canaan;Kanaan;wysoka;;0.78;0.87;101;Gen.10.19 Gen.11.31 Gen.12.5
+Gilead 1;Gileadu;wysoka;;0.94;0.62;85;Gen.31.21 Gen.31.23 Gen.31.25
+Galilee 1;Galilejczycy;wysoka;;0.83;0.89;77;Josh.20.7 Josh.21.32 1Kgs.9.11
+Bethel 1;Betel;wysoka;;0.9;0.94;69;Gen.12.8 Gen.13.3 Gen.28.19
+Hebron;Hebronu;wysoka;;0.85;0.91;62;Gen.13.18 Gen.23.2 Gen.23.19
+Jericho 1;Jerycha;wysoka;;0.85;0.9;62;Num.22.1 Num.26.3 Num.26.63
+Damascus;Damaszku;wysoka;;0.9;0.96;58;Gen.14.15 Gen.15.2 2Sam.8.5
+Lebanon;Libanu;wysoka;;0.77;0.73;56;Deut.1.7 Deut.3.25 Deut.11.24
+Bashan;Baszanu;wysoka;;0.9;0.75;52;Num.21.33 Num.32.33 Deut.1.4
+Bethlehem 1;Betlejemity;wysoka;;0.83;0.9;52;Gen.35.19 Gen.48.7 Judg.17.7
+Gibeah 1;Gibea;wysoka;;0.91;0.84;45;Judg.19.12 Judg.19.13 Judg.19.14
+Shechem;Sychema;wysoka;;0.86;0.69;44;Gen.12.6 Gen.33.18 Gen.35.4
+Negeb;Negebu;wysoka;;0.83;0.97;41;Gen.12.9 Gen.13.1 Gen.13.3
+Gibeon;Gibeonu;wysoka;;0.9;0.83;39;Josh.9.3 Josh.9.17 Josh.10.1
+Shiloh;Szilo;wysoka;;0.95;0.97;37;Gen.49.10 Josh.18.1 Josh.18.8
+Sidon;Sydonu;wysoka;;0.84;0.89;37;Gen.10.19 Gen.49.13 Josh.11.8
+Heshbon;Cheszbonu;wysoka;;0.94;0.89;36;Num.21.25 Num.21.26 Num.21.27
+Mount Seir 1;Seir;srednia;;0.53;0.86;34;Gen.14.6 Gen.32.3 Gen.33.14
+Gilgal 1;Gilgal;wysoka;;0.91;0.79;33;Josh.4.19 Josh.4.20 Josh.5.9
+Mizpah 3;Mispa;wysoka;;0.97;0.74;32;Judg.20.1 Judg.20.3 Judg.21.1
+Nazareth;Nazaretu;wysoka;;0.91;1.0;32;Matt.2.23 Matt.4.13 Matt.13.54
+Mount Sinai;Synaj;wysoka;;0.8;0.67;30;Exod.16.1 Exod.19.2 Exod.19.11
+Nineveh;Niniwy;wysoka;;0.63;1.0;30;Gen.10.11 Gen.10.12 2Kgs.19.36
+Amalek;Amalekici;wysoka;;0.89;0.54;28;Exod.17.8 Exod.17.9 Exod.17.10
+Jezreel 2;Jizreel;wysoka;;0.89;0.58;28;Josh.19.18 1Sam.29.1 1Sam.29.11
+Gomorrah;Gomory;wysoka;;0.88;0.95;24;Gen.10.19 Gen.13.10 Gen.14.2
+Kadesh-barnea;Kadesz;wysoka;;1.0;0.73;24;Gen.14.7 Gen.16.14 Gen.20.1
+Macedonia;Macedończyk;wysoka;;0.96;0.92;24;Acts.16.9 Acts.16.10 Acts.16.12
+Beersheba 1;Beer-Szeby;wysoka;;0.95;0.62;22;Josh.15.28 Josh.19.2 Judg.20.1
+Lachish;Lakisz;wysoka;;1.0;1.0;22;Josh.10.3 Josh.10.5 Josh.10.23
+Ashdod;Aszdodu;wysoka;;0.81;0.89;21;Josh.11.22 Josh.13.3 Josh.15.46
+Asia;Azji;wysoka;;0.76;0.94;21;Acts.2.9 Acts.6.9 Acts.16.6
+Gaza;Gazy;wysoka;;0.67;0.93;21;Gen.10.19 Deut.2.23 Josh.10.41
+Hamath 1;Chamat;srednia;;1.0;0.44;21;2Sam.8.9 2Kgs.14.28 2Kgs.18.34
+Ekron;Ekronu;wysoka;;1.0;1.0;20;Josh.13.3 Josh.15.11 Josh.15.45
+Jabesh-gilead;Jabesz;wysoka;;0.9;0.78;20;Judg.21.8 Judg.21.9 Judg.21.10
+Ramoth-gilead;Ramot;wysoka;;1.0;0.77;20;1Kgs.4.13 1Kgs.22.3 1Kgs.22.4
+Cush 1;Kusz;wysoka;;0.84;0.7;19;2Kgs.19.9 Ps.68.31 Ps.87.4
+Kiriath-jearim;Kiriat-Baal;srednia;;1.0;0.46;19;Josh.9.17 Josh.15.9 Josh.15.60
+Shephelah;Szefeli;wysoka;;0.84;1.0;19;Deut.1.7 Josh.9.1 Josh.10.40
+Anathoth;Anatot;wysoka;;0.94;0.85;18;Josh.21.18 2Sam.23.27 1Kgs.2.26
+Capernaum;Kafarnaum;wysoka;;0.89;1.0;18;Matt.4.13 Matt.8.5 Matt.11.23
+Mount Carmel;Karmelu;srednia;;0.78;0.48;18;Josh.12.22 Josh.19.26 1Kgs.18.19
+Beth-shemesh 1;Bet-Szemesz;wysoka;;0.94;0.5;17;Josh.15.10 Josh.21.16 1Sam.6.9
+Rabbah 1;Rabba;wysoka;;0.65;0.85;17;Deut.3.11 Josh.13.25 2Sam.11.1
+Sheba 1;Saby;wysoka;;0.82;0.82;17;1Kgs.10.1 1Kgs.10.4 1Kgs.10.10
+Mount Hermon;Hermonu;wysoka;;0.75;0.75;16;Deut.3.8 Deut.3.9 Deut.4.48
+Mount Horeb;Horeb;wysoka;;0.94;0.88;16;Exod.3.1 Exod.17.6 Exod.33.6
+Ramah 1;Rama;srednia;;0.94;0.39;16;Josh.18.25 Judg.4.5 Judg.19.13
+Keilah;Keili;wysoka;;0.6;0.9;15;Josh.15.44 1Sam.23.1 1Sam.23.2
+Carmel 1;Karmelu;srednia;;0.93;0.45;14;Josh.15.55 1Sam.15.12 1Sam.25.2
+Geba 1;Geba;wysoka;;0.79;0.73;14;Josh.21.17 1Sam.13.3 1Sam.13.4
+Joppa;Jafy;wysoka;;0.64;0.9;14;Josh.19.46 2Chr.2.16 Ezra.3.7
+Tekoa;Tekoa;wysoka;;0.86;0.92;14;2Sam.14.2 2Sam.14.4 2Sam.14.9
+Zobah;Soby;wysoka;;0.86;0.86;14;1Sam.14.47 2Sam.8.3 2Sam.8.5
+Aroer 1;Aroeru;wysoka;;0.92;0.8;13;Num.32.34 Deut.2.36 Deut.3.12
+Eden 1;Eden;srednia;;0.54;0.78;13;Gen.2.8 Gen.2.10 Gen.2.15
+Gezer;Gezer;wysoka;;1.0;0.87;13;Josh.10.33 Josh.12.12 Josh.16.3
+Ramah 4;Rama;srednia;;1.0;0.34;13;1Sam.1.19 1Sam.2.11 1Sam.7.17
+Wilderness of Sinai;Synaj;srednia;;1.0;0.36;13;Exod.19.1 Exod.19.2 Lev.7.38
+Ziklag;Siklag;wysoka;;0.85;0.92;13;Josh.15.31 Josh.19.5 1Sam.27.6
+Arnon;Arnon;srednia;;0.92;0.48;12;Num.21.13 Num.21.14 Num.21.24
+Ashkelon;Aszkelon;wysoka;;1.0;0.92;12;Josh.13.3 Judg.1.18 Judg.14.19
+Bethany 1;Betania;wysoka;;0.92;0.92;12;Matt.21.17 Matt.26.6 Mark.11.1
+Haran;Charanu;wysoka;;1.0;0.8;12;Gen.11.31 Gen.11.32 Gen.12.4
+Jazer;Jazer;wysoka;;0.92;0.92;12;Num.21.24 Num.21.32 Num.32.1
+Lebo-hamath;Chamat;srednia;;1.0;0.25;12;Num.13.21 Num.34.8 Josh.13.5
+Megiddo;Megiddo;wysoka;;1.0;1.0;12;Josh.12.21 Josh.17.11 Judg.1.27
+Corinth;Koryntu;srednia;;0.55;0.86;11;Acts.18.1 Acts.18.8 Acts.18.11
+Debir 1;Debiru;wysoka;;0.73;0.73;11;Josh.10.38 Josh.10.39 Josh.11.21
+Geshur;Geszur;wysoka;;0.91;0.77;11;Josh.12.5 Josh.13.11 Josh.13.13
+Goshen 1;Goszen;wysoka;;0.91;0.71;11;Gen.45.10 Gen.46.28 Gen.46.29
+Hazor 1;Chasor;wysoka;;1.0;0.55;11;Josh.11.1 Josh.11.10 Josh.11.11
+Michmash;Mikmas;wysoka;;1.0;1.0;11;1Sam.13.2 1Sam.13.5 1Sam.13.11
+Paddan-aram;Paddan-Aram;wysoka;;1.0;1.0;11;Gen.25.20 Gen.28.2 Gen.28.5
+Riblah 1;Ribla;wysoka;;1.0;1.0;11;2Kgs.23.33 2Kgs.25.6 2Kgs.25.20
+Valley of the Arnon;Arnon;srednia;;1.0;0.48;11;Deut.2.24 Deut.2.36 Deut.3.8
+Zorah;Sorea;wysoka;;0.82;0.9;11;Josh.15.33 Josh.19.41 Judg.13.2
+Achaia;Achai;wysoka;;0.6;0.75;10;Acts.18.12 Acts.18.27 Acts.19.21
+Beersheba 2;Beer-Szeby;srednia;;1.0;0.29;10;Gen.21.14 Gen.21.31 Gen.21.32
+Dibon 1;Dibonu;wysoka;;1.0;0.91;10;Num.21.30 Num.32.3 Num.32.34
+Ophir;Ofiru;wysoka;;0.7;0.78;10;1Kgs.9.28 1Kgs.10.11 1Kgs.22.48
+Succoth 1;Sukkot;wysoka;;1.0;0.56;10;Gen.33.17 Josh.13.27 Judg.8.5
+Adullam;Adullam;wysoka;;1.0;0.82;9;Gen.38.1 Josh.12.15 Josh.15.35
+Beeroth;Beerot;wysoka;;1.0;0.82;9;Josh.9.17 Josh.18.25 2Sam.4.2
+Gerar;Geraru;wysoka;;0.89;0.8;9;Gen.10.19 Gen.20.1 Gen.20.2
+Hormah;Chorma;wysoka;;1.0;1.0;9;Num.14.45 Num.21.3 Deut.1.44
+Kedar;Kedaru;wysoka;;1.0;0.82;9;Ps.120.5 Song.1.5 Isa.21.16
+Meribah 1;Meriba;srednia;;0.89;0.3;9;Num.20.13 Num.20.24 Num.27.14
+Shunem;Szunemitka;wysoka;;0.89;0.73;9;Josh.19.18 1Sam.28.4 1Kgs.1.3
+Thessalonica;Tesaloniki;wysoka;;1.0;1.0;9;Acts.17.1 Acts.17.11 Acts.17.13
+Topheth;Tofet;wysoka;;0.89;1.0;9;2Kgs.23.10 Isa.30.33 Jer.7.31
+Zoar;Soaru;wysoka;;0.67;1.0;9;Gen.13.10 Gen.14.2 Gen.14.8
+Beth-shan;Bet-Szean;srednia;;1.0;0.25;8;Josh.17.11 Josh.17.16 Judg.1.27
+Bozrah 1;Bosry;srednia;;0.5;1.0;8;Gen.36.33 1Chr.1.44 Isa.34.6
+Chebar;Kebar;wysoka;;1.0;1.0;8;Ezek.1.1 Ezek.1.3 Ezek.3.15
+Cilicia;Cylicji;wysoka;;1.0;1.0;8;Acts.6.9 Acts.15.23 Acts.15.41
+Eglon;Eglonu;wysoka;;1.0;0.62;8;Josh.10.3 Josh.10.5 Josh.10.23
+Eshtaol;Esztaol;wysoka;;1.0;1.0;8;Josh.15.33 Josh.19.41 Judg.13.25
+Jahaz;Jahsa;wysoka;;0.62;1.0;8;Num.21.23 Deut.2.32 Josh.13.18
+Maacah;Maaki;srednia;;0.5;0.4;8;Josh.12.5 Josh.13.11 Josh.13.13
+Makkedah;Makkedy;wysoka;;1.0;1.0;8;Josh.10.10 Josh.10.16 Josh.10.17
+Mount Gilboa;Gilboa;wysoka;;1.0;1.0;8;1Sam.28.4 1Sam.31.1 1Sam.31.8
+Netophah;Netofy;wysoka;;1.0;0.67;8;2Sam.23.28 2Sam.23.29 1Chr.9.16
+Paran;Paran;wysoka;;1.0;0.73;8;Gen.21.21 Num.10.12 Num.12.16
+Peor;Peor;srednia;;0.5;0.8;8;Num.23.28 Num.25.3 Num.25.5
+Pisgah;Pisga;wysoka;;1.0;1.0;8;Num.21.20 Num.23.14 Deut.3.17
+Shinar;Szinear;wysoka;;1.0;1.0;8;Gen.10.10 Gen.11.2 Gen.14.1
+Aijalon 1;Ajjalon;wysoka;;1.0;0.7;7;Josh.19.42 Josh.21.24 Judg.1.35
+Cyrene;Cyreny;wysoka;;1.0;1.0;7;Matt.27.32 Mark.15.21 Luke.23.26
+Dedan;Dedan;wysoka;;1.0;0.64;7;Isa.21.13 Jer.25.23 Jer.49.8
+Ezion-geber;Esjon-Geber;wysoka;;0.86;0.86;7;Num.33.35 Num.33.36 Deut.2.8
+Harim;Charima;srednia;;0.86;0.38;7;Ezra.2.32 Ezra.2.39 Ezra.10.31
+Jabbok;Jabbok;wysoka;;0.86;0.86;7;Gen.32.22 Num.21.24 Deut.2.37
+Meshech;Meszek;srednia;;1.0;0.41;7;Ps.120.5 Isa.66.19 Ezek.27.13
+Nebo 1;Nebo;wysoka;;1.0;0.54;7;Num.32.3 Num.32.38 Num.33.47
+Taanach;Tanak;wysoka;;0.86;1.0;7;Josh.12.21 Josh.17.11 Josh.21.25
+Tahpanhes;Tachpanches;wysoka;;1.0;0.78;7;Jer.2.16 Jer.43.7 Jer.43.8
+Zoan;Soan;wysoka;;0.71;1.0;7;Num.13.22 Ps.78.12 Ps.78.43
+Abel-beth-maacah;Ijjon;srednia;;0.5;1.0;6;2Sam.20.14 2Sam.20.15 2Sam.20.18
+Arabia 1;Arabia;srednia;;0.5;0.25;6;1Kgs.10.15 2Chr.9.14 Isa.21.13
+Arpad;Arpadu;wysoka;;1.0;1.0;6;2Kgs.18.34 2Kgs.19.13 Isa.10.9
+Ashtaroth;Asztarot;srednia;;1.0;0.35;6;Deut.1.4 Josh.9.10 Josh.12.4
+Beth-horon;Bet-Choron;srednia;;1.0;0.35;6;Josh.10.10 Josh.10.11 Josh.18.14
+Elath;Elat;wysoka;;1.0;1.0;6;Deut.2.8 1Kgs.9.26 2Kgs.14.22
+Galatia;Galacji;wysoka;;0.67;0.8;6;Acts.16.6 Acts.18.23 1Cor.16.1
+Gihon 2;Gichonu;wysoka;;0.67;0.67;6;1Kgs.1.33 1Kgs.1.38 1Kgs.1.44
+Havvoth-jair;Jaira;wysoka;;1.0;0.5;6;Num.32.41 Deut.3.14 Josh.13.30
+Hazeroth;Chaserot;wysoka;;0.83;0.83;6;Num.11.35 Num.12.1 Num.12.16
+Hushah;Sibbekaj;wysoka;;0.83;1.0;6;2Sam.21.18 2Sam.23.27 1Chr.4.4
+Iconium;Ikonium;wysoka;;0.83;1.0;6;Acts.13.51 Acts.14.1 Acts.14.19
+Jarmuth 1;Jarmutu;wysoka;;1.0;0.86;6;Josh.10.3 Josh.10.5 Josh.10.23
+Jattir;Jattir;wysoka;;0.83;0.83;6;Josh.15.48 Josh.21.14 1Sam.30.27
+Jeshimon;Chakila;srednia;;0.5;1.0;6;Num.21.20 Num.23.28 1Sam.23.19
+Jezreel 3;Achinoam;wysoka;;1.0;0.75;6;1Sam.25.43 1Sam.27.3 1Sam.30.5
+Lystra;Listry;wysoka;;1.0;1.0;6;Acts.14.6 Acts.14.8 Acts.14.21
+Machpelah;Makpela;wysoka;;1.0;1.0;6;Gen.23.9 Gen.23.17 Gen.23.19
+Mamre;Mamre;wysoka;;1.0;0.6;6;Gen.23.17 Gen.23.19 Gen.25.9
+Mareshah;Mareszy;wysoka;;0.83;0.62;6;Josh.15.44 2Chr.11.8 2Chr.14.9
+Millo;Millo;wysoka;;1.0;0.67;6;2Sam.5.9 1Kgs.9.15 1Kgs.9.24
+Naioth;Najot;wysoka;;0.83;1.0;6;1Sam.19.18 1Sam.19.19 1Sam.19.22
+Penuel;Penuel;wysoka;;0.83;0.71;6;Gen.32.30 Gen.32.31 Judg.8.8
+Sepharvaim;Sefarwaici;wysoka;;1.0;0.75;6;2Kgs.17.24 2Kgs.17.31 2Kgs.18.34
+Sharon 1;Saronu;wysoka;;0.83;1.0;6;1Chr.27.29 Song.2.1 Isa.33.9
+Shur;Szur;wysoka;;1.0;1.0;6;Gen.16.7 Gen.20.1 Gen.25.18
+Sibmah;Sibma;srednia;;0.5;1.0;6;Num.32.3 Num.32.38 Josh.13.19
+Teman;Temanu;srednia;;1.0;0.32;6;Jer.49.7 Jer.49.20 Ezek.25.13
+Troas;Troady;wysoka;;1.0;1.0;6;Acts.16.8 Acts.16.11 Acts.20.5
+Admah;Admy;wysoka;;0.6;0.75;5;Gen.10.19 Gen.14.2 Gen.14.8
+Angle;Kąta;wysoka;;0.8;1.0;5;2Chr.26.9 Neh.3.19 Neh.3.20
+Caphtor;Kaftor;wysoka;;1.0;1.0;5;Gen.10.14 Deut.2.23 1Chr.1.12
+Derbe;Derbe;wysoka;;0.8;1.0;5;Acts.14.6 Acts.14.20 Acts.14.21
+Elealeh;Eleale;wysoka;;1.0;1.0;5;Num.32.3 Num.32.37 Isa.15.4
+Engedi;Engaddi;wysoka;;1.0;0.83;5;Josh.15.62 1Sam.24.1 2Chr.20.2
+Gibbethon;Gibbeton;wysoka;;1.0;1.0;5;Josh.19.44 Josh.21.23 1Kgs.15.27
+Gozan;Gozan;wysoka;;1.0;1.0;5;2Kgs.17.6 2Kgs.18.11 2Kgs.19.12
+Heliopolis;Poti Fera;wysoka;;0.6;1.0;5;Gen.41.45 Gen.41.50 Gen.46.20
+Kibroth-hattaavah;Kibrot-Hattaawa;wysoka;;1.0;1.0;5;Num.11.34 Num.11.35 Num.33.16
+Kir-hareseth;Kir-Cheres;wysoka;;1.0;1.0;5;2Kgs.3.25 Isa.16.7 Isa.16.11
+Kishon;Kiszon;wysoka;;0.8;0.8;5;Judg.4.7 Judg.4.13 Judg.5.21
+Lower Beth-horon;Bet-Choron;srednia;;1.0;0.29;5;Josh.16.3 Josh.18.13 1Kgs.9.17
+Marah;Mara;wysoka;;0.6;0.75;5;Exod.15.23 Exod.15.25 Exod.15.27
+Massah;Massa;wysoka;;1.0;0.56;5;Exod.17.7 Deut.6.16 Deut.9.22
+Medeba;Medeby;wysoka;;1.0;1.0;5;Num.21.30 Josh.13.9 Josh.13.16
+Mount Ebal;Ebal;wysoka;;1.0;0.71;5;Deut.11.29 Deut.27.4 Deut.27.13
+Ophel;Ofelu;wysoka;;0.8;0.8;5;2Chr.27.3 2Chr.33.14 Neh.3.26
+Ophrah 2;Ofra;wysoka;;1.0;0.71;5;Judg.6.11 Judg.6.24 Judg.8.27
+Pathros;Patros;wysoka;;1.0;0.83;5;Isa.11.11 Jer.44.1 Jer.44.15
+Pirathon;Pireatonu;wysoka;;1.0;1.0;5;Judg.12.13 Judg.12.15 2Sam.23.30
+Rameses;Ramses;wysoka;;1.0;1.0;5;Gen.47.11 Exod.1.11 Exod.12.37
+Siloam;Siloam;wysoka;;0.6;1.0;5;Neh.2.14 Neh.3.15 Luke.13.4
+Tarsus;Tarsu;wysoka;;0.8;1.0;5;Acts.9.11 Acts.9.30 Acts.11.25
+Tubal;Tubal;wysoka;;1.0;0.56;5;Isa.66.19 Ezek.27.13 Ezek.38.2
+Valley of Achor;Akor;wysoka;;0.8;0.8;5;Josh.7.24 Josh.7.26 Josh.15.7
+Antioch 2;Ikonium;wysoka;;0.75;0.6;4;Acts.13.14 Acts.14.19 Acts.14.21
+Aphek 2;Afek;srednia;;0.75;0.43;4;Josh.12.18 1Sam.4.1 1Sam.29.1
+Ararat;Ararat;wysoka;;1.0;0.8;4;Gen.8.4 2Kgs.19.37 Isa.37.38
+Argob;Argob;wysoka;;1.0;0.8;4;Deut.3.4 Deut.3.13 Deut.3.14
+Ashan;Aszan;wysoka;;0.75;0.6;4;Josh.15.42 Josh.19.7 1Chr.4.32
+Beth-aven 1;Bet-Awen;srednia;;1.0;0.25;4;Josh.7.2 Josh.18.12 1Sam.13.5
+Beth-peor;Bet-Peor;wysoka;;1.0;0.57;4;Deut.3.29 Deut.4.46 Deut.34.6
+Bethsaida 1;Betsaido;wysoka;;1.0;0.57;4;Matt.11.21 Luke.10.13 John.1.44
+Chephirah;Kefira;wysoka;;1.0;1.0;4;Josh.9.17 Josh.18.26 Ezra.2.25
+Chinnereth;Kinneret;wysoka;;0.75;0.5;4;Deut.3.17 Josh.11.2 Josh.19.35
+Elim;Elim;wysoka;;1.0;1.0;4;Exod.15.27 Exod.16.1 Num.33.9
+Eshtemoa;Esztemoa;wysoka;;0.75;0.5;4;Josh.15.50 Josh.21.14 1Sam.30.28
+Etham;Etam;srednia;;0.75;0.38;4;Exod.13.20 Num.33.6 Num.33.7
+Gaash;Gaasz;wysoka;;1.0;1.0;4;Josh.24.30 Judg.2.9 2Sam.23.30
+Golgotha;Golgota;wysoka;;0.75;1.0;4;Matt.27.33 Mark.15.22 Luke.23.33
+Halah;Chabor;wysoka;;0.75;1.0;4;2Kgs.17.6 2Kgs.18.11 1Chr.5.26
+Hazar-shual;Chasar-Szual Beer-Szeba;srednia;;0.5;1.0;4;Josh.15.28 Josh.19.3 1Chr.4.28
+Horesh;Chorsza;wysoka;;1.0;1.0;4;1Sam.23.15 1Sam.23.16 1Sam.23.18
+Horonaim 1;Eglat Szeliszijja;srednia;;0.5;1.0;4;Isa.15.5 Jer.48.3 Jer.48.5
+Ibleam;Jibleam;wysoka;;1.0;0.8;4;Josh.17.11 Judg.1.27 2Kgs.9.27
+Kabzeel;Kabseel;wysoka;;0.75;1.0;4;Josh.15.21 2Sam.23.20 1Chr.11.22
+Lehi;Lechi;wysoka;;1.0;1.0;4;Judg.15.9 Judg.15.14 Judg.15.19
+Lo-debar;Lo-Debar;wysoka;;1.0;0.8;4;2Sam.9.4 2Sam.9.5 2Sam.17.27
+Moladah;Molada;wysoka;;1.0;1.0;4;Josh.15.26 Josh.19.2 1Chr.4.28
+Naphoth-dor;Doru;srednia;;0.5;1.0;4;Josh.11.2 Josh.12.23 Josh.17.11
+Oboth;Obot;wysoka;;1.0;1.0;4;Num.21.10 Num.21.11 Num.33.43
+Phoenicia;Fenicji;wysoka;;0.75;1.0;4;Mark.7.26 Acts.11.19 Acts.15.3
+Pi-hahiroth;Pi-Hachirot;wysoka;;1.0;1.0;4;Exod.14.2 Exod.14.9 Num.33.7
+Rimmon 2;Ain Rimmon;srednia;;0.5;1.0;4;Josh.15.32 Josh.19.7 1Chr.4.32
+Salecah;Salka;wysoka;;1.0;1.0;4;Deut.3.10 Josh.12.5 Josh.13.11
+Second Quarter;Chuldy;srednia;;0.5;1.0;4;2Kgs.22.14 2Chr.34.22 Neh.11.9
+Senir;Seniru;wysoka;;1.0;1.0;4;Deut.3.9 1Chr.5.23 Song.4.8
+Socoh 1;Soko;wysoka;;1.0;0.57;4;Josh.15.35 1Sam.17.1 2Chr.11.7
+Thyatira;Tiatyry;wysoka;;1.0;1.0;4;Acts.16.14 Rev.1.11 Rev.2.18
+Tishbe;Tiszbe;wysoka;;1.0;0.67;4;1Kgs.17.1 2Kgs.1.3 2Kgs.1.8
+Valley of Eshcol;Eszkol;wysoka;;1.0;0.67;4;Num.13.23 Num.13.24 Num.32.9
+Zarephath;Sarepty;wysoka;;1.0;1.0;4;1Kgs.17.9 1Kgs.17.10 Obad.1.20
+Abel-meholah;Abel-Mechola;srednia;;1.0;0.38;3;Judg.7.22 1Kgs.4.12 1Kgs.19.16
+Achshaph;Akszafu;wysoka;;1.0;1.0;3;Josh.11.1 Josh.12.20 Josh.19.25
+Ain 2;Ain Rimmon;wysoka;;0.67;1.0;3;Josh.15.32 Josh.19.7 1Chr.4.32
+Aphek 3;Afek;srednia;;1.0;0.43;3;1Kgs.20.26 1Kgs.20.30 2Kgs.13.17
+Arad 1;Aradu;wysoka;;1.0;1.0;3;Num.21.1 Num.33.40 Josh.12.14
+Areopagus;Areopag;wysoka;;0.67;0.67;3;Acts.17.19 Acts.17.22 Acts.17.33
+Ariel;Arielu;wysoka;;1.0;0.5;3;Isa.29.1 Isa.29.2 Isa.29.7
+Azmon;Asmon;wysoka;;1.0;1.0;3;Num.34.4 Num.34.5 Josh.15.4
+Baalah 2;Baali;wysoka;;1.0;0.5;3;Josh.15.9 Josh.15.10 1Chr.13.6
+Baal-zephon;Pi-Hachirot;wysoka;;1.0;0.75;3;Exod.14.2 Exod.14.9 Num.33.7
+Beer-lahai-roi;Lachaj-Roj;wysoka;;1.0;1.0;3;Gen.16.14 Gen.24.62 Gen.25.11
+Besor;Besor;wysoka;;1.0;1.0;3;1Sam.30.9 1Sam.30.10 1Sam.30.21
+Bethphage;Betfage;wysoka;;1.0;1.0;3;Matt.21.1 Mark.11.1 Luke.19.29
+Bethsaida 2;Betsaidy;srednia;;1.0;0.43;3;Mark.6.45 Mark.8.22 Luke.9.10
+Bezer;Beser;wysoka;;1.0;0.6;3;Deut.4.43 Josh.20.8 Josh.21.36
+Carchemish;Karkemisz;wysoka;;1.0;1.0;3;2Chr.35.20 Isa.10.9 Jer.46.2
+Decapolis;Dekapolu;wysoka;;1.0;1.0;3;Matt.4.25 Mark.5.20 Mark.7.31
+Eden 2;Resef;wysoka;;0.67;1.0;3;2Kgs.19.12 Isa.37.12 Ezek.27.23
+Eltolad;Eltolad;wysoka;;0.67;1.0;3;Josh.15.30 Josh.19.4 1Chr.4.29
+En-dor;Endor;wysoka;;0.67;0.67;3;Josh.17.11 1Sam.28.7 Ps.83.10
+Ezem;Esem;wysoka;;1.0;1.0;3;Josh.15.29 Josh.19.3 1Chr.4.29
+Gennesaret;Genezaret;wysoka;;1.0;1.0;3;Matt.14.34 Mark.6.53 Luke.5.1
+Giloh;Gilo;wysoka;;1.0;1.0;3;Josh.15.51 2Sam.15.12 2Sam.23.34
+Golan;Golan;wysoka;;1.0;0.75;3;Deut.4.43 Josh.20.8 Josh.21.27
+Habor;Chabor;wysoka;;1.0;1.0;3;2Kgs.17.6 2Kgs.18.11 1Chr.5.26
+Hachilah;Chakila;wysoka;;1.0;1.0;3;1Sam.23.19 1Sam.26.1 1Sam.26.3
+Hadid;Chadid;wysoka;;1.0;1.0;3;Ezra.2.33 Neh.7.37 Neh.11.34
+Holon 1;Cholon;wysoka;;0.67;0.67;3;Josh.15.51 Josh.21.15 1Chr.6.58
+Hor-haggidgad;Chor-Haggidgad;wysoka;;0.67;1.0;3;Num.33.32 Num.33.33 Deut.10.7
+Ijon;Ijjon;wysoka;;1.0;1.0;3;1Kgs.15.20 2Kgs.15.29 2Chr.16.4
+Jokneam;Jokneam;wysoka;;1.0;1.0;3;Josh.12.22 Josh.19.11 Josh.21.34
+Jotbathah;Jotbata;wysoka;;1.0;0.75;3;Num.33.33 Num.33.34 Deut.10.7
+Juttah;Jutta;wysoka;;0.67;1.0;3;Josh.15.55 Josh.21.16 1Chr.6.59
+Kedemoth;Kedemot;wysoka;;1.0;0.75;3;Deut.2.26 Josh.13.18 Josh.21.37
+Magog;Magog;wysoka;;1.0;0.6;3;Ezek.38.2 Ezek.39.6 Rev.20.8
+Mephaath;Mefaat;wysoka;;1.0;0.75;3;Josh.13.18 Josh.21.37 Jer.48.21
+Meribah 2;Massa;srednia;;1.0;0.33;3;Exod.17.7 Deut.33.8 Ps.95.8
+Miletus;Miletu;wysoka;;0.67;1.0;3;Acts.20.15 Acts.20.17 2Tim.4.20
+Mizpah 4;Galed;wysoka;;0.67;1.0;3;Gen.31.47 Gen.31.48 Gen.31.49
+Moresheth-gath;Moreszet;wysoka;;1.0;1.0;3;Jer.26.18 Mic.1.1 Mic.1.14
+Moseroth;Moserot;wysoka;;1.0;1.0;3;Num.33.30 Num.33.31 Deut.10.6
+Nahalal;Nahalal;wysoka;;1.0;1.0;3;Josh.19.15 Josh.21.35 Judg.1.30
+Nehelam;Nechelamity;wysoka;;1.0;1.0;3;Jer.29.24 Jer.29.31 Jer.29.32
+Perga;Perge;wysoka;;1.0;1.0;3;Acts.13.13 Acts.13.14 Acts.14.25
+Pontus;Pontu;wysoka;;0.67;1.0;3;Acts.2.9 Acts.18.2 1Pet.1.1
+Ramoth 3;Rubena Ramot;wysoka;;0.67;1.0;3;Deut.4.43 Josh.20.8 Josh.21.38
+Sardis;Sardes;wysoka;;0.67;1.0;3;Rev.1.11 Rev.3.1 Rev.3.4
+Senaah;Senai;wysoka;;0.67;1.0;3;Ezra.2.35 Neh.3.3 Neh.7.38
+Shaalbim;Szaalbin;wysoka;;1.0;0.5;3;Josh.19.42 Judg.1.35 1Kgs.4.9
+Syene;Sjene;wysoka;;0.67;0.67;3;Isa.49.12 Ezek.29.10 Ezek.30.6
+Timnah 3;Timny;wysoka;;1.0;0.6;3;Gen.38.12 Gen.38.13 Gen.38.14
+Timnath-heres;Timnat-Cheres;srednia;;1.0;0.3;3;Josh.19.50 Josh.24.30 Judg.2.9
+Upper Pool;Folusznika;wysoka;;1.0;1.0;3;2Kgs.18.17 Isa.7.3 Isa.36.2
+Washer’s Field;Folusznika;wysoka;;1.0;1.0;3;2Kgs.18.17 Isa.7.3 Isa.36.2
+Zarethan;Sartan;wysoka;;1.0;0.75;3;Josh.3.16 1Kgs.4.12 1Kgs.7.46
+Abronah;Abrona;srednia;;1.0;1.0;2;Num.33.34 Num.33.35
+Achzib 1;Keila Akzib Maresza;srednia;;0.5;1.0;2;Josh.15.44 Mic.1.14
+Achzib 2;Machaleb Akzib;srednia;;0.5;1.0;2;Josh.19.29 Judg.1.31
+Alush;Alusz;srednia;;1.0;1.0;2;Num.33.13 Num.33.14
+Anab;Anab;srednia;;1.0;1.0;2;Josh.11.21 Josh.15.50
+Aroer 2;Rabby;srednia;;0.5;1.0;2;Josh.13.25 Judg.11.33
+Arumah;Arum;srednia;;0.5;1.0;2;Judg.9.31 Judg.9.41
+Arvad;Arwadu;srednia;;1.0;0.5;2;Ezek.27.8 Ezek.27.11
+Assos;Assos;srednia;;1.0;1.0;2;Acts.20.13 Acts.20.14
+Atad;Goren-Haatad;srednia;;1.0;1.0;2;Gen.50.10 Gen.50.11
+Ataroth 1;Atarot Dibon Jazer;srednia;;0.5;1.0;2;Num.32.3 Num.32.34
+Ataroth-addar;Atrot-Addar;srednia;;1.0;0.5;2;Josh.16.5 Josh.18.13
+Avith;Awit;srednia;;1.0;1.0;2;Gen.36.35 1Chr.1.46
+Babel;Babelu;srednia;;1.0;0.5;2;Gen.10.10 Gen.11.9
+Bamoth;Bamot;srednia;;1.0;0.5;2;Num.21.19 Num.21.20
+Bamoth-baal;Bamot-Baal;srednia;;1.0;0.5;2;Num.22.41 Josh.13.17
+Bene-jaakan;Bene-Jaakan;srednia;;1.0;0.67;2;Num.33.31 Num.33.32
+Beth-anath;Bet-Anat Bet-Szemesz;srednia;;0.5;1.0;2;Josh.19.38 Judg.1.33
+Bethel 3;Moab Kemosza;srednia;;0.5;1.0;2;Jer.48.13 Zech.7.2
+Beth-haram;Bet-Nimra;srednia;;1.0;1.0;2;Num.32.36 Josh.13.27
+Bethlehem 3;Ibsan;srednia;;1.0;1.0;2;Judg.12.8 Judg.12.10
+Beth-nimrah;Bet-Nimra;srednia;;1.0;1.0;2;Num.32.36 Josh.13.27
+Beth-pelet;Chasar-Gadda Cheszmon Bet-Pelet;srednia;;0.5;1.0;2;Josh.15.27 Neh.11.26
+Beth-rehob;Bet-Rechob;srednia;;1.0;0.67;2;Judg.18.28 2Sam.10.6
+Beth-shemesh 3;Bet-Anat Bet-Szemesz;srednia;;0.5;1.0;2;Josh.19.38 Judg.1.33
+Beth-togarmah;Bet-Togarma;srednia;;0.5;0.5;2;Ezek.27.14 Ezek.38.6
+Bezek 1;Bezek;srednia;;1.0;0.67;2;Judg.1.4 Judg.1.5
+Bozkath;Boskat;srednia;;1.0;0.67;2;Josh.15.39 2Kgs.22.1
+Broad Wall;Charhajasza;srednia;;0.5;1.0;2;Neh.3.8 Neh.12.38
+Calneh 2;Kalno;srednia;;0.5;1.0;2;Isa.10.9 Amos.6.2
+Cappadocia;Kapadocji;srednia;;1.0;1.0;2;Acts.2.9 1Pet.1.1
+Cherith;Kerit;srednia;;1.0;1.0;2;1Kgs.17.3 1Kgs.17.5
+Chorazin;Korozain;srednia;;1.0;1.0;2;Matt.11.21 Luke.10.13
+Cuth;Kuta;srednia;;1.0;1.0;2;2Kgs.17.24 2Kgs.17.30
+Daberath;Issachara Kiszjon;srednia;;0.5;1.0;2;Josh.19.12 Josh.21.28
+Dophkah;Dofka;srednia;;1.0;1.0;2;Num.33.12 Num.33.13
+Dothan;Dotain Józef;srednia;;0.5;1.0;2;Gen.37.17 2Kgs.6.13
+Ebenezer 1;Eben-Haezer;srednia;;1.0;0.67;2;1Sam.4.1 1Sam.5.1
+Eglath-shelishiyah;Eglat Szeliszijja;srednia;;1.0;1.0;2;Isa.15.5 Jer.48.34
+Ellasar;Ellasaru;srednia;;1.0;1.0;2;Gen.14.1 Gen.14.9
+Eltekeh;Elteke;srednia;;1.0;0.67;2;Josh.19.44 Josh.21.23
+En-shemesh;En-Szemesz;srednia;;1.0;1.0;2;Josh.15.7 Josh.18.17
+En-tappuah;Mikmetat;srednia;;0.5;1.0;2;Josh.17.7 Josh.17.9
+Ephrathah;Jaaru;srednia;;0.5;1.0;2;Ruth.4.11 Ps.132.6
+Erech;Erek;srednia;;1.0;1.0;2;Gen.10.10 Ezra.4.9
+Etam 1;Etam;srednia;;1.0;0.25;2;Judg.15.8 Judg.15.11
+Fair Havens;Lasaia;srednia;;0.5;1.0;2;Acts.27.8 Acts.27.12
+Gath 2;Elead;srednia;;0.5;0.5;2;1Chr.7.21 1Chr.8.13
+Gath-hepher;Gat-Hachefer;srednia;;1.0;1.0;2;Josh.19.13 2Kgs.14.25
+Gath-rimmon 1;Gat-Rimmon;srednia;;1.0;0.67;2;Josh.19.45 Josh.21.24
+Geder;Szefeli Baal-Chanan;srednia;;0.5;1.0;2;Josh.12.13 1Chr.27.28
+Gederoth;Gederot Bet-Dagon Naama;srednia;;0.5;1.0;2;Josh.15.41 2Chr.28.18
+Gedor 1;Chalchul Bet-Sur Gedor;srednia;;0.5;1.0;2;Josh.15.58 1Chr.4.4
+Gethsemane;Getsemani;srednia;;1.0;1.0;2;Matt.26.36 Mark.14.32
+Gibeah 2;Gibea Timna;srednia;;0.5;1.0;2;Josh.15.57 2Chr.13.2
+Gob;Gob Sibbekaj Chuszatyta;srednia;;0.5;1.0;2;2Sam.21.18 2Sam.21.19
+Goiim 1;Goim;srednia;;1.0;1.0;2;Gen.14.1 Gen.14.9
+Hamath 2;Kuta;srednia;;1.0;1.0;2;2Kgs.17.24 2Kgs.17.30
+Hamath-zobah;Chamat Soby;srednia;;0.5;1.0;2;1Chr.18.3 2Chr.8.3
+Haradah;Szafer;srednia;;0.5;0.5;2;Num.33.24 Num.33.25
+Harod 2;Charod Elika;srednia;;0.5;1.0;2;2Sam.23.25 1Chr.11.27
+Hashmonah;Mitka;srednia;;0.5;0.5;2;Num.33.29 Num.33.30
+Hauran;Chauranu;srednia;;1.0;1.0;2;Ezek.47.16 Ezek.47.18
+Helam;Chelam;srednia;;1.0;1.0;2;2Sam.10.16 2Sam.10.17
+Heleph;Lakkum;srednia;;0.5;1.0;2;Josh.19.33 Josh.19.34
+Helkath;Chelkat;srednia;;1.0;0.67;2;Josh.19.25 Josh.21.31
+Hepher;Arubot;srednia;;0.5;1.0;2;Josh.12.17 1Kgs.4.10
+Hethlon;Chetlon;srednia;;1.0;1.0;2;Ezek.47.15 Ezek.48.1
+Jabneel 1;Jabneel;srednia;;1.0;0.67;2;Josh.15.11 2Chr.26.6
+Janoah 1;Janocha;srednia;;1.0;1.0;2;Josh.16.6 Josh.16.7
+Javan;Put Meszek;srednia;;0.5;1.0;2;Isa.66.19 Ezek.27.13
+Jogbehah;Jogboha;srednia;;0.5;1.0;2;Num.32.35 Judg.8.11
+Kain;Hakkain Gibea Timna;srednia;;0.5;1.0;2;Num.24.22 Josh.15.57
+Kanah 1;Kana;srednia;;1.0;0.67;2;Josh.16.8 Josh.17.9
+Kehelathah;Kehelata;srednia;;1.0;1.0;2;Num.33.22 Num.33.23
+Kenath;Kenat;srednia;;1.0;1.0;2;Num.32.42 1Chr.2.23
+Kishion;Kiszjon;srednia;;1.0;1.0;2;Josh.19.20 Josh.21.28
+Kue;Musri;srednia;;0.5;0.33;2;1Kgs.10.28 2Chr.1.16
+Libnah 2;Rissa;srednia;;0.5;0.5;2;Num.33.20 Num.33.21
+Lud 1;Put Meszek;srednia;;0.5;1.0;2;Isa.66.19 Ezek.27.10
+Lud 2;Ludyjczycy;srednia;;0.5;1.0;2;Jer.46.9 Ezek.30.5
+Luhith;Luchit;srednia;;1.0;1.0;2;Isa.15.5 Jer.48.5
+Madmannah;Madmana;srednia;;1.0;1.0;2;Josh.15.31 1Chr.2.49
+Madon;Madonu;srednia;;1.0;1.0;2;Josh.11.1 Josh.12.19
+Makheloth;Makelot;srednia;;1.0;1.0;2;Num.33.25 Num.33.26
+Masrekah;Masreki;srednia;;1.0;1.0;2;Gen.36.36 1Chr.1.47
+Mattanah;Beer;srednia;;0.5;0.33;2;Num.21.18 Num.21.19
+Meronoth;Meronot;srednia;;1.0;0.67;2;1Chr.27.30 Neh.3.7
+Mezahab;Mehetabeel;srednia;;1.0;1.0;2;Gen.36.39 1Chr.1.50
+Michmethath;Mikmetat;srednia;;0.5;1.0;2;Josh.16.6 Josh.17.7
+Migdol 1;Pi-Hachirot;srednia;;1.0;0.5;2;Exod.14.2 Num.33.7
+Migdol 2;Migdol;srednia;;1.0;0.33;2;Jer.44.1 Jer.46.14
+Migdol 3;Sjene;srednia;;1.0;0.67;2;Ezek.29.10 Ezek.30.6
+Minnith;Minnit;srednia;;1.0;0.67;2;Judg.11.33 Ezek.27.17
+Mishal;Miszeal;srednia;;1.0;1.0;2;Josh.19.26 Josh.21.30
+Mithkah;Mitka;srednia;;1.0;1.0;2;Num.33.28 Num.33.29
+Moreh 1;More;srednia;;1.0;0.67;2;Gen.12.6 Deut.11.30
+Mount Hor 2;Sedad;srednia;;0.5;0.5;2;Num.34.7 Num.34.8
+Mount Shepher;Szafer;srednia;;1.0;1.0;2;Num.33.23 Num.33.24
+Mysia;Myzji;srednia;;0.5;1.0;2;Acts.16.7 Acts.16.8
+Paphos;Pafos;srednia;;1.0;1.0;2;Acts.13.6 Acts.13.13
+Pau;Mehetabeel;srednia;;1.0;1.0;2;Gen.36.39 1Chr.1.50
+Pekod;Pekod;srednia;;1.0;1.0;2;Jer.50.21 Ezek.23.23
+Pelusium;Egipt Sjene;srednia;;0.5;1.0;2;Ezek.30.15 Ezek.30.16
+Pergamum;Pergamonu;srednia;;1.0;1.0;2;Rev.1.11 Rev.2.12
+Punon;Punon;srednia;;1.0;1.0;2;Num.33.42 Num.33.43
+Ramah 5;Aramu Ochozjasz;srednia;;0.5;1.0;2;2Kgs.8.29 2Chr.22.6
+Rezeph;Resef;srednia;;1.0;1.0;2;2Kgs.19.12 Isa.37.12
+Rimmon-perez;Ritma;srednia;;0.5;0.5;2;Num.33.19 Num.33.20
+Rissah;Rissa;srednia;;1.0;1.0;2;Num.33.21 Num.33.22
+Rithmah;Ritma;srednia;;1.0;1.0;2;Num.33.18 Num.33.19
+Sarid;Sarid;srednia;;1.0;1.0;2;Josh.19.10 Josh.19.12
+Seirah;Hasseira;srednia;;0.5;0.25;2;Judg.3.26 Judg.3.27
+Shaalbon;Eliachba;srednia;;1.0;1.0;2;2Sam.23.32 1Chr.11.33
+Shamir 2;Szamir;srednia;;1.0;0.5;2;Judg.10.1 Judg.10.2
+Shihor 1;Gazy Aszdodu Aszkelonu;srednia;;0.5;1.0;2;Josh.13.3 1Chr.13.5
+Shimron;Szimron Jideala;srednia;;0.5;1.0;2;Josh.11.1 Josh.19.15
+Smyrna;Smyrny;srednia;;1.0;1.0;2;Rev.1.11 Rev.2.8
+Taberah;Tabeera Massa;srednia;;0.5;1.0;2;Num.11.3 Deut.9.22
+Tahath;Makelot;srednia;;0.5;0.5;2;Num.33.26 Num.33.27
+Telassar;Telassar;srednia;;1.0;1.0;2;2Kgs.19.12 Isa.37.12
+Telem;Telam;srednia;;1.0;0.67;2;Josh.15.24 1Sam.15.4
+Thebez;Tebes;srednia;;1.0;0.67;2;Judg.9.50 2Sam.11.21
+Tibhath;Tibchat;srednia;;0.5;1.0;2;2Sam.8.8 1Chr.18.8
+Ulai;Ulaj;srednia;;1.0;1.0;2;Dan.8.2 Dan.8.16
+Uphaz;Ufaz;srednia;;0.5;1.0;2;Jer.10.9 Dan.10.5
+Valley of Hamon-gog;Goga;srednia;;1.0;0.5;2;Ezek.39.11 Ezek.39.15
+Valley of Iphtahel;Jiftach-El;srednia;;1.0;0.67;2;Josh.19.14 Josh.19.27
+Waters of Merom;Meromu;srednia;;1.0;1.0;2;Josh.11.5 Josh.11.7
+Wilderness of Maon;Maon Saul;srednia;;0.5;1.0;2;1Sam.23.24 1Sam.23.25
+Zalmonah;Salmona;srednia;;1.0;0.25;2;Num.33.41 Num.33.42
+Zaphon 1;Safon;srednia;;1.0;1.0;2;Josh.13.27 Judg.12.1
+Zedad;Sedad;srednia;;1.0;1.0;2;Num.34.8 Ezek.47.15
+Zela;Sela-Haelef Jebus;srednia;;0.5;1.0;2;Josh.18.28 2Sam.21.14
+Zered;Zared;srednia;;1.0;0.67;2;Deut.2.13 Deut.2.14
+Abana;Abana;srednia;;1.0;1.0;1;2Kgs.5.12
+Abilene;Abileny;srednia;;1.0;1.0;1;Luke.3.1
+Accad;Akkad;srednia;;1.0;1.0;1;Gen.10.10
+Acco;Akko;srednia;;1.0;1.0;1;Judg.1.31
+Adadah;Adada;srednia;;1.0;1.0;1;Josh.15.22
+Adamah;Adama Ha-Rama Chasor;srednia;;1.0;1.0;1;Josh.19.36
+Adriatic Sea;Adriatyku;srednia;;1.0;1.0;1;Acts.27.27
+Aiath;Ajjat;srednia;;1.0;1.0;1;Isa.10.28
+Allammelech;Alammelek Amad Miszeal;srednia;;1.0;1.0;1;Josh.19.26
+Almon;Almon;srednia;;1.0;0.33;1;Josh.21.18
+Amad;Amad Miszeal;srednia;;1.0;1.0;1;Josh.19.26
+Amam;Amam Szema Molada;srednia;;1.0;1.0;1;Josh.15.26
+Amana;Amany;srednia;;1.0;1.0;1;Song.4.8
+Ammah;Amma;srednia;;1.0;1.0;1;2Sam.2.24
+Amphipolis;Amfipolis;srednia;;1.0;1.0;1;Acts.17.1
+Anaharath;Anacharat;srednia;;1.0;1.0;1;Josh.19.19
+Ananiah;Anatot Nob Anania;srednia;;1.0;1.0;1;Neh.11.32
+Anim;Anim;srednia;;1.0;1.0;1;Josh.15.50
+Aphek 4;Afeka;srednia;;1.0;0.5;1;Josh.13.4
+Aphik;Afik;srednia;;1.0;1.0;1;Judg.1.31
+Arad 2;Arad;srednia;;1.0;0.5;1;Judg.1.16
+Armageddon;Har-Magedon;srednia;;1.0;1.0;1;Rev.16.16
+Arubboth;Arubot;srednia;;1.0;1.0;1;1Kgs.4.10
+Ashnah 2;Aszna Nesib;srednia;;1.0;1.0;1;Josh.15.43
+Ataroth 2;Atarot;srednia;;1.0;0.25;1;Josh.16.2
+Atroth-beth-joab;Atrot Bet-Joab;srednia;;1.0;1.0;1;1Chr.2.54
+Atroth-shophan;Atrot-Szofan Jazer;srednia;;1.0;1.0;1;Num.32.35
+Avva;Awwa;srednia;;1.0;1.0;1;2Kgs.17.24
+Azal;Asal;srednia;;1.0;1.0;1;Zech.14.5
+Aznoth-tabor;Aznot-Tabor;srednia;;1.0;1.0;1;Josh.19.34
+Baal-hermon;Baal-Hermonu Seniru;srednia;;1.0;1.0;1;1Chr.5.23
+Balah;Bala Esem;srednia;;1.0;1.0;1;Josh.19.3
+Bealoth 1;Bealot;srednia;;1.0;1.0;1;Josh.15.24
+Beer 1;Beer;srednia;;1.0;0.33;1;Num.21.16
+Beer 2;Beer;srednia;;1.0;0.33;1;Judg.9.21
+Bene-berak;Bene-Berak Gat-Rimmon;srednia;;1.0;1.0;1;Josh.19.45
+Beon;Beon;srednia;;1.0;1.0;1;Num.32.3
+Bered;Bered;srednia;;1.0;0.5;1;Gen.16.14
+Beten;Beten Akszaf;srednia;;1.0;1.0;1;Josh.19.25
+Beth-barah;Bet-Bara;srednia;;1.0;0.33;1;Judg.7.24
+Beth-car;Bet-Kar;srednia;;1.0;1.0;1;1Sam.7.11
+Beth-dagon 1;Bet-Dagon Naama Makkeda;srednia;;1.0;1.0;1;Josh.15.41
+Beth-eden;Bet-Eden;srednia;;1.0;1.0;1;Amos.1.5
+Bethesda;Betesda;srednia;;1.0;1.0;1;John.5.2
+Beth-gamul;Bet-Gamul;srednia;;1.0;0.5;1;Jer.48.23
+Beth-le-aphrah;Bet-Leafra;srednia;;1.0;0.25;1;Mic.1.10
+Beth-lebaoth;Bet-Lebaot Szaruchen;srednia;;1.0;1.0;1;Josh.19.6
+Beth-meon;Bet-Gamul;srednia;;1.0;0.5;1;Jer.48.23
+Bethuel;Betuel Chorma Siklag;srednia;;1.0;1.0;1;1Chr.4.30
+Bethul;Betul Chorma;srednia;;1.0;1.0;1;Josh.19.4
+Bezek 2;Bezek;srednia;;1.0;0.33;1;1Sam.11.8
+Bilhah;Bilha Esem Tolad;srednia;;1.0;1.0;1;1Chr.4.29
+Bor-ashan;Bor-Aszan;srednia;;1.0;1.0;1;1Sam.30.30
+Bozez;Boses;srednia;;1.0;1.0;1;1Sam.14.4
+Cabbon;Kabon Lachmas Kitlisz;srednia;;1.0;1.0;1;Josh.15.40
+Cabul 2;Kabul;srednia;;1.0;0.5;1;1Kgs.9.13
+Canneh;Kanne Edon;srednia;;1.0;1.0;1;Ezek.27.23
+Casiphia;Kasifia;srednia;;1.0;1.0;1;Ezra.8.17
+Cauda;Kauda;srednia;;1.0;1.0;1;Acts.27.16
+Chios;Chios;srednia;;1.0;1.0;1;Acts.20.15
+Cnidus;Knidos;srednia;;1.0;1.0;1;Acts.27.7
+Cozeba;Kozeby;srednia;;1.0;1.0;1;1Chr.4.22
+Dabbesheth;Dabbaszet;srednia;;1.0;1.0;1;Josh.19.11
+Dalmanutha;Dalmanuty;srednia;;1.0;0.5;1;Mark.8.10
+Dannah;Danna Kiriat-Sanna;srednia;;1.0;1.0;1;Josh.15.49
+Dilean;Dilan Mispe Jokteel;srednia;;1.0;1.0;1;Josh.15.38
+Dimonah;Dimona Adada;srednia;;1.0;1.0;1;Josh.15.22
+Dizahab;Di-Zahab;srednia;;1.0;1.0;1;Deut.1.1
+Dura;Dura;srednia;;1.0;1.0;1;Dan.3.1
+Ebenezer 2;Eben-Haezer;srednia;;1.0;0.33;1;1Sam.7.12
+Ebez;Ebes;srednia;;1.0;1.0;1;Josh.19.20
+Eder 2;Eder Jagur;srednia;;1.0;1.0;1;Josh.15.21
+El-bethel;El-Betel;srednia;;1.0;1.0;1;Gen.35.7
+Elkosh;Elkosz;srednia;;1.0;1.0;1;Nah.1.1
+Elonbeth-hanan;Elon Bet-Chanan;srednia;;1.0;1.0;1;1Kgs.4.9
+Emek-keziz;Emek-Kesis;srednia;;1.0;1.0;1;Josh.18.21
+En-hakkore;En-Hakkore;srednia;;1.0;1.0;1;Judg.15.19
+En-rimmon;En-Rimmon Sora Jarmut;srednia;;1.0;1.0;1;Neh.11.29
+Esek;Esek;srednia;;1.0;1.0;1;Gen.26.20
+Eshan;Eszan;srednia;;1.0;1.0;1;Josh.15.52
+Etam 2;Etam Ain Rimmon;srednia;;1.0;1.0;1;1Chr.4.32
+Etam 3;Etam Tekoa;srednia;;1.0;1.0;1;2Chr.11.6
+Ether 1;Eter Aszan;srednia;;1.0;1.0;1;Josh.15.42
+Forum of Appius;Forum Appiusza;srednia;;1.0;1.0;1;Acts.28.15
+Gabbatha;Gabbata;srednia;;1.0;1.0;1;John.19.13
+Gedor 3;Gedora Chebera;srednia;;1.0;1.0;1;1Chr.4.18
+Geruth Chimham;Gerut Kimham;srednia;;1.0;1.0;1;Jer.41.17
+Giah;Giach;srednia;;1.0;1.0;1;2Sam.2.24
+Gibbar;Gibbara;srednia;;1.0;1.0;1;Ezra.2.20
+Gibeah 4;Gibeat Kiriat;srednia;;1.0;1.0;1;Josh.18.28
+Gimzo;Gimzo;srednia;;1.0;1.0;1;2Chr.28.18
+Goah;Goah;srednia;;1.0;1.0;1;Jer.31.39
+Gog;Goga;srednia;;1.0;0.25;1;Rev.20.8
+Goshen 3;Goszen Cholon Gilo;srednia;;1.0;1.0;1;Josh.15.51
+Gurbaal;Gur-Baal;srednia;;1.0;1.0;1;2Chr.26.7
+Hadrach;Chadraku;srednia;;1.0;1.0;1;Zech.9.1
+Hali;Chali Beten Akszaf;srednia;;1.0;1.0;1;Josh.19.25
+Hamonah;Hamona;srednia;;1.0;1.0;1;Ezek.39.16
+Hanes;Chanes;srednia;;1.0;1.0;1;Isa.30.4
+Hara;Hara;srednia;;1.0;1.0;1;1Chr.5.26
+Hazar-gaddah;Chasar-Gadda Cheszmon Bet-Pelet;srednia;;1.0;1.0;1;Josh.15.27
+Hazor 2;Chasor Jitnan;srednia;;1.0;1.0;1;Josh.15.23
+Hazor 3;Chasor-Chadatta Keriot-Chesron;srednia;;1.0;1.0;1;Josh.15.25
+Hazor-hadattah;Chasor-Chadatta Keriot-Chesron;srednia;;1.0;1.0;1;Josh.15.25
+Hierapolis;Hierapolis;srednia;;1.0;1.0;1;Col.4.13
+Holon 2;Cholon;srednia;;1.0;0.33;1;Jer.48.21
+Humtah;Chumta Kiriat-Arba;srednia;;1.0;1.0;1;Josh.15.54
+Ir-moab;Ir-Moab;srednia;;1.0;1.0;1;Num.22.36
+Ir-nahash;Ir-Nachasz;srednia;;1.0;1.0;1;1Chr.4.12
+Irpeel;Jirpeel Tarala;srednia;;1.0;1.0;1;Josh.18.27
+Ir-shemesh;Ir-Szemesz;srednia;;1.0;1.0;1;Josh.19.41
+Ithlah;Jitla;srednia;;1.0;1.0;1;Josh.19.42
+Ithnan;Jitnan;srednia;;1.0;1.0;1;Josh.15.23
+Jaar;Jaaru;srednia;;1.0;1.0;1;Ps.132.6
+Jabez;Jabbes Tireatyci Szimeatyci;srednia;;1.0;1.0;1;1Chr.2.55
+Jagur;Jagur;srednia;;1.0;1.0;1;Josh.15.21
+Jehud;Jehud Bene-Berak Gat-Rimmon;srednia;;1.0;1.0;1;Josh.19.45
+Jeruel;Jeruel;srednia;;1.0;1.0;1;2Chr.20.16
+Jorkeam;Jorkeama;srednia;;1.0;1.0;1;1Chr.2.44
+Kamon;Kamon;srednia;;1.0;1.0;1;Judg.10.5
+Karka;Karkaa;srednia;;1.0;0.5;1;Josh.15.3
+Karkor;Karkor;srednia;;1.0;1.0;1;Judg.8.10
+Kartah;Karta;srednia;;1.0;1.0;1;Josh.21.34
+Kattath;Kattat Nahalal Szimron;srednia;;1.0;1.0;1;Josh.19.15
+Kedesh 2;Kedesz Chasor Jitnan;srednia;;1.0;1.0;1;Josh.15.23
+Kinah;Kina Dimona Adada;srednia;;1.0;1.0;1;Josh.15.22
+Kir 2;Kir-Moab;srednia;;1.0;1.0;1;Isa.15.1
+Kitron;Kitron;srednia;;1.0;1.0;1;Judg.1.30
+Laban;Laban Chaserot;srednia;;1.0;1.0;1;Deut.1.1
+Lahmam;Lachmas Kitlisz;srednia;;1.0;1.0;1;Josh.15.40
+Laishah;Laisza;srednia;;1.0;1.0;1;Isa.10.30
+Lakkum;Lakkum;srednia;;1.0;1.0;1;Josh.19.33
+Lasea;Lasaia;srednia;;1.0;1.0;1;Acts.27.8
+Lasharon;Laszaronu;srednia;;1.0;1.0;1;Josh.12.18
+Lebonah;Lebony;srednia;;1.0;1.0;1;Judg.21.19
+Lycia;Licji;srednia;;1.0;1.0;1;Acts.27.5
+Maarath;Maarat Bet-Anot Eltekon;srednia;;1.0;1.0;1;Josh.15.59
+Madmen;Madmen;srednia;;1.0;0.5;1;Jer.48.2
+Madmenah;Madmena;srednia;;1.0;0.5;1;Isa.10.31
+Magadan;Magedan;srednia;;1.0;1.0;1;Matt.15.39
+Magbish;Magbisza;srednia;;1.0;1.0;1;Ezra.2.30
+Malta;Malta;srednia;;1.0;1.0;1;Acts.28.1
+Mareal;Marala;srednia;;1.0;1.0;1;Josh.19.11
+Maroth;Marotu;srednia;;1.0;1.0;1;Mic.1.12
+Meconah;Mekona;srednia;;1.0;1.0;1;Neh.11.28
+Meroz;Meroz;srednia;;1.0;1.0;1;Judg.5.23
+Mesha;Meszy;srednia;;1.0;1.0;1;Gen.10.30
+Middin;Middin Sekaka;srednia;;1.0;1.0;1;Josh.15.61
+Migron 1;Migron;srednia;;1.0;0.5;1;1Sam.14.2
+Mitylene;Mityleny;srednia;;1.0;1.0;1;Acts.20.14
+Mizpeh 2;Mispe Jokteel;srednia;;1.0;1.0;1;Josh.15.38
+Mizpeh 3;Mispe;srednia;;1.0;0.33;1;1Sam.22.3
+Moreh 2;More;srednia;;1.0;0.33;1;Judg.7.1
+Moriah;Moria;srednia;;1.0;0.5;1;Gen.22.2
+Myra;Myry;srednia;;1.0;1.0;1;Acts.27.5
+Naamah 1;Naama Makkeda;srednia;;1.0;1.0;1;Josh.15.41
+Naaran;Naaran;srednia;;1.0;0.25;1;1Chr.7.28
+Nain;Nain;srednia;;1.0;1.0;1;Luke.7.11
+Neapolis;Neapolu;srednia;;1.0;1.0;1;Acts.16.11
+Neballat;Neballat;srednia;;1.0;1.0;1;Neh.11.34
+Nebo 3;Nebo Jejel Mattitiasz;srednia;;1.0;1.0;1;Ezra.10.43
+Neiel;Neiel;srednia;;1.0;1.0;1;Josh.19.27
+Nezib;Nesib;srednia;;1.0;1.0;1;Josh.15.43
+Nicopolis;Nikopolis;srednia;;1.0;1.0;1;Titus.3.12
+Nimrah;Nimra Cheszbon Eleale;srednia;;1.0;1.0;1;Num.32.3
+Patara;Patary;srednia;;1.0;1.0;1;Acts.21.1
+Patmos;Patmos;srednia;;1.0;1.0;1;Rev.1.9
+Pi-beseth;Pi-Beset;srednia;;1.0;1.0;1;Ezek.30.17
+Pishon;Piszon;srednia;;1.0;1.0;1;Gen.2.11
+Ptolemais;Ptolemaidy;srednia;;1.0;0.5;1;Acts.21.7
+Puteoli;Puteoli;srednia;;1.0;1.0;1;Acts.28.13
+Rabbith;Rabbit Kiszjon Ebes;srednia;;1.0;1.0;1;Josh.19.20
+Rakkath;Rakkat Kinneret;srednia;;1.0;1.0;1;Josh.19.35
+Ramath-lehi;Ramat-Lechi;srednia;;1.0;0.33;1;Judg.15.17
+Rehob 2;Rechob Chammon Kana;srednia;;1.0;1.0;1;Josh.19.28
+Rekem;Reken Jirpeel Tarala;srednia;;1.0;1.0;1;Josh.18.27
+Resen;Resan;srednia;;1.0;1.0;1;Gen.10.12
+Rhegium;Regium;srednia;;1.0;1.0;1;Acts.28.13
+Rhodes 1;Rodos;srednia;;1.0;1.0;1;Acts.21.1
+Rumah;Rumy;srednia;;1.0;1.0;1;2Kgs.23.36
+Salamis;Salaminy;srednia;;1.0;1.0;1;Acts.13.5
+Samos;Samos;srednia;;1.0;1.0;1;Acts.20.15
+Sansannah;Sansanna;srednia;;1.0;1.0;1;Josh.15.31
+Secacah;Sekaka;srednia;;1.0;1.0;1;Josh.15.61
+Secu;Seku;srednia;;1.0;1.0;1;1Sam.19.22
+Seleucia;Seleucji;srednia;;1.0;1.0;1;Acts.13.4
+Seneh;Senne;srednia;;1.0;1.0;1;1Sam.14.4
+Shaalim;Szalisza;srednia;;1.0;1.0;1;1Sam.9.4
+Shalishah;Szalisza;srednia;;1.0;1.0;1;1Sam.9.4
+Shamir 1;Szamir Jattir Soko;srednia;;1.0;1.0;1;Josh.15.48
+Sharuhen;Szaruchen;srednia;;1.0;1.0;1;Josh.19.6
+Shikkeron;Szikron;srednia;;1.0;1.0;1;Josh.15.11
+Shiloah;Siloe;srednia;;1.0;1.0;1;Isa.8.6
+Shimron-meron;Szimronu Meronu;srednia;;1.0;1.0;1;Josh.12.20
+Shion;Szijon Anacharat;srednia;;1.0;1.0;1;Josh.19.19
+Shoa;Szoa;srednia;;1.0;1.0;1;Ezek.23.23
+Shual;Szual;srednia;;1.0;0.5;1;1Sam.13.17
+Siphmoth;Sifemot;srednia;;1.0;1.0;1;1Sam.30.28
+Sirah;Sira;srednia;;1.0;1.0;1;2Sam.3.26
+Sitnah;Sitna;srednia;;1.0;1.0;1;Gen.26.21
+Sychar;Sychar;srednia;;1.0;1.0;1;John.4.5
+Syracuse;Syrakuz;srednia;;1.0;1.0;1;Acts.28.12
+Taanath-shiloh;Taanat-Szilo;srednia;;1.0;0.5;1;Josh.16.6
+Tabbath;Tabbat;srednia;;1.0;0.33;1;Judg.7.22
+Tadmor;Tadmor;srednia;;1.0;1.0;1;2Chr.8.4
+Taralah;Tarala;srednia;;1.0;1.0;1;Josh.18.27
+Tel-abib;Tell-Abib;srednia;;1.0;1.0;1;Ezek.3.15
+Tiberias;Tyberiady;srednia;;1.0;0.25;1;John.6.23
+Tophel;Tofel Laban Chaserot;srednia;;1.0;1.0;1;Deut.1.1
+Trachonitis;Trachonu Lizaniasz;srednia;;1.0;1.0;1;Luke.3.1
+Ummah;Umma Afek;srednia;;1.0;1.0;1;Josh.19.30
+Uzal;Uzzal;srednia;;1.0;1.0;1;Ezek.27.19
+Uzzen-sheerah;Uzzen-Szeera;srednia;;1.0;1.0;1;1Chr.7.24
+Zaanan;Saananu;srednia;;1.0;0.5;1;Mic.1.11
+Zair;Sair;srednia;;1.0;1.0;1;2Kgs.8.21
+Zenan;Senan Chadasza;srednia;;1.0;1.0;1;Josh.15.37
+Zephath;Sefat;srednia;;1.0;0.5;1;Judg.1.17
+Zer;Ser Chammat Rakkat;srednia;;1.0;1.0;1;Josh.19.35
+Zeredah 1;Serua;srednia;;1.0;1.0;1;1Kgs.11.26
+Zeredah 2;Seredata;srednia;;1.0;0.25;1;2Chr.4.17
+Zior;Sijor;srednia;;1.0;1.0;1;Josh.15.54
+Ziph 2;Zif Telam Bealot;srednia;;1.0;1.0;1;Josh.15.24
+Ziphron;Zifron;srednia;;1.0;1.0;1;Num.34.9

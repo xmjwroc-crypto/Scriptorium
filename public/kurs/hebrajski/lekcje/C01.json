@@ -1,0 +1,231 @@
+{
+ "id": "C01",
+ "par": "§16",
+ "tytul": "Rzeczownik: fleksja, rodzaj i liczba",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §16, s. 38–40",
+ "strony": [
+  48,
+  49,
+  50
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "<b>1. Pnie (rdzenie).</b> W hebrajskim uważa się, że pnie zawierają trzy litery spółgłoskowe. Rzeczownik można uważać za wyrażający ideę pnia w spoczynku, a czasownik — ideę w ruchu. Dlatego samogłoski czasownika są lżejsze niż rzeczownika. Wygodnie jest uważać czasownik za pierwiastek, z którego wyrastają inne części mowy, choć jest wiele rzeczowników, których nie da się wywieść z istniejących pni czasownikowych. Rzeczowniki są więc <b>pierwotne</b> albo <b>pochodne</b>. Można też, z drugiej strony, wziąć rzeczownik lub partykułę i wprawić ją w ruch, to znaczy uczasownikować; takie czasowniki nazywa się <b>denominatywnymi</b> itd. (przykład — zob. skan s. 38).",
+   "s": 48
+  },
+  {
+   "t": "p",
+   "x": "<b>2. Fleksja.</b> Odmiana w hebrajskim odbywa się dwojako: sposobem zewnętrznym i wewnętrznym. Oba sposoby można zaobserwować w większości języków; np. <i>boy, boys</i> — przez odmianę zewnętrzną; <i>man, men</i> — przez wewnętrzną; podobnie <i>fear, feared</i>, ale <i>tread, trod</i>. Języki semickie wolą odmianę wewnętrzną. Przeważa ona w hebrajskim czasowniku, choć w rzeczowniku, którego odmiana jest zewnętrzna, nie zdobyła dużego znaczenia. W południowych językach semickich odmiana wewnętrzna rzeczowników jest jednak także bardzo powszechna. Wielkie zmiany wewnątrz rzeczownika zdarzają się w hebrajskim, ale wynikają z przesunięć akcentu (tonu) i różnią się zupełnie od zmian takich jak <i>foot, feet</i>. Ponieważ zmiany akcentowe zachodzą do pewnego stopnia według różnych zasad, dają one środki do klasyfikowania rzeczowników na kilka <b>deklinacji</b>. Zmiany zewnętrzne można nazwać <b>fleksją</b> (<i>Inflection</i>).",
+   "s": 48
+  },
+  {
+   "t": "nagl",
+   "x": "3. Fleksja: zmiany zewnętrzne w rzeczownikach"
+  },
+  {
+   "t": "p",
+   "x": "W hebrajskim są dwa rodzaje: męski i żeński. Są trzy liczby: pojedyncza, podwójna (dual) i mnoga. Dual jest obecnie bardzo mało używany; stosuje się go głównie do wyrażania rzeczy, które występują naturalnie lub zwyczajowo parami, jak ręce, stopy, sandały.",
+   "s": 48
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Żeńska liczba pojedyncza tworzy się przez dodanie <i>āh</i> do męskiej.",
+    "Męska liczba mnoga tworzy się przez dodanie <i>īm</i> do pojedynczej; żeńska liczba mnoga — przez zamianę <i>āh</i> na <i>ōth</i> albo przez dodanie <i>ōth</i> do pojedynczej, jeśli nie ma ona końcówki żeńskiej.",
+    "Dual tworzy się przez dodanie <i>ayim</i> do męskiej liczby pojedynczej (dla męskiego) i do pierwotnej żeńskiej pojedynczej (zob. Rem. b) dla żeńskiego."
+   ],
+   "s": 49
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "m.",
+    "ż.",
+    "m.",
+    "ż."
+   ],
+   "w": [
+    [
+     "l. poj.",
+     "<h>טוֹב</h> dobry",
+     "<h>טוֹבָה</h> dobra",
+     "<h>סוּס</h> koń",
+     "<h>סוּסָה</h> klacz"
+    ],
+    [
+     "l. mn.",
+     "<h>טוֹבִים</h>",
+     "<h>טוֹבוֹת</h>",
+     "<h>סוּסִים</h>",
+     "<h>סוּסוֹת</h>"
+    ],
+    [
+     "dual",
+     "",
+     "",
+     "<h>סוּסַיִם</h>",
+     "<h>סוּסָתַיִם</h>"
+    ]
+   ],
+   "opis": "Tworzenie rodzaju i liczby (s. 39). ",
+   "s": 49
+  },
+  {
+   "t": "nagl",
+   "x": "4. Klasy rzeczowników żeńskich"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Wyrazy kończące się na <h>ה</h> (<i>-āh</i>) lub na <h>ת</h> (zob. Rem. b).",
+    "Wyrazy o jakiejkolwiek końcówce, które są nazwami istot żeńskich, np. <i>ʼēm</i> „matka”.",
+    "Nazwy miast, krajów itd., które można uważać za „matki” swoich mieszkańców.",
+    "Nazwy narządów ciała ludzi lub zwierząt, zwłaszcza takich, które są podwójne, jak <i>ręka, ucho, róg</i>; także innych przedmiotów i narzędzi używanych przez człowieka, jak <i>miecz, kielich</i>, a nawet miejsc, w których człowiek zwykle się porusza.",
+    "Nazwy rzeczy płodnych (wydających owoc), żywiołów, niewidzialnych istot itd., jak <i>słońce, ziemia, ogień, dusza</i> itd."
+   ],
+   "s": 49
+  },
+  {
+   "t": "p",
+   "x": "We wszystkich tych klasach jest jednak liczne wyjątki, a wiele wyrazów jest obu rodzajów, choć zwykle tam, gdzie tak jest, jeden rodzaj w użyciu wyraźnie przeważa nad drugim.",
+   "s": 49
+  },
+  {
+   "t": "p",
+   "x": "6) Wyrazy żeńskie zwykle przybierają w liczbie mnogiej odrębną końcówkę żeńską. Wiele rzeczowników żeńskich ma jednak końcówkę męskiej liczby mnogiej; i odwrotnie — wiele wyrazów męskich ma w liczbie mnogiej końcówkę żeńską, zwłaszcza jeśli skłaniają się ku sensowi żeńskiemu przez pkt 4) lub 5).",
+   "s": 49
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> Dual ogranicza się do rzeczowników (i liczebnika „dwa”); nie występuje już w przymiotniku, zaimku ani czasowniku. Dual wyraża właściwie parę, jedną lub więcej par, ale obecnie używa się go jako liczby mnogiej rzeczy występujących parami, np. „sześć skrzydeł”. W użyciu dual stosuje się: (1) dla narządów i cech u ludzi i zwierząt, które są podwójne: oczy, uszy, ręce, stopy, wargi, zęby, biodra, rogi, skrzydła itd.; (2) dla rzeczy, które są podwójne: sandały, skrzydła drzwi, kajdany; (3) kilka rzeczowników używa jeszcze dualu do wyrażenia „dwa”: dzień, rok, łokieć, sto, tysiąc; (4) liczebniki używają dualu do wyrażania razy, czyli powtórzenia (§48). Gdy terminy właściwie dualne przenosi się na przedmioty nieożywione, np. rogi (ołtarza), używa się ich w liczbie mnogiej żeńskiej.",
+   "s": 50
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> Pierwotną końcówką żeńską jest <i>ath</i>. Gdy wyraz stoi samodzielnie, w tonie zmiękcza się ona do <i>ah</i>, obecnej zwykłej końcówki, ale gdy wyraz jest w ścisłym związku z tym, co następuje, albo ma jakikolwiek dodatek, pierwotne <i>ath</i> pojawia się znowu. Przez utratę <i>a</i> ta końcówka stała się <i>th</i>. To proste <i>th</i> najłatwiej było przyłączyć, gdy wyraz kończył się samogłoską albo pojedynczą spółgłoską poprzedzoną samogłoską zmienną. Nie można go było dodać wcale, gdy wyraz kończył się już dwiema spółgłoskami (§5.6), ani łatwo, gdy kończył się jedną spółgłoską poprzedzoną niezmiennie długą samogłoską. W tych przypadkach dodawano końcówkę <i>ah</i>. Tak więc końcówki żeńskie mogą być: 1) <i>t</i> lub <i>th</i> (Rdz 16,11), które zwykle przybiera postać segolatu (§29); 2) <i>ath</i> lub <i>āth</i> (Ps 74,19; 60,13), obie archaiczne i przechodzące w 3) <i>ah</i>, zwykłą końcówkę. Czasem to <i>ah</i> bywa oddawane, jak zwykle w aramejskim, przez <h>א</h> (§2.3). W bardzo nielicznych przypadkach <i>ah</i> odchyla się do <i>eh</i> (seghol).¹",
+   "s": 50
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Semicka końcówka żeńska to <i>t</i>; pozorna analogia między żeńskim <i>a</i> w łacinie itd. a zwykłym <i>ah</i> rzeczowników żeńskich nie jest więc prawdziwa. Powstaje jednak nowa analogia między hebrajskim żeńskim a nijakimi w łacinie, angielskim itd., z których tak wiele kończy się na <i>t, d</i>: <i>id, quid, illud, it, that, what</i>. Możliwe, że męski w językach semickich obejmował zarówno męski, jak i żeński (por. rodzaj wspólny), a to, co było kiedyś przeznaczone do wyrażania nijakiego, to porzuciwszy, zostało przywłaszczone przez żeński.",
+   "s": 50
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Ile liczb ma rzeczownik hebrajski?",
+   "opcje": [
+    "trzy: pojedyncza, podwójna i mnoga",
+    "dwie",
+    "cztery"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Ile rodzajów mają rzeczowniki hebrajskie?",
+   "opcje": [
+    "dwa: męski i żeński",
+    "trzy",
+    "jeden"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak tworzy się żeńską liczbę pojedynczą?",
+   "opcje": [
+    "przez dodanie <i>āh</i> do męskiej",
+    "przez dodanie <i>īm</i>",
+    "przez zmianę samogłoski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak tworzy się męską liczbę mnogą?",
+   "opcje": [
+    "przez dodanie <i>īm</i> do pojedynczej",
+    "przez dodanie <i>ōth</i>",
+    "przez dodanie <i>ayim</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak tworzy się żeńską liczbę mnogą?",
+   "opcje": [
+    "przez zmianę <i>āh</i> na <i>ōth</i> albo dodanie <i>ōth</i>",
+    "przez dodanie <i>īm</i>",
+    "przez dodanie <i>āh</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Do czego służy dual?",
+   "opcje": [
+    "głównie do rzeczy występujących parami (ręce, stopy, oczy…)",
+    "do wszystkich rzeczowników",
+    "tylko do czasowników"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy dual występuje w czasowniku i przymiotniku?",
+   "opcje": [
+    "Nie — tylko w rzeczownikach (i liczebniku „dwa”)",
+    "Tak, w obu",
+    "Tylko w czasowniku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy do opisów.",
+   "pary": [
+    [
+     "<h>סוּס</h>",
+     "koń (m. l. poj.)"
+    ],
+    [
+     "<h>סוּסָה</h>",
+     "klacz (ż. l. poj.)"
+    ],
+    [
+     "<h>סוּסִים</h>",
+     "konie (m. l. mn.)"
+    ],
+    [
+     "<h>סוּסוֹת</h>",
+     "klacze (ż. l. mn.)"
+    ]
+   ]
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka była pierwotna końcówka żeńska według Davidsona?",
+   "opcje": [
+    "<i>ath</i>",
+    "<i>ah</i>",
+    "<i>im</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które z wymienionych rzeczowników są zwykle żeńskie (klasa 4)?",
+   "opcje": [
+    "nazwy narządów ciała, zwłaszcza podwójnych (ręka, ucho, róg)",
+    "nazwy wszystkich zwierząt",
+    "nazwy wszystkich rzeczy abstrakcyjnych"
+   ],
+   "ok": 0
+  }
+ ]
+}

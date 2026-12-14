@@ -1,0 +1,157 @@
+{
+ "id": "D02",
+ "par": "§21",
+ "tytul": "Imperfectum i rozkaźnik",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §21, s. 55–57",
+ "strony": [
+  65,
+  66,
+  67
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "skan",
+   "x": "<b>Imperfectum i rozkaźnik</b> — paradygmat (3 m., 3 ż., 2 m., 2 ż., 1 wsp.; l. poj. i mn.): Tabele i formy hebrajskie tej lekcji — zob. skan obok.",
+   "s": 65
+  },
+  {
+   "t": "nagl",
+   "x": "Użycie imperfectum"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "a) teraźniejszy: <i>zabija</i> (zwłaszcza prawdy ogólne);",
+    "b) imperfectum: <i>zabijał</i> (szczególnie czynności powtarzane w przeszłości);",
+    "c) przyszły: <i>zabije</i>;",
+    "d) potencjalny: <i>może zabić, mógłby, mógł, chciałby</i> itd. (zob. §46)."
+   ],
+   "s": 66
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> Rzeczownik abstrakcyjny, który występuje jako bezokolicznik construct, można uważać za leżący u podstaw imperfectum i rozkaźnika. Przedrostki i przyrostki są fragmentami zaimków osobowych, tylko nieco bardziej zatartymi niż w perfectum. Końcówki 2. i 3. os. l. mn. są prawdopodobnie starte z form dłuższych; dłuższa postać (z końcowym <i>n</i>) jest jeszcze częsta (odnośniki — zob. skan s. 56). W pauzie samogłoska poprzedzająca bywa wydłużona (Joz 4,6; Rt 2,9). W 2. os. ż. l. poj. dłuższa końcówka występuje siedem razy, zawsze z akcentem (1 Sm 1,14; Rt 2,8.21; 3,4.18; Iz 45,10; Jr 31,22).",
+   "s": 66
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> Rozkaźnik to imperfectum pozbawione przedrostków zaimkowych. Ma tylko 2. osobę, a dla wszystkich innych odwołuje się do imperfectum. Pierwsza sylaba rozkaźnika jest półotwarta (§6 Note, s. 17). Żeńska l. mn. bywa czasem pisana defektywnie (Rt 1,9; Rdz 4,23; Wj 2,20), tak samo w imperfectum (Rdz 27,1; 30,38; 33,6). W pauzie wraca pierwotna samogłoska l. poj. (Za 7,9; tak samo w imperfectum Prz 8,15). Zob. §10.5 c.",
+   "s": 66
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. c.</b> Forma prosta, czyli Qal, ma dwa imiesłowy. Imiesłów bierny jest jedyną pozostałością utraconej strony biernej.",
+   "s": 66
+  },
+  {
+   "t": "p",
+   "x": "<b>Przykłady:</b> „Przestał liczyć” oraz „Nie chciał zachować” (zapis hebrajski — zob. skan s. 56).",
+   "s": 66
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguła.</b> Jeden czasownik podporządkowuje sobie drugi w bezokoliczniku construct — albo bezpośrednio, albo (częściej w prozie) przez przyimek <i>l</i> „do”.",
+   "s": 66
+  },
+  {
+   "t": "p",
+   "x": "<b>Słówka (s. 56):</b> sądzić, pochować (grób), strzec (stróż), jeść (pokarm), kupić, kraść, ścigać, ciąć, martwy, pan / mąż / Baal. (Formy hebrajskie — zob. skan.)",
+   "s": 66
+  },
+  {
+   "t": "nagl",
+   "x": "Ćwiczenie (do przetłumaczenia na hebrajski; część hebrajska ćwiczenia — „przetłumacz i dokonaj analizy” — zob. skan s. 56–57)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Będę ścigał za nią. Obiecałem (powiedziałem), że będę ścigać za nimi. Ścigaj mnie. Umieścił gwiazdy na sklepieniu nieba, by panowały nad nocą. Jehowa będzie sądził ten lud. Miasto przelewające krew jak wodę. W owym dniu wyleję mego ducha na wszelkie ciało. Strzeż tego człowieka. Będziecie strzec waszych serc od wszelkiego zła. Przestaliśmy liczyć.",
+    "Przestali liczyć przysłowia jego warg, bo były jak piasek, który jest na brzegu morza. Jego przykazań i jego słów będziemy przestrzegać. Jego synowie będą strzec jego przymierza. Ręce przelewające krew. Ale ja szukałbym Boga. Przyszedł przelać krew. Spalimy wasze miasto w ogniu. Pochowaj moje zwłoki w grobie, gdzie pochowani są prorocy."
+   ],
+   "s": 67
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jakie znaczenie ma imperfectum według Davidsona?",
+   "opcje": [
+    "teraźniejszy, przeszły powtarzany, przyszły i potencjalny",
+    "wyłącznie przyszły",
+    "wyłącznie przeszły dokonany"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest rozkaźnik według Rem. b?",
+   "opcje": [
+    "imperfectum pozbawione przedrostków zaimkowych",
+    "formą osobnego pnia",
+    "formą perfectum"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Ile osób ma rozkaźnik?",
+   "opcje": [
+    "tylko 2. osobę",
+    "wszystkie osoby",
+    "tylko 1. osobę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co robi hebrajski dla pozostałych osób, gdy potrzebny jest rozkaz?",
+   "opcje": [
+    "odwołuje się do imperfectum",
+    "używa perfectum",
+    "używa bezokolicznika absolutnego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy w Qal są dwa imiesłowy?",
+   "opcje": [
+    "Tak: czynny i bierny",
+    "Nie, tylko czynny",
+    "Nie, żadnego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak jeden czasownik podporządkowuje drugi?",
+   "opcje": [
+    "w bezokoliczniku construct, często przez przyimek <i>l</i>",
+    "w bezokoliczniku absolutnym",
+    "w rozkaźniku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imperfectum jest charakterystyczne dla czynności…",
+   "opcje": [
+    "niedokonanej, trwającej",
+    "dokonanej",
+    "tylko przyszłej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie są przedrostki imperfectum?",
+   "opcje": [
+    "fragmenty zaimków osobowych, dodawane z przodu",
+    "końcówki dodawane z tyłu",
+    "jest ich brak"
+   ],
+   "ok": 0
+  }
+ ]
+}

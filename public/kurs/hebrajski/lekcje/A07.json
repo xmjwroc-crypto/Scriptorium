@@ -1,0 +1,195 @@
+{
+ "id": "A07",
+ "par": "§7",
+ "tytul": "Daghesz. Litery begadkefat",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §7, s. 17–21",
+ "strony": [
+  27,
+  28,
+  29,
+  30,
+  31
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "1. Daghesz — dwa rodzaje"
+  },
+  {
+   "t": "p",
+   "x": "Słowo <b>daghesz</b> pochodzi od pierwiastka, który prawdopodobnie wyrażał ideę twardości. Znakiem daghesz jest punkt w łonie litery; ten punkt wskazywał zarówno lżejszy, jak i silniejszy rodzaj twardości. Gdy oznacza lżejszą twardość, nazywa się <b>D. lene</b>; gdy silniejszą — <b>D. forte</b>.",
+   "s": 27
+  },
+  {
+   "t": "nagl",
+   "x": "2. Daghesz lene"
+  },
+  {
+   "t": "p",
+   "x": "Hebrajski nie ma dwóch zestawów spółgłosek dla dźwięków <i>b g d k p t</i> i ich łagodniejszych form <i>bh, gh, dh</i> itd. Rozróżniał te dźwięki przy pomocy punktu daghesz (§1.3). Dźwięki twardsze wyrażał przez wstawienie punktu, a niezmodyfikowaną spółgłoskę zostawiał do wyrażenia słabszych <i>bh, th</i> itd. Dźwięki łagodniejsze były naturalne lub łatwe tylko po samogłoskach; stąd reguła:",
+   "s": 28
+  },
+  {
+   "t": "uwaga",
+   "x": "Sześć liter <h>ב ג ד כ פ ת</h> (<b>begadkefat</b>) jest twardych, a zatem ma daghesz lene, ilekroć nie następuje bezpośrednio po dźwięku samogłoskowym, np. <i>zā-khar</i>, <i>yiz-kōr</i>. Stąd litery te otrzymują punkt: zawsze na początku zdania lub członu zdania; zawsze w środku wyrazu po sylabie zamkniętej; i na ogół na początku wyrazów.",
+   "s": 28
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem.</b> Reguła w tak ujętej formie jest wyczerpująca; można ją wyrazić tak: sześć aspiratów jest bez daghesz <i>tylko</i> wtedy, gdy bezpośrednio następują po dźwięku samogłoskowym. Wystarcza najmniejszy dźwięk samogłoskowy, np. szewa wokalna poprzedzająca, aby litera mogła mieć miększy dźwięk, np. <i>zᵊ-khōr</i>. Jeden dźwięk nie jest uważany za następujący bezpośrednio po drugim, jeśli między nimi jest przerwa oznaczona akcentem rozdzielającym (przykład: Rdz 3,3, gdzie jeden wyraz ma akcent łączący, a następny rozdzielający). Zob. §10.3 e.",
+   "s": 28
+  },
+  {
+   "t": "przyp",
+   "x": "Dyftongi, np. <i>ai, oi, ui</i>, uważa się za kończące się spółgłoską, więc litery begadkefat stojące bezpośrednio po nich otrzymują daghesz (zob. §9; por. Rdz 16,8; Kpł 2,14). Imię Boże wymawiane <i>ʼAdōnāi</i> też ma po sobie daghesz. Powyższa reguła podlega modyfikacjom w wyrazach zaczynających się od begadkefat, choć bezpośrednio poprzedzonych wyrazami kończącymi się samogłoską, gdy względy eufonii utrudniałyby nagromadzenie kilku aspiratów obok siebie; wyjątki i odnośniki — zob. skan s. 18.",
+   "s": 28
+  },
+  {
+   "t": "nagl",
+   "x": "3. Daghesz forte"
+  },
+  {
+   "t": "p",
+   "x": "Hebrajski nie zapisuje podwojonej spółgłoski. Aby wskazać, że spółgłoska ma ten rodzaj twardości, który jest podwojeniem, wstawia w nią punkt, np. <i>qal-lū</i>. Tak użyty punkt nazywa się D. forte.",
+   "s": 29
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem.</b> Z konieczności podwojona litera musi być poprzedzona samogłoską, a ponieważ zawsze tworzy sylabę zamkniętą, samogłoska przed nią jest zwykle krótka (§5.3). W ten sposób D. lene, którego samogłoska nigdy nie poprzedza, trudno pomylić z D. forte. Wiele piękna wymowy semickiej zależy od niezwykłej siły, z jaką wymawia ona podwojoną literę. Arabska podwojona litera, a bez wątpienia i hebrajska, jest bardziej zdecydowana niż włoska. W hebrajskim samogłoska długa jest długa, krótka — krótka, a podwojona litera jest podwojoną literą. Zob. jednak uwagę niżej, do pkt 4.",
+   "s": 29
+  },
+  {
+   "t": "p",
+   "x": "4. D. lene jest właściwe tylko sześciu begadkefat; każda litera może być podwojona i mieć D. forte, z wyjątkiem gardłowych (§8.4). W begadkefat D. forte zawiera w sobie D. lene: podwaja twardy dźwięk spółgłoski (przykład — zob. skan s. 19).",
+   "s": 29
+  },
+  {
+   "t": "przyp",
+   "x": "Dodatkowe szczegóły o D. forte (do odnośnika). <b>a) Pominięcie D. forte.</b> Język wykazuje skłonność do łagodniejszej wymowy, polegającą na opuszczaniu charakterystycznego podwojenia w środku wyrazów przy spółgłoskach niepopartych pełną samogłoską, to znaczy punktowanych szewą wokalną. Ta łagodniejsza wymowa występuje bardzo często przy jod i płynnych <i>l, m, n</i> oraz przy literze <i>q</i>, ale nie ogranicza się do nich i może zdarzyć się nawet przy tzw. aspiratach. Sylaba, która powstaje przez utratę podwojenia, jest półotwarta (§5.4). <b>b) Wstawienie D. forte (D. dirimens, rozdzielające).</b> Przeciwna tendencja polega na dążeniu do wyraźniejszej wymowy sylab półotwartych: luźna spółgłoska jest mocniej uchwycona w wymowie, a dwie sylaby, między którymi „wisiała”, zostają ostro rozdzielone, tak że skutkiem jest podwojenie spółgłoski. Punkt oznaczający to nazywano D. dirimens, czyli rozdzielającym. Podwojenie to zachodzi właściwie tylko w sylabach półotwartych, lecz wyrafinowana wymowa może uczynić prawdziwą sylabę zamkniętą półotwartą, a taka sylaba może być następnie poddana działaniu D. dirimens. <b>c) D. forte conjunctivum (łączące).</b> W mowie ciągłej wyrazy jednosylabowe lub z akcentem na przedostatniej sylabie bywają przyciągane do końca poprzedzających, albo wyrazy akcentowo słabe „opadają” na następne; wskutek tego początek drugiego wyrazu otrzymuje silną wymowę, co powoduje podwojenie jego pierwszej spółgłoski. Punkt, który to oznacza, nazwano łączącym. Są dwa przypadki (opis, odnośniki i przykłady — zob. skan s. 19–20).",
+   "s": 29
+  },
+  {
+   "t": "nagl",
+   "x": "5. Mappiq"
+  },
+  {
+   "t": "p",
+   "x": "Ten sam punkt jest używany w literze <h>ה</h> (He), gdy stoi na końcu, aby wskazać, że ma być wymawiana, a nie jest zwykłym znakiem samogłoski. Tak użyty punkt nazywa się <b>mappiq</b> („wydobywający”).",
+   "s": 30
+  },
+  {
+   "t": "nagl",
+   "x": "6. Rafe"
+  },
+  {
+   "t": "p",
+   "x": "<b>Rafe</b> („miękki”) to mała pozioma kreska stawiana nad literą dla wskazania braku daghesz lub mappiq w miejscach, gdzie te punkty mogłyby być oczekiwane — słusznie lub nienaturalnie, choć błędnie (np. Rdz 7,23).",
+   "s": 30
+  },
+  {
+   "t": "skan",
+   "x": "Ćwiczenie z podręcznika „na D. lene i forte” (s. 20–21): słowa zapisane w transliteracji do przepisania hebrajskimi literami z wokalizacją — zob. skan.",
+   "s": 30
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Które sześć liter ma podwójną wymowę (begadkefat)?",
+   "opcje": [
+    "<h>ב ג ד כ פ ת</h>",
+    "<h>א ה ח ע</h>",
+    "<h>מ נ ל ר</h>",
+    "<h>ו י ס צ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Kiedy begadkefat BEZ daghesz (miękka wymowa)?",
+   "opcje": [
+    "gdy bezpośrednio następuje po dźwięku samogłoskowym",
+    "zawsze na początku wyrazu",
+    "po sylabie zamkniętej",
+    "na początku zdania"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Kiedy begadkefat otrzymuje daghesz lene?",
+   "opcje": [
+    "gdy nie następuje bezpośrednio po dźwięku samogłoskowym",
+    "tylko po szewie",
+    "tylko na końcu wyrazu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Daghesz forte oznacza…",
+   "opcje": [
+    "podwojenie spółgłoski",
+    "miękką wymowę",
+    "samogłoskę końcową",
+    "brak wymowy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które litery NIE mogą być podwojone (nie przyjmują daghesz forte)?",
+   "opcje": [
+    "gardłowe",
+    "begadkefat",
+    "spółgłoski płynne",
+    "wszystkie litery mogą"
+   ],
+   "ok": 0,
+   "wyj": "Wyjątek dotyczy gardłowych (§8.4)."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Punkt w końcowym <h>ה</h>, wskazujący, że ma być wymawiane, to…",
+   "opcje": [
+    "mappiq",
+    "rafe",
+    "metheg",
+    "qibbuc"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Mała pozioma kreska nad literą, wskazująca brak daghesz lub mappiq, to…",
+   "opcje": [
+    "rafe",
+    "maqqef",
+    "szewa",
+    "atnach"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie dwa rodzaje daghesz podaje Davidson?",
+   "opcje": [
+    "lene i forte",
+    "pełny i defektywny",
+    "krótki i długi"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy D. lene i D. forte łatwo pomylić? (wg Rem. do pkt 3)",
+   "opcje": [
+    "Nie — D. lene nigdy nie jest poprzedzone samogłoską, a D. forte zawsze jest",
+    "Tak, zawsze",
+    "Tylko w begadkefat"
+   ],
+   "ok": 0
+  }
+ ]
+}

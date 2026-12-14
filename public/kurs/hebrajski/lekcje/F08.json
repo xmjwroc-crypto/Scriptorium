@@ -1,0 +1,205 @@
+{
+ "id": "F08",
+ "par": "§39",
+ "tytul": "Czasowniki Pe Jod i Pe Waw",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §39, s. 95–98",
+ "strony": [
+  105,
+  106,
+  107,
+  108
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "Litery <i>w</i> i <i>j</i> w hebrajskim w znacznej mierze się pomieszały i w konsekwencji pnie mające <i>w</i> jako pierwszą, drugą lub trzecią literę nie pozostały odrębne od pni z <i>j</i> na tym samym miejscu. Choć dwie klasy (Pe Waw i Pe Jod) są bardzo pomieszane, dla jasności warto je omówić osobno.",
+   "s": 105
+  },
+  {
+   "t": "nagl",
+   "x": "1. Czasowniki Pe Waw"
+  },
+  {
+   "t": "p",
+   "x": "1) Gdy pierwsza spółgłoska rdzenia stoi na początku, zawsze pojawia się jako <i>j</i>, a mianowicie w Qal (z wyjątkiem imperfectum i części pokrewnych), w Pi'el, Pu'al i zwykle w Hithpa'el. Wszystkie te części używają form od ו״י; a ponieważ perfectum Qal ma <i>j</i>, czasowniki obu klas mają wspólną nazwę czasowników <b>Pe Jod</b>.",
+   "s": 105
+  },
+  {
+   "t": "p",
+   "x": "2) Gdy pierwsza spółgłoska nie stoi na początku, a zwłaszcza gdy jest na końcu sylaby, pojawia się jako <i>w</i>, a mianowicie w Niph'al, Hoph'al i zwykle w Hiph'il. <i>W</i> łączy się w tych częściach z samogłoską przedrostka, <i>a</i> lub <i>u</i>, i powstaje w Niph'al i Hiph'il dźwięk <i>aw</i> = <i>ō</i>, a w Hoph'al <i>uw</i> = <i>ū</i> (np. <i>hawshib</i> = <i>hōshib</i>, <i>nawshab</i> = <i>nōshab</i>, <i>huwshab</i> = <i>hūshab</i>). Te części używają form czasowników Pe Waw.",
+   "s": 105
+  },
+  {
+   "t": "p",
+   "x": "3) Największe pomieszanie jest w imperfectum Qal i częściach pokrewnych (bezokolicznik i rozkaźnik). Tworzy się je według dwóch metod:",
+   "s": 105
+  },
+  {
+   "t": "lista",
+   "x": [
+    "a) W niektórych czasownikach początkowa litera wypada z imperfectum i części pokrewnych zupełnie. Samogłoską przedrostka imperfectum jest wtedy <i>e</i>, a końcową samogłoską również <i>e</i> (lub <i>a</i> przy gardłowych); bezokolicznik construct wzmacnia się, przyjmując żeńskie <i>-t</i> (formy — zob. skan).",
+    "b) W innych czasownikach imperfectum i części pokrewne są tworzone zupełnie regularnie, z <i>j</i> jako pierwszą spółgłoską, która utrzymuje się we wszystkich częściach i jedynie zanika po przedrostku <i>i</i> imperfectum. Końcowa samogłoska to <i>a</i>. Niph'al, Hiph'il itd. tworzy się jak w klasie a)."
+   ],
+   "s": 105
+  },
+  {
+   "t": "p",
+   "x": "Paradygmat pokazuje, że imperfectum może być tworzone tą metodą, podczas gdy rozkaźnik i bezokolicznik mogą iść za 3 a).",
+   "s": 105
+  },
+  {
+   "t": "nagl",
+   "x": "2. Czasowniki Pe Jod"
+  },
+  {
+   "t": "p",
+   "x": "Pewna liczba czasowników ma te właściwości:",
+   "s": 106
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1) W Hiph'il <i>j</i> ujawnia się: <i>j</i> łączy się (tak jak <i>w</i>) z samogłoską <i>a</i> przedrostka, <i>aj</i> = <i>ē</i>, np. „karmić piersią”. Niph'al i Hoph'al brak.",
+    "2) Imperfectum Qal tworzy się według 1.3b) (przykładów rozkaźnika i bezokolicznika construct brak), np. „będzie ssał”. Są to prawdopodobnie przykłady prawdziwych czasowników Pe Jod."
+   ],
+   "s": 106
+  },
+  {
+   "t": "nagl",
+   "x": "3. Czasowniki asymilujące pierwszą spółgłoskę"
+  },
+  {
+   "t": "p",
+   "x": "Początkowe <i>w</i>, <i>j</i> podlegają jeszcze innemu sposobowi traktowania: zamiast zlewać się z poprzedzającą samogłoską (<i>iy</i> = <i>ī</i>, <i>uw</i> = <i>ū</i>, <i>ay</i> = <i>ē</i>, <i>aw</i> = <i>ō</i>), mogą się asymilować — jak Nun — do następnej spółgłoski, która się wtedy podwaja (np. „wylewać”, imperfectum).",
+   "s": 106
+  },
+  {
+   "t": "nagl",
+   "x": "4. Rzeczowniki od czasowników Pe Jod"
+  },
+  {
+   "t": "p",
+   "x": "Bezokolicznik construct odmienia się z <i>-t</i> (§§29, 31): „moje siedzenie”. Bezokolicznik bywa czasem w formie z <i>-t</i> i ta forma została przyjęta przez rzeczowniki, np. (od „wiedzieć”) „zgromadzenie”, „rada”, „sen”. Te wyrazy odmieniają się jednak jak pierwsza deklinacja. Rzeczowniki z przedrostkiem <i>m</i> (§30) mają formy odpowiednie (zob. skan s. 96).",
+   "s": 106
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> W Hithpa'el sylaba <i>hith</i> jest tak odrębna od rdzenia, że ledwo wyczuwa się ją jako część wyrazu. Kilka form pojawia się z <i>w</i> (np. od „wiedzieć”). Hoph'al ma czasem <i>ō</i> zamiast <i>ū</i> (Kpł 4,23).",
+   "s": 106
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> Czasowniki tworzące imperfectum i części pokrewne przez odrzucenie pierwszej spółgłoski nie stanowią licznej klasy, lecz są wyrazami bardzo częstymi. Najczęściej spotykane to: „wiedzieć”, „rodzić”, „wychodzić”, „schodzić”, „siedzieć”; oraz „iść”, który tworzy te części od innego pnia, sam w nich nie występującego. Przypis: obecność niezmiennego <i>ē</i> nie jest łatwa do wyjaśnienia (por. Mi 1,8).",
+   "s": 106
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. c.</b> Forma 3b) jest właściwa czasownikom stanu; większość czasowników tej klasy to czasowniki stanu, choć jest kilka czynnych. Przykłady: „być suchym”, „leżeć znużonym”, „bać się”, „spać”, „radzić”, „płonąć”, „posiadać, dziedziczyć”, „rzucać”. Przykłady bezokolicznika i rozkaźnika zachowujących początkowe <i>j</i> są dość rzadkie i pochodzą głównie z czasowników podwójnie słabych, jak „bać się”, „rzucać”. Te części idą raczej za formami 3 a). Rzadki bezokolicznik construct „móc” i „wyschnąć” (Rdz 8,7) spotyka się w tych czasownikach.",
+   "s": 107
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. d.</b> Właściwe czasowniki Pe Jod: „ssać”, (Hiph.) „zawodzić”, (imperfectum i Hiph.) „być dobrym”, (Hiph.) „iść w prawo”, (imperfectum) „obudzić się” i inne.",
+   "s": 107
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. e.</b> Czasowniki asymilujące pierwszą spółgłoskę to: (Hiph.) „postawić”, (Hiph.) „rozpostrzeć”, „spalić” itd. Mają one zwykle sybilant jako drugą spółgłoskę. Ogólnie można zauważyć, że różne klasy czasowników Pe ו״י uległy znacznemu pomieszaniu, a w imperfectach i częściach pokrewnych oraz w Hiph'il itd. wykazują wielką skłonność do wzajemnego zapożyczania form. Poszczególne fakty trzeba poznać przez lekturę albo z konkordancji.",
+   "s": 107
+  },
+  {
+   "t": "p",
+   "x": "<b>Słówka (s. 97):</b> móc (perfectum Qal; imperfectum — Hoph.?); dodać (perfectum Qal; imperfectum Hiph.): „i rodziła jeszcze” (dosł. „dodała rodzić” albo „dodała i rodziła”). (Formy hebrajskie — zob. skan.)",
+   "s": 107
+  },
+  {
+   "t": "przyp",
+   "x": "(Przypis) Czasownik „dodać” bardzo łatwo podporządkowuje sobie w bierniku własną czynność (zob. skan s. 97).",
+   "s": 107
+  },
+  {
+   "t": "nagl",
+   "x": "Ćwiczenie (do przetłumaczenia na hebrajski; część hebrajska — zob. skan s. 97–98)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "I arka płynęła po powierzchni wód. I przeszliśmy przez całą tę wielką i straszną pustynię. I rzekli do niej: Czy pójdziesz z tym człowiekiem? A ona rzekła: Pójdę. I rzekliśmy: Nie możemy zejść. I wspomnisz całą drogę, którą Jehowa, twój Bóg, prowadził cię po pustyni, abyś poznał, co jest w twoim sercu. I człowiek otworzył drzwi domu i wyszedł, aby iść swoją drogą. I kobiety rzekły do niej, gdy rodziła syna: Nie bój się, bo zrodziłaś syna. Oto słyszałem, że jest zboże w Egipcie; zejdźcie tam i kupcie nam trochę żywności. I rzekł do niego Pan: Nie schodź do Egiptu, mieszkaj w ziemi, którą ci wskażę. Niech mi dadzą miejsce w jednym z miast kraju (pola), abym tam mieszkał; czemu twój sługa miałby mieszkać w mieście królewskim? I przestraszył się, i rzekł: Jakże straszne jest to miejsce! I rzekł: Mój syn nie zejdzie z wami, bo jego brat umarł, a on sam został, a jeśliby go w drodze, którą pójdziecie, spotkało nieszczęście, sprowadzicie moje siwe włosy w smutku (koniec zdania — zob. skan)."
+   ],
+   "s": 108
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jak pojawia się pierwsza spółgłoska rdzenia (Pe Waw), gdy stoi na początku?",
+   "opcje": [
+    "jako <i>j</i> (Qal bez imperfectum, Pi'el, Pu'al)",
+    "jako <i>w</i>",
+    "jako <i>ʼ</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak pojawia się ona w Niph'al, Hoph'al i zwykle Hiph'il?",
+   "opcje": [
+    "jako <i>w</i>, łącząc się z samogłoską przedrostka (np. <i>aw</i> = <i>ō</i>)",
+    "jako <i>j</i>",
+    "wypada"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie są dwie metody tworzenia imperfectum Qal w Pe Waw?",
+   "opcje": [
+    "a) początkowa litera wypada; b) tworzy się regularnie z <i>j</i>",
+    "a) z podwojeniem; b) bez podwojenia",
+    "a) z <i>t</i>; b) z <i>n</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z bezokolicznikiem construct, gdy początkowa litera wypada?",
+   "opcje": [
+    "wzmacnia się, przyjmując żeńskie <i>-t</i>",
+    "traci końcówkę",
+    "staje się rozkaźnikiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które z czasowników należą do najczęstszych tego typu (Rem. b)?",
+   "opcje": [
+    "„wiedzieć”, „rodzić”, „wychodzić”, „schodzić”, „siedzieć”",
+    "„zabić”, „jeść”, „kupić”",
+    "„dać”, „wziąć”"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co może się stać z początkowym <i>w</i>/<i>j</i> zamiast zlania z samogłoską?",
+   "opcje": [
+    "może się asymilować do następnej spółgłoski jak Nun",
+    "musi odpaść",
+    "zawsze podwaja się z <i>ʼ</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka forma imperfectum jest właściwa czasownikom stanu (Rem. c)?",
+   "opcje": [
+    "3b)",
+    "3a)",
+    "żadna"
+   ],
+   "ok": 0
+  }
+ ]
+}

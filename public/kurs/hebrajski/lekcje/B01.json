@@ -1,0 +1,416 @@
+{
+ "id": "B01",
+ "par": "§11",
+ "tytul": "Rodzajnik",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §11, s. 30–31",
+ "strony": [
+  40,
+  41
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "Hebrajski nie ma rodzajnika <b>nieokreślonego</b>, choć liczebnik „jeden”, zwłaszcza w miarę upadku języka, zaczął być używany ze słabością rodzajnika.",
+   "s": 40
+  },
+  {
+   "t": "p",
+   "x": "Rodzajnik <b>określony</b>, będący właściwie zaimkiem wskazującym, to <h>הַ</h>. Jest to niedzielna partykuła, przedrostek wyrazów; i jak angielskie <i>the</i> nie zmienia się według rodzaju ani liczby.",
+   "s": 40
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przed…",
+    "Rodzajnik",
+    "Przykład"
+   ],
+   "w": [
+    [
+     "zwykłymi spółgłoskami",
+     "<h>הַ</h> + daghesz forte w następnej spółgłosce",
+     "<h>הַקּוֹל</h> — „ten głos”"
+    ],
+    [
+     "gardłowymi <h>א</h>, <h>ר</h> (i zwykle <h>ע</h>)",
+     "<h>הָ</h> (qamec)",
+     "<h>הָאִישׁ</h> — „ten mężczyzna”"
+    ],
+    [
+     "silnymi gardłowymi <h>ה</h>, <h>ח</h>",
+     "zwykle pozostaje pathah (§8 Rem. d)",
+     "—"
+    ],
+    [
+     "<h>ה</h>, <h>ע</h> z qamecem, w sylabie akcentowanej",
+     "<h>הָ</h>",
+     "<h>הָהָר</h> — „ta góra”; <h>הָעָם</h> — „lud”"
+    ],
+    [
+     "<h>ה</h>, <h>ע</h> z qamecem, poza akcentem",
+     "<h>הֶ</h> (seghol)",
+     "<h>הֶהָרִים</h> — „góry”; <h>הֶעָמָל</h> — „trud”"
+    ],
+    [
+     "<h>ח</h> z qamecem",
+     "<h>הֶ</h> (seghol) we wszystkich położeniach",
+     "<h>הֶחָכָם</h> — „mądry”; <h>הֶחָג</h> — „święto”"
+    ]
+   ],
+   "opis": "Paradygmat rodzajnika (s. 30; układ tabeli uproszczony, szczegóły — zob. skan). ",
+   "s": 40
+  },
+  {
+   "t": "p",
+   "x": "<b>a)</b> Litera <i>l</i> rodzajnika nie jest zapisywana, lecz asymiluje się do następnej spółgłoski, która zostaje przez to podwojona, np. <h>קוֹל</h> „głos”, <h>הַקּוֹל</h> „ten głos”.",
+   "s": 40
+  },
+  {
+   "t": "p",
+   "x": "<b>b)</b> Przed gardłowymi (które nie mogą być podwojone) pathah rodzajnika, wpadając w sylabę otwartą, rozszerza się do qamec (§8.4), np. <h>הָאִישׁ</h> „mężczyzna”. To rozszerzenie jest powszechne przed <h>א</h> i <h>ר</h> i ogólne przed <h>ע</h>. Przed mocnymi gardłowymi <h>ה</h> i <h>ח</h> zwykle pozostaje pathah (§8 Rem. d).",
+   "s": 40
+  },
+  {
+   "t": "p",
+   "x": "<b>c)</b> Reguła z b) stosuje się do <h>א</h> i <h>ר</h> z jakąkolwiek samogłoską. Ale gdy <h>ה</h>, <h>ע</h>, <h>ח</h> są punktowane qamecem, punktacja rodzajnika bywa różna:",
+   "s": 40
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Przed <h>ה</h> i <h>ע</h> w tonie rodzajnik, wpadając w przedton, bierze <i>ā</i> (§6.2 b), np. <h>הָהָר</h> „góra”, <h>הָעָם</h> „lud”.",
+    "Przed <h>ה</h>, <h>ע</h> nie w tonie rodzajnik, wpadając przed przedton, zachowuje samogłoskę krótką (por. §6.2 c), która z prawa eufonii staje się <i>e</i> (seghol), np. <h>הֶהָרִים</h> „góry”, <h>הֶעָמָל</h> „trud”. Przed <h>ח</h> (<i>ḥā</i>) we wszystkich położeniach rodzajnik bierze seghol, a także przed <h>ח</h> w <h>הֶחָכָם</h> „mądry”, <h>הֶחָג</h> „święto”."
+   ],
+   "s": 41
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> Nierzadko łagodniejsza wymowa pomija daghesz w literach punktowanych szewą (wg §7, przyp. a). Dość silny nacisk takiej sylaby, który mimo to pozostaje, bywa często oznaczany metheg (np. Iz 40,20). Metheg nie stawia się przed pewnymi literami (zob. skan s. 31) ani bezpośrednio przed tonem.",
+   "s": 40
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> Rodzajnik <i>hal</i> jest <i>ʼal</i> w arabskim (choć o beduinach mówi się, że wymawiają <i>hal</i>), jak w <i>Al-Qorān</i>. Być może ta forma widoczna jest w Rdz 10,26.",
+   "s": 41
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Hebrajski",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<h>אִישׁ</h>",
+     "mężczyzna, człowiek"
+    ],
+    [
+     "<h>אִשָּׁה</h>",
+     "kobieta"
+    ],
+    [
+     "<h>בֹּקֶר</h>",
+     "poranek"
+    ],
+    [
+     "<h>יוֹם</h>",
+     "dzień"
+    ],
+    [
+     "<h>לַיְלָה</h>",
+     "noc"
+    ],
+    [
+     "<h>אוֹר</h>",
+     "światło"
+    ],
+    [
+     "<h>חֹשֶׁךְ</h>",
+     "ciemność"
+    ],
+    [
+     "<h>רָקִיעַ</h>",
+     "firmament"
+    ],
+    [
+     "<h>אֶרֶץ</h>",
+     "ziemia"
+    ],
+    [
+     "<h>מַיִם</h>",
+     "woda, wody (l. mn.)"
+    ],
+    [
+     "<h>גָּדוֹל</h>",
+     "wielki"
+    ],
+    [
+     "<h>טוֹב</h>",
+     "dobry"
+    ],
+    [
+     "<h>גָּבֹהַּ</h>",
+     "wysoki"
+    ],
+    [
+     "<h>עַל</h>",
+     "na, nad"
+    ],
+    [
+     "<h>וְ</h>",
+     "i"
+    ]
+   ],
+   "opis": "Słówka z s. 31 (lista z podręcznika).",
+   "s": 41
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguła 1.</b> Przymiotnik określający rzeczownik stoi po rzeczowniku. Jeśli rzeczownik jest określony, przymiotnik ma rodzajnik.",
+   "s": 41
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguła 2.</b> Prosty przymiotnik jako orzecznik częściej poprzedza rzeczownik niż po nim następuje. Orzecznik nie przyjmuje rodzajnika. Spójka „jest, są” itd. zwykle nie jest wyrażana.",
+   "s": 41
+  },
+  {
+   "t": "p",
+   "x": "Spójnik „i” jest partykułą niedzielnie przedrostkową: <h>וְ</h>. Przykłady z podręcznika: „dziś”, „dobry człowiek”, „ten człowiek jest dobry” — zob. skan s. 31.",
+   "s": 41
+  },
+  {
+   "t": "skan",
+   "x": "Ćwiczenie z podręcznika (s. 31): „Przetłumacz” — poniżej lista zdań do przetłumaczenia na hebrajski.",
+   "s": 41
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Dziś. Poranek. Noc. Światło jest dobre. Dobre światło. Wysoki firmament. Ciemność jest nad wodami.",
+    "Mężczyzna i kobieta. Wielka ciemność. Dobry człowiek. Firmament jest wysoki. Wielki dzień. Noc jest dobra. Pył jest nad wodami."
+   ],
+   "s": 41
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Czy hebrajski ma rodzajnik nieokreślony?",
+   "opcje": [
+    "Nie",
+    "Tak, <h>הַ</h>",
+    "Tak, <h>וְ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rodzajnik określony to…",
+   "opcje": [
+    "<h>הַ</h> — niedzielny przedrostek, nie zmienia się według rodzaju ani liczby",
+    "<h>וְ</h>",
+    "oddzielny wyraz zmieniający się według rodzaju"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się ze spółgłoską następującą po rodzajniku (przed zwykłą spółgłoską)?",
+   "opcje": [
+    "jest podwajana (daghesz forte)",
+    "zamienia się w szewę",
+    "znika"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego przed gardłowymi rodzajnik zmienia samogłoskę?",
+   "opcje": [
+    "bo gardłowe nie mogą być podwojone, więc pathah w sylabie otwartej rozszerza się do qamec",
+    "bo gardłowe są długie",
+    "bo rodzajnik traci akcent"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj wyrazy z rodzajnikiem do znaczeń.",
+   "pary": [
+    [
+     "<h>הַקּוֹל</h>",
+     "ten głos"
+    ],
+    [
+     "<h>הָאִישׁ</h>",
+     "mężczyzna"
+    ],
+    [
+     "<h>הָהָר</h>",
+     "góra"
+    ],
+    [
+     "<h>הָעָם</h>",
+     "lud"
+    ],
+    [
+     "<h>הֶחָכָם</h>",
+     "mądry"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj słówka do znaczeń (1).",
+   "pary": [
+    [
+     "<h>אִישׁ</h>",
+     "mężczyzna"
+    ],
+    [
+     "<h>אִשָּׁה</h>",
+     "kobieta"
+    ],
+    [
+     "<h>בֹּקֶר</h>",
+     "poranek"
+    ],
+    [
+     "<h>יוֹם</h>",
+     "dzień"
+    ],
+    [
+     "<h>לַיְלָה</h>",
+     "noc"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj słówka do znaczeń (2).",
+   "pary": [
+    [
+     "<h>אוֹר</h>",
+     "światło"
+    ],
+    [
+     "<h>חֹשֶׁךְ</h>",
+     "ciemność"
+    ],
+    [
+     "<h>רָקִיעַ</h>",
+     "firmament"
+    ],
+    [
+     "<h>אֶרֶץ</h>",
+     "ziemia"
+    ],
+    [
+     "<h>מַיִם</h>",
+     "woda"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj słówka do znaczeń (3).",
+   "pary": [
+    [
+     "<h>גָּדוֹל</h>",
+     "wielki"
+    ],
+    [
+     "<h>טוֹב</h>",
+     "dobry"
+    ],
+    [
+     "<h>גָּבֹהַּ</h>",
+     "wysoki"
+    ],
+    [
+     "<h>עַל</h>",
+     "na, nad"
+    ],
+    [
+     "<h>וְ</h>",
+     "i"
+    ]
+   ]
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Gdzie stoi przymiotnik określający rzeczownik?",
+   "opcje": [
+    "po rzeczowniku (i ma rodzajnik, jeśli rzeczownik jest określony)",
+    "przed rzeczownikiem",
+    "zawsze oddzielnie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy orzecznik (przymiotnik) ma rodzajnik?",
+   "opcje": [
+    "Nie",
+    "Tak, zawsze"
+   ],
+   "ok": 0
+  }
+ ],
+ "karty": [
+  [
+   "<h>אִישׁ</h>",
+   "mężczyzna"
+  ],
+  [
+   "<h>אִשָּׁה</h>",
+   "kobieta"
+  ],
+  [
+   "<h>בֹּקֶר</h>",
+   "poranek"
+  ],
+  [
+   "<h>יוֹם</h>",
+   "dzień"
+  ],
+  [
+   "<h>לַיְלָה</h>",
+   "noc"
+  ],
+  [
+   "<h>אוֹר</h>",
+   "światło"
+  ],
+  [
+   "<h>חֹשֶׁךְ</h>",
+   "ciemność"
+  ],
+  [
+   "<h>רָקִיעַ</h>",
+   "firmament"
+  ],
+  [
+   "<h>אֶרֶץ</h>",
+   "ziemia"
+  ],
+  [
+   "<h>מַיִם</h>",
+   "woda"
+  ],
+  [
+   "<h>גָּדוֹל</h>",
+   "wielki"
+  ],
+  [
+   "<h>טוֹב</h>",
+   "dobry"
+  ],
+  [
+   "<h>גָּבֹהַּ</h>",
+   "wysoki"
+  ]
+ ]
+}

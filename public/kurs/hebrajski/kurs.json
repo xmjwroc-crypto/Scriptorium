@@ -1,0 +1,421 @@
+{
+ "id": "hebrajski",
+ "tytul": "Hebrajski biblijny — kurs",
+ "podtytul": "Polskie opracowanie podręcznika A. B. Davidsona z ćwiczeniami i quizami",
+ "zrodlo": "A. B. Davidson, An Introductory Hebrew Grammar, with progressive exercises in reading and writing, wyd. 18, Edinburgh: T. & T. Clark 1907 (książka w domenie publicznej)",
+ "licencja": "Oryginał jest w domenie publicznej; polskie tłumaczenie i ćwiczenia opracowano na potrzeby programu.",
+ "etykiety": {
+  "13": 1,
+  "14": 2,
+  "15": 3,
+  "16": 4,
+  "17": 5,
+  "18": 6,
+  "19": 7,
+  "20": 8,
+  "21": 9,
+  "22": 10,
+  "23": 11,
+  "24": 12,
+  "25": 13,
+  "26": 14,
+  "27": 17,
+  "28": 18,
+  "29": 19,
+  "30": 20,
+  "31": 21,
+  "32": 22,
+  "33": 23,
+  "34": 24,
+  "35": 25,
+  "36": 26,
+  "37": 27,
+  "38": 28,
+  "39": 29,
+  "40": 30,
+  "41": 31,
+  "42": 32,
+  "43": 33,
+  "44": 34,
+  "45": 35,
+  "46": 36,
+  "47": 37,
+  "48": 38,
+  "49": 39,
+  "50": 40,
+  "51": 41,
+  "52": 42,
+  "53": 43,
+  "54": 44,
+  "55": 45,
+  "56": 46,
+  "57": 47,
+  "58": 48,
+  "59": 49,
+  "60": 50,
+  "61": 51,
+  "62": 52,
+  "63": 53,
+  "64": 54,
+  "65": 55,
+  "66": 56,
+  "67": 57,
+  "68": 58,
+  "69": 59,
+  "70": 60,
+  "71": 61,
+  "72": 62,
+  "73": 63,
+  "74": 64,
+  "75": 65,
+  "76": 66,
+  "77": 67,
+  "78": 68,
+  "79": 69,
+  "80": 70,
+  "81": 71,
+  "82": 72,
+  "83": 73,
+  "84": 74,
+  "85": 75,
+  "86": 76,
+  "87": 77,
+  "88": 78,
+  "89": 79,
+  "90": 80,
+  "91": 81,
+  "92": 82,
+  "93": 83,
+  "94": 84,
+  "95": 85,
+  "96": 86,
+  "97": 87,
+  "98": 88,
+  "99": 89,
+  "100": 90,
+  "101": 91,
+  "102": 92,
+  "103": 93,
+  "104": 94,
+  "105": 95,
+  "106": 96,
+  "107": 97,
+  "108": 98,
+  "109": 99,
+  "110": 100,
+  "111": 101,
+  "112": 102,
+  "113": 103,
+  "114": 104,
+  "115": 105,
+  "116": 106,
+  "117": 107,
+  "118": 108,
+  "119": 109,
+  "120": 110,
+  "121": 111,
+  "122": 112,
+  "123": 113,
+  "124": 114,
+  "125": 115,
+  "126": 116,
+  "127": 117,
+  "128": 118,
+  "129": 119,
+  "130": 120,
+  "131": 121,
+  "132": 122,
+  "133": 123,
+  "134": 124,
+  "135": 125,
+  "136": 126,
+  "137": 127,
+  "138": 128,
+  "300": 16,
+  "301": 15
+ },
+ "moduly": [
+  {
+   "id": "A",
+   "tytul": "Moduł A — Pismo i wymowa (§1–§10)",
+   "lekcje": [
+    {
+     "id": "A01",
+     "par": "§1",
+     "tytul": "Alfabet hebrajski"
+    },
+    {
+     "id": "A02",
+     "par": "§2",
+     "tytul": "Dźwięki samogłoskowe. Litery samogłoskowe"
+    },
+    {
+     "id": "A03",
+     "par": "§3",
+     "tytul": "Znaki samogłoskowe (punkty masoreckie)"
+    },
+    {
+     "id": "A04",
+     "par": "§4",
+     "tytul": "Zbieżność wokalizacji masoreckiej i tekstowej"
+    },
+    {
+     "id": "A05",
+     "par": "§5",
+     "tytul": "Zasady sylaby. Czytanie"
+    },
+    {
+     "id": "A06",
+     "par": "§6",
+     "tytul": "System samogłosek i akcent (ton)"
+    },
+    {
+     "id": "A07",
+     "par": "§7",
+     "tytul": "Daghesz. Litery begadkefat"
+    },
+    {
+     "id": "A08",
+     "par": "§8",
+     "tytul": "Gardłowe"
+    },
+    {
+     "id": "A09",
+     "par": "§9",
+     "tytul": "Litery spoczynkowe"
+    },
+    {
+     "id": "A10",
+     "par": "§10",
+     "tytul": "Akcenty. Metheg. Maqqef. Pauza. Qeri i Ketiw"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "tytul": "Moduł B — Rodzajnik, zaimki, przyimki, spójnik (§11–§15)",
+   "lekcje": [
+    {
+     "id": "B01",
+     "par": "§11",
+     "tytul": "Rodzajnik"
+    },
+    {
+     "id": "B02",
+     "par": "§12",
+     "tytul": "Zaimki osobowe"
+    },
+    {
+     "id": "B03",
+     "par": "§13",
+     "tytul": "Zaimki wskazujące, względny i pytający"
+    },
+    {
+     "id": "B04",
+     "par": "§14",
+     "tytul": "Przyimki niedzielne"
+    },
+    {
+     "id": "B05",
+     "par": "§15",
+     "tytul": "Spójnik „i”. Czasownik: perfectum czynne"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "tytul": "Moduł C — Rzeczownik (§16–§19)",
+   "lekcje": [
+    {
+     "id": "C01",
+     "par": "§16",
+     "tytul": "Rzeczownik: fleksja, rodzaj i liczba"
+    },
+    {
+     "id": "C02",
+     "par": "§17",
+     "tytul": "Przypadki. Stan construct"
+    },
+    {
+     "id": "C03",
+     "par": "§18",
+     "tytul": "Pierwsza deklinacja"
+    },
+    {
+     "id": "C04",
+     "par": "§19",
+     "tytul": "Sufiksy zaimkowe"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "tytul": "Moduł D — Czasownik regularny (§20–§28)",
+   "lekcje": [
+    {
+     "id": "D01",
+     "par": "§20",
+     "tytul": "Czasownik: rdzeń, czasy, tryby, perfectum"
+    },
+    {
+     "id": "D02",
+     "par": "§21",
+     "tytul": "Imperfectum i rozkaźnik"
+    },
+    {
+     "id": "D03",
+     "par": "§22",
+     "tytul": "Czasowniki przechodnie i nieprzechodnie (stanu)"
+    },
+    {
+     "id": "D04",
+     "par": "§23",
+     "tytul": "Tryby. Vav konwersywne (konsekutywne)"
+    },
+    {
+     "id": "D05",
+     "par": "§24–§25",
+     "tytul": "Schemat czasownika regularnego. Niph'al"
+    },
+    {
+     "id": "D06",
+     "par": "§26",
+     "tytul": "Forma intensywna: Pi'el, Pu'al, Hithpa'el"
+    },
+    {
+     "id": "D07",
+     "par": "§27",
+     "tytul": "Forma kauzatywna: Hiph'il i Hoph'al"
+    },
+    {
+     "id": "D08",
+     "par": "§28",
+     "tytul": "Szkieletowy paradygmat czasownika regularnego"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "tytul": "Moduł E — Deklinacje II–III, sufiksy czasownika (§29–§31)",
+   "lekcje": [
+    {
+     "id": "E01",
+     "par": "§29",
+     "tytul": "Druga deklinacja (segolaty)"
+    },
+    {
+     "id": "E02",
+     "par": "§30",
+     "tytul": "Trzecia deklinacja"
+    },
+    {
+     "id": "E03",
+     "par": "§31",
+     "tytul": "Sufiksy zaimkowe przy czasowniku"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "tytul": "Moduł F — Czasowniki słabe (§32–§45)",
+   "lekcje": [
+    {
+     "id": "F01",
+     "par": "§32",
+     "tytul": "Czasowniki nieregularne (słabe): nazewnictwo"
+    },
+    {
+     "id": "F02",
+     "par": "§33",
+     "tytul": "Czasowniki Pe Nun"
+    },
+    {
+     "id": "F03",
+     "par": "§34",
+     "tytul": "Czasowniki Pe gardłowe"
+    },
+    {
+     "id": "F04",
+     "par": "§35",
+     "tytul": "Czasowniki Pe ʼAleph"
+    },
+    {
+     "id": "F05",
+     "par": "§36",
+     "tytul": "Czasowniki ʻAjin gardłowe"
+    },
+    {
+     "id": "F06",
+     "par": "§37",
+     "tytul": "Czasowniki Lamed gardłowe"
+    },
+    {
+     "id": "F07",
+     "par": "§38",
+     "tytul": "Czasowniki Lamed ʼAleph"
+    },
+    {
+     "id": "F08",
+     "par": "§39",
+     "tytul": "Czasowniki Pe Jod i Pe Waw"
+    },
+    {
+     "id": "F09",
+     "par": "§40",
+     "tytul": "Czasowniki ʻAjin Waw i ʻAjin Jod"
+    },
+    {
+     "id": "F10",
+     "par": "§41",
+     "tytul": "Rzeczowniki od czasowników ʻAjin Waw i Jod"
+    },
+    {
+     "id": "F11",
+     "par": "§42",
+     "tytul": "Czasowniki Podwójne ʻAjin"
+    },
+    {
+     "id": "F12",
+     "par": "§43",
+     "tytul": "Rzeczowniki od czasowników Podwójne ʻAjin"
+    },
+    {
+     "id": "F13",
+     "par": "§44",
+     "tytul": "Czasowniki Lamed He (Lamed Waw i Jod)"
+    },
+    {
+     "id": "F14",
+     "par": "§45",
+     "tytul": "Formy apokopowane i rzeczowniki Lamed He. Czasowniki podwójnie słabe"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "tytul": "Moduł G — Uzupełnienia (§46–§49)",
+   "lekcje": [
+    {
+     "id": "G01",
+     "par": "§46",
+     "tytul": "Dwie formy czasownika: perfectum i imperfectum"
+    },
+    {
+     "id": "G02",
+     "par": "§47",
+     "tytul": "Przymiotnik. Stopniowanie"
+    },
+    {
+     "id": "G03",
+     "par": "§48",
+     "tytul": "Liczebniki"
+    },
+    {
+     "id": "G04",
+     "par": "§49",
+     "tytul": "Partykuły i ich sufiksy"
+    }
+   ]
+  }
+ ]
+}

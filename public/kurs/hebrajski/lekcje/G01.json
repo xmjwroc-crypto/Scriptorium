@@ -1,0 +1,199 @@
+{
+ "id": "G01",
+ "par": "§46",
+ "tytul": "Dwie formy czasownika: perfectum i imperfectum",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §46, s. 118–121",
+ "strony": [
+  128,
+  129,
+  130,
+  131
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "W §20 powiedziano o czasach czasownika tylko tyle, ile wydawało się bezwzględnie konieczne do zrozumienia ćwiczeń. Pełne omówienie należy do składni; trudno jednak zamknąć rozdziały o czasowniku bez kilku dodatkowych uwag o prostych formach czasownikowych.",
+   "s": 128
+  },
+  {
+   "t": "nagl",
+   "x": "I. Perfectum"
+  },
+  {
+   "t": "p",
+   "x": "Perfectum wyraża czynność dokonaną.",
+   "s": 128
+  },
+  {
+   "t": "p",
+   "x": "<b>1.</b> W odniesieniu do czasu taka czynność może być: 1) właśnie dokonana z punktu widzenia teraźniejszości (<i>praeteritum definitum</i>), np. „Przeciw tobie samemu zgrzeszyłem” (przykłady: Rdz 3,11 „jadłeś”; 4,1 „zyskałem”; Wj 5,14 „czy nie wypełniliście?”); albo 2) dokonana w nieokreślonej przeszłości (<i>praeteritum indefinitum</i>), np. „Na początku Bóg stworzył” (przykłady: Rdz 4,1 „poznał”; Hi 1,1); albo 3) już dokonana z punktu widzenia innej czynności przeszłej (plusquamperfectum), np. „I Bóg ujrzał wszystko, co uczynił” (przykłady: Rdz 2,2.3; 3,1; 19,27); albo wreszcie, po przeciwnej stronie, 4) dokonana z punktu widzenia innej czynności jeszcze przyszłej (futurum exactum), np. „Będę czerpał także dla twoich wielbłądów, aż skończą pić” (odnośniki: Rdz 48,6; Mi 5,2 — zob. skan).",
+   "s": 128
+  },
+  {
+   "t": "p",
+   "x": "W użyciu perfectum nie zmienia się nic, jeśli czynności dokonane, zamiast być wyrażone bezwzględnie, jak w powyższych zdaniach, są pojmowane i wyrażane warunkowo albo nie mają istnienia poza wyobrażeniem: „Jehowo, mój Boże, jeśli to uczyniłem” (Ps 7,4); „Gdybyście nie orali moją jałówką” (Sdz 14,18); „Obyśmy byli pomarli!” (Lb 14,2); „Jeśli Jehowa zmyje brud córki Syjonu” (Iz 4,4); przykłady: Rdz 43,9 itd.",
+   "s": 128
+  },
+  {
+   "t": "p",
+   "x": "Perfectum nigdy nie wyraża innej czynności niż pojmowana jako dokonana, lecz różnica w sposobie pojmowania czynności sprawia, że perfectum jest użyte w kilku przypadkach, gdzie po angielsku używa się raczej czasu teraźniejszego:",
+   "s": 128
+  },
+  {
+   "t": "lista",
+   "x": [
+    "<b>1)</b> W przypadku czynności częstych — czynności, których często się doświadczyło lub które często obserwowano (<i>perfectum doświadczenia</i>), np. „Wróbel znajduje dom” (Ps 84,4; przykłady: Ps 10,3; 33,13; Prz 11,2.8). To użycie jest naturalnie szczególnie częste w porównaniach (Hi 7,9) i gdy prawdy ogólne wyraża się przeczeniem (Ps 15,3 nn.).",
+    "<b>2)</b> W przypadku czynności lub stanów wyrażanych przez czasowniki stanu. Język chwyta tu nie to, że stan wyrażony przez czasownik trwa, lecz to, że jest to stan, który wszedł w pełne istnienie i urzeczywistnienie; stąd użycie perfectum: „Wiem, że będziesz królem” (1 Sm 24,21); „Nienawidzę wszystkich czyniących nieprawość” (§38, ćwiczenie); podobnie „pamiętam” (§16, ćwiczenie) itd.; przykłady: Rdz 6,13; 18,13; 27,14; 32,10; Lb 11,5; Pwt 12,31. Do tej klasy należy czasownik „być”, gdy wyraża się „jestem” itd.",
+    "<b>3)</b> Żywa wyobraźnia chętnie ujmuje rzeczy, które są w istocie przyszłe, zwłaszcza gdy ich zajście jest pewne, jako już dokonane i opisuje je w perfectum. Dzieje się to często przy składaniu obietnic lub gróźb oraz w języku umów, np. „Pole daję ci” (Rdz 23,11); „A jeśli nie, wezmę je” (1 Sm 2,16); przykłady: Rdz 4,23; 9,13; 17,20; Pwt 15,6; Rt 4,3. To użycie jest bardzo częste w podniosłym języku proroków, przed którymi przyszłość leżała tak jasna i pewna, że stawała się podstawą nowego wezwania (<i>perfectum prorockie</i>): Iz 9,5 nn.; 10,28 nn."
+   ],
+   "s": 129
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem.</b> Ponieważ język nie ma imiesłowu perfecti ani aorystu, samo perfectum bywa używane w zdaniach podrzędnych, które służą jako opisy przymiotnikowe lub imiesłowowe; takie zdania należy tłumaczyć imiesłowem. Użycie perfectum dla czynności chwilowych oraz dla nagłego, ostrego zajścia czynności wydaje się odmianą jego użycia z 2.3) (1 Sm 2,16).",
+   "s": 129
+  },
+  {
+   "t": "nagl",
+   "x": "II. Imperfectum"
+  },
+  {
+   "t": "p",
+   "x": "Imperfectum wyraża czynność pojmowaną jako wchodzącą w spełnienie lub zmierzającą ku spełnieniu.",
+   "s": 129
+  },
+  {
+   "t": "p",
+   "x": "<b>1.</b> Taka czynność może być: 1) czynnością pojedynczą, trwającą i niedokończoną w teraźniejszości (teraźniejszy), np. „Skądże przybywacie?” (Joz 9,8; przykłady: Wj 5,15; Sdz 17,9; Ps 2,4). Albo 2) czynnością pojedynczą trwającą w przeszłości, przy czym obie są pojmowane jako współczesne (<i>praesens praeteriti</i>) — w prozie głównie wtedy, gdy odcinek czasu, z którym czynność się pokrywa i któremu jest równoległa, jest wyraźnie określony partykułą „wtedy”, np. „Wtedy śpiewał Mojżesz” (Wj 15,1; przykłady: Pwt 4,41; Joz 8,30; 1 Krl 16,21).",
+   "s": 129
+  },
+  {
+   "t": "p",
+   "x": "<b>2.</b> Rodzaj postępu, czyli niedokończenia czynności, może polegać na jej częstym powtarzaniu: 1) albo w teraźniejszości, np. „Mówi się do dziś” (Rdz 22,14); „Weź z wszelkiego pokarmu, który się je” (§35, ćwiczenie). To użycie jest bardzo częste w porównaniach i w stwierdzeniach prawd ogólnych opartych na naturze rzeczy: „Mądry syn rozwesela ojca” (Prz 10,1; przykłady: Lb 11,12; Pwt 1,31; Sdz 10,4; 2 Sm 5,8; Ps 1,2 nn.; wielokrotnie w Księdze Przysłów). Albo 2) w przeszłości, np. „Tak czynił Hiob nieustannie” (Hi 1,5). To użycie jest bardzo częste (Rdz 2,6 „wznosiła się”; 6,4 „wchodzili”; Lb 11,5 „jadali”; 1 Sm 1,7; 2,19; Ps 95,10).",
+   "s": 130
+  },
+  {
+   "t": "p",
+   "x": "<b>3.</b> Imperfectum służy do wyrażania przyszłości — tego, co jest pojmowane jako wchodzące w spełnienie: 1) może to być przyszłość z punktu widzenia rzeczywistej teraźniejszości, np. „Proroka wzbudzi wam Pan” (Pwt 18,18; zob. §21, ćwiczenie); albo 2) przyszłość z jakiegokolwiek innego przyjętego punktu widzenia, np. „Wziął swego najstarszego syna, który miał królować po nim” (2 Krl 3,27).",
+   "s": 130
+  },
+  {
+   "t": "p",
+   "x": "<b>4.</b> Użycie z 3.2) można uznać za przejście do częstego użycia imperfectum, w którym służy ono do wyrażania tej klasy czynności zależnych i tych odcieni stosunku między czynami i myślami, dla których zwykle używamy trybów warunkowych (zwłaszcza potencjalnego). Takie czynności są ściśle przyszłe w odniesieniu do przyjętego punktu odniesienia, a proste imperfectum wystarcza do ich wyrażenia. Np. „Z każdego drzewa w ogrodzie możesz jeść” (§35, ćwiczenie); „Czy mogliśmy wiedzieć, że powie: Sprowadźcie waszego brata?” (§39, ćwiczenie); „Sześć dni będziesz pracował (musisz pracować)” (Wj 20,9); (dalszy ciąg przykładu — zob. skan)",
+   "s": 130
+  },
+  {
+   "t": "p",
+   "x": "<b>5.</b> Na tej samej zasadzie imperfectum idzie za partykułami wyrażającymi przejście, cel, skutek i podobne, jak „aby”, „żeby nie”, „że”. Czynności wprowadzone przez takie partykuły są ściśle następcze i przyszłe w stosunku do czegoś właśnie powiedzianego. Gdy jednak jest silne poczucie celu albo gdy ma być wyraźnie zaznaczony, używa się oczywiście trybów (§23), tak jak używa się ich do wyrażania tej klasy czynności przyszłych, które wyrażamy trybem życzącym itd.",
+   "s": 131
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> Podobnie jak perfectum, imperfectum jest bardzo często używane w zdaniach podrzędnych, które dają opisy przymiotnikowe lub imiesłowowe podmiotu zdania głównego. Sam imiesłów jest do tego celu używany bardzo mało.",
+   "s": 131
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> Trzeba przyjąć, że perfectum i imperfectum różnią się całkowicie znaczeniem i że jedno nigdy nie jest użyte za drugie ani na wyrażenie tego samego pojmowania czynności. Może się jednak łatwo zdarzyć, że o czynności można mieć dwa odrębne pojęcia, a więc wyrazić ją albo w perfectum, albo w imperfectum. Tak np. jakaś prawda ogólna może być pojmowana z jednej strony jako rzecz dokonana, wielokrotnie urzeczywistniona — i to pojęcie wyraża się perfectum (I.2.1); albo z drugiej strony jako rzecz niedokończona, wciąż się powtarzająca — i na wyrażenie takiego poglądu używa się imperfectum.",
+   "s": 131
+  },
+  {
+   "t": "p",
+   "x": "<b>III.</b> Formy konsekutywne mają tę samą rozmaitość użycia co formy proste: konsekutywne imperfectum odpowiada prostemu perfectum, a konsekutywne perfectum — prostemu imperfectum.",
+   "s": 131
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Co wyraża perfectum według Davidsona?",
+   "opcje": [
+    "czynność pojmowaną jako dokonaną",
+    "tylko czas przeszły",
+    "wyłącznie czynność przyszłą"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co to jest „perfectum doświadczenia”?",
+   "opcje": [
+    "perfectum wyrażające czynności często doświadczane lub obserwowane (np. wróbel znajduje dom)",
+    "perfectum czasownika stanu",
+    "perfectum w zdaniach warunkowych"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego czasowniki stanu często mają perfectum tam, gdzie po polsku jest czas teraźniejszy?",
+   "opcje": [
+    "bo podkreślają, że stan wszedł w pełne istnienie",
+    "bo nie mają imperfectum",
+    "bo są przechodnie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest „perfectum prorockie”?",
+   "opcje": [
+    "przyszłość pewna, ujęta jako już dokonana",
+    "przeszłość daleka",
+    "czynność chwilowa"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co wyraża imperfectum?",
+   "opcje": [
+    "czynność pojmowaną jako wchodzącą w spełnienie lub zmierzającą ku spełnieniu",
+    "czynność dokonaną",
+    "tylko rozkaz"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które z tych znaczeń należy do imperfectum?",
+   "opcje": [
+    "teraźniejszość, powtarzanie w przeszłości, przyszłość, potencjalność",
+    "wyłącznie przyszłość",
+    "wyłącznie teraźniejszość"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Za jakimi partykułami idzie imperfectum?",
+   "opcje": [
+    "wyrażającymi cel, skutek, przejście (np. „aby”, „żeby nie”)",
+    "wyrażającymi przeczenie",
+    "żadnymi"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak zwykle tłumaczy się zdania z perfectum lub imperfectum pełniące rolę opisu przymiotnikowego (brak imiesłowu perfecti)?",
+   "opcje": [
+    "imiesłowem",
+    "bezokolicznikiem",
+    "rozkaźnikiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czemu odpowiada konsekutywne imperfectum?",
+   "opcje": [
+    "prostemu perfectum",
+    "prostemu imperfectum",
+    "rozkaźnikowi"
+   ],
+   "ok": 0
+  }
+ ]
+}

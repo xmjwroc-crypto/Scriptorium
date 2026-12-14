@@ -1,0 +1,271 @@
+{
+ "id": "A10",
+ "par": "§10",
+ "tytul": "Akcenty. Metheg. Maqqef. Pauza. Qeri i Ketiw",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §10, s. 25–29",
+ "strony": [
+  35,
+  36,
+  37,
+  38,
+  39
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "1. Zastosowanie akcentów"
+  },
+  {
+   "t": "p",
+   "x": "Akcenty mają trzy zastosowania: (1) wskazują sylabę tonową; (2) są znakami logicznej interpunkcji, jak nasz przecinek itd.; (3) są wyrażeniami muzycznymi. W pierwszym przypadku są wskazówkami do wymowy poszczególnych wyrazów; w drugim — wskazówkami do sensu, będąc swego rodzaju komentarzem; w trzecim — wskazówkami do właściwego czytania całego tekstu, który jest rodzajem recytatywu, czyli kantylacji. Ostatnie zastosowanie oczywiście obejmuje dwa poprzednie.",
+   "s": 35
+  },
+  {
+   "t": "nagl",
+   "x": "2. Akcent poboczny (metheg) i ton"
+  },
+  {
+   "t": "p",
+   "x": "Akcent główny, czyli ton, pada zwykle na ostatnią sylabę wyrazu (§5.1); w jednej klasie rzeczowników (segolaty, §29) i w niektórych formach czasownika pada na przedostatnią.¹",
+   "s": 35
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Niektóre znaki akcentów stoją nad wyrazem, a niektóre pod nim; gdy są nad nim, znak stoi na początkowej spółgłosce sylaby akcentowanej; gdy pod — za samogłoską sylaby, z wyjątkiem cholem i szureq, gdy stoi pod spółgłoską. Gdy sylaba akcentowana zaczyna się dwiema spółgłoskami, znak stawia się na drugiej. Kilka znaków ma ograniczone położenie, np. początkowa lub końcowa litera wyrazu, i nie wskazuje sylaby tonowej. Więcej informacji w: Davidson, <i>Outlines of Hebrew Accentuation</i>.",
+   "s": 35
+  },
+  {
+   "t": "p",
+   "x": "a) Zgodnie z naturalnym rytmem języka sylaba bezpośrednio przed tonem ma „spadek”, a druga od tonu — pewien nacisk, czyli akcentowe „wzniesienie”. Aby zapobiec zaniedbaniu tego nacisku (anty-tonu), sylabę często oznaczano znakiem zwanym <b>metheg</b> („uzda”), małą pionową kreską. Sylaba otwarta najłatwiej bywa „przegnana” w pośpiechu, stąd: <b>druga pełna sylaba od tonu, jeśli jest otwarta, jest jednolicie oznaczana metheg</b>.",
+   "s": 35
+  },
+  {
+   "t": "p",
+   "x": "b) Gdy sylaba tonowa zaczyna się dwiema spółgłoskami, niewyraźna samogłoska pod pierwszą jest dostatecznie silna, by znieść akcentowy spadek, a poprzedzającą ją sylabę otwartą oznacza się metheg, np. <i>ʼā-khᵊ-lāh</i> (zjadła). W takich położeniach metheg wskazuje, że szewa jest wokalna, i w ten sposób służy do odróżnienia <i>a</i> od <i>o</i>, <i>i</i> od <i>ī</i> i <i>u</i> od <i>ū</i>; np. <i>ʼŏkh-lāh</i> (pokarm), <i>yi-rᵊʼū</i> (będą się bać), <i>yir-ʼū</i> (zobaczą).",
+   "s": 36
+  },
+  {
+   "t": "p",
+   "x": "Jeśli szewa wokalna w tym przypadku jest chatef, poprzedzająca samogłoska, choć krótka, ma taką wyraźność, że wymaga zachowania przez metheg.",
+   "s": 36
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Reguła stawiania metheg.</b> (1) Druga pełna sylaba od tonu, jeśli jest otwarta, otrzymuje metheg. (2) Przed szewą prostą pięć samogłosek długich <i>â î û ê ô</i> ma metheg, a przed szewą złożoną — wszystkie samogłoski mają metheg.",
+   "s": 36
+  },
+  {
+   "t": "p",
+   "x": "c) Jeśli druga od tonu jest sylabą zamkniętą, będzie wymawiana dostatecznie wyraźnie bez pomocy metheg; w takim przypadku, jeśli dalej od tonu jest sylaba otwarta, czuje się, że ona wymaga metheg, aby zapobiec zbyt pospiesznej wymowie (przykłady: Rdz 4,4; Ez 42,5).",
+   "s": 36
+  },
+  {
+   "t": "p",
+   "x": "d) Jeśli wyraz jest długi, już postawiony metheg można uznać za nowy ton i kolejny metheg może paść dwie sylaby od niego (przykład: Ez 42,5). Spójnik <i>i</i> (waw), będąc słabym dźwiękiem, bardzo rzadko otrzymuje metheg.²",
+   "s": 36
+  },
+  {
+   "t": "przyp",
+   "x": "² Powyższe reguły podają główne fakty o metheg. Wyniki bardzo pełnego badania masoreckich praw metheg przedstawił S. Baer w dwóch artykułach w Merx, <i>Archiv</i> (1869). Według Baera metheg bywa trzech rodzajów: <b>lekki</b> (zapewnia samogłoskom pełną szerokość brzmienia), <b>ciężki</b> (zapewnia sylabie jej szczególny nacisk) i <b>artykulacyjny</b> (zapewnia wyraźne wymówienie spółgłoski bez zlewania jej z inną). Lekki bywa zwykły (na drugiej sylabie od tonu, jeśli jest otwarta) lub stały (na pięciu samogłoskach długich przed szewą prostą i na wszystkich samogłoskach przed szewą złożoną). Przykłady ciężkiego: rodzajnik z pominiętym daghesz (§11 Rem. a), he pytajne (§49). Przykłady artykulacyjnego: Rdz 28,2 i in. Prawa te nie są przestrzegane w wydaniach drukowanych, lecz w wydaniach Baera (Rdz, Ps, Iz i in.).",
+   "s": 36
+  },
+  {
+   "t": "nagl",
+   "x": "3. System akcentów"
+  },
+  {
+   "t": "p",
+   "x": "System akcentów jest bardzo zawiły i w niektórych częściach niejasny. Wystarczy tu krótki zarys jego zastosowania jako środka interpunkcji.",
+   "s": 37
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Tekst jest podzielony na wersety (<i>pesuqim</i>), a koniec każdego wersetu oznacza znak <b>sof pasuq</b> („koniec wersetu”). Akcent na ostatnim wyrazie nazywa się <b>silluq</b>; jego znak jest podobny do metheg (Rdz 1,1).",
+    "Największą logiczną pauzę w obrębie wersetu wskazuje znak zwany <b>atnach</b> („oddech”, „spoczynek”) (Rdz 1,1).",
+    "Jeśli w wersecie są dwie wielkie pauzy, to największa lub najbliższa końca wersetu jest oznaczona atnach, a ta bliższa początku — znakiem zwanym <b>segolta</b> (Rdz 1,7).",
+    "Jeśli człon wyrazów leżący między silluq a atnach, albo między atnach a segolta, albo między atnach a początkiem wersetu (gdy brak segolty), wymaga podziału dość dużą pauzą, jest ona we wszystkich tych przypadkach oznaczona znakiem zwanym <b>zaqef qaton</b>, przypominającym szewę prostą postawioną nad wyrazem (Rdz 1,9).³",
+    "Akcentem rozdzielającym o mniejszej mocy niż zaqef jest <b>tifcha</b>, która oznacza pauzę wymaganą przez rytm jako przygotowanie do wielkich pauz silluq i atnach. Jej znak to kreska wygięta w tył (Rdz 1,1).",
+    "To są główne akcenty rozdzielające; zatrzymując się na nich, jak na znakach interpunkcyjnych w językach nowoczesnych, czytelnik odda sprawiedliwość sensowi. Jest jeszcze kilka rozdzielających o mniejszej sile. Jest też wiele akcentów łączących, zwanych „sługami” rozdzielających — akcentów stawianych na wyrazach stojących bezpośrednio przed wyrazami z rozdzielającymi i z nimi ściśle związanych. Z różnorodności znaków łączących zdaje się wynikać, że miały znaczenie muzyczne; w przeciwnym razie jeden znak łączący mógłby służyć wszystkim rozdzielającym. Dwa najczęstsze łączące to <b>merkha</b>, która służy silluq i tifcha, oraz <b>munach</b>, który służy atnach i zaqef (zob. Rdz 1,1–2).",
+    "Księgi Hioba, Przysłów i Psalmów mają akcentuację w pewnych względach odmienną, zwaną <b>poetycką</b>. Koniec wersetu oznaczają, jak w prozie, silluq i sof pasuq; również wielka pauza przed końcem — atnach; ale nie jest to największa pauza w wersecie — jest nią ta bliższa początku, oznaczona znakiem zwanym <b>merkha mahpakh</b> lub <b>ole veyored</b> (Ps 1,1)."
+   ],
+   "s": 37
+  },
+  {
+   "t": "przyp",
+   "x": "³ Znak zwany <i>zaqef gadol</i>, o tej samej mocy rozdzielającej, używa się, gdy jego wyraz jest jedynym wyrazem w członie akcentowym.",
+   "s": 37
+  },
+  {
+   "t": "skan",
+   "x": "Przykłady hebrajskie z Rdz 1,1; 1,7; 1,9 i Ps 1,1 z zaznaczonymi akcentami — zob. skan s. 27–28.",
+   "s": 37
+  },
+  {
+   "t": "nagl",
+   "x": "4. Maqqef („łącznik”)"
+  },
+  {
+   "t": "p",
+   "x": "Częścią mechanizmu akcentowego czy rytmicznego jest <b>maqqef</b>, czyli łącznik, który wiąże dwa lub więcej wyrazów razem. Znak ten wskazuje, że wszystkie wyrazy tak połączone wymawia się w rytmicznym czytaniu jak jeden wyraz. Następowanie po sobie dwóch sylab akcentowanych jest sprzeczne z rytmem, a tego połączenia unika się przez zlanie kilku wyrazów w jeden. Wszystkie wyrazy połączone maqqefem tracą akcenty z wyjątkiem ostatniego, a w konsekwencji ich samogłoski długie, jeśli są zmienne, stają się krótkie (§5.3); np. <i>kol-hā-ʻām</i> („cały lud”, por. §3, końcowa uwaga).⁴",
+   "s": 38
+  },
+  {
+   "t": "przyp",
+   "x": "⁴ Samogłoski niezmiennie długie bywają zwykle oznaczone metheg.",
+   "s": 38
+  },
+  {
+   "t": "nagl",
+   "x": "5. Pauza"
+  },
+  {
+   "t": "p",
+   "x": "Wielkie pauzy opisane wyżej (pkt 3) naturalnie towarzyszą pewnym zmianom zwykłej wokalizacji. Na ogół tylko dwa największe akcenty prozy (silluq — oznaczający koniec — i atnach — oznaczający środek wersetu) oraz trzy największe poetyckie wprowadzają samogłoski w <b>pauzę</b>. Skutki są głównie następujące:",
+   "s": 38
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Samogłoska krótka pod tonem staje się długą; a jeśli krótka samogłoska powstała z innej przez odchylenie, pojawia się długa samogłoska pierwotnego dźwięku.",
+    "Czasem ton przesuwa się z ostatniej sylaby na przedostatnią, która ulega wydłużeniu, jeśli była krótka.",
+    "Chyba najczęstszym skutkiem pauzy jest coś, co wygląda na połączenie a i b. W formach czasownikowych z wokalną szewą przed tonem ta szewa staje się długą tonową samogłoską pierwotnego dźwięku, którego miejsce zajmowała, a ton przesuwa się na nią, np. „zamieszkała” w pauzie. Kilka form rzeczownikowych idzie tą samą drogą (zob. §45)."
+   ],
+   "s": 38
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem.</b> Szewa przed sufiksem <i>-khā</i> staje się <i>e</i>. W niektórych przypadkach ciężar pauzy podwaja spółgłoskę (Sdz 5,7); widać też upodobanie do ostrego <i>ā</i> w sylabach pauzalnych.",
+   "s": 39
+  },
+  {
+   "t": "nagl",
+   "x": "6. Qeri i Ketiw („czytane” i „pisane”)"
+  },
+  {
+   "t": "p",
+   "x": "<b>Ketiw</b> to tekst spółgłoskowy, jaki leżał przed punktatorami, uważany za nienaruszalny. Gdy jednak z jakiegokolwiek powodu — gramatycznego lub przyzwoitości — punktatorzy woleli inne czytanie, samogłoski tego czytania wstawiali pod Ketiw w tekście, a spółgłoski, które nie mogły znaleźć miejsca w tekście, umieszczali na marginesie. To zalecane czytanie to <b>Qeri</b>. Uwagę na margines zwraca małe kółko nad Ketiw (przykład: Rdz 24,14 — zamiast formy męskiej z tekstu ma być czytana forma żeńska).",
+   "s": 39
+  },
+  {
+   "t": "red",
+   "x": "§10 kończy Część I podręcznika Davidsona („O dźwiękach i pisowni”). Następna część („O wyrazach i formach”) zaczyna się od rodzajnika (§11)."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "para",
+   "pyt": "Dopasuj akcent do jego zastosowania w wersecie.",
+   "pary": [
+    [
+     "sof pasuq",
+     "koniec wersetu"
+    ],
+    [
+     "silluq",
+     "akcent ostatniego wyrazu wersetu"
+    ],
+    [
+     "atnach",
+     "największa pauza w obrębie wersetu"
+    ],
+    [
+     "segolta",
+     "druga wielka pauza, bliżej początku"
+    ]
+   ]
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie trzy zastosowania mają akcenty?",
+   "opcje": [
+    "wskazują sylabę tonową, są znakami interpunkcji, są wyrażeniami muzycznymi",
+    "tylko wskazują sylabę tonową",
+    "tylko oddają samogłoski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Gdzie stawia się metheg (reguła podstawowa)?",
+   "opcje": [
+    "na drugiej pełnej sylabie od tonu, jeśli jest otwarta",
+    "na ostatniej sylabie wyrazu",
+    "pod każdą spółgłoską"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza słowo <i>metheg</i> (wg Davidsona)?",
+   "opcje": [
+    "uzda",
+    "oddech",
+    "łącznik",
+    "spoczynek"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co robi maqqef?",
+   "opcje": [
+    "łączy wyrazy tak, że czyta się je jak jeden wyraz; wszystkie oprócz ostatniego tracą akcent",
+    "oddziela wyrazy",
+    "oznacza koniec wersetu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z samogłoską długą zmienną w wyrazie, który traci akcent przez maqqef?",
+   "opcje": [
+    "staje się krótka",
+    "zostaje bez zmian",
+    "znika"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które akcenty prozy wprowadzają samogłoski w pauzę?",
+   "opcje": [
+    "silluq i atnach",
+    "wszystkie akcenty",
+    "tylko zaqef"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co to jest Ketiw?",
+   "opcje": [
+    "tekst spółgłoskowy („pisane”), uważany za nienaruszalny",
+    "zalecane czytanie podane na marginesie",
+    "rodzaj akcentu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co to jest Qeri?",
+   "opcje": [
+    "zalecane czytanie podane na marginesie („czytane”)",
+    "tekst spółgłoskowy",
+    "rodzaj szewy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które księgi mają akcentuację poetycką?",
+   "opcje": [
+    "Hioba, Przysłów i Psalmów",
+    "Rodzaju, Wyjścia i Kapłańska",
+    "Izajasza i Jeremiasza"
+   ],
+   "ok": 0
+  }
+ ]
+}

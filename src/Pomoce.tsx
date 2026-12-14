@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import Miary from "./MiaryPanel";
+import Kurs from "./Kurs";
 
-type Item = { id: string; group: "Mapy" | "Modele 3D" | "Tabele"; title: string; sub: string; src: string };
+type Item = { id: string; group: "Mapy" | "Modele 3D" | "Tabele" | "Kursy"; title: string; sub: string; src: string };
 
 // Pliki leżą w public/pomoce/ (kopiowane do aplikacji przy budowaniu)
 const ITEMS: Item[] = [
@@ -11,6 +12,7 @@ const ITEMS: Item[] = [
   { id: "swiatynia", group: "Modele 3D", title: "Świątynia Jerozolimska za Heroda", sub: "Interaktywny model 3D: obracanie, opisy miejsc, przekrój Przybytku", src: "/pomoce/swiatynia/index.html" },
   { id: "kafarnaum", group: "Modele 3D", title: "Dom z Kafarnaum", sub: "Galilejski dom z płaskim dachem; animacja uzdrowienia paralityka (Mk 2,1–12)", src: "/pomoce/kafarnaum/index.html" },
   { id: "arcykaplan", group: "Modele 3D", title: "Strój arcykapłana", sub: "Szaty z Wj 28: ubieranie warstwa po warstwie, pektorał z 12 kamieniami, Jom Kipur", src: "/pomoce/arcykaplan/index.html" },
+  { id: "kurs-heb", group: "Kursy", title: "Hebrajski biblijny", sub: "Kurs na podstawie A. B. Davidsona, An Introductory Hebrew Grammar (tłumaczenie, ćwiczenia, quizy)", src: "" },
   { id: "miary", group: "Tabele", title: "Miary, wagi i monety", sub: "Tabele z odpowiednikami współczesnymi i przelicznik (np. „2 talenty”)", src: "" },
 ];
 
@@ -25,6 +27,7 @@ export default function Pomoce({ onClose }: { onClose: () => void }) {
   const item = ITEMS.find((i) => i.id === id)!;
   const isModel = item.group === "Modele 3D";
   const isTable = item.group === "Tabele";
+  const isKurs = item.group === "Kursy";
   const scroller = useRef<HTMLDivElement>(null);
   const drag = useRef<{ x: number; y: number; sl: number; st: number } | null>(null);
 
@@ -59,7 +62,7 @@ export default function Pomoce({ onClose }: { onClose: () => void }) {
         </div>
         <div className="modal-body">
           <nav className="modal-nav pomoce-nav">
-            {(["Mapy", "Modele 3D", "Tabele"] as const).map((g) => (
+            {(["Mapy", "Modele 3D", "Tabele", "Kursy"] as const).map((g) => (
               <div key={g}>
                 <div className="pomoce-group">{g}</div>
                 {ITEMS.filter((i) => i.group === g).map((i) => (
@@ -74,7 +77,7 @@ export default function Pomoce({ onClose }: { onClose: () => void }) {
                 <strong>{item.title}</strong>
                 <div className="muted small">{item.sub}</div>
               </div>
-              {!isModel && !isTable && (
+              {!isModel && !isTable && !isKurs && (
                 <div className="pomoce-zoom">
                   {ZOOMS.map((z) => (
                     <button key={z.label} className={`btn ${zoom === z.v ? "on" : ""}`} onClick={() => setZoom(z.v)}>{z.label}</button>
@@ -82,7 +85,9 @@ export default function Pomoce({ onClose }: { onClose: () => void }) {
                 </div>
               )}
             </div>
-            {isTable ? (
+            {isKurs ? (
+              <Kurs id="hebrajski" />
+            ) : isTable ? (
               <div className="pomoce-scroll"><Miary /></div>
             ) : isModel ? (
               <iframe key={item.id} className="pomoce-frame" src={item.src} title={item.title} onLoad={onFrameLoad} />

@@ -1,0 +1,171 @@
+{
+ "id": "B04",
+ "par": "§14",
+ "tytul": "Przyimki niedzielne",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §14, s. 35–37",
+ "strony": [
+  45,
+  46,
+  47
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "<b>1.</b> Przyimki i podobne wyrazy w hebrajskim są zwykle rzeczownikami, czasem całymi, lecz częściej zużytymi i fragmentarycznymi. Trzy poniższe fragmenty używane jako przyimki są — jak rodzajnik — niedzielnie przedrostkami wyrazów:",
+   "s": 45
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przyimek",
+    "Znaczenie"
+   ],
+   "w": [
+    [
+     "<h>בְּ</h>",
+     "w, przez, z; lokalny i instrumentalny"
+    ],
+    [
+     "<h>כְּ</h>",
+     "jak, niczym"
+    ],
+    [
+     "<h>לְ</h>",
+     "do, ku, dla; znak celownika i bezokolicznika"
+    ]
+   ],
+   "opis": "Trzy przyimki niedzielne.",
+   "s": 45
+  },
+  {
+   "t": "lista",
+   "x": [
+    "<b>a)</b> Zwykła punktacja tych lekkich fragmentów to szewa prosta.",
+    "<b>b)</b> Przed inną szewą ta szewa staje się hireq (wg §6.2 d), tworząc sylabę półotwartą.",
+    "<b>c)</b> Przed chatef szewa staje się odpowiednią samogłoską krótką (wg §8.3): np. „do lwa” — <h>לַאֲרִי</h> (zamiast <h>לְאֲרִי</h>).",
+    "<b>d)</b> Przed akcentem przyimek, wpadając w przedton, często ma długie tonowe qamec (§6.2 b), np. „do wody” (przykład w skanie).",
+    "<b>e)</b> W wyrazach z rodzajnikiem słabe He zwykle oddaje swą samogłoskę przyimkowi i znika (wg §9.2), np. <h>לָעָם</h> „do ludu”."
+   ],
+   "s": 45
+  },
+  {
+   "t": "p",
+   "x": "<b>2.</b> Krótki wyraz <h>מִן</h>, używany jako przyimek w znaczeniu „z, od, spośród”, jest także zużytym rzeczownikiem i zwykle używa się go jako partykuły niedzielnej.",
+   "s": 46
+  },
+  {
+   "t": "lista",
+   "x": [
+    "<b>a)</b> Słabe <i>n</i>, jak w innych językach, asymiluje się do następnej spółgłoski, która zostaje podwojona, np. <h>מִמַּיִם</h> „z wody”.",
+    "<b>b)</b> Przed gardłowymi krótka samogłoska rozszerza się w sylabie otwartej do odpowiedniej długiej tonowej, np. <h>מֵעֵץ</h> „z drzewa” (§8.4); czasem pozostaje hireq (§8.4 Rem.).",
+    "<b>c)</b> Przed rodzajnikiem albo stosuje się b), albo — częściej — przyimek dołącza się w całości do wyrazu za pomocą maqqef: <h>מִן־הָעֵץ</h> lub <h>מֵהָעֵץ</h> „z drzewa”."
+   ],
+   "s": 46
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem.</b> Przyimek bywa czasem spotykany w całej formie także w innych przypadkach.",
+   "s": 46
+  },
+  {
+   "t": "skan",
+   "x": "Lista słówek na końcu §14 (s. 36–37) i zdania hebrajskie do przetłumaczenia na angielski — zob. skan. Poniżej zdania do przetłumaczenia na hebrajski.",
+   "s": 47
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Do lwa. Człowiek napisał w księdze. Bóg dał kobietę człowiekowi za żonę. Rano. W tych niebiosach. W ziemi. W tym dniu. W wysokim pałacu.",
+    "Lew zawołał jak osioł. Bóg nazwał firmament niebem, a suchą ziemię nazwał ziemią. Dał miecz królowi. Człowiek jest prochem z ziemi. Zjadł z drzewa.",
+    "Mądry lud odpoczął w siódmym dniu. Do prochu. W bólu. Na wysokiej górze."
+   ],
+   "s": 47
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "para",
+   "pyt": "Dopasuj przyimki niedzielne do znaczeń.",
+   "pary": [
+    [
+     "<h>בְּ</h>",
+     "w, przez"
+    ],
+    [
+     "<h>כְּ</h>",
+     "jak"
+    ],
+    [
+     "<h>לְ</h>",
+     "do, dla"
+    ],
+    [
+     "<h>מִן</h>",
+     "z, od"
+    ]
+   ]
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest zwykła punktacja przyimków <h>בְּ</h>, <h>כְּ</h>, <h>לְ</h>?",
+   "opcje": [
+    "szewa prosta",
+    "pathah",
+    "qamec",
+    "hireq"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z szewą przyimka przed inną szewą?",
+   "opcje": [
+    "staje się hireq",
+    "znika",
+    "staje się qamec"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z szewą przyimka przed chatef?",
+   "opcje": [
+    "staje się odpowiednią samogłoską krótką",
+    "pozostaje bez zmian",
+    "znika"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się ze słabym <i>n</i> w <h>מִן</h> przed spółgłoską?",
+   "opcje": [
+    "asymiluje się i podwaja następną spółgłoskę",
+    "pozostaje bez zmian",
+    "zamienia się w <h>ה</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak wygląda przyimek „z” przed rodzajnikiem?",
+   "opcje": [
+    "<h>מִן־</h> z maqqef lub <h>מֵ</h> z wydłużeniem",
+    "zawsze <h>מִ</h> bez zmian",
+    "<h>לְ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z He rodzajnika po przyimku <h>בְּ</h>, <h>כְּ</h>, <h>לְ</h>?",
+   "opcje": [
+    "zwykle znika, oddając samogłoskę przyimkowi",
+    "zostaje i podwaja następną spółgłoskę",
+    "zamienia się w <h>ו</h>"
+   ],
+   "ok": 0
+  }
+ ]
+}

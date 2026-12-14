@@ -1,0 +1,147 @@
+{
+ "id": "G03",
+ "par": "§48",
+ "tytul": "Liczebniki",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §48, s. 123–125",
+ "strony": [
+  133,
+  134,
+  135
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "1. Liczebniki główne"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1) Liczebnik „jeden” jest przymiotnikiem zgadzającym się w rodzaju z rzeczownikiem i stojącym, jak inne przymiotniki, po nim, np. „jeden człowiek”.",
+    "2) Liczba „dwa” jest rzeczownikiem i zgadza się w rodzaju ze słowem, które liczy, np. „dwóch mężczyzn”, „dwie kobiety”.",
+    "3) Pozostałe liczebniki są rzeczownikami i nie zgadzają się w rodzaju z wyrazami, które liczą: formalnie żeński idzie z rzeczywiście męskim rzeczownikiem i odwrotnie, np. „trzej synowie”, „trzy córki”.",
+    "4) Dziesiątki są liczbą mnogą jednostek, z wyjątkiem „dwudziestu”, które jest liczbą mnogą „dziesięciu”, gdyż dla „dwa” jest osobny wyraz.",
+    "5) Liczebniki 2–10, które są rzeczownikami, stoją najczęściej w stanie construct przed wyrazem, który liczą (zob. wyżej 2 i 3); mogą też być użyte w apozycji z wyrazem, i wtedy stoją albo przed nim, albo — głównie w późniejszym stylu — po nim. Pozostałe liczebniki, tj. od 11 do 19 i dziesiątki, używa się tylko w apozycji z wyrazem, i stoją głównie przed nim, choć czasem po nim.",
+    "6) Jednostki wymagają liczonego rzeczownika w liczbie mnogiej; dziesiątki zwykle biorą rzeczownik w liczbie pojedynczej, gdy stoją przed nim, a zawsze w mnogiej, gdy po nim (Rdz 32,15.16). Liczby od 11 do 19 biorą zwykle liczbę mnogą, z wyjątkiem kilku pospolitych rzeczowników jak „dzień”, „człowiek”, „rok” i rzeczowników zbiorowych.",
+    "7) W liczbach złożonych z dziesiątek i jednostek, jak 23, kolejność może być „trzy i dwadzieścia”, np. „sześćdziesiąt dwa lata” (Rdz 5,20), ale także „dwadzieścia i trzy” (Sdz 10,2); czasem rzeczownik powtarza się przy obu członach, np. „pięć lat i siedemdziesiąt lat” = 75 lat (Rdz 12,4), albo „dwadzieścia siedem lat” (Rdz 23,1)."
+   ],
+   "s": 133
+  },
+  {
+   "t": "skan",
+   "x": "<b>Tabela liczebników głównych</b>: 1–10 (z rzeczownikiem męskim i żeńskim, absolutny i construct), 11–13, dziesiątki 20–90, 100, 200, 300, 400, 1000, 2000, 3000, 4000, 10 000, 20 000 — Formy hebrajskie — zob. skan obok.",
+   "s": 134
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> Jednostki po „dwa” są rzeczownikami abstrakcyjnymi rodzaju żeńskiego, a ponieważ męski jest zwykłym rodzajem rzeczowników, połączenie obu powoduje pozorną niezgodność rodzaju. Rzadszy rodzaj męski liczebnika łączył się z rzadszym żeńskim w rzeczowniku.",
+   "s": 134
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> Wyraz „sto” może być użyty w construct albo w absolutnym w liczbie pojedynczej; w dualu i mnogiej tylko w absolutnym. Wyraz „tysiąc” bywa używany w construct nawet w liczbie mnogiej.",
+   "s": 135
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. c.</b> Formy „miriada” (10 000) nie spotyka się z liczebnikiem przed nią; inne formy używa się w liczbie pojedynczej lub mnogiej: „cztery miriady” lub „miriady”.",
+   "s": 135
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. d.</b> Dual żeński liczebnika wyraża powtórzenie: „siedem razy” (Rdz 4,24). Niektóre biorą sufiksy: „my dwaj”, „oni trzej” itd.",
+   "s": 135
+  },
+  {
+   "t": "nagl",
+   "x": "2. Liczebniki porządkowe"
+  },
+  {
+   "t": "p",
+   "x": "Liczebniki porządkowe od 1 do 10 są przymiotnikami i buduje się je w zwykły sposób. Powyżej 10 używa się liczebników głównych także jako porządkowych. Porządkowe to: pierwszy (ż.), drugi, trzeci, czwarty, piąty, szósty, siódmy, ósmy, dziewiąty, dziesiąty (formy hebrajskie — zob. skan s. 125).",
+   "s": 135
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jak zachowuje się liczebnik „jeden” względem rzeczownika?",
+   "opcje": [
+    "jest przymiotnikiem zgadzającym się w rodzaju i stojącym po rzeczowniku",
+    "jest rzeczownikiem w construct",
+    "nie zgadza się w rodzaju"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak zachowuje się „dwa”?",
+   "opcje": [
+    "jest rzeczownikiem i zgadza się w rodzaju z liczonym",
+    "nie zgadza się w rodzaju",
+    "jest przymiotnikiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak zachowują się liczebniki 3–10 pod względem rodzaju?",
+   "opcje": [
+    "nie zgadzają się w rodzaju z liczonym (formalnie żeński z męskim)",
+    "zgadzają się zawsze",
+    "są bezrodzajowe"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym są dziesiątki (poza „dwadzieścia”)?",
+   "opcje": [
+    "liczbą mnogą jednostek",
+    "liczbą pojedynczą jednostek",
+    "dualem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakiej liczby rzeczownika wymagają jednostki?",
+   "opcje": [
+    "mnogiej",
+    "pojedynczej",
+    "dualu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest „dwadzieścia”?",
+   "opcje": [
+    "liczbą mnogą „dziesięciu”",
+    "liczbą mnogą „dwóch”",
+    "dualem „dziesięciu”"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co wyraża żeński dual liczebnika (Rem. d)?",
+   "opcje": [
+    "powtórzenie („siedem razy”)",
+    "rodzaj męski",
+    "stopień najwyższy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakich liczebników używa się jako porządkowych powyżej 10?",
+   "opcje": [
+    "głównych",
+    "specjalnych form",
+    "żadnych"
+   ],
+   "ok": 0
+  }
+ ]
+}

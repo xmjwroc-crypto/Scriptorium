@@ -1,0 +1,72 @@
+{
+ "id": "A04",
+ "par": "§4",
+ "tytul": "Zbieżność wokalizacji masoreckiej i tekstowej",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §4, s. 10",
+ "strony": [
+  22
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "Przypuszcza się, że masoreci powstrzymywali się od jakiejkolwiek zmiany pisanego tekstu spółgłoskowego. Rudymentarny system samogłoskowy wyrażony przez litery samogłoskowe pozostał nietknięty. Zarazem ich własny system nie był zwykłym uzupełnieniem tamtego, lecz czymś kompletnym samym w sobie. Zdarza się więc, że we wszystkich tych przypadkach, w których samogłoska tekstowa już istniała, jest teraz <b>podwójna wokalizacja</b>: tekstowa i masorecka. Gdy obecna jest litera spółgłoskowa, mówi się, że sylaba jest zapisana <b>pełnie</b> (<i>scriptio plena</i>); gdy jej brak — że jest zapisana <b>defektywnie</b>. Zob. też §9.",
+   "s": 22
+  },
+  {
+   "t": "uwaga",
+   "x": "Gdy samogłoski są zapisane pełnie, punkt masorecki stoi na swoim właściwym miejscu pod spółgłoską, po której następuje, z wyjątkiem cholem, które umieszcza się nad waw, np. <i>bîn, bên, bôn</i>.",
+   "s": 22
+  },
+  {
+   "t": "skan",
+   "x": "Ćwiczenie z podręcznika: zapisz słowa z ćwiczenia §2 zarówno z samogłoskami masoreckimi, jak i tekstowymi. Ćwiczenie na s. 10 (transliteracja słów hebrajskich) — zob. skan.",
+   "s": 22
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Gdy litera samogłoskowa (np. waw lub jod) jest obecna w sylabie, mówimy, że sylaba jest zapisana…",
+   "opcje": [
+    "pełnie (<i>scriptio plena</i>)",
+    "defektywnie",
+    "fonetycznie",
+    "w pauzie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Gdy litery samogłoskowej brak, sylaba jest zapisana…",
+   "opcje": [
+    "defektywnie",
+    "pełnie",
+    "podwójnie",
+    "akcentowo"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Skąd bierze się „podwójna wokalizacja” w tekście?",
+   "opcje": [
+    "z obecności samogłoski tekstowej (litery) i masoreckiego znaku w tym samym miejscu",
+    "z dwóch różnych tradycji czytania",
+    "z błędów kopistów"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Gdzie stawia się cholem, gdy samogłoska jest zapisana pełnie?",
+   "opcje": [
+    "nad waw",
+    "pod waw",
+    "po lewej stronie wyrazu",
+    "nad poprzednią literą"
+   ],
+   "ok": 0
+  }
+ ]
+}

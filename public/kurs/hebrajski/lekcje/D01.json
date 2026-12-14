@@ -1,0 +1,203 @@
+{
+ "id": "D01",
+ "par": "§20",
+ "tytul": "Czasownik: rdzeń, czasy, tryby, perfectum",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §20, s. 51–54",
+ "strony": [
+  61,
+  62,
+  63,
+  64
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "<b>1. Rdzeń.</b> Za rdzeń czasownika uważa się 3. osobę l. poj. rodzaju męskiego perfectum formy prostej (§15.2). Ta forma nazywa się <b>Qal</b>, „lekka”, w odróżnieniu od wszystkich innych form, które są <b>ciężkie</b>, ponieważ obciążają je dodatkowe litery fleksyjne.",
+   "s": 61
+  },
+  {
+   "t": "p",
+   "x": "<b>2. Czasy.</b> Czasownik nie ma ściśle mówiąc czasów. Ma dwie formy, które wyrażają nie czas, lecz rodzaj czynności: jedna wyraża czynność dokonaną i nazywa się <b>perfectum</b>, druga czynność niedokonaną i nazywa się <b>imperfectum</b>.",
+   "s": 62
+  },
+  {
+   "t": "p",
+   "x": "Perfectum obejmuje wszystkie czasy przeszłe innych języków, jak perfectum i plusquamperfectum (oznajmujące i łączne) oraz futurum exactum. Imperfectum obejmuje wszystkie czasy niedokonane, np. teraźniejszy (zwłaszcza dla prawd ogólnych), klasyczne imperfectum i przyszły. Pierwszą formę często nazywa się praeteritum, a drugą futurum, lecz te nazwy właściwe są czasom i są zbyt ograniczone.",
+   "s": 62
+  },
+  {
+   "t": "p",
+   "x": "<b>3. Tryby.</b> Zarówno perfectum, jak imperfectum mogą być oznajmujące; tryby podmiotowe (łączny, życzący itd.) wyraża się na ogół imperfectum i jego modyfikacjami (§23). Poza tym jest rozkaźnik, również pochodzący od imperfectum. Są też dwie formy bezokolicznika, zwane <b>absolutną</b> i <b>construct</b>, przy czym ta druga jest gerundium.",
+   "s": 62
+  },
+  {
+   "t": "p",
+   "x": "<b>4. Stopnie idei pnia.</b> Idea (znaczenie) pnia czasownika występuje w trzech stanach, czyli stopniach: <b>prostym</b> (np. jeść), <b>intensywnym</b> (np. jeść dużo, często, łapczywie) oraz <b>ekstensywnym, czyli kauzatywnym</b>, rozciągającym czynność na drugiego sprawcę (np. dać jeść, nakarmić). Każdy z tych trzech stanów występuje w trzech stronach: czynnej, biernej oraz średniej, czyli zwrotnej, choć niektórych części już nie ma. (Schemat siedmiu form — zob. skan s. 52.)",
+   "s": 62
+  },
+  {
+   "t": "p",
+   "x": "<b>5. Koniugacje.</b> To, co w innych językach nazywa się koniugacjami, nie istnieje. Różne klasy czasowników nieregularnych, czyli słabych, najbardziej odpowiadają koniugacjom. Wymienione siedem form to wszystko wyrostki pierwotnego pnia prostego, który podlega pewnej modyfikacji, spółgłoskowej lub samogłoskowej, by je wytworzyć.",
+   "s": 63
+  },
+  {
+   "t": "p",
+   "x": "<b>6. Fleksja.</b> Fleksja wyrażająca osobę odbywa się przez połączenie znaczących części zaimka osobowego z pniem (§12 i §15.2). Najpierw bierze się 3. osobę l. poj., jako najprostszą, potem 2., a wreszcie 1. W czynności dokonanej wysuwa się na pierwszy plan raczej sama czynność niż sprawca; dlatego w perfectum pień stoi przed oznaczeniami osoby. W imperfectum, czyli czynności trwającej, wyraźniejszy jest sprawca i modyfikację osobową dodaje się z przodu.",
+   "s": 63
+  },
+  {
+   "t": "skan",
+   "x": "<b>Perfectum</b> — paradygmat w liczbie pojedynczej i mnogiej (3 m., 3 ż., 2 m., 2 ż., 1 wsp.): Tabele i formy hebrajskie tej lekcji — zob. skan obok.",
+   "s": 63
+  },
+  {
+   "t": "p",
+   "x": "Końcówki <i>tem, ten</i> są ciężkie i odbierając akcent, niszczą długą tonową samogłoskę pierwszej sylaby (§6.2 c). Wielkie znaczenie mają dodatki samogłoskowe <i>a, i, u</i>, które ujawniają osobliwość czasownika: w fleksji czasownika z dodatkami samogłoskowymi samogłoski <i>a, e, ō</i> w sylabie tonowej ulegają utracie, tzn. stają się wokalną szewą (§6 Rem. c, s. 17).",
+   "s": 63
+  },
+  {
+   "t": "przyp",
+   "x": "(Początek przypisu — zob. skan) „… formacje, które mogą mieć nawet stronę bierną; jednocześnie ze względu na znaczenie tych form nic dziwnego, że zajmują one miejsce strony biernej, którą zupełnie wyparły w aramejskim i etiopskim. Powyższy schemat, choć jest dostosowaniem do metod zachodnich, nie jest więc zupełnie bez podstaw nawet w użyciu semickim.”",
+   "s": 63
+  },
+  {
+   "t": "nagl",
+   "x": "Użycie perfectum"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "a) aoryst (przeszły): <i>zabił</i>;",
+    "b) perfectum: <i>zabił, (już) zabił</i>;",
+    "c) plusquamperfectum: <i>był zabił</i>;",
+    "d) futurum exactum: <i>zabije (będzie miał zabite)</i> (zob. §40)."
+   ],
+   "s": 64
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem.</b> Zamiast żeńskiego <i>-āh</i> może się czasem trafić pierwotne <i>-ath</i> (§16 Rem. b; Pwt 32,36); zamiast <i>t</i> w 2. os. ż. l. poj. czasem <i>ti</i> (§12 Rem. b), zwłaszcza u Jeremiasza i Ezechiela (np. Jr 2,33; 3,4.5; także 2,20 — przy właściwym czytaniu). Pisownię pełną w 2. os. m. l. poj. widać w Rdz 31,30 i Ml 2,14. Por. §31. Zamiast końcówki 3. os. l. mn. bywa <i>-ūn</i> w dwóch–trzech przypadkach (Pwt 8,3.16; Iz 26,16). W pauzie — zob. §10.5.",
+   "s": 64
+  },
+  {
+   "t": "p",
+   "x": "<b>Słówka (s. 54):</b> przymierze, ustawa, koniec (potomstwo), serafin, upaść, palić się, latać, zapomnieć, do, do mnie, do was, oto. (Formy hebrajskie — zob. skan.)",
+   "s": 64
+  },
+  {
+   "t": "nagl",
+   "x": "Ćwiczenie (do przetłumaczenia na hebrajski; zdania hebrajskie dla tłumaczenia — zob. skan s. 54)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Nie zachowaliście moich słów. Kobieta stanęła przed królem. Ogień Boży spadł z nieba. Bóg umieścił światła na sklepieniu nieba. Wszystkie ryby morza zginęły w wodach. Wszyscy mężczyźni polegli od miecza. Niebiosa niebios są Boże, a ziemię dał synom ludzkim. Upadłeś, miasto, w sercu morza. Zachowałeś serca tego ludu od wszelkiego zła. Zachowałem swój język od złych słów. To są przysłowia mądrego króla Izraela.",
+    "Usłyszeliśmy jego głos z jego świątyni. Ich twarze upadły. Oparliśmy nasze ręce na jej głowie. Błogosławieństwo Jehowy niech będzie nad twoimi dziećmi (synami). Siedzieliśmy nad wodami wielkich rzek. Spaliliście ich miasto w ogniu. Nie zachowaliście mojego prawa i moich wyroków. Urodziła mężowi syna na jego starość. Zapomnieliście moich słów i przysłów moich warg. Dnia siódmego Bóg odpoczął od dzieła, które uczynił."
+   ],
+   "s": 64
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza nazwa Qal?",
+   "opcje": [
+    "„lekka” — forma prosta, w odróżnieniu od „ciężkich” form obciążonych literami fleksyjnymi",
+    "„ciężka” — forma intensywna",
+    "„bierna”"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co wyrażają dwie formy czasownika hebrajskiego według Davidsona?",
+   "opcje": [
+    "rodzaj czynności (dokonana / niedokonana), a nie czas",
+    "dokładny czas gramatyczny",
+    "tylko stronę czynną i bierną"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się forma wyrażająca czynność dokonaną?",
+   "opcje": [
+    "perfectum",
+    "imperfectum",
+    "rozkaźnik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie są trzy stopnie idei pnia?",
+   "opcje": [
+    "prosty, intensywny, ekstensywny (kauzatywny)",
+    "czynny, bierny, zwrotny",
+    "perfectum, imperfectum, rozkaźnik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie są trzy strony (voices) czasownika?",
+   "opcje": [
+    "czynna, bierna, średnia (zwrotna)",
+    "prosta, intensywna, kauzatywna",
+    "absolutna, construct, gerundium"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie dwie formy bezokolicznika wymienia Davidson?",
+   "opcje": [
+    "absolutna i construct",
+    "prosta i złożona",
+    "czynna i bierna"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy w hebrajskim istnieją koniugacje w sensie innych języków?",
+   "opcje": [
+    "Nie; najbliższe są im klasy czasowników słabych (nieregularnych)",
+    "Tak, trzy",
+    "Tak, siedem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W perfectum osobowe oznaczenia stoją…",
+   "opcje": [
+    "po pniu",
+    "przed pniem",
+    "w środku pnia"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które końcówki są „ciężkie” i niszczą tonową samogłoskę pierwszej sylaby?",
+   "opcje": [
+    "<i>tem, ten</i>",
+    "<i>tā</i>",
+    "<i>āh</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które z tych znaczeń NIE należy do perfectum?",
+   "opcje": [
+    "teraźniejszy (zwłaszcza prawd ogólnych)",
+    "aoryst",
+    "plusquamperfectum"
+   ],
+   "ok": 0
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "id": "D05",
+ "par": "§24–§25",
+ "tytul": "Schemat czasownika regularnego. Niph'al",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §§24–25, s. 64–67",
+ "strony": [
+  74,
+  75,
+  76,
+  77
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "§24. Schemat czasownika regularnego"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "prosta",
+    "intensywna",
+    "kauzatywna"
+   ],
+   "w": [
+    [
+     "czynna",
+     "Qal",
+     "Pi'el",
+     "Hiph'il"
+    ],
+    [
+     "bierna",
+     "—",
+     "Pu'al",
+     "Hoph'al"
+    ],
+    [
+     "zwrotna",
+     "Niph'al",
+     "Hithpa'el",
+     "—"
+    ]
+   ],
+   "opis": "Schemat siedmiu form (nazwy transliterowane). Pełny schemat z formami hebrajskimi — zob. skan s. 64.",
+   "s": 74
+  },
+  {
+   "t": "p",
+   "x": "<b>1.</b> Nazwy „prosta”, „intensywna” itd. wyjaśniono w §20.4.",
+   "s": 75
+  },
+  {
+   "t": "p",
+   "x": "<b>2.</b> Czasownik „czynić” (<i>pāʻal</i>) stanowił paradygmat pierwotnych gramatyków. Później język, mając ogólne pojęcia jak zwrotny, intensywny itp., użył części tego czasownika, które były prostą formą zwrotną, intensywną czynną itp., jako nazw tych samych części we wszystkich czasownikach. Tak formą intensywną czynną Paʻal jest Piʻel; dlatego zamiast mówić o intensywnej czynnej danego czasownika, mówimy o jego Piʻel, a zamiast „kauzatywna czynna” — Hiphʻil itd. To mniej więcej tak, jakby ktoś mówił o „amaho” czasownika łacińskiego zamiast o futurum czynnym.",
+   "s": 75
+  },
+  {
+   "t": "p",
+   "x": "Użycie <i>pāʻal</i> jako paradygmatu jest niewygodne dla ucznia, bo jego druga spółgłoska jest gardłowa, co zaciemnia cechy kilku części (np. intensywnej); dlatego w nowoczesnych gramatykach zwykle używa się wyrazu <i>qāṭal</i> „zabić” (choć poetyckiego i defektywnego).²",
+   "s": 75
+  },
+  {
+   "t": "p",
+   "x": "<b>3.</b> „Intensywna” oznacza to, co wzmocnione od wewnątrz, i dla wyrażenia intensywności podwaja się środkową spółgłoskę rdzenia. „Ekstensywna”, czyli kauzatywna, oznacza to, co wzmocnione od zewnątrz, i dla wyrażenia kauzatywu dołącza się sylabę (dalej — zob. skan).",
+   "s": 75
+  },
+  {
+   "t": "przyp",
+   "x": "² Uczeń nie powinien używać „zabić” (<i>qāṭal</i>) w kompozycji prozą — wyraz ten jest w hebrajskim rzadki i używany tylko w poezji.",
+   "s": 75
+  },
+  {
+   "t": "p",
+   "x": "<b>Słówka (s. 65):</b> być wielkim, być ciężkim, kraść, panować, ścigać, rządzić, nawiedzić, sprzedać, wziąć, mówić, być świętym. (Formy hebrajskie — zob. skan.)",
+   "s": 75
+  },
+  {
+   "t": "nagl",
+   "x": "§25. Prosta forma zwrotna, Niph'al"
+  },
+  {
+   "t": "p",
+   "x": "Niph'al tworzy się przez dodanie do pnia sylaby <i>hin</i> o sile zwrotnej. Sylaba ta bywa skracana (w perfectum, imiesłowie i jednej formie bezokolicznika), natomiast w imperfectum i częściach z nim związanych występuje w całości (formy — zob. skan s. 66).",
+   "s": 75
+  },
+  {
+   "t": "p",
+   "x": "Znaczeniowo Niph'al jest właściwie zwrotnym Qal, np. „strzec” → „strzec się, mieć się na baczności”; ale zwykle służy jako strona bierna Qal, np. „łamać” → „być złamanym”.",
+   "s": 76
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> Samogłoska <i>i</i> pierwszej sylaby jest prawdopodobnie ścieńczonym <i>a</i>. Czasem w częściach związanych z imperfectum <i>a</i> zajmuje miejsce <i>e</i>, szczególnie w formie żeńskiej i w pauzie (Rdz 21,8; 10,9; Wj 31,17).",
+   "s": 76
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> Bezokolicznik absolutny z <i>o</i> używany jest głównie w połączeniu z perfectum (Rdz 31,30; Sdz 11,25; 1 Sm 20,6.28); czasem ma formę bezokolicznika construct (Pwt 4,26; 1 Krl 20,39). Paradygmat pokazuje, że w imperfectum i rozkaźniku akcent może się cofnąć (Rdz 24,6; 25,21; Wj 23,21); w bezokoliczniku construct — Hi 34,22. W kilku przypadkach początkowe <i>he</i> bezokolicznika jest wypuszczone po przyimku (Iz 1,12; Wj 10,3; Ez 26,15; Prz 24,17).",
+   "s": 76
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. c.</b> Z przejściem zwrotnego w bierne porównaj tożsamość strony biernej i deponentnej w łacinie oraz biernej i średniej w greckim, a także wielki zanik strony biernej w językach nowożytnych (np. włoskie <i>non si fa</i> = <i>non fit</i>). Znaczenie zwrotne może przejść w średnie, jak „prosić (żebrać)”, albo wzajemne, jak „procesować się”.",
+   "s": 76
+  },
+  {
+   "t": "p",
+   "x": "<b>Słówka (s. 66):</b> być pełnym / być napełnionym; odstawić od piersi / być odstawionym; ukryć się / być ukrytym; wypędzić; walczyć; uciec; żałować; być zepsutym; potop; niegodziwy; przemoc; ramię (ż.). (Formy hebrajskie — zob. skan.)",
+   "s": 76
+  },
+  {
+   "t": "nagl",
+   "x": "Ćwiczenie (do przetłumaczenia na hebrajski; zdania hebrajskie — zob. skan s. 66)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Jehowa jest blisko tych o złamanym sercu. Ukryłem się przed obliczem Jehowy. Ukryj się przed jego obliczem. Ukryjecie się w owym dniu. Uciekniesz z jego ręki. I ziemia została zepsuta, a wszelkie ciało zostało wytępione wodami potopu. Ramiona niegodziwych zostaną złamane. I ich miasto zostało spalone ogniem. Niech uciekę w dniu walki. I ziemia napełniła się krwią. Jego zmarły został pochowany sprzed jego oczu.",
+    "Tak mówi Jehowa, Bóg Izraela: Oto oddaję to miasto w rękę króla Babilonu, a on spali je ogniem, a ty nie uciekniesz z jego ręki, lecz zostaniesz pojmany i zostaniesz wydany w jego rękę. Strzeż się, byś nie zawarł przymierza z mieszkańcem ziemi i nie wziął jego córek dla twoich synów."
+   ],
+   "s": 77
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Które formy należą do stopnia „intensywnego” (czynna / bierna / zwrotna)?",
+   "opcje": [
+    "Pi'el / Pu'al / Hithpa'el",
+    "Qal / Niph'al / —",
+    "Hiph'il / Hoph'al / —"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które formy należą do stopnia „kauzatywnego” (czynna / bierna)?",
+   "opcje": [
+    "Hiph'il / Hoph'al",
+    "Pi'el / Pu'al",
+    "Qal / Niph'al"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Która forma jest zwrotna w stopniu prostym?",
+   "opcje": [
+    "Niph'al",
+    "Qal",
+    "Pu'al"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego dawni gramatycy używali czasownika <i>pāʻal</i> jako paradygmatu?",
+   "opcje": [
+    "jego części dały nazwy form (np. Pi'el, Hiph'il) dla wszystkich czasowników",
+    "bo był najczęstszy w Biblii",
+    "bo był nieregularny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego <i>pāʻal</i> jest niewygodny jako paradygmat?",
+   "opcje": [
+    "bo jego druga spółgłoska jest gardłowa i zaciemnia cechy form",
+    "bo ma cztery spółgłoski",
+    "bo nie ma Hiph'il"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak wyraża się intensywność?",
+   "opcje": [
+    "przez podwojenie środkowej spółgłoski rdzenia",
+    "przez dodanie przedrostka <i>h</i>",
+    "przez zmianę akcentu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest zwykłe użycie Niph'al?",
+   "opcje": [
+    "jako strona bierna Qal (np. „być złamanym”)",
+    "jako imperfectum Qal",
+    "jako rozkaźnik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest właściwe znaczenie Niph'al?",
+   "opcje": [
+    "zwrotne Qal (np. „strzec się”)",
+    "intensywne Qal",
+    "kauzatywne Qal"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest samogłoska <i>i</i> w pierwszej sylabie Niph'al (według Rem. a)?",
+   "opcje": [
+    "prawdopodobnie ścieńczonym <i>a</i>",
+    "długim <i>ō</i>",
+    "dyftongiem"
+   ],
+   "ok": 0
+  }
+ ]
+}

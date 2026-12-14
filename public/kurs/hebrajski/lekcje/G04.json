@@ -1,0 +1,151 @@
+{
+ "id": "G04",
+ "par": "§49",
+ "tytul": "Partykuły i ich sufiksy",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §49, s. 125–128",
+ "strony": [
+  135,
+  136,
+  137,
+  138
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "<b>1.</b> Partykuły są przeważnie rzeczownikami, albo całymi, albo — częściej — rozbitymi, choć niektóre są właściwymi wykrzyknikami lub wyrażeniami wskazującymi.",
+   "s": 135
+  },
+  {
+   "t": "p",
+   "x": "Będąc rzeczownikami, trzeba je uważać, w stosunku, za będące w stanie construct, a wyraz po nich następujący (czyli, jak mówimy, przez nie rządzony) — w dopełniaczu. Przypadek, w którym jako rzeczowniki także muszą stać, będzie się zmieniał zależnie od wielu okoliczności; ponieważ jednak język nie oznacza końcówek przypadków, ma to na początku mniejsze znaczenie.",
+   "s": 135
+  },
+  {
+   "t": "p",
+   "x": "<b>2.</b> Niektóre partykuły są tak zużyte i słabe, że nie mogą stać w zdaniu same, lecz wymagają oparcia o rzeczownik lub zaimek, do którego się przedrostkują; inne zaś, jak partykuła prośby <i>nā</i>, są nierozłącznymi afiksami.",
+   "s": 135
+  },
+  {
+   "t": "p",
+   "x": "Punktację ważnych nierozłącznych fragmentów przyimkowych <i>b, k, l, m</i> i spójnika <i>w</i> podano już w §§14 i 15. — Inną ważną nierozłączną przedrostkową partykułą jest <b>partykuła pytająca <i>he</i></b>, której punktacja jest następująca:",
+   "s": 136
+  },
+  {
+   "t": "lista",
+   "x": [
+    "a) Zwykła punktacja to <i>ha</i>, np. „czy to?”.",
+    "b) Przed prostą szewą jest <i>ha</i>, np. „czy mało?”; często po nim następuje daghesz dirimens, i wówczas nie da się go odróżnić od rodzajnika (Rdz 17,17); poza tym nierzadko oznacza się go metheg; zob. ostatnią Rem. §6, s. 17.",
+    "c) Przed gardłowymi jest też <i>ha</i>, często oznaczane metheg, np. „czy pójdę?”.",
+    "d) Przed gardłową z qamec jest <i>he</i>, np. „czy to jest…”."
+   ],
+   "s": 136
+  },
+  {
+   "t": "nagl",
+   "x": "3. Sufiksy przy partykułach"
+  },
+  {
+   "t": "skan",
+   "x": "Poniższa tabela będzie użyteczna jako odnośnik: sufiksy przy przyimkach i partykułach (tabela hebrajska, s. 126–127) — zob. skan.",
+   "s": 137
+  },
+  {
+   "t": "p",
+   "x": "<b>1.</b> Wiele wyrazów przyjmuje sufiksy rzeczowników bez żadnych osobliwości.",
+   "s": 138
+  },
+  {
+   "t": "p",
+   "x": "<b>2.</b> W małych wyrazach należy zauważyć upodobanie do samogłoski <i>a</i> w tonie, np. w 2 ż. l. poj. i 1 wsp. l. mn.; oraz w przedtonie.",
+   "s": 138
+  },
+  {
+   "t": "p",
+   "x": "<b>3.</b> Szczegóły odmiany przyimków <i>l</i> i <i>b</i> z sufiksami, zwłaszcza 3 l. mn. m. i ż., które mają odrębne formy (w pauzie szerszy dźwięk) — zob. skan s. 128.",
+   "s": 138
+  },
+  {
+   "t": "p",
+   "x": "<b>4.</b> Wiele wyrazów przyjmuje sufiksy rzeczowników w liczbie mnogiej. Dzielą się one jednak na dwie klasy: 1) wyrazy rzeczywiście mnogie, jak „po (tyły)”, z którym zgadzają się inne; 2) wyrazy, jak jeden z podanych w tekście (zapis hebrajski — zob. skan), które są pochodnymi od pni ל״ה i przed sufiksami odzyskują utraconą literę <i>jod</i>. Do tej klasy należą także „do” i „na”.",
+   "s": 138
+  },
+  {
+   "t": "p",
+   "x": "<b>5.</b> Pewne partykuły zawierają coś z pojęcia czasownika, jak „oto”, „nie ma”, „jest” itd.; i dlatego niejako naturalnie przyjmują sufiksy oznaczające biernik (czasownikowe) i wykazują szczególną skłonność do wzmacniania się przez wstawienie <i>n</i>.",
+   "s": 138
+  },
+  {
+   "t": "p",
+   "x": "Wyraz „jak” używa jednej podstawy dla sufiksów lekkich (akcent na przedostatniej sylabie, z przedtonowym <i>ā</i>) i drugiej, krótszej, dla sufiksów ciężkich (akcent na ostatniej sylabie, z przedtonowym <i>a</i>); formy — zob. skan. Pisownia pełna jest zwykła, ale pojawia się też pisownia defektywna.",
+   "s": 138
+  },
+  {
+   "t": "p",
+   "x": "W podręczniku elementarnym nie wylicza się każdej odmiany formy; takie odmiany można znaleźć w każdym dobrym leksykonie.",
+   "s": 138
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Czym są partykuły według Davidsona?",
+   "opcje": [
+    "przeważnie rzeczownikami, całymi lub rozbitymi",
+    "wyłącznie przysłówkami",
+    "wyłącznie spójnikami"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak traktuje się partykułę jako rzeczownik w relacji do następnego wyrazu?",
+   "opcje": [
+    "jak stan construct, a wyraz po niej — w dopełniaczu",
+    "jak mianownik",
+    "jak biernik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest partykuła pytająca <i>he</i>?",
+   "opcje": [
+    "nierozłącznym przedrostkiem",
+    "oddzielnym wyrazem",
+    "sufiksem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką punktację ma partykuła pytająca zwykle?",
+   "opcje": [
+    "<i>ha</i> (patach)",
+    "<i>hi</i>",
+    "<i>hu</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z partykułami typu „oto”, „nie ma” przy sufiksach?",
+   "opcje": [
+    "przyjmują sufiksy bierne (czasownikowe), często ze wstawionym <i>n</i>",
+    "nie przyjmują sufiksów",
+    "tracą akcent"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak dzielą się wyrazy przyjmujące sufiksy rzeczowników w liczbie mnogiej?",
+   "opcje": [
+    "na rzeczywiście mnogie i pochodne od pni ל״ה (odzyskują <i>jod</i>)",
+    "na męskie i żeńskie",
+    "na lekkie i ciężkie"
+   ],
+   "ok": 0
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "id": "D04",
+ "par": "§23",
+ "tytul": "Tryby. Vav konwersywne (konsekutywne)",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §23, s. 60–64",
+ "strony": [
+  70,
+  71,
+  72,
+  73,
+  74
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "<b>1.</b> Obok zwykłego imperfectum, które wyraża czynność po prostu, istnieją jego modyfikacje, wskazujące na stosunek czynności do woli lub uczuć mówiącego. Mówiący może wlać własne uczucie w wyraz na dwa sposoby: albo przez ostre, pospieszne wymówienie go, wyrażając w ten sposób kategoryczne życzenie, albo przeciwnie — przez przeciągnięcie wyrazu, co wyraża kierunek umysłu lub czynności. Krótką formę, powstałą w pierwszy sposób, nazywa się <b>jussivem</b>, a formę wydłużoną — <b>kohortatywem</b>.¹",
+   "s": 70
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Ewald obejmuje jussiv i kohortatyw wspólną nazwą <i>Voluntativ</i>; zamiast kohortatywu Böttcher woli używać innej nazwy (dalszy ciąg przypisu — zob. skan s. 60).",
+   "s": 70
+  },
+  {
+   "t": "p",
+   "x": "<b>1) Jussiv.</b> Jussiv powstaje przez ścieśnienie ostatniej sylaby imperfectum; ale ponieważ w czasowniku regularnym może to nastąpić tylko w Hiphil (§27), jussiv we wszystkich innych częściach pokrywa się ze zwykłym imperfectum, a we wszystkich formach z końcówkami fleksyjnymi jussiv i zwykłe imperfectum również się pokrywają. Jussiv występuje tylko w 2. i 3. osobie.",
+   "s": 70
+  },
+  {
+   "t": "p",
+   "x": "Jussiv wyraża rozkaz, np. <i>niech zabije</i>, albo, słabiej, prośbę, życzenie: <i>oby zabił</i>; z przeczeniem — odradzanie: <i>nie zabijajcie</i>.",
+   "s": 71
+  },
+  {
+   "t": "p",
+   "x": "<b>Kohortatyw.</b> Kohortatyw tworzy się przez dodanie do imperfectum sylaby <i>āh</i>. Występuje (z rzadkimi wyjątkami) tylko w 1. osobie. Wyraża pragnienie lub zamiar, np. <i>niech zabiję, zabiję</i>.",
+   "s": 71
+  },
+  {
+   "t": "p",
+   "x": "<b>2. Rozkaźnik emfatyczny.</b> Tę samą końcówkę <i>āh</i> dodaje się do rozkaźnika 2. os. m. l. poj. dla nadania mu mocy (formy — zob. skan).",
+   "s": 71
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> Ostre wymówienie imperfectum (z którego powstał jussiv) było prawdopodobnie połączone z cofnięciem akcentu na przedostatnią sylabę, co pozostawiało w ostatniej sylabie samogłoskę krótką. Ponieważ jednak akcent mógł się cofnąć tylko w szczególnych warunkach, np. gdy przedostatnia sylaba była otwarta (§5), zwykle padał na ostatnią i czynił jej samogłoskę długą tonową (§6.2 b). Jedyny skutek formalny jussivu (poza czasownikami ה, §45) polegał więc na zmianie samogłosek w 2. i 3. os. l. poj. imperfectum (szczegóły — zob. skan s. 61).",
+   "s": 71
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> Rozkaźnik emfatyczny ma dwie formy: <i>qotlāh</i> i <i>qitlāh</i> (półotwarta, §21 Rem. b). Występuje głównie w czasowniku nieregularnym (§32).",
+   "s": 71
+  },
+  {
+   "t": "p",
+   "x": "<b>3. Vav konwersywne.</b> Spójnik <i>w</i> („i”) bywa używany nie tylko jako zwykłe łączenie albo współrzędne wiązanie zdań, lecz z pewną mocą podporządkowującą, tak aby wskazać, że to, co jest teraz dodane, jest <b>wynikiem albo następstwem</b> poprzedniego; np. „powiedział i (a więc, a tak, wtedy) stało się”.",
+   "s": 71
+  },
+  {
+   "t": "p",
+   "x": "<b>Użycie jest takie:</b> po zwykłym perfectum zdarzenia pojmowane jako następujące po tym perfectum wyraża się przez emfatyczne vav połączone z imperfectum; i odwrotnie — po zwykłym imperfectum zdarzenia pojmowane jako następujące po nim wyraża się przez vav z perfectum.",
+   "s": 71
+  },
+  {
+   "t": "p",
+   "x": "Ponieważ w tym użyciu vav zdawało się zamieniać imperfectum w znaczenie perfectum i odwrotnie, nazwano je <b>vav konwersywnym</b>. Współcześni gramatycy zwykle nazywają je <b>vav consecutivum</b> (następczym).",
+   "s": 72
+  },
+  {
+   "t": "p",
+   "x": "<b>Punktacja vav z imperfectum.</b> a) Przy imperfectum to mocne vav jest punktowane dokładnie jak rodzajnik (§11): „i zabił”, „i zabiłem”. b) Akcent zwykle cofa się z ostatniej sylaby na przedostatnią, jeśli ta jest otwarta (Rem. a wyżej).",
+   "s": 72
+  },
+  {
+   "t": "p",
+   "x": "<b>Punktacja vav z perfectum.</b> a) Przy perfectum mocne vav ma punktację vav kopulatywnego (§15): „i wy zabijecie”. b) Akcent zwykle przesuwa się z przedostatniej na ostatnią sylabę: „i zabijesz”.",
+   "s": 72
+  },
+  {
+   "t": "p",
+   "x": "O użyciu vav konwersywnego zob. szczególnie przypis na s. 63 (poniżej).",
+   "s": 72
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> Ponieważ forma z vav wyraża odczucie mówiącego co do związku tego, co teraz mówi, z poprzednim, naturalnie przypuszczać, że formy woluntatywu (jussiv i kohortatyw) leżą u podstaw czasów następczych.²",
+   "s": 72
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> Cofnięcie akcentu w vav konsekutywnym z imperfectum dobrze sugeruje jego związek z tym, co poprzedza; przesunięcie go naprzód w vav konsekutywnym z perfectum — związek z tym, co następuje. Przesunięcie akcentu jest regularne w 1. i 2. os. l. poj. perfectum, ale nie występuje w 1. os. l. mn. i nie spotyka się go nigdzie w pauzie. Unika się go także wtedy, gdy spowodowałoby zbieg dwóch sylab akcentowanych (Pwt 14,26; Am 1,4.7). W czasownikach słabych reguła przesunięcia podlega modyfikacjom.",
+   "s": 72
+  },
+  {
+   "t": "p",
+   "x": "<b>Słówka (s. 62):</b> wyrosnąć, gniewać się, sprzedać, spalić, wygasnąć (skonać), wziąć (zdobyć), nasycić się, nawiedzić, do mnie, znak dopełnienia, mnie. (Formy hebrajskie — zob. skan.)",
+   "s": 72
+  },
+  {
+   "t": "nagl",
+   "x": "Przykłady z s. 63 (formy hebrajskie — zob. skan)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Strzeż: (rozkaz, 2. os. m. l. poj.); będzie strzegł; niech strzeże; będę strzegł. Dalej: „nie strzeż”; „nie będzie strzegł”; „niech nie strzeże”; „niech ja strzegę”.",
+    "„Zbliż się, abym sądził” / „zbliż się, aby (on) sądził” — formy woluntatywu z prostym <i>w</i> wyrażają cel."
+   ],
+   "s": 73
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguła.</b> Rozkaźnik ucieka się do imperfectum dla wszystkich osób poza 2., a dla drugiej — jeśli jest przeczenie. Przyjęte formy imperfectum będą zwykle woluntatywem (jussivem i kohortatywem).",
+   "s": 73
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguła.</b> Formy woluntatywu (jussiv i kohortatyw) z prostym <i>w</i> wyrażają (zwłaszcza po rozkazie) cel albo zamiar poprzedzającej czynności.",
+   "s": 73
+  },
+  {
+   "t": "lista",
+   "x": [
+    "a) Znalazł miejsce i położył się.",
+    "b) ... i nie położył się.",
+    "c) znajdzie miejsce i położy się.",
+    "d) ... i nie położy się.",
+    "e) A człowiek położył się."
+   ],
+   "s": 73
+  },
+  {
+   "t": "przyp",
+   "x": "<b>Uwaga (s. 63).</b> Mocne <i>w</i> musi być połączone z formą czasownika tak, by tworzyć jedno wyrażenie; jeśli jakikolwiek wyraz się wtrąca, trzeba użyć drugiego, właściwego naturalnego czasu (b, d, c). Ponadto wyrażenie musi stać na początku zdania i poprzedzać podmiot; jeśli podmiot musi stać pierwszy, nie można użyć czasu przekształconego — trzeba użyć drugiego, prostego czasu, jak w e. Czasów konwersywnych używa się właściwie po czasach prostych (zob. 3 wyżej), lecz użycie rozciągnęło się w języku tak dalece, że można ich używać, gdy żaden czas prosty faktycznie nie poprzedza; vav konw. impf. jest zwykłym czasem narracyjnym przeszłym, a vav konw. perf. zwykłym sposobem wyrażenia „i” przy czynności przyszłej; a tłumacząc na hebrajski „i” z czasownikiem, należy je ogólnie oddać czasem konwersywnym; w szczególności vav jako zwykłego spójnika nie należy używać z perfectum.³",
+   "s": 73
+  },
+  {
+   "t": "przyp",
+   "x": "² Niektórzy to kwestionują; zob. Driver, <i>Hebrew Tenses</i>, §70 nn. ³ Wypowiedzi tej Uwagi mogą w poezji podlegać pewnym modyfikacjom; tam vav może czasem wywierać swą konwersywną moc, nawet gdy jest oddzielone od czasownika.",
+   "s": 73
+  },
+  {
+   "t": "nagl",
+   "x": "Ćwiczenie (do przetłumaczenia na hebrajski; część hebrajska — zob. skan s. 63 i 64)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Nie położysz się w tym miejscu. Pozwól mi się położyć. Nie zbliżajcie się. Niech Pan sądzi między mną a tym ludem. Och, usłysz moją modlitwę, Panie! Zbliżmy się do Pana, aby sądził między nami. Sprzedaj mi tę jaskinię, abym pochował tam moich zmarłych. Człowiek zjadł z drzewa, które było w ogrodzie, i Bóg bardzo się rozgniewał. A cielca wziąłem i spaliłem go w ogniu. Tak mówi Pan: Oto oddam to miasto w rękę króla Babilonu, a on spali je ogniem. Sara urodziła mężowi syna i chłopiec wyrósł.",
+    "I Bóg nazwał światło dniem, a ciemność nazwał nocą. I synowie Izraela zapomnieli Pana, swego Boga, a on sprzedał ich w rękę króla Moabu. I będziesz strzegł jego prawa nieustannie. I wspomniałem jego słowa."
+   ],
+   "s": 74
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest jussiv?",
+   "opcje": [
+    "krótką formą imperfectum wyrażającą rozkaz, prośbę lub (z przeczeniem) odradzanie",
+    "wydłużoną formą 1. osoby",
+    "formą perfectum"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W jakich osobach występuje jussiv?",
+   "opcje": [
+    "tylko w 2. i 3.",
+    "tylko w 1.",
+    "we wszystkich"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest kohortatyw i jak się go tworzy?",
+   "opcje": [
+    "wydłużoną formą imperfectum z końcówką <i>āh</i>, wyrażającą pragnienie lub zamiar",
+    "przez cofnięcie akcentu",
+    "przez dodanie <i>w</i> do perfectum"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W jakiej osobie występuje (z rzadkimi wyjątkami) kohortatyw?",
+   "opcje": [
+    "tylko w 1.",
+    "tylko w 3.",
+    "w 2."
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest rozkaźnik emfatyczny?",
+   "opcje": [
+    "rozkaźnik 2. os. m. l. poj. z końcówką <i>āh</i>",
+    "imperfectum z <i>nā</i>",
+    "bezokolicznik absolutny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Po zwykłym perfectum następstwo wyraża się:",
+   "opcje": [
+    "przez vav konwersywne z imperfectum",
+    "przez vav z perfectum",
+    "przez samo imperfectum"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Po zwykłym imperfectum następstwo wyraża się:",
+   "opcje": [
+    "przez vav z perfectum",
+    "przez vav z imperfectum",
+    "przez jussiv"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak punktowane jest vav konsekutywne z imperfectum?",
+   "opcje": [
+    "jak rodzajnik (§11)",
+    "jak vav kopulatywne (§15)",
+    "bez samogłoski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak punktowane jest vav z perfectum?",
+   "opcje": [
+    "jak vav kopulatywne (§15)",
+    "jak rodzajnik",
+    "z daghesz forte"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z akcentem w vav konsekutywnym z imperfectum?",
+   "opcje": [
+    "cofa się (jeśli przedostatnia sylaba jest otwarta)",
+    "przesuwa się naprzód",
+    "pozostaje bez zmiany"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z akcentem w vav konsekutywnym z perfectum?",
+   "opcje": [
+    "przesuwa się na ostatnią sylabę",
+    "cofa się",
+    "znika"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Którą z tych form nazwał Davidson zwykłym narracyjnym czasem przeszłym?",
+   "opcje": [
+    "vav konsekutywne z imperfectum",
+    "vav kopulatywne z perfectum",
+    "kohortatyw"
+   ],
+   "ok": 0
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "id": "F04",
+ "par": "§35",
+ "tytul": "Czasowniki Pe ʼAleph",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §35, s. 86–87",
+ "strony": [
+  96,
+  97,
+  98
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "<b>1.</b> Czasowniki Pe ʼAleph są podklasą czasowników Pe gardłowych. Mają jedną osobliwość: w imperfectum Qal <i>ʼAleph</i> ulega zanikowi w samogłosce <i>ō</i>; pod wszystkimi innymi względami są Pe gardłowe.",
+   "s": 96
+  },
+  {
+   "t": "p",
+   "x": "Do tej klasy należą m.in.: „zginąć”, „piec”, „jeść”, „mówić”, „chcieć”; czasem „brać” i inne.",
+   "s": 97
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> Imperfectum jest na <i>a</i>, lecz często, zwłaszcza w pauzie, na <i>e</i>. Z cofniętym akcentem: „i rzekł”.",
+   "s": 97
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> W czasowniku „mówić” często używana forma bezokolicznika z przyimkiem <i>l</i> „do” jest ściągnięta: <i>lēʼmōr</i> → <i>lēmōr</i> „mówiąc” (<i>dicendo</i>).",
+   "s": 97
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. c.</b> Według §8 Rem. b początkowe <i>ʼAleph</i> blisko akcentu chętnie przyjmuje chatef segol, ale jeśli wyraz jest obciążony na końcu, wraca do chatef patach. Zob. rozkaźnik. Rozkaźnik i bezokolicznik z przyimkiem mają najczęściej chatef segol; sam bezokolicznik — może chatef patach.",
+   "s": 97
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. d.</b> W 1. os. imperfectum <i>ʼAleph</i> rdzenia jest pomijane po przedrostku <i>ʼ</i>, np. „powiem” (Rdz 24,33; por. 32,5). Czasownik „brać” zwykle idzie za Pe ʼAleph, a „kochać” — czasem (Oz 11,1; 14,5). <i>ō</i> pojawia się niekiedy w Niph'al (Lb 32,30) i w Hiph'il (Oz 11,4; Jr 46,8; 1 Sm 14,24). Na ogół <i>ʼAleph</i> skłonne jest ulegać zanikowi (Lb 11,25) albo wypadać (2 Sm 19,14; 20,9; Hi 32,11; 35,11; 1 Sm 15,5). (Ez 28,16 może być perfectum Pi'el.)",
+   "s": 97
+  },
+  {
+   "t": "p",
+   "x": "<b>2. Rzeczowniki od czasowników Pe gardłowych.</b> (Formy — zob. skan.)",
+   "s": 97
+  },
+  {
+   "t": "nagl",
+   "x": "Ćwiczenie (do przetłumaczenia na hebrajski; część hebrajska — zob. skan s. 87)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Będziecie jeść z owocu waszych dróg. Nie giń(my) za jego duszę. I zwołał lud, by jedli, i jedli. I synowie Izraela rzekli: Któż nam da jeść mięsa? Nie będziecie jeść żadnego padliny; cudzoziemcowi ją dacie, a on ją zje. I rzekła kobieta: Wąż mnie zwiódł i jadłam. Daj mi mięsa, abym jadł. Nie będzie zjedzone, będzie spalone w ogniu. Droga niegodziwych zginie (ż.). I psy zjadły mięso mego cielca. I człowiek wstał rano i opowiedział wszystkie te słowa w uszy swoich sług. I król uczynił (dał) srebro w Jerozolimie jak kamienie, a cedry uczynił jak sykomory, które są (dalszy ciąg zdania — zob. skan)."
+   ],
+   "s": 98
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest osobliwość czasowników Pe ʼAleph?",
+   "opcje": [
+    "w imperfectum Qal <i>ʼAleph</i> ulega zanikowi w <i>ō</i>",
+    "<i>ʼAleph</i> odpada w perfectum",
+    "nie mają imperfectum"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym są czasowniki Pe ʼAleph względem Pe gardłowych?",
+   "opcje": [
+    "podklasą (pod innymi względami są Pe gardłowe)",
+    "odrębną klasą bez związku",
+    "klasą ʻAjin"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie imperfectum mają (Rem. a)?",
+   "opcje": [
+    "na <i>a</i>, w pauzie często na <i>e</i>",
+    "zawsze na <i>o</i>",
+    "zawsze na <i>u</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z <i>ʼAleph</i> rdzenia w 1. os. imperfectum (Rem. d)?",
+   "opcje": [
+    "jest pomijane po przedrostku <i>ʼ</i>",
+    "podwaja się",
+    "przechodzi w <i>n</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z formą „aby mówić” (Rem. b)?",
+   "opcje": [
+    "jest ściągnięta: <i>lēmōr</i>",
+    "jest nieodmienna",
+    "traci <i>l</i>"
+   ],
+   "ok": 0
+  }
+ ]
+}

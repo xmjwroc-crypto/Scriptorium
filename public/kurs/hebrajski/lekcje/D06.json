@@ -1,0 +1,178 @@
+{
+ "id": "D06",
+ "par": "§26",
+ "tytul": "Forma intensywna: Pi'el, Pu'al, Hithpa'el",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §26, s. 67–69",
+ "strony": [
+  77,
+  78,
+  79
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "Formę intensywną tworzy się naturalnie przez podwojenie środkowej litery rdzenia, zarówno w czasownikach, jak w rzeczownikach.",
+   "s": 77
+  },
+  {
+   "t": "p",
+   "x": "<b>1. Pi'el.</b> Pi'el jest właściwie intensywnym Qal, to znaczy dodaje do prostej idei czasownika takie pojęcia jak „często”, „bardzo”, „długo”, albo oznacza, że czynność jest wykonywana przez wielu lub na wielu: np. „łamać” → „druzgotać”. Czasem gdy Qal jest nieprzechodnie, Pi'el staje się kauzatywne: np. „uczyć się” → „uczyć (kogoś)”.",
+   "s": 77
+  },
+  {
+   "t": "p",
+   "x": "<b>2. Pu'al.</b> Pu'al jest właściwą stroną bierną Pi'el (dalszy ciąg zdania — zob. skan s. 68).",
+   "s": 77
+  },
+  {
+   "t": "p",
+   "x": "<b>3. Hithpa'el.</b> Hithpa'el tworzy się przez dodanie sylaby <i>hith</i> o sile zwrotnej do formy rdzenia Pi'el.",
+   "s": 77
+  },
+  {
+   "t": "p",
+   "x": "Gdy sylaba <i>hith</i> poprzedza sybilanty (ס, צ, שׁ/שׂ), litera <i>t</i> zamienia się miejscem z sybilantem; przy צ <i>t</i> ponadto przechodzi w <i>ṭ</i> (ט). Przy zębowych niesybilantnych <i>t</i> ulega asymilacji. (Przykłady — zob. skan s. 68.)",
+   "s": 77
+  },
+  {
+   "t": "p",
+   "x": "Znaczeniowo Hithpa'el jest właściwie zwrotnym Pi'el, np. „uświęcać” → „uświęcać się”; bardzo często oznacza jednak, że ktoś pokazuje siebie jako wykonującego czynność formy prostej albo podaje się za takiego.",
+   "s": 78
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> Samogłoska <i>i</i> w pierwszej sylabie Pi'el jest ścieńczonym <i>a</i>; <i>a</i> pojawia się w częściach po perfectum. Końcowe <i>e</i> jako stały dźwięk występuje tylko w imperfectum i częściach z nim związanych; w perfectum często jest <i>a</i> (prawdopodobnie prawdziwa samogłoska formy). W kilku czasownikach <i>e</i> pojawia się w perfectum, np. „mówić”, „myć”, „przebłagać”. Bezokolicznik absolutny ma zwykle formę pa'el, jak construct (Wj 21,36; Jr 12,17), ale por. Ps 118,18. W niektórych przypadkach pierwsza sylaba zachowuje <i>i</i> (Kpł 14,43; 2 Sm 12,14; Jr 44,21). Z vav konwersywnym Pi'el jest punktowane inaczej (§11 Rem. a; brak daghesz w jod; por. §7.4 Note a). Czasowniki odrzeczownikowe (denominatywne) często tworzy się w Pi'el. Wiele czasowników występuje w Pi'el, choć nie ma ich w Qal. W Pu'al <i>u</i> może się pojawiać zamiast <i>o</i> (Ez 16,4; Ps 72,20; 80,11; Wj 25,5). W imiesłowie Pu'al początkowe <i>m</i> w kilku przypadkach znika (Wj 3,2; 2 Krl 2,10).",
+   "s": 78
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> Sylaba <i>hith</i> jest mocniejszym przedrostkiem zwrotnym niż <i>hin</i>, a Hithpa'el rzadziej ma znaczenie bierne. W kilku przypadkach ma nawet własną stronę bierną. Naturalnie ma znaczenie zwrotne. Jak w Pi'el, końcowa samogłoska może być <i>a</i> (Pwt 1,37; 9,8).",
+   "s": 78
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. c. Inne formy intensywne.</b> Choć intensywność najnaturalniej tworzy się przez podwojenie środkowej spółgłoski, można ją tworzyć także innymi analogicznymi sposobami:",
+   "s": 78
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1) Przez podwojenie ostatniej spółgłoski rdzenia: <i>pilel</i> (<i>qilal</i>), <i>pulal</i>, <i>qitlal</i>, <i>qutlal</i>, np. „być spokojnym” (Jr 48,11; Hi 3,18), strona bierna (1 Sm 2,5; Iz 19,8; Oz 4,3).",
+    "2) Przez podwojenie dwóch ostatnich liter: <i>paʻlal</i>, <i>qitaltal</i>, np. „drżeć (palpitować)”, bierna „być mocno rozpalonym” (Ps 45,3; §44).",
+    "3) W niektórych pniach, jak ʻAjin-Waw i ʻAjin podwojone (§§40, 42), podwojenie dwóch ostatnich liter jest równoważne podwojeniu całego wyrazu (z pominięciem litery słabej), tzw. <i>pilpel</i>: np. „latać” → „fruwać”, „toczyć” → „wirować”, „podtrzymywać” (bierna <i>polpal</i>); por. angielskie <i>click-clack</i>.",
+    "4) Przez dodanie litery do pnia lub wstawienie litery, tak że powstają czasowniki czteroliterowe, z których większość odmienia się jak Pi'el: np. „rozciągać” (Hi 26,9), „pochłaniać”; bierna (Hi 33,25; Wj 16,14). Inne w Uph. (Rdz 13,9; Iz 30,21).",
+    "5) Przez poszerzenie samogłoski <i>ā</i> pierwszej sylaby do <i>ō</i> (§2): <i>Poel</i>, bierna <i>Pual</i>. Właściwa siła tej formy jest konatywna: <i>qotel</i> „próbować zabić”. Forma ta jest rzadka w czasowniku regularnym, a często używana zamiast Pi'el w czasownikach ʻAjin podwojonych (§42), np. „zapuszczać korzenie” (Iz 40,24), „spierać się w sądzie” (Hi 9,15; por. 1 Sm 21,3; Iz 10,13; Oz 13,3; Ps 101,5)."
+   ],
+   "s": 78
+  },
+  {
+   "t": "p",
+   "x": "<b>Słówka (s. 69):</b> łamać / druzgotać; liczyć / opowiadać; mówić; szukać; być świętym / uświęcać (Pi'el) / uświęcać się (Hithp.); być ciężkim / czcić, zatwardzić (Pi'el) / zyskiwać cześć (Hithp.); być wielkim, rosnąć / wychowywać, wielbić (Pi'el) / wywyższać się (Hithp.); iść / chodzić (Hithp.) / ukrywać się (Hithp.); „nie ma, żaden” / z wyjątkiem; buntować się. (Formy hebrajskie — zob. skan.)",
+   "s": 79
+  },
+  {
+   "t": "nagl",
+   "x": "Ćwiczenie (do przetłumaczenia na hebrajski; część hebrajska — zob. skan s. 69)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "To są słowa, które powiedziałem. Nie zatwardzajcie swego serca, aby Jehowa, twój Bóg, się nie rozgniewał. Szukajcie mego oblicza; Twego oblicza będziemy szukać. Chodźcie przede mną i uświęćcie się. Znaleziono ośle, których poszedłeś szukać. Nie mogę mówić do tego ludu, bo zatwardzili swoje serce. Usłyszeliśmy głos Jehowy chodzącego po ogrodzie i ukryliśmy się przed jego obliczem. Rzekł do kobiety: Mów! I kobieta przemówiła. Strzeżcie się tej wielkiej nieprawości. A teraz oto król chodzi przed wami, a ja jestem stary i chodziłem przed wami od młodości aż do dziś."
+   ],
+   "s": 79
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jak tworzy się formę intensywną?",
+   "opcje": [
+    "przez podwojenie środkowej spółgłoski rdzenia",
+    "przez przedrostek <i>hin</i>",
+    "przez dodanie <i>āh</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dodaje Pi'el do prostej idei czasownika?",
+   "opcje": [
+    "pojęcia typu „często, bardzo, długo” (albo wielość wykonawców / dopełnień)",
+    "stronę bierną",
+    "zwrotność"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co może się stać z nieprzechodnim Qal w Pi'el?",
+   "opcje": [
+    "Pi'el może być kauzatywne (np. uczyć się → uczyć)",
+    "Pi'el jest zawsze zwrotne",
+    "Pi'el jest zawsze bierne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest Pu'al?",
+   "opcje": [
+    "stroną bierną Pi'el",
+    "zwrotnym Qal",
+    "kauzatywem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak powstaje Hithpa'el?",
+   "opcje": [
+    "przez dodanie <i>hith</i> do formy rdzenia Pi'el",
+    "przez dodanie <i>hin</i> do Qal",
+    "przez podwojenie ostatniej litery"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z <i>t</i> przedrostka <i>hith</i> przed sybilantem?",
+   "opcje": [
+    "zamienia się miejscem z sybilantem",
+    "znika",
+    "podwaja się"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest Hithpa'el względem Pi'el?",
+   "opcje": [
+    "właściwie jego zwrotnym",
+    "jego stroną bierną",
+    "jego kauzatywem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest forma Poel?",
+   "opcje": [
+    "formą konatywną („próbować”), często zamiast Pi'el w ʻAjin podwojonych",
+    "stroną bierną Hiph'il",
+    "formą zwrotną Qal"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza przedrostek <i>hith</i> w porównaniu z <i>hin</i> (Rem. b)?",
+   "opcje": [
+    "jest mocniejszym zwrotnym; Hithpa'el rzadziej bywa bierne",
+    "jest słabszy",
+    "jest taki sam"
+   ],
+   "ok": 0
+  }
+ ]
+}

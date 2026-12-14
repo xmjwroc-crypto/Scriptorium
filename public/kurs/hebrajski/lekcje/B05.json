@@ -1,0 +1,184 @@
+{
+ "id": "B05",
+ "par": "§15",
+ "tytul": "Spójnik „i”. Czasownik: perfectum czynne",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §15, s. 37–38",
+ "strony": [
+  47,
+  48
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "<b>1.</b> Niedzielny spójnik <h>וְ</h> „i” jest punktowany bardzo podobnie jak przyimki niedzielne z §14.",
+   "s": 47
+  },
+  {
+   "t": "lista",
+   "x": [
+    "<b>a)</b> Zwykłą punktacją jest szewa: <h>וְ</h>.",
+    "<b>b)</b> Przed chatef bierze odpowiednią samogłoskę krótką (§8.3).",
+    "<b>c)</b> Przed szewą prostą i przed wargowymi (<h>ב</h>, <h>מ</h>, <h>פ</h>) punktacja to <h>וּ</h> (szureq), np. „i syn”.",
+    "<b>d)</b> Przed akcentem, zwłaszcza rozdzielającym, często bierze qamec (§6.2 b), np. „i zło” (Rdz 3,5)."
+   ],
+   "s": 47
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem.</b> Przed jod z szewą punktacja to hireq wg §6.2 d, a jod jest niema (§9.1), np. „i dni…”. Nawet przed wargową może przeważać prawo d) o przedtonie (przykład: Rdz 1,2). Naturalnie spójnik nie spaja się z wyrazem tak ściśle jak przyimek i nie wypiera He rodzajnika, np. <h>וְהָעָם</h> „i lud”.",
+   "s": 47
+  },
+  {
+   "t": "nagl",
+   "x": "2. Czasownik. Perfectum czynne"
+  },
+  {
+   "t": "p",
+   "x": "Pierwiastek czasownika uważa się za 3. os. lp., która jest formą najprostszą. Odmiana czasownika przez osoby dokonuje się przez dołączanie do tego pierwiastka znaczących elementów zaimków osobowych (§12).",
+   "s": 47
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Hebrajski",
+    "Transliteracja",
+    "Znaczenie",
+    "Element zaimka"
+   ],
+   "w": [
+    [
+     "3. os. lp m.",
+     "<h>מָלַךְ</h>",
+     "mā-lakh",
+     "panował, zapanował itd.",
+     ""
+    ],
+    [
+     "2. os. lp m.",
+     "<h>מָלַכְתָּ</h>",
+     "mā-lakh-tā",
+     "ty zapanowałeś",
+     "<i>-tā</i> z <h>אַתָּה</h>"
+    ],
+    [
+     "2. os. lp ż.",
+     "<h>מָלַכְתְּ</h>",
+     "mā-lakh-t",
+     "ty zapanowałaś",
+     "<i>-t</i>"
+    ],
+    [
+     "1. os. lp wsp.",
+     "<h>מָלַכְתִּי</h>",
+     "mā-lakh-tī",
+     "ja panowałem, zapanowałem",
+     "<i>-tī</i>"
+    ],
+    [
+     "1. os. lm wsp.",
+     "<h>מָלַכְנוּ</h>",
+     "mā-lakh-nū",
+     "my panowaliśmy",
+     "<i>-nū</i> z <h>אֲנַחְנוּ</h>"
+    ]
+   ],
+   "opis": "Perfectum czynne (s. 37; tabela uproszczona do pięciu form z podręcznika).",
+   "s": 47
+  },
+  {
+   "t": "skan",
+   "x": "Ćwiczenie z podręcznika (s. 37–38) „Przetłumacz” — poniżej lista zdań do przetłumaczenia na hebrajski.",
+   "s": 47
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Powiedziałem człowiekowi. Mężczyzna i kobieta. Lew i osioł. Odpoczęliśmy w siódmym dniu. I z drzewa zjedliśmy.",
+    "Bóg wytracił z ziemi człowieka i bydło. I tego dnia napisałem w księdze. Lud i król. Kto wylał wodę na ziemię? Usłyszałem głos w ogrodzie. Powiedziałeś: święty jest Jahwe.",
+    "I ci, kim są ci? Sucha ziemia i woda. Noc i poranek. Ty (ż.) zapanowałaś nad tym ludem."
+   ],
+   "s": 48
+  },
+  {
+   "t": "red",
+   "x": "§15 kończy moduł B. Następny moduł (C) dotyczy rzeczownika: odmiana, rodzaj, liczba, status construct, pierwsza deklinacja i sufiksy zaimkowe (§16–§19)."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy czasownika <h>מלך</h> do osób.",
+   "pary": [
+    [
+     "<h>מָלַךְ</h>",
+     "on zapanował"
+    ],
+    [
+     "<h>מָלַכְתָּ</h>",
+     "ty (m.) zapanowałeś"
+    ],
+    [
+     "<h>מָלַכְתִּי</h>",
+     "ja zapanowałem"
+    ],
+    [
+     "<h>מָלַכְנוּ</h>",
+     "my zapanowaliśmy"
+    ]
+   ]
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest zwykła punktacja spójnika „i” (<h>וְ</h>)?",
+   "opcje": [
+    "szewa",
+    "szureq",
+    "qamec",
+    "hireq"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak punktuje się spójnik przed wargową (<h>ב</h>, <h>מ</h>, <h>פ</h>) lub szewą prostą?",
+   "opcje": [
+    "<h>וּ</h> (szureq)",
+    "<h>וְ</h>",
+    "<h>וָ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy spójnik „i” wypiera He rodzajnika (jak przyimek)?",
+   "opcje": [
+    "Nie",
+    "Tak, zawsze"
+   ],
+   "ok": 0,
+   "wyj": "Spójnik nie spaja się z wyrazem tak ściśle jak przyimek (np. „i lud” z zachowaniem <h>ה</h>)."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką formę czasownika uważa się za pierwiastek (najprostszą)?",
+   "opcje": [
+    "3. os. lp perfectum (np. <i>mālakh</i>)",
+    "bezokolicznik",
+    "2. os. lp"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak tworzy się odmianę osób perfectum?",
+   "opcje": [
+    "przez dołączanie do pierwiastka znaczących elementów zaimków osobowych",
+    "przez zmianę samogłosek rdzenia",
+    "przez dodanie rodzajnika"
+   ],
+   "ok": 0
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "F06",
+ "par": "§37",
+ "tytul": "Czasowniki Lamed gardłowe",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §37, s. 90–92",
+ "strony": [
+  100,
+  101,
+  102
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "Osobliwości czasowników Lamed gardłowych wynikają głównie z pierwszego prawa gardłowych: że wszystkie końcowe gardłowe muszą mieć przed sobą dźwięk <i>a</i>.",
+   "s": 100
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1) Samogłoski długie przyjmują <i>patach</i> wkradające się (furtive) między nimi a gardłową, a krótka samogłoska musi być <i>a</i> (patach).",
+    "2) Długie <i>e</i> i <i>o</i> w pewnych przypadkach mogą przejść w <i>patach</i>; <i>o</i> czyni to tylko w imperfectum i rozkaźniku Qal, ale w tych częściach regularnie. W częściach z natury długich — bezokolicznik absolutny, imiesłów — <i>e</i> pozostaje z patach wkradającym się. W częściach z natury krótkich — rozkaźnik, jussiv, bezokolicznik construct — staje się <i>a</i>, i zwykle także w innych częściach w construct.",
+    "3) Pod akcentem gardłowa zachowuje szewę niemą (<i>-ʻ</i>), z wyjątkiem 2 ż. l. poj., gdzie wkradające się patach wsuwa się między spółgłoski, nie usuwając daghesz z drugiej."
+   ],
+   "s": 100
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem.</b> Końcowe Resz zwykle ma <i>o</i> w imperfectum, z wyjątkiem czasowników stanu. Bezokolicznik construct jest zwykle na <i>o</i>, okazjonalnie na <i>a</i> (Lb 20,3; Iz 58,9). Imiesłowy mają czasem <i>a</i> w construct (Kpł 11,7; Iz 42,5). Z sufiksami: imperfectum itd., rozkaźnik — §31.4.1.",
+   "s": 100
+  },
+  {
+   "t": "p",
+   "x": "<b>2. Rzeczowniki od czasowników Lamed gardłowych.</b> W pierwszej, drugiej i trzeciej deklinacji (przykłady: „niegodziwy”, „radość”, „nasienie”, „wieść”, „włócznia”, „ołtarz”). W drugiej deklinacji końcowa krótka samogłoska to <i>a</i> (§8.1), a we wszystkich deklinacjach quasi-wokalna szewa przed sufiksami spółgłoskowymi <i>-kā</i> itd. staje się chatefem. (Tabela — zob. skan s. 91.)",
+   "s": 101
+  },
+  {
+   "t": "p",
+   "x": "<b>Słówka (s. 91):</b> posłać; usłyszeć; nasycić się; zapomnieć; siać; sadzić; brać; kuleć; wschodzić (świecić); sprawić wzrost (Hiph.); kiełkować.",
+   "s": 101
+  },
+  {
+   "t": "nagl",
+   "x": "Ćwiczenie (do przetłumaczenia na hebrajski; część hebrajska — zob. skan s. 91–92)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Ta pieśń nie będzie zapomniana. W dniu twego namaszczenia (niph.). A teraz, aby nie wyciągnął swojej ręki i nie wziął z drzewa życia, i nie jadł, i nie żył na wieki. Usłyszałem twą wieść, Jehowo. Jehowa da wam wieczorem mięso do jedzenia, a rano chleb do nasycenia (inf. Qal). Dał ci usłyszeć swe słowa z ognia. Niech ci, którzy miłują twe zbawienie, mówią: Niech Bóg będzie wielki! Oto posyłam mojego posłańca przed tobą, słuchaj jego głosu. I złożył ofiarę i nasycił się mięsem swych ofiar. I walczył przeciw miastu przez cały ten dzień, i zdobył miasto, a lud, który w nim był, zabił, i zburzył miasto, i posiał je solą. A mój pan kazał mi przysiąc (hiph.), mówiąc: Nie weźmiesz żony dla mego syna z córek Kananejczyka, w którego ziemi mieszkam."
+   ],
+   "s": 102
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jakie prawo gardłowych jest podstawą osobliwości czasowników Lamed gardłowych?",
+   "opcje": [
+    "że końcowa gardłowa musi mieć przed sobą dźwięk <i>a</i>",
+    "że gardłowa jest zawsze podwojona",
+    "że gardłowa przyjmuje cholem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z długą samogłoską przed końcową gardłową?",
+   "opcje": [
+    "przyjmuje wkradające się patach między sobą a gardłową",
+    "skraca się do szewy",
+    "pozostaje bez zmian"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W których częściach <i>o</i> staje się <i>a</i> regularnie?",
+   "opcje": [
+    "w imperfectum i rozkaźniku Qal",
+    "w perfectum Pi'el",
+    "w imiesłowie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z <i>e</i> w częściach naturalnie długich (bezokolicznik absolutny, imiesłów)?",
+   "opcje": [
+    "pozostaje z wkradającym się patach",
+    "zmienia się w <i>a</i>",
+    "znika"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym staje się quasi-wokalna szewa przed sufiksami <i>-kā</i> itd.?",
+   "opcje": [
+    "chatefem",
+    "cholem",
+    "cere"
+   ],
+   "ok": 0
+  }
+ ]
+}

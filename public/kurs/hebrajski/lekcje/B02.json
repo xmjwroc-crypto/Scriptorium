@@ -1,0 +1,349 @@
+{
+ "id": "B02",
+ "par": "§12",
+ "tytul": "Zaimki osobowe",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §12, s. 31–33",
+ "strony": [
+  41,
+  42,
+  43
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1. os. (wsp.)",
+     "<h>אֲנִי</h>, <h>אָנֹכִי</h> — ja",
+     "<h>אֲנַחְנוּ</h> — my"
+    ],
+    [
+     "2. os. m.",
+     "<h>אַתָּה</h> — ty",
+     "<h>אַתֶּם</h> — wy"
+    ],
+    [
+     "2. os. ż.",
+     "<h>אַתְּ</h> — ty",
+     "<h>אַתֶּן</h> — wy"
+    ],
+    [
+     "3. os. m.",
+     "<h>הוּא</h> — on",
+     "<h>הֵמָּה</h>, <h>הֵם</h> — oni"
+    ],
+    [
+     "3. os. ż.",
+     "<h>הִיא</h> — ona",
+     "<h>הֵנָּה</h>, <h>הֵן</h> — one"
+    ]
+   ],
+   "opis": "Zaimki osobowe (s. 31). W podręczniku obok każdej formy podano „znaczącą część” (sufiks) — zob. skan. ",
+   "s": 41
+  },
+  {
+   "t": "p",
+   "x": "Powyższe formy zaimków osobowych używane są tylko do wyrażania mianownika, czyli jako podmiot: nie wolno ich stawiać jako przypadków zależnych po czasowniku lub przyimku. Gdy nie wyrażają podmiotu, zaimki osobowe, w formie fragmentarycznej, przyłączają się do końca innych wyrazów. Te fragmenty (znaczące części wyżej) nazywa się <b>sufiksami zaimkowymi</b>. Zob. §§19, 31, 49. Por. §20.6.",
+   "s": 42
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> (O 1. os.) W pauzie akcent cofa się na przedostatnią sylabę (§10.5 b): <i>ʼānōkhī</i> i <i>ʼănī</i>. Inna forma liczby mnogiej (zob. skan) występuje raz (Jr 42,6), a <i>naḥnū</i> sześć razy, np. Rdz 42,11; Wj 16,7.",
+   "s": 42
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> (O 2. os.) W pauzie <i>ʼattāh</i>. Formę męską pisze się czasem inaczej: w 1 Sm 24,19 i Hi 1,10, a trzy razy jeszcze inaczej: Lb 11,15; Pwt 5,24; (?)Ez 28,14 (pisownia — zob. skan). Forma <i>ʼattā</i> pochodzi z <i>ʼantā</i>, a <i>ʼatt</i> z <i>ʼantī</i>, które siedem razy bywa pisane z końcowym jod (Sdz 17,2; 1 Krl 14,2 i in.). Liczba mnoga <i>ʼattem</i> pochodzi z <i>ʼantem</i>. Żeńska liczba mnoga <i>ʼatten</i> występuje w Ez 34,31; rękopisy wahają się między dwiema pisowniami.",
+   "s": 42
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. c.</b> (O 3. os.) W Pięcioksięgu, w zwykłym druku, <h>הוּא</h> jest rodzaju wspólnego; <h>הִיא</h> występuje tylko jedenaście razy. Żeńska liczba mnoga <i>hēn</i> faktycznie znajduje się tylko jako sufiks.",
+   "s": 42
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Hebrajski",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<h>עַיִן</h> (ż.)",
+     "oko"
+    ],
+    [
+     "<h>יָד</h> (ż.)",
+     "ręka"
+    ],
+    [
+     "<h>הַר</h>",
+     "góra"
+    ],
+    [
+     "<h>חֳלִי</h>",
+     "choroba"
+    ],
+    [
+     "<h>אֶרֶץ</h> (ż.)",
+     "ziemia"
+    ],
+    [
+     "<h>שָׁמַיִם</h> (l. mn.)",
+     "niebiosa"
+    ],
+    [
+     "<h>עֶרֶב</h>",
+     "wieczór"
+    ],
+    [
+     "<h>עַם</h>",
+     "lud"
+    ],
+    [
+     "<h>חֶרֶב</h> (ż.)",
+     "miecz"
+    ],
+    [
+     "<h>אֱלֹהִים</h> (l. mn.)",
+     "Bóg"
+    ],
+    [
+     "<h>אַרְמוֹן</h>",
+     "pałac"
+    ],
+    [
+     "<h>חָכָם</h>",
+     "mądry"
+    ],
+    [
+     "<h>עָצוּם</h>",
+     "potężny"
+    ],
+    [
+     "<h>רַע</h>",
+     "zły, dotkliwy"
+    ],
+    [
+     "<h>מְאֹד</h>",
+     "bardzo"
+    ]
+   ],
+   "opis": "Słówka z s. 32 (lista podręcznika).",
+   "s": 42
+  },
+  {
+   "t": "p",
+   "x": "Z rodzajnikiem: „ta góra” <h>הָהָר</h>, „lud” <h>הָעָם</h>, „ziemia” <h>הָאָרֶץ</h>.",
+   "s": 42
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. d.</b> Rodzajnik czasem wydłuża pathah w wyrazach jednosylabowych do qamec. Wyraz „ziemia” pojawia się wyżej z rodzajnikiem. „Lud jest mądry” można wyrazić dwojako (zob. skan s. 32).",
+   "s": 42
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Reguła.</b> Zaimek osobowy 3. osoby bywa używany do wyrażenia spójki („jest”). Zwykle stoi po orzeczniku, gdy jest nieokreślony, a przed nim, gdy jest określony.",
+   "s": 42
+  },
+  {
+   "t": "skan",
+   "x": "Ćwiczenie z podręcznika (s. 32–33): najpierw zdania hebrajskie do przetłumaczenia na angielski (zob. skan), potem lista zdań do przetłumaczenia na hebrajski — poniżej.",
+   "s": 43
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Oko. Ręka. Góra jest bardzo wysoka. Pył jest nad wodami. Jestem człowiekiem. My jesteśmy ludem. Miecz. Dobry człowiek jest mądrym człowiekiem. Dobry i potężny lud.",
+    "Poranek i wieczór są dniem. Ciemność jest nocą. Wysoka góra. Ciemność jest bardzo wielka nad ziemią i nad wodami. Ty jesteś kobietą. To (ż.) jest oko. Oni są niebiosami. Wielka i dotkliwa choroba."
+   ],
+   "s": 43
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "para",
+   "pyt": "Dopasuj zaimki osobowe do znaczeń.",
+   "pary": [
+    [
+     "<h>אֲנִי</h>",
+     "ja"
+    ],
+    [
+     "<h>אַתָּה</h>",
+     "ty (m.)"
+    ],
+    [
+     "<h>אַתְּ</h>",
+     "ty (ż.)"
+    ],
+    [
+     "<h>הוּא</h>",
+     "on"
+    ],
+    [
+     "<h>הִיא</h>",
+     "ona"
+    ],
+    [
+     "<h>אֲנַחְנוּ</h>",
+     "my"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj zaimki osobowe liczby mnogiej.",
+   "pary": [
+    [
+     "<h>אַתֶּם</h>",
+     "wy (m.)"
+    ],
+    [
+     "<h>אַתֶּן</h>",
+     "wy (ż.)"
+    ],
+    [
+     "<h>הֵם</h>",
+     "oni"
+    ],
+    [
+     "<h>הֵן</h>",
+     "one"
+    ]
+   ]
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Do czego służą formy zaimków osobowych z tabeli?",
+   "opcje": [
+    "tylko do wyrażenia mianownika (podmiotu)",
+    "do wyrażenia każdego przypadku",
+    "tylko po przyimkach"
+   ],
+   "ok": 0,
+   "wyj": "W przypadkach zależnych zaimki przyłączają się do wyrazów w postaci fragmentarycznej (sufiksy)."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się fragmentaryczne formy zaimków dołączane do końca wyrazów?",
+   "opcje": [
+    "sufiksy zaimkowe",
+    "przedrostki rodzajnikowe",
+    "akcenty"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Którym zaimkiem bywa wyrażana spójka „jest”?",
+   "opcje": [
+    "zaimkiem 3. osoby",
+    "zaimkiem 1. osoby",
+    "zaimkiem 2. osoby"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj słówka z §12.",
+   "pary": [
+    [
+     "<h>עַיִן</h>",
+     "oko"
+    ],
+    [
+     "<h>יָד</h>",
+     "ręka"
+    ],
+    [
+     "<h>הַר</h>",
+     "góra"
+    ],
+    [
+     "<h>עַם</h>",
+     "lud"
+    ],
+    [
+     "<h>חֶרֶב</h>",
+     "miecz"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj kolejne słówka.",
+   "pary": [
+    [
+     "<h>עֶרֶב</h>",
+     "wieczór"
+    ],
+    [
+     "<h>חָכָם</h>",
+     "mądry"
+    ],
+    [
+     "<h>עָצוּם</h>",
+     "potężny"
+    ],
+    [
+     "<h>רַע</h>",
+     "zły"
+    ],
+    [
+     "<h>מְאֹד</h>",
+     "bardzo"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<h>אֲנִי</h>",
+   "ja"
+  ],
+  [
+   "<h>אַתָּה</h>",
+   "ty (m.)"
+  ],
+  [
+   "<h>אַתְּ</h>",
+   "ty (ż.)"
+  ],
+  [
+   "<h>הוּא</h>",
+   "on"
+  ],
+  [
+   "<h>הִיא</h>",
+   "ona"
+  ],
+  [
+   "<h>אֲנַחְנוּ</h>",
+   "my"
+  ],
+  [
+   "<h>אַתֶּם</h>",
+   "wy (m.)"
+  ],
+  [
+   "<h>אַתֶּן</h>",
+   "wy (ż.)"
+  ],
+  [
+   "<h>הֵם</h>",
+   "oni"
+  ],
+  [
+   "<h>הֵן</h>",
+   "one"
+  ]
+ ]
+}

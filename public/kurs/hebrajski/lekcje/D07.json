@@ -1,0 +1,173 @@
+{
+ "id": "D07",
+ "par": "§27",
+ "tytul": "Forma kauzatywna: Hiph'il i Hoph'al",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §27, s. 70–71",
+ "strony": [
+  80,
+  81
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "<b>1.</b> Kauzatyw tworzy się przez dodanie do pnia litery <i>h</i> z <i>i</i> (właściwie ścieńczone <i>a</i>) i przez wydłużenie końcowej samogłoski do <i>i</i> (forma <i>hiqtil</i>).",
+   "s": 80
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguła fleksji.</b> Końcowe <i>i</i> utrzymuje się w sylabach otwartych, tzn. z dodatkami samogłoskowymi (<i>a, i, u</i>), i ma wtedy akcent; w sylabie zamkniętej przechodzi w <i>a</i> w perfectum, a po perfectum zwykle w <i>e</i>.",
+   "s": 80
+  },
+  {
+   "t": "p",
+   "x": "Znaczeniowo Hiph'il jest kauzatywem Qal, np. „doglądać” → „kazać doglądać, powierzyć”.",
+   "s": 80
+  },
+  {
+   "t": "p",
+   "x": "<b>2. Hoph'al.</b> Hoph'al jest stroną bierną Hiph'il (zakres — zob. skan s. 70).",
+   "s": 80
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> Samogłoska <i>i</i> pierwszej sylaby występuje tylko w perfectum; gdzie indziej jest prawdziwe <i>a</i>. Końcowe <i>i</i> jest zwykłym wydłużeniem <i>e</i>, które samo powstało z <i>a</i>. W bezokoliczniku <i>i</i> w pierwszej sylabie niekiedy pozostaje (Pwt 7,24; 28,48; Joz 11,14). Początkowe <i>he</i> może być wypuszczone po przyimku (Lb 5,22; Iz 23,11; 29,15; Am 8,4; por. Pwt 1,33; Iz 3,8; Jr 39,7). Z drugiej strony <i>he</i> niekiedy pozostaje w imperfectum (1 Sm 17,47).",
+   "s": 80
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> Jussiv. W jussivie samogłoska <i>i</i> zwykle się zachowuje (Am 2,9); formy z vav konsekutywnym i kohortatyw — zob. skan s. 70. Rozkaźnik długi tworzy się z końcówką <i>āh</i>. W Hoph'al zamiast <i>o</i> bywa czasem <i>u</i> w pierwszej sylabie (2 Sm 20,21; 2 Krl 4,32). Rozkaźnik w Hoph'al znaleziono dwa razy (Ez 32,19; Jr 49,8).",
+   "s": 80
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. c.</b> Przedrostek <i>h</i> pochodzi (według Davidsona; zob. też skan: Oz 11,3; Jr 12,5) od <i>s</i> lub <i>sz</i>, dźwięków zamiennych. Aramejski ma kauzatyw <i>šaqtel</i>; w hebrajskim są rzeczowniki tej formy, lecz brak czasowników. (Dalszy ciąg — zob. skan s. 70.)",
+   "s": 80
+  },
+  {
+   "t": "p",
+   "x": "<b>Słówka (s. 70):</b> być królem, panować → ustanowić królem (Hiph.); rzucić → (Hiph.) rzucać; być sprawiedliwym → usprawiedliwić (Hiph.); zniszczyć (Hiph.); mieszkać → umieścić (Hiph.); dzielić (Hiph.); pamiętać → przypomnieć (Hiph.); „jest”. (Formy hebrajskie — zob. skan.)",
+   "s": 80
+  },
+  {
+   "t": "nagl",
+   "x": "Przykłady jussivu z „ukryć twarz” (s. 70; formy hebrajskie — zob. skan)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "ukryje swoją twarz",
+    "niech ukryje swoją twarz",
+    "i ukrył swoją twarz",
+    "ukryj swoją twarz",
+    "nie ukrywaj swojej twarzy",
+    "niech ukryję swoją twarz",
+    "ukryje swoją twarz (ponownie, inna forma — zob. skan)"
+   ],
+   "s": 80
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguła.</b> Bezokolicznik absolutny wyraża ideę czasownika po prostu, bez warunków osoby, trybu itd.; gdy więc poprzedza czasownik skończony, jest najpierw idea naga, a potem idea zmodyfikowana; skutek całości jest taki, że z pewną odmianą emfazy wyraża się <i>fakt</i> (nie jakość) czynności orzekanej teraz w czasowniku skończonym.¹",
+   "s": 81
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Gdy bezokolicznik absolutny następuje po czasowniku, nacisk wydaje się kładziony nie na orzekanie czynności, lecz na czynność orzekaną.",
+   "s": 81
+  },
+  {
+   "t": "nagl",
+   "x": "Ćwiczenie (do przetłumaczenia na hebrajski; zdania hebrajskie — zob. skan s. 71)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Jest czas, by zachować, i czas, by odrzucić. I spuścił deszczem ogień z nieba na to miasto i zniszczył je z powierzchni ziemi. Nie usprawiedliwiaj niegodziwego. Pozwól, bym ukrył twarz przed tym złym ludem. Król powiedział: Rzućcie jego głowę do mnie na ziemię. I rzucili im jego głowę. Bo na pewno spuści deszczem (inf. abs.) ogień z nieba na to złe miasto i zniszczy je, i nie będzie wspominane więcej na wieki. Rzucono mnie na ciebie. Zeszli do miasta, aby z nim walczyć, lecz nie mogli go zniszczyć. Ruben powiedział: Nie przelewajcie krwi, wrzućcie go do tej cysterny, która jest na pustyni; i obnażyli Józefa, i wrzucili go do cysterny, a cysterna była pusta."
+   ],
+   "s": 81
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jak tworzy się kauzatyw (Hiph'il)?",
+   "opcje": [
+    "przez przedrostek <i>h</i> z <i>i</i> i wydłużenie końcowej samogłoski do <i>i</i>",
+    "przez podwojenie środkowej spółgłoski",
+    "przez przedrostek <i>hin</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z końcowym <i>i</i> w sylabie zamkniętej w perfectum Hiph'il?",
+   "opcje": [
+    "przechodzi w <i>a</i>",
+    "przechodzi w <i>u</i>",
+    "znika"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z nim po perfectum w sylabie zamkniętej?",
+   "opcje": [
+    "zwykle przechodzi w <i>e</i>",
+    "zawsze pozostaje <i>i</i>",
+    "staje się <i>o</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest Hoph'al?",
+   "opcje": [
+    "stroną bierną Hiph'il",
+    "zwrotnym Hiph'il",
+    "intensywnym Hiph'il"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi znaczenie Hiph'il względem Qal?",
+   "opcje": [
+    "kauzatywne (np. doglądać → powierzyć)",
+    "zwrotne",
+    "bierne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co wyraża bezokolicznik absolutny?",
+   "opcje": [
+    "ideę czasownika po prostu, bez osoby, trybu itd.",
+    "tylko rozkaz",
+    "tylko czas przeszły"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki efekt daje użycie bezokolicznika absolutnego przed czasownikiem skończonym?",
+   "opcje": [
+    "emfatyczne podkreślenie faktu czynności",
+    "zmianę czasu",
+    "zmianę strony"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W jakim zapisie występuje <i>i</i> pierwszej sylaby Hiph'il (Rem. a)?",
+   "opcje": [
+    "tylko w perfectum; gdzie indziej jest <i>a</i>",
+    "wszędzie",
+    "tylko w jussivie"
+   ],
+   "ok": 0
+  }
+ ]
+}

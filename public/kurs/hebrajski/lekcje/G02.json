@@ -1,0 +1,86 @@
+{
+ "id": "G02",
+ "par": "§47",
+ "tytul": "Przymiotnik. Stopniowanie",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §47, s. 121–122",
+ "strony": [
+  131,
+  132
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "<b>1. Stopień wyższy.</b> Przymiotnik nie podlega zmianie końcówki ani wokalizacji przy stopniowaniu. Stopień wyższy wyraża się przez formę podstawową, po której następuje przyimek <i>min</i> „od”, np. „lepszy niż wino” (dosł. „dobry z dala od, w odróżnieniu od wina”).",
+   "s": 131
+  },
+  {
+   "t": "p",
+   "x": "<b>2. Stopień najwyższy.</b> Stopień najwyższy wyraża się też przez formę podstawową wyniesioną na pozycję izolacji, np. przez dodanie rodzajnika, albo przez wyróżnienie sufiksem, albo przez stosunek dopełniaczowy. Np. „On jest największy” (dosł. „wielki (spośród tych, o których mowa)”); „najmłodszy z jego synów”; „największy…” (zapis hebrajski — zob. skan s. 122).",
+   "s": 132
+  },
+  {
+   "t": "p",
+   "x": "Absolutną najwyższość wyraża się różnie: słowem „bardzo” albo innym wyrażeniem, albo powtórzeniem wyrazu wyrażającego cechę: „święte świętych” = najświętsze; „sługa sług” = najpodlejszy sługa.",
+   "s": 132
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: „Jestem wyższy od niego”; „On jest wyższy od swojej żony”; „zbyt mały, aby być…”; „jego najstarszy syn”; „jego najmłodsza córka” (formy hebrajskie — zob. skan).",
+   "s": 132
+  },
+  {
+   "t": "nagl",
+   "x": "Ćwiczenie (do przetłumaczenia na hebrajski; część hebrajska — zob. skan)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "A Kisz miał syna, któremu było na imię Saul, i nie było człowieka z synów Izraela lepszego od niego; od ramienia w górę był wyższy od całego ludu. A wąż był przebieglejszy od wszystkich zwierząt polnych, które uczynił Bóg. Zabił ludzi sprawiedliwszych od siebie. Jesteś mądrzejszy od Daniela. Dobre imię jest lepsze od wonnej maści. A ten człowiek był większy od wszystkich synów Wschodu. A Izrael miłował Józefa bardziej niż wszystkich swoich synów, bo był mu synem starości. I podniósł oczy, i ujrzał Beniamina, swego brata, syna swej matki, i rzekł: Czy to wasz najmłodszy brat, o którym mi mówiliście? A Laban miał dwie córki, imię starszej było Lea, a imię młodszej Rachel. O najpiękniejsza wśród kobiet. Najwięksi ludzie miasta. Nie pozostał mu nikt prócz najmłodszego z jego synów. Cóż słodszego od miodu i cóż mocniejszego od lwa? A ich dobytek był zbyt wielki, by mogli mieszkać razem, i ziemia nie mogła ich znieść."
+   ],
+   "s": 132
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jak tworzy się stopień wyższy przymiotnika?",
+   "opcje": [
+    "forma podstawowa + przyimek <i>min</i> „od”",
+    "przez zmianę końcówki",
+    "przez dodanie <i>-ōth</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy przymiotnik hebrajski zmienia końcówkę przy stopniowaniu?",
+   "opcje": [
+    "Nie",
+    "Tak, dodaje <i>-īm</i>",
+    "Tylko w żeńskim"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak można wyrazić stopień najwyższy?",
+   "opcje": [
+    "rodzajnikiem, sufiksem albo stosunkiem dopełniaczowym",
+    "tylko przez powtórzenie",
+    "tylko przez <i>min</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak wyraża się absolutną najwyższość („najświętsze”)?",
+   "opcje": [
+    "powtórzeniem wyrazu (np. „święte świętych”)",
+    "przez <i>min</i>",
+    "przez rodzajnik"
+   ],
+   "ok": 0
+  }
+ ]
+}

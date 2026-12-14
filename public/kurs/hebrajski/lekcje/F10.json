@@ -1,0 +1,132 @@
+{
+ "id": "F10",
+ "par": "§41",
+ "tytul": "Rzeczowniki od czasowników ʻAjin Waw i Jod",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §41, s. 102–105",
+ "strony": [
+  112,
+  113,
+  114,
+  115
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "<b>Pierwsza deklinacja</b> — zob. §18. (Przykłady odmiany rzeczowników z ע״ו i ע״י — zob. skan s. 102.)",
+   "s": 112
+  },
+  {
+   "t": "skan",
+   "x": "Tabela: druga deklinacja (klasa A, I, U) rzeczowników ע״ו i ע״י — absolutny, construct, z sufiksami, liczba mnoga — oraz klasa A dla ע״י. Przykłady znaczeń: światło, wół, śmierć, koń, ulica; nieszczęście, oliwka, siła, radość — Formy hebrajskie — zob. skan obok.",
+   "s": 113
+  },
+  {
+   "t": "p",
+   "x": "<b>1. Pierwsza deklinacja.</b> Formy 1–5, będąc ściągnięte (§9), mają samogłoski niezmienne. Forma 8, z przedrostkiem <i>m</i>, ma zwykle <i>ō</i> w ostatniej sylabie (lub <i>ī</i> z ʻAjin Jod), które przy dodatkach fleksyjnych może pozostać albo zmienić się w <i>ū</i>. Ta zmiana jest zwykła w żeńskim. Por. perfectum Niph'al.",
+   "s": 113
+  },
+  {
+   "t": "p",
+   "x": "<b>2. Druga deklinacja.</b> W niektórych wyrazach zachowała się forma jednosylabowa, a dyftongiczne dźwięki <i>aw</i>, <i>aj</i> stały się <i>ō</i>, <i>ē</i> (§9.1 Rem. b). Ta krótsza forma pojawia się we wszystkich construct i jest oczywiście regularna z sufiksami (§29). Forma jednosylabowa jest zwykła nawet w liczbie mnogiej absolutnej; zdarza się jednak, że liczba mnoga przyjmuje przedtonowe <i>ā</i>, jak w zwykłych segolatach.",
+   "s": 113
+  },
+  {
+   "t": "p",
+   "x": "W innych wyrazach klasy pierwszej osiągnięto formę dwusylabową segolatu; a w formach ʻAjin Waw wpływ <i>w</i> poszerza pierwotną samogłoskę do <i>ō</i>, jak w „śmierć”, natomiast w formach ʻAjin Jod <i>j</i> powoduje, że wkradająca się samogłoska to <i>i</i>, jak w „oliwka”.",
+   "s": 113
+  },
+  {
+   "t": "p",
+   "x": "Oczywiście według §9 nie ma form drugiej deklinacji klasy drugiej z <i>w</i> ani form trzeciej klasy z <i>j</i>.",
+   "s": 113
+  },
+  {
+   "t": "p",
+   "x": "<b>3. Trzecia deklinacja.</b> W tej klasie pni późniejszy rozwój imiesłowowy <i>qōṭēl</i> (§30) jeszcze nie nastąpił. Imiesłowy zachowują formy podane wyżej w pierwszej deklinacji. Zdarza się kilka przypadków, które zdają się wskazywać początki przejścia do nowszych form (2 Krl 16,7; Za 10,5; por. Iz 25,7; Ps 22,10; Ps 71,6).",
+   "s": 114
+  },
+  {
+   "t": "nagl",
+   "x": "Słówka do ćwiczenia (s. 104)"
+  },
+  {
+   "t": "p",
+   "x": "śmierć; światło; ciernie; pokolenie; ptak; koń; szczenię; duch; ulica; oliwka; baran; wino; oko; źrebię; samiec; siła; jajo; łono; zapach; nieszczęście; marność; sąd; pieśń; radość. Wiele wyrazów ma pewne nieregularności: dom (l. mn. <i>battîm</i>); oko (dual, l. mn. „źródła”); noc (zwykle z końcówką biernika <i>-āh</i>; construct <i>lēl</i>; l. mn. <i>lêlôth</i>); dzień (l. mn. <i>jāmîm</i>, §9; wyraz bardzo nieregularny w traktowaniu swojego <i>ā</i> jako tylko tonowo długiego). (Wyraz „głowa” prawdopodobnie <i>rōʼsh</i>, l. mn. <i>rāʼshîm</i>.)",
+   "s": 114
+  },
+  {
+   "t": "nagl",
+   "x": "Ćwiczenie (do przetłumaczenia na hebrajski; część hebrajska — zob. skan s. 104–105)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "I usłyszeli głos Jehowy chodzącego pośród drzew ogrodu, a człowiek i jego żona ukryli się. Oto jestem stary, nie znam dnia mojej śmierci. W owych dniach nie było króla w Izraelu, każdy czynił to, co słuszne w jego własnych oczach. Nie umrzecie, bo Bóg wie, że w dniu waszego jedzenia z drzewa otworzą się wasze oczy. I Noe obudził się ze swego wina i poznał, co uczynił mu jego młodszy (mały) syn. I rzekł do niej prorok: A ty wstań, idź do swego domu; gdy twoje stopy wejdą do miasta, chłopiec umrze. I złożył barana na całopalenie, a kapłani, synowie Aarona, oparli ręce na głowie barana. I ludzie bali się wrócić do swoich domów. Wstań (ż.), świeć, bo przyszło twoje światło, a chwała Pana wzeszła nad tobą; bo obfitość morza zostanie ku tobie zwrócona, a bogactwa narodów przyjdą do ciebie."
+   ],
+   "s": 114
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego formy 1–5 w pierwszej deklinacji mają niezmienne samogłoski?",
+   "opcje": [
+    "bo są ściągnięte (§9)",
+    "bo mają akcent na końcu",
+    "bo są gardłowe"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z dyftongami <i>aw</i>, <i>aj</i> w drugiej deklinacji?",
+   "opcje": [
+    "stają się <i>ō</i>, <i>ē</i>",
+    "stają się <i>ā</i>",
+    "zostają bez zmian"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka postać jest zwykła w absolutnym liczby mnogiej drugiej deklinacji?",
+   "opcje": [
+    "jednosylabowa",
+    "dwusylabowa",
+    "trzysylabowa"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy w drugiej deklinacji są formy klasy drugiej z <i>w</i>?",
+   "opcje": [
+    "Nie (§9)",
+    "Tak",
+    "Tylko w żeńskim"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym wyróżnia się trzecia deklinacja ע״ו i ע״י?",
+   "opcje": [
+    "imiesłów <i>qōṭēl</i> jeszcze nie wszedł do tej klasy",
+    "ma tylko segolaty",
+    "nie ma imiesłowów"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Którego wyrazu dotyczy uwaga o nieregularnej liczbie mnogiej <i>battîm</i>?",
+   "opcje": [
+    "„dom”",
+    "„dzień”",
+    "„noc”"
+   ],
+   "ok": 0
+  }
+ ]
+}

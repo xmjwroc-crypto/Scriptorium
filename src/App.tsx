@@ -8,6 +8,8 @@ import SettingsDialog from "./SettingsDialog";
 import PackageMaker from "./PackageMaker";
 import AboutDialog from "./AboutDialog";
 import Pomoce from "./Pomoce";
+import Miejsca from "./Miejsca";
+import { znajdz, bwToOb, type Miejsce, type NazwyPl, type Podklad, type Wynik } from "./miejscaDane";
 import ErrorBoundary from "./ErrorBoundary";
 import { UpdateBanner } from "./Updater";
 import { sanitizeHtml } from "./sanitize";
@@ -256,6 +258,8 @@ function AppInner() {
   const [commOpen, setCommOpen] = useState(true);
   const [aboutOpen, setAboutOpen] = useState(false);
   const [pomoceOpen, setPomoceOpen] = useState(false);
+  const [mapaMiejsca, setMapaMiejsca] = useState<{ slowo: string; w: Wynik } | null>(null);
+  const miejscaRef = useRef<{ lista: Miejsce[]; podklad: Podklad | null; nazwy: NazwyPl } | null>(null);
   const [aboutDict, setAboutDict] = useState<string | null>(null);
   const [dictBusy, setDictBusy] = useState(false);
   const [dictMsg, setDictMsg] = useState("");
@@ -811,11 +815,33 @@ function AppInner() {
     const holder = el?.closest("[data-tr]") as HTMLElement | null;
     const trId = holder ? Number(holder.dataset.tr) : primary?.id ?? searchTr;
     if (trId == null) return;
+    // nazwa geograficzna? -> okno z mapą (dane offline, wczytywane przy pierwszym użyciu)
+    const vh = el?.closest("[data-v]") as HTMLElement | null;
+    const ob = vh?.dataset.bw ? bwToOb(vh.dataset.bw) : undefined;
+    if (vh && ob && /^\p{Lu}/u.test(word)) {
+      const osis = `${ob}.${vh.dataset.ch}.${vh.dataset.v}`;
+      void otworzMape(word, osis); // mapa otwiera się równolegle ze zwykłym wyszukiwaniem poniżej
+    }
     searchRef.current?.expand();
     setSearchOpen(true);
     setQuery(word);
     setSearchTr(trId);
     runSearch(word, trId, false);
+  }
+
+  async function otworzMape(word: string, osis: string) {
+    try {
+      if (!miejscaRef.current) {
+        const [l, p, n] = await Promise.all([
+          fetch("/miejsca/miejsca.json").then((r) => r.json() as Promise<Miejsce[]>),
+          fetch("/miejsca/podklad.json").then((r) => r.json() as Promise<Podklad>),
+          fetch("/miejsca/nazwy_pl.json").then((r) => (r.ok ? (r.json() as Promise<NazwyPl>) : {})).catch(() => ({} as NazwyPl)),
+        ]);
+        miejscaRef.current = { lista: l, podklad: p, nazwy: n };
+      }
+      const w = znajdz(word, osis, miejscaRef.current.lista, miejscaRef.current.nazwy);
+      if (w) setMapaMiejsca({ slowo: word, w });
+    } catch { /* brak danych mapy – samo wyszukiwanie działa niezależnie */ }
   }
 
   function openHit(h: Hit) {
@@ -964,7 +990,7 @@ function AppInner() {
     const toks = tokMap.get(`${tr.id}:${ch}:${v}`);
     const dir = tr.lang === "he" ? "rtl" : "ltr";
     return (
-      <span dir={dir} data-tr={tr.id} className={`txt txt-${tr.lang}`}>
+      <span dir={dir} data-tr={tr.id} data-bw={book?.bw} data-ch={ch} data-v={v} className={`txt txt-${tr.lang}`}>
         {toks && toks.length > 0 ? (
           <Tokens
             tr={tr}
@@ -2051,6 +2077,24 @@ function AppInner() {
         />
       )}
       {pomoceOpen && <Pomoce onClose={() => setPomoceOpen(false)} />}
+      {mapaMiejsca && miejscaRef.current && (
+        <Miejsca
+          slowo={mapaMiejsca.slowo}
+          miejsce={mapaMiejsca.w.miejsce}
+          alternatywy={mapaMiejsca.w.alternatywy}
+          podklad={miejscaRef.current.podklad}
+          wszystkie={miejscaRef.current.lista}
+          nazwy={miejscaRef.current.nazwy}
+          onClose={() => setMapaMiejsca(null)}
+          onOpenRef={(bw, ch, v) => {
+            const b = books.find((x) => x.bw === bw);
+            if (!b) return;
+            setBookId(b.id); setChapter(ch); setVerse(v);
+            if (mode === "chapter") setMode("verse");
+            setMapaMiejsca(null);
+          }}
+        />
+      )}
       {settingsOpen && (
         <SettingsDialog settings={settings} onChange={setSettings} onClose={() => setSettingsOpen(false)} cssFont={cssFont} />
       )}

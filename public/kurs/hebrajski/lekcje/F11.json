@@ -1,0 +1,127 @@
+{
+ "id": "F11",
+ "par": "§42",
+ "tytul": "Czasowniki Podwójne ʻAjin",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §42, s. 105–107",
+ "strony": [
+  115,
+  116,
+  117
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "Czasowniki Podwójne ʻAjin tak dalece przypominają w fleksji czasowniki ʻAjin Waw, że najlepiej omówić je bezpośrednio po tej klasie:",
+   "s": 115
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1) Jak w czasownikach ʻAjin Waw pnie są jednosylabowe, z wyjątkiem miejsc, gdzie niezmiennie długa samogłoska lub podwójna litera w formie wymaga obecności trzeciej litery pnia, np. imiesłowy i bezokolicznik absolutny Qal, Pi'el, Po'el itd. Samogłoski są takie jak w czasowniku regularnym, z tym że w Hiph'il samogłoska nie wzrosła do <i>i</i>, lecz pozostaje <i>e</i> (lub <i>a</i>); zob. §27 Rem. a (przykłady: Niph'al, Hiph'il — zob. skan).",
+    "2) Ponieważ pnie są jednosylabowe, litery przedrostkowe stoją w otwartym przedtonie i mają długie tonowe samogłoski, dokładnie jak w ʻAjin Waw (np. imperfectum Qal).",
+    "3) Podwójna litera ujawnia się przy wszystkich końcówkach fleksyjnych; akcent (z wyjątkiem imiesłowów) jest na przedostatniej sylabie.",
+    "4) Przed końcówkami zaczynającymi się od spółgłoski wstawia się samogłoskę: w perfectum <i>ō</i>, a w imperfectum i częściach pokrewnych <i>ē</i> (formy — zob. skan).",
+    "5) Długie tonowe <i>ē, ō</i>, które pod akcentem utrzymywały się przed podwojoną literą, gdy tracą akcent, stają się ostrymi <i>i, u</i> (zob. Tabela §6.3), np. w 2 l. mn. ż.",
+    "6) Regularna forma intensywna jest dość częsta. Innymi formami intensywnymi są Po'el i Pilpel, także bardzo używane. Zob. §26 Rem. c.¹"
+   ],
+   "s": 115
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Od tego prawa o miejscu akcentu są wyjątki, szczególnie w częściach z końcówkami samogłoskowymi.",
+   "s": 115
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a. Czasowniki stanu.</b> Stanowe <i>e</i> perfectum Qal jest zawsze wyostrzone do <i>a</i> (zob. §22 Rem. b); bardzo niewiele perfectów pojawia się z <i>o</i> (Rdz 49,23; Hi 24,24). W imperfectum końcowe <i>a</i> i przedrostek <i>i</i> (tj. <i>e</i> w otwartym przedtonie) są regularne, albo z podwojeniem pierwszej spółgłoski rdzenia (Rdz 16,4; 47,19; Pwt 19,6; Iz 7,4; Rdz 21,11).",
+   "s": 116
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> W Niph'al <i>a</i> jest zwykłą samogłoską przedrostka, ale pojawia się też <i>i</i> (<i>e</i> po wydłużeniu): Ez 25,3; Ml 2,5; Iz 57,5. Końcowe <i>e</i> Niph'al jest zwykle wyostrzone do <i>a</i>, lecz znajduje się też <i>e</i>, które rozciąga się nawet na perfectum i imiesłów (Iz 49,6; 1 Sm 15,9; Ps 68,3). Przez naśladowanie czasowników ʻAjin Waw Niph'al ma czasem <i>ō</i> w całym paradygmacie; ogólnie można zauważyć, że dwie klasy, ʻAjin Waw i Podwójny ʻAjin, wykazują skłonność do przejmowania wzajemnie swych form. 1) W imperfectum pojawia się <i>u</i> (Iz 42,4; Prz 29,6). 2) W Niph'al <i>ō</i>. Perfectum Hiph'il jest często na <i>a</i> (Iz 8,23; 2 Krl 23,15; z gardłowymi — Pwt 28,52).",
+   "s": 116
+  },
+  {
+   "t": "nagl",
+   "x": "Ćwiczenie"
+  },
+  {
+   "t": "skan",
+   "x": "Ćwiczenie hebrajskie z s. 107 (podane po hebrajsku, z kilkoma przypisami o bezokoliczniku construct i imieniu Noemi, o zapisie defektywnym oraz zdaniu okolicznościowym, w którym szyk to: vav, podmiot, orzeczenie) — zob. skan.",
+   "s": 117
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Do którego innego typu czasowników są podobne w fleksji Podwójne ʻAjin?",
+   "opcje": [
+    "ʻAjin Waw",
+    "Pe Nun",
+    "Lamed He"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest wstawiane samogłoski w perfectum przed spółgłoskowymi końcówkami?",
+   "opcje": [
+    "<i>ō</i>",
+    "<i>ē</i>",
+    "<i>a</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "A w imperfectum?",
+   "opcje": [
+    "<i>ē</i>",
+    "<i>ō</i>",
+    "<i>i</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Gdzie jest akcent przy końcówkach (poza imiesłowami)?",
+   "opcje": [
+    "na przedostatniej sylabie",
+    "na ostatniej",
+    "na pierwszej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym stają się <i>ē, ō</i> po utracie akcentu?",
+   "opcje": [
+    "ostrymi <i>i, u</i>",
+    "<i>a</i>",
+    "szewą"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy regularna forma intensywna występuje w Podwójnym ʻAjin?",
+   "opcje": [
+    "Tak, dość często (obok Po'el i Pilpel)",
+    "Nie, wcale",
+    "Tylko w Niph'al"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka samogłoska pozostaje w Hiph'il Podwójnego ʻAjin zamiast <i>i</i>?",
+   "opcje": [
+    "<i>e</i> (lub <i>a</i>)",
+    "<i>o</i>",
+    "<i>u</i>"
+   ],
+   "ok": 0
+  }
+ ]
+}

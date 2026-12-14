@@ -1,0 +1,251 @@
+{
+ "id": "A06",
+ "par": "§6",
+ "tytul": "System samogłosek i akcent (ton)",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §6, s. 13–17",
+ "strony": [
+  25,
+  26,
+  301,
+  300,
+  27
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "Poniższa tabela daje dość pełny obraz rozmaitych znaków samogłoskowych. Jest taka sama jak w §2, choć klasy samogłosek ustawiono w innej kolejności, aby lepiej pokazać pewne związki między nimi.¹",
+   "s": 25
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Niektóre znaki pominięto, by uniknąć zamieszania, np. <i>e</i> — dźwięk trudny do sklasyfikowania, zwykle pochodzenia dyftongicznego, ale o ostrym, krótkim brzmieniu. Zasady tego paragrafu mają podstawowe znaczenie, ale na początku należy czytać nie więcej niż pkt 1 i 2.",
+   "s": 25
+  },
+  {
+   "t": "skan",
+   "x": "Tabela systemu samogłosek: klasy A, I, U oraz wiersze (a) z natury długie, (b) czyste krótkie, (c) długie tonowe, (d) zanikające (skrócone) długie tonowe, (e) pod gardłowymi — zob. skan s. 14.",
+   "s": 26
+  },
+  {
+   "t": "p",
+   "x": "<b>1. Samogłoski niezmienne.</b> Samogłoski z pierwszego wiersza, będąc z natury długie — czyste lub dyftongiczne — pozostają niezmienione we wszystkich formach wyrazu. Są to samogłoski <i>â î û ê ô</i> (tabela c, d w §2). Także czyste krótkie, stojące zwykle w sylabach zamkniętych (§5.3), są z racji pozycji niezmienne. Są to <i>a i u e o</i> (tabela a, b w §2).",
+   "s": 26
+  },
+  {
+   "t": "p",
+   "x": "<b>2. Samogłoski zmienne.</b> Najważniejsze ze względu na fleksję są samogłoski z trzeciego wiersza, zwane długimi tonowymi, <i>ā ē ō</i> (tabela e w §2), to jest samogłoski nie długie z natury, lecz z powodu zajmowania określonego położenia względem miejsca akcentu (§5.1 i przypis); są więc zmienne, gdy zmienia się ich stosunek do akcentu przez zmianę miejsca akcentu.",
+   "s": 26
+  },
+  {
+   "t": "p",
+   "x": "Razem z samogłoskami długimi tonowymi, które są długie przez stosunek do miejsca akcentu, należy rozpatrywać szewy, czyli samogłoski niedoskonałe <i>ᵊ ă ĕ ŏ</i> (§2), które są krótkie przez stosunek do akcentu. A czyste krótkie, gdy nie stoją w sylabach zamkniętych, również wchodzą w związek z długimi tonowymi. Na początek wystarczą następujące szczegóły:",
+   "s": 26
+  },
+  {
+   "t": "p",
+   "x": "a) Są tylko trzy samogłoski długie tonowe <i>ā ē ō</i>, po jednej dla każdej klasy; wydłużone tonowo hireq nie jest hireq, lecz cere, a wydłużone tonowo qibbuc jest cholem (tabela b, c). Podobnie oprócz szewy prostej, wspólnej wszystkim klasom, są tylko trzy szewy złożone, które są skrajnie krótkimi dźwiękami <i>ă ĕ ŏ</i> tych samych trzech samogłosek <i>a e o</i>, których rozciągniętymi dźwiękami są długie tonowe (tabela d, e).",
+   "s": 26
+  },
+  {
+   "t": "p",
+   "x": "(…) wokół tonu (rzadko po nim), a w sylabie zamkniętej — głównie końcowej — pod tonem.",
+   "s": 301
+  },
+  {
+   "t": "p",
+   "x": "<b>c)</b> Samogłoski niewyraźne, czyli szewy, powstają przez oddalenie od tonu; ich zwykłym miejscem jest to, co byłoby sylabą otwartą o dwa miejsca od tonu, albo każda sylaba otwarta jeszcze dalej. To znaczy: <i>końcowa zamknięta akcentowana i przedtonowa otwarta sylaba mają samogłoski długie tonowe, a przed przedtonem samogłoski są niewyraźne (tj. szewy).</i>",
+   "s": 301
+  },
+  {
+   "t": "p",
+   "x": "Zwróć uwagę na ważne wyjątki w Rem. c.",
+   "s": 301
+  },
+  {
+   "t": "p",
+   "x": "Otóż niemal całe faktyczne wokalizowanie języka, tj. formy, w jakich wyrazy występują <i>przed</i> fleksją, oraz prawa fleksji czy zmiany samogłosek, można uważać za wynik wysiłku języka, by utrzymać w działaniu te dwie zasady b i c. Dlatego dla <i>dabar</i> („słowo”) zgodnie z b piszemy [forma ze skanu], a nie [formy błędne — zob. skan s. 15]. Tak samo dla <i>dabēr</i> i <i>dabōr</i> (zob. skan). A jeśli przez procesy fleksji krótka samogłoska miałaby pozostać w otwartym przedtonie albo w końcowej akcentowanej sylabie zamkniętej, trzeba ją uczynić długą tonową. Dalej, dla <i>dabarim</i> (l. mn. od <i>dabar</i>) według b i c piszemy formę ze skanu; dla <i>daberim</i> itd.; a gdy przez procesy fleksji i przesunięcie tonu samogłoska, która była przedtonowa i długa tonowa, wypada w miejsce <i>przed</i> przedtonem, trzeba ją pisać jako niewyraźną. Zob. §18, liczne przykłady.¹",
+   "s": 301
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Tylko w rzadkich przypadkach samogłoski z natury długie w tonie, a samogłoski niewyraźne w miejscu bezpośrednio przed tonem, jak <i>kᵉthābh</i> („pismo”) oraz drugi przykład „własność” (zapis hebrajski — zob. skan s. 15).",
+   "s": 301
+  },
+  {
+   "t": "p",
+   "x": "Samogłoska niewyraźna powstała z utraty samogłoski jakiejkolwiek klasy pod zwykłymi spółgłoskami to zwykła szewa wokalna (tabela d); pod gardłowymi (§8) jest to jedna z chatefów (tabela e): zwykle chatef patach dla samogłosek pierwszej i drugiej klasy, a chatef kamec dla samogłosek trzeciej klasy.",
+   "s": 301
+  },
+  {
+   "t": "p",
+   "x": "<b>d)</b> Gdy przez procesy fleksji lub przez złożenie dwie samogłoski niewyraźne spotykają się, pierwsza staje się pełną krótką samogłoską, najczęściej <i>i</i>, np. forma ze skanu = od „słowo” (zob. skan s. 15).",
+   "s": 301
+  },
+  {
+   "t": "p",
+   "x": "(…) Jednak wiele razy czyni się naturalny wysiłek, by zachować tożsamość wyrazu przez wstawienie krótkiej samogłoski tej samej klasy co główna samogłoska, która została utracona (przykład: forma construct od „skrzydło”). Jeśli pierwszy z dźwięków niewyraźnych jest szewą złożoną, powstająca krótka samogłoska zwykle jej odpowiada (przykład: od „mądry”). Formy hebrajskie — zob. skan s. 16.",
+   "s": 300
+  },
+  {
+   "t": "p",
+   "x": "<b>e)</b> Nowa sylaba powstająca w takich przypadkach z tą krótką samogłoską jest zazwyczaj półotwarta (§5.4). Zob. Rem. d.",
+   "s": 300
+  },
+  {
+   "t": "p",
+   "x": "<b>3.</b> Należy zwrócić uwagę także na użycie alternatywnych samogłosek krótkich w drugiej i trzeciej klasie (tabela b). Poniższa tabela, ilustrująca sylabę zamkniętą, może się przydać jako odnośnik:",
+   "s": 300
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Sylaba zamknięta",
+    "I klasa (a)",
+    "II klasa (i, e)",
+    "III klasa (u, o)"
+   ],
+   "w": [
+    [
+     "a) końcowa, akcentowana",
+     "ā (a)",
+     "ē",
+     "ō"
+    ],
+    [
+     "b) końcowa, nieakcentowana",
+     "a",
+     "e",
+     "o"
+    ],
+    [
+     "c) niekońcowa, zwykła",
+     "a",
+     "e, i",
+     "o, u"
+    ],
+    [
+     "d) niekońcowa, „płaska” (przed gardłowymi)",
+     "a",
+     "e",
+     "o"
+    ],
+    [
+     "e) niekońcowa, „ostra” (przed podwojoną literą)",
+     "a",
+     "i",
+     "u"
+    ]
+   ],
+   "opis": "Tabela z s. 16 (znaki samogłosek oddane transliteracją).",
+   "s": 300
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> (O 1.) Czasem jedna z samogłosek z natury długich może przejść w inną tej samej klasy, gdy wyraz ulega wielkiemu „konstytucyjnemu” zaburzeniu przez fleksję. To samo dotyczy czystych krótkich, wśród których <i>a</i> ma wielką skłonność do przechodzenia przez „ścieńczenie” w <i>i</i>.",
+   "s": 300
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> (O 2 b c.) Zmiany samogłosek odbywają się więc w wierszach b, c, d, e tabeli: krótka wpadająca w otwarty przedton lub w zamkniętą końcową sylabę tonową — w długą (b w c); długa tonowa w zamkniętej sylabie nieakcentowanej — w krótką (c w b); długa tonowa przed przedtonem — w niewyraźną (c w d, e); niewyraźna w przedtonie — w długą tonową (d, e w c); niewyraźne zlewające się w krótką: d d lub e d w b.",
+   "s": 300
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. c.</b> Zasady z 2 b c stosują się zarówno w rzeczownikach, jak i w czasownikach. Są jednak dwa godne uwagi wyjątki. Po pierwsze, prawo 2 b o samogłosce długiej tonowej w końcowej akcentowanej sylabie zamkniętej nie zostało w pełni przeprowadzone w przypadku <i>ā</i> (zob. pkt 3, tabela). Czasowniki zawsze piszą krótkie <i>a</i> zamiast <i>ā</i>, poza pauzą, a rzeczowniki czynią tak czasem w pełniejszym tonie i regularnie przy słabszym tonie stanu construct (§18); to <i>a</i> w czasownikach podlega zmianie dokładnie tak, jakby było <i>ā</i> (oznaczenia samogłosek w tym zdaniu — zob. skan s. 16). Czasem krótka samogłoska drugiej klasy może się znaleźć w końcowej akcentowanej sylabie zamkniętej; ale ledwo para przypadków występuje z krótką samogłoską trzeciej klasy w takim położeniu.",
+   "s": 300
+  },
+  {
+   "t": "p",
+   "x": "Po drugie, wbrew prawu 2 c, samogłoska niewyraźna stoi w pewnych przypadkach tuż obok akcentu. Jest to tak charakterystyczne dla czasowników, że można to nazwać <b>werbalnym prawem fleksji</b> (§§20, 30). Rzeczownik odmienia się <i>dā-bhār, dᵊ-bhā-rāh</i>; formy czasownikowe: <i>dā-bhar, dā-bhᵊ-rāh</i>.",
+   "s": 27
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. d.</b> (O 2 d.) Gdy dwie niewyraźne samogłoski stają obok siebie i pierwsza staje się samogłoską krótką, druga zachowuje tyle ze swej jakości samogłoskowej, że utworzona sylaba jest zwykle nie całkiem zamknięta, lecz półotwarta. Taka sylaba ma dwie właściwości: po pierwsze, ponieważ nie jest zamknięta, następująca po niej litera begadkefat nie otrzyma daghesz lene (§7.2); po drugie, ponieważ nie jest otwarta, jej własna samogłoska zwykle nie otrzyma metheg (§10.2). Sylaby półotwarte o szczególnym nacisku, jak te powstające z he pytajnego (§49) czy z rodzajnika (§11), nierzadko oznacza się metheg.¹",
+   "s": 27
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Sylaby półotwarte, czyli luźne, są w hebrajskim ważne; wykaz głównych z nich podano w przypisie do użytku jako odnośnik — zob. skan s. 17.",
+   "s": 27
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Które samogłoski pozostają niezmienione we wszystkich formach wyrazu?",
+   "opcje": [
+    "z natury długie (czyste i dyftongiczne) oraz czyste krótkie w sylabach zamkniętych",
+    "wyłącznie długie tonowe",
+    "wyłącznie szewy",
+    "wszystkie samogłoski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego długie tonowe samogłoski są „zmienne”?",
+   "opcje": [
+    "bo są długie nie z natury, lecz przez położenie względem akcentu, więc zmieniają się z przesunięciem akcentu",
+    "bo zależą od spółgłosek gardłowych",
+    "bo są zapisywane literami samogłoskowymi"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Ile jest samogłosek długich tonowych?",
+   "opcje": [
+    "trzy: <i>ā ē ō</i>",
+    "dwie",
+    "pięć",
+    "jedna"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest tonowo wydłużone hireq?",
+   "opcje": [
+    "cere",
+    "cholem",
+    "qamec",
+    "pathah"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest tonowo wydłużone qibbuc?",
+   "opcje": [
+    "cholem",
+    "cere",
+    "qamec",
+    "seghol"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co zwykle dzieje się z samogłoską niewyraźną, która „wpada” w przedton, gdy wyraz się wydłuża (reguła 2)?",
+   "opcje": [
+    "długa tonowa przedtonowa staje się szewą wokalną",
+    "staje się cholem",
+    "pozostaje bez zmian"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Ile jest szew złożonych (oprócz szewy prostej)?",
+   "opcje": [
+    "trzy",
+    "dwie",
+    "cztery",
+    "jedna"
+   ],
+   "ok": 0
+  }
+ ]
+}

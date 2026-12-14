@@ -1,0 +1,273 @@
+{
+ "id": "C03",
+ "par": "§18",
+ "tytul": "Pierwsza deklinacja",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §18, s. 45–48",
+ "strony": [
+  55,
+  56,
+  57,
+  58
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "Rzeczowniki można układać w deklinacje według wewnętrznych zmian samogłosek, wywoływanych zmianą miejsca akcentu (tonu) przy fleksji (§16.2). Wiele form rzeczowników zawiera jednak samogłoski niezmienne, tj. czyste długie, dyftongiczne albo niezmienne z pozycji, jak <i>gibbōr</i> („bohater”) i <i>ʼebhyōn</i> („ubogi”) — w obu pierwsza samogłoska jest niezmienna z pozycji, a druga czyste długa, a więc niezmienna z natury (§6.1). Takie rzeczowniki, ponieważ nie podlegają wewnętrznej zmianie przy fleksji, nie wydają się wymagać klasyfikacji; są <b>nieodmienne</b>.¹",
+   "s": 55
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Takie formy to te o numerach 8, 14, 15, 16, 20, 23 w Tabeli wspólnych form rzeczownikowych w Dodatku paradygmatów oraz kilka innych form, których ta tabela nie podaje. Te formy z samogłoskami niezmiennymi można by nazwać pierwszą deklinacją; wówczas deklinacji byłoby w sumie cztery.",
+   "s": 55
+  },
+  {
+   "t": "p",
+   "x": "Formy, które ulegają zmianie, to te z samogłoskami długimi tonowymi. Te samogłoski, rzadko wyrażane tzw. literami samogłoskowymi (§2.3), można na ogół odróżnić od czystych długich i dyftongicznych, które bardzo często tak wyrażano (§2.3 Rem.). Ogólnie tylko qamec i cere są w rzeczownikach długie tonowe; cholem jest przeważnie niezmiennie długie. Formy ze zmiennymi samogłoskami dają się uogólnić w trzy klasy, czyli <b>deklinacje</b>.*",
+   "s": 55
+  },
+  {
+   "t": "przyp",
+   "x": "* Zasady z §6 należy tu w pełni rozumieć; trzeba też pamiętać, że gdy wyrazy przyrastają na końcu, akcent ustawia się na znaczącym dodatku fleksyjnym (§5.1).",
+   "s": 55
+  },
+  {
+   "t": "nagl",
+   "x": "Pierwsza deklinacja"
+  },
+  {
+   "t": "p",
+   "x": "<b>1.</b> Duża liczba wyrazów ma tę samą formę co perfectum czasowników i są to głównie imiesłowy lub przymiotniki, choć wiele z nich to rzeczowniki. Z nimi można zaliczyć niektóre inne formy wyrazów podlegające tym samym prawom. Razem można je nazwać <b>pierwszą deklinacją</b>.",
+   "s": 56
+  },
+  {
+   "t": "p",
+   "x": "Są to wyrazy mające: <i>ā</i> w przedtonie, lub <i>ā</i> w tonie, lub <i>ā</i> w obu miejscach.",
+   "s": 56
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguły deklinacji.</b> <b>1.</b> Przy dodatkach fleksyjnych akcent przesuwa się o jedno miejsce, a długie tonowe przedtonowe <i>ā, ē</i> ulega utracie, tzn. staje się szewą wokalną (wg §6.2 c).",
+   "s": 56
+  },
+  {
+   "t": "p",
+   "x": "<b>2.</b> Bardzo pospieszna wymowa construct powoduje, oprócz utraty samogłoski przedtonowej, także <b>skrócenie</b> samogłoski tonowej <i>ā, ē</i>, to jest jej zmniejszenie w sylabie zamkniętej (l. poj.) i utratę w otwartej (l. mn.).",
+   "s": 56
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Znaczenie",
+    "Forma",
+    "L. mn.",
+    "Construct l. poj.",
+    "Construct l. mn."
+   ],
+   "w": [
+    [
+     "1) prosty, prawy",
+     "<h>יָשָׁר</h>",
+     "<h>יְשָׁרִים</h>",
+     "<h>יְשַׁר</h>",
+     "<h>יִשְׁרֵי</h>"
+    ],
+    [
+     "2) stary",
+     "<h>זָקֵן</h>",
+     "<h>זְקֵנִים</h>",
+     "<h>זְקַן</h>",
+     "<h>זִקְנֵי</h>"
+    ],
+    [
+     "3) wielki",
+     "<h>גָּדוֹל</h>",
+     "<h>גְּדוֹלִים</h>",
+     "<h>גְּדוֹל</h>",
+     "<h>גְּדוֹלֵי</h>"
+    ],
+    [
+     "4) błogosławiony",
+     "<h>בָּרוּךְ</h>",
+     "<h>בְּרוּכִים</h>",
+     "<h>בְּרוּךְ</h>",
+     "<h>בְּרוּכֵי</h>"
+    ],
+    [
+     "5) nadzorca",
+     "<h>פָּקִיד</h>",
+     "<h>פְּקִידִים</h>",
+     "<h>פְּקִיד</h>",
+     "<h>פְּקִידֵי</h>"
+    ],
+    [
+     "6) serce",
+     "<h>לֵבָב</h>",
+     "<h>לְבָבוֹת</h>",
+     "<h>לְבַב</h>",
+     "<h>לִבְבוֹת</h>"
+    ],
+    [
+     "7) gwiazda",
+     "<h>כּוֹכָב</h>",
+     "<h>כּוֹכָבִים</h>",
+     "<h>כּוֹכַב</h>",
+     "<h>כּוֹכְבֵי</h>"
+    ],
+    [
+     "8) pustynia",
+     "<h>מִדְבָּר</h>",
+     "<h>מִדְבָּרִים</h>",
+     "<h>מִדְבַּר</h>",
+     "<h>מִדְבְּרֵי</h>"
+    ]
+   ],
+   "opis": "Pierwsza deklinacja (s. 46).",
+   "s": 56
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> Długie tonowe <i>ō</i> niewiele występuje w rzeczownikach, ale zob. §29. Formy 1, 2, 3 z samogłoskami <i>ā–ā, ā–ē, ā–ō</i> można uważać za typowe formy tej deklinacji, zob. §22. Formy 4, 5 to imiesłowy bierne, a 6 jest mniej częstą formacją rzeczownikową. Formy 7, 8 pokazują, że jeśli samogłoska przedtonowa jest niezmienna, nie ma zmiany poza construct — reguła 1 nie ma zastosowania. Bardzo niewiele form bez <i>ā</i> odmienia się podobnie. Zob. Dodatkowe uwagi.",
+   "s": 56
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> Forma <i>ā–ē</i> ma w construct l. poj. <i>a</i>, ponieważ żadna inna krótka samogłoska nie może stać w końcowej akcentowanej sylabie zamkniętej (§6 Rem. b). Jeśli chce się zachować brzmienie <i>e</i>, można użyć formy z maqqef, por. §10.4.",
+   "s": 56
+  },
+  {
+   "t": "p",
+   "x": "Nowe sylaby, które powstają, są półotwarte (§6.2 e), jak w <i>serce</i> — <i>libhbhōth</i>, nr 6.",
+   "s": 57
+  },
+  {
+   "t": "p",
+   "x": "<b>2. Rzeczowniki żeńskie.</b> Gdy charakterystyczna końcówka rzeczownika żeńskiego nie stoi na końcu, jej zmiękczenie do <i>ah</i> nie może nastąpić; za podstawę trzeba przyjąć rzeczywistą końcówkę <i>ath</i>, a wtedy powyższe dwa prawa stosują się jak do innych rzeczowników. Przykłady: „sprawiedliwość”, „starszy” (ż.), „sprawiedliwości” (l. mn.) wraz z formami construct — zob. skan s. 47.",
+   "s": 57
+  },
+  {
+   "t": "p",
+   "x": "<b>3.</b> Kilka jednosylabowych wyrazów ze zmiennymi samogłoskami (<i>ā, ē</i>) w tonie przyłącza się do tej deklinacji. Prawdopodobnie są to właściwie wyrazy dwusylabowe, które uległy skróceniu. Głównymi są: <i>yād</i> „ręka”, <i>dām</i> „krew”, <i>dāg</i> „ryba”, <i>ʻēts</i> „drzewo”. Ponieważ brakuje im samogłoski przedtonowej, stosuje się do nich to samo prawo co do <i>gwiazdy</i>. Zob. Dodatkowe uwagi do pierwszej deklinacji.",
+   "s": 57
+  },
+  {
+   "t": "skan",
+   "x": "Tabela odmiany „ryby” (l. poj./mn., construct) i zdania hebrajskie z ćwiczenia (s. 47–48) — zob. skan. Poniżej zdania do przetłumaczenia na hebrajski.",
+   "s": 57
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Prawo Pana jest doskonałe. Król ujrzał tłuste krowy nad brzegiem (wargą) rzeki. Zjedliśmy mięso tłustych wołów. Słowa warg Pana są prawe. Nie jestem człowiekiem słów. Dobre słowa są słowami prawa Pana.",
+    "Wody są nad obliczem całej ziemi. Usłyszeliśmy słowa świętych proroków Bożych. Zachowałeś serca tego ludu od zła. Bardzo wielkie są sprawiedliwości Boga. Błogosławieni prawi sercem. Zemsta ludu była wielka. Dzień zemsty jest w sercu Boga. Przysłowia króla są doskonałe. Wszystkie ryby rzeki. Pustynia morza."
+   ],
+   "s": 58
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Które samogłoski w rzeczownikach są zasadniczo długie tonowe (a więc zmienne)?",
+   "opcje": [
+    "qamec i cere",
+    "cholem i szureq",
+    "pathah i seghol"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które rzeczowniki nazywa się „nieodmiennymi” w sensie Davidsona?",
+   "opcje": [
+    "te, w których wszystkie samogłoski są niezmienne",
+    "te bez rodzaju",
+    "te w liczbie mnogiej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z długą tonową samogłoską przedtonową przy dodatku fleksyjnym (reguła 1)?",
+   "opcje": [
+    "ulega utracie, staje się szewą wokalną",
+    "staje się cholem",
+    "przesuwa się na początek"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co powoduje szybka wymowa construct (reguła 2)?",
+   "opcje": [
+    "skrócenie samogłoski tonowej (zamknięta sylaba) lub jej utratę (otwarta)",
+    "wydłużenie samogłoski",
+    "dodanie rodzajnika"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie wyrazy należą do pierwszej deklinacji?",
+   "opcje": [
+    "m.in. imiesłowy, przymiotniki i rzeczowniki o formie perfectum czasownika",
+    "tylko rzeczowniki żeńskie",
+    "tylko imiona własne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy do liczby i stanu (wielki: gadol).",
+   "pary": [
+    [
+     "<h>גָּדוֹל</h>",
+     "l. poj. absolutny"
+    ],
+    [
+     "<h>גְּדוֹלִים</h>",
+     "l. mn."
+    ],
+    [
+     "<h>גְּדוֹלֵי</h>",
+     "construct l. mn."
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj wyrazy do znaczeń.",
+   "pary": [
+    [
+     "<h>כּוֹכָב</h>",
+     "gwiazda"
+    ],
+    [
+     "<h>מִדְבָּר</h>",
+     "pustynia"
+    ],
+    [
+     "<h>זָקֵן</h>",
+     "stary"
+    ],
+    [
+     "<h>לֵבָב</h>",
+     "serce"
+    ],
+    [
+     "<h>יָשָׁר</h>",
+     "prawy"
+    ]
+   ]
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które z wyrazów jednosylabowych odmieniają się według pierwszej deklinacji (§18.3)?",
+   "opcje": [
+    "ręka, krew, ryba, drzewo",
+    "tylko krew",
+    "żaden"
+   ],
+   "ok": 0
+  }
+ ]
+}

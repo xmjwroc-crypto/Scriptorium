@@ -1,0 +1,603 @@
+{
+ "id": "A01",
+ "par": "§1",
+ "tytul": "Alfabet hebrajski",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §1, s. 1–3",
+ "strony": [
+  13,
+  14,
+  15
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "red",
+   "x": "Ten kurs używa transliteracji z podręcznika Davidsona (opartej na wymowie angielskiej). Wszystkie przykłady „jak w angielskim…” są jego, nie nasze."
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Litera",
+    "Forma końcowa",
+    "Nazwa",
+    "Dźwięk i znak (transliteracja)",
+    "Znaczenie nazwy",
+    "Wartość liczbowa"
+   ],
+   "w": [
+    [
+     "<h>א</h>",
+     "",
+     "ʼĀleph",
+     "ʼ",
+     "wół",
+     "1"
+    ],
+    [
+     "<h>ב</h>",
+     "",
+     "Bēth",
+     "b, bh",
+     "dom",
+     "2"
+    ],
+    [
+     "<h>ג</h>",
+     "",
+     "Gīmel",
+     "g, gh",
+     "wielbłąd",
+     "3"
+    ],
+    [
+     "<h>ד</h>",
+     "",
+     "Dāleth",
+     "d, dh",
+     "drzwi",
+     "4"
+    ],
+    [
+     "<h>ה</h>",
+     "",
+     "Hē",
+     "h",
+     "—",
+     "5"
+    ],
+    [
+     "<h>ו</h>",
+     "",
+     "Wāw (Vāv)",
+     "w, v",
+     "hak",
+     "6"
+    ],
+    [
+     "<h>ז</h>",
+     "",
+     "Zāyin",
+     "z (jak w ang. zero)",
+     "broń",
+     "7"
+    ],
+    [
+     "<h>ח</h>",
+     "",
+     "Ḥēth",
+     "ḥ",
+     "ogrodzenie",
+     "8"
+    ],
+    [
+     "<h>ט</h>",
+     "",
+     "Ṭēth",
+     "ṭ (językowe)",
+     "—",
+     "9"
+    ],
+    [
+     "<h>י</h>",
+     "",
+     "Yōdh",
+     "y",
+     "ręka",
+     "10"
+    ],
+    [
+     "<h>כ</h>",
+     "<h>ך</h>",
+     "Kaph",
+     "k, kh",
+     "zgięta dłoń",
+     "20"
+    ],
+    [
+     "<h>ל</h>",
+     "",
+     "Lāmedh",
+     "l",
+     "kolec do poganiania wołu",
+     "30"
+    ],
+    [
+     "<h>מ</h>",
+     "<h>ם</h>",
+     "Mēm",
+     "m",
+     "woda",
+     "40"
+    ],
+    [
+     "<h>נ</h>",
+     "<h>ן</h>",
+     "Nūn",
+     "n",
+     "ryba",
+     "50"
+    ],
+    [
+     "<h>ס</h>",
+     "",
+     "Sāmekh",
+     "s",
+     "podpora",
+     "60"
+    ],
+    [
+     "<h>ע</h>",
+     "",
+     "ʻĀyin",
+     "ʻ",
+     "oko",
+     "70"
+    ],
+    [
+     "<h>פ</h>",
+     "<h>ף</h>",
+     "Pē",
+     "p, ph",
+     "usta",
+     "80"
+    ],
+    [
+     "<h>צ</h>",
+     "<h>ץ</h>",
+     "Çādhē",
+     "ç (ts lub ss)",
+     "—",
+     "90"
+    ],
+    [
+     "<h>ק</h>",
+     "",
+     "Qōph",
+     "q (gardłowe k)",
+     "—",
+     "100"
+    ],
+    [
+     "<h>ר</h>",
+     "",
+     "Rēsh",
+     "r",
+     "głowa",
+     "200"
+    ],
+    [
+     "<h>שׁ שׂ</h>",
+     "",
+     "Shin, Sin",
+     "sh, s",
+     "ząb",
+     "300"
+    ],
+    [
+     "<h>ת</h>",
+     "",
+     "Tāw (Tāv)",
+     "t, th",
+     "znak lub krzyż",
+     "400"
+    ]
+   ],
+   "opis": "Tabela z s. 1 książki (nazwy liter w pisowni Davidsona).",
+   "s": 13
+  },
+  {
+   "t": "p",
+   "x": "1. Te 22 litery są wszystkie spółgłoskami. Hebrajski pisze się od prawej do lewej.",
+   "s": 14
+  },
+  {
+   "t": "p",
+   "x": "2. Litera <h>א</h> oznacza po prostu wypuszczenie tchu. Można ją wyraźnie usłyszeć w takich wyrazach jak <i>ye'esoph</i>, <i>yo'omar</i>, gdy strumień dźwięku pierwszej samogłoski zostanie nagle przerwany, a druga samogłoska wypowiedziana z nowym wypuszczeniem tchu.",
+   "s": 14
+  },
+  {
+   "t": "p",
+   "x": "Litera <h>ח</h> miała prawdopodobnie dwa dźwięki: jeden szorstki, jak <i>ch</i> w szkockim <i>loch</i>, i drugi — gładki, głęboki dźwięk h, bardzo trudny do wydania.",
+   "s": 14
+  },
+  {
+   "t": "p",
+   "x": "Litera <h>ע</h> miała również dwa dźwięki: jeden to ostry dźwięk gardłowy, który ma się do <h>א</h> tak, jak <h>ח</h> do zwykłego <h>ה</h>; drugi to wibrujący dźwięk podniebienny, podobny do francuskiego <i>r</i>.",
+   "s": 14
+  },
+  {
+   "t": "p",
+   "x": "Te trzy litery wraz z <h>ק</h> przedstawiają swoiście semickie dźwięki.",
+   "s": 14
+  },
+  {
+   "t": "p",
+   "x": "3. Sześć liter ma podwójną wymowę. Różnicę wskazuje kropka w „łonie” litery: <h>ב ג ד כ פ ת</h> mają dźwięki <i>bh</i> (v), <i>gh</i>, <i>dh</i> (jak <i>th</i> w ang. <i>this</i>), <i>kh</i> (jak <i>ch</i> w <i>loch</i>), <i>ph</i>, <i>th</i> (jak w ang. <i>think</i>), natomiast <h>בּ גּ דּ</h> itd. mają zwykłe dźwięki <i>b g d k p t</i>. Ta kropka nazywa się <b>daghesz</b> (§7).",
+   "s": 14
+  },
+  {
+   "t": "p",
+   "x": "4. Literę <h>ו</h> większość uczonych wymawia jak <i>w</i>, choć niektórzy nadają jej dźwięk <i>v</i>.",
+   "s": 14
+  },
+  {
+   "t": "p",
+   "x": "Dźwięk językowy <h>ט</h> <i>ṭ</i> powstaje przez przyciśnięcie płaskiej części języka do podniebienia.",
+   "s": 14
+  },
+  {
+   "t": "p",
+   "x": "Znak <h>שׁ</h> (Szin) brzmi <i>sh</i>; <h>שׂ</h> (Sin) brzmi <i>s</i>, tak samo jak <h>ס</h>.",
+   "s": 14
+  },
+  {
+   "t": "p",
+   "x": "5. Pięć liter <h>כ מ נ פ צ</h> ma po dwa znaki, z których drugi (<h>ך ם ן ף ץ</h>) jest używany, gdy litera jest ostatnią spółgłoską wyrazu. Wszystkie formy końcowe oprócz <h>ם</h> mają „ogon” schodzący poniżej linii; żadna inna litera oprócz <h>ק</h> nie schodzi poniżej linii.",
+   "s": 14
+  },
+  {
+   "t": "p",
+   "x": "6. Litery i znaki w kolumnie „dźwięk i znak” tabeli na s. 1 są w większości te, które obecnie przyjmuje się do oddawania liter hebrajskich, i należy ich używać w transliteracji.",
+   "s": 14
+  },
+  {
+   "t": "przyp",
+   "x": "Dźwięk litery <h>צ</h> był prawdopodobnie mocnym płaskim <i>s</i>; ponieważ jednak alfabet ma tak wiele dźwięków <i>s</i>, tradycyjne <i>ts</i> można zachować dla odróżnienia.",
+   "s": 14
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>a.</b> O literze <h>ע</h>. Wyraźny dźwięk tej litery oddaje Septuaginta przez <i>spiritus asper</i> lub <i>lenis</i> Greków (pierwszy z nich jest dziś zwykle przyjmowany jako znak tej litery), a dźwięk „gardłowy” — literą γ. Por. Rdz 2,8; 10,19; 10,21. Zdecydowanie błędne jest oddawanie któregokolwiek z jej dźwięków nosowym <i>ng</i>.",
+   "s": 15
+  },
+  {
+   "t": "skan",
+   "x": "<b>b.</b> Wskazówki, jak odróżniać podobne litery (pary liter z opisem kształtu: kreska u podstawy, zaokrąglenie, otwarcie u góry lub u dołu itd.) — zostawiono w skanie, bo opierają się na samym kształcie liter.",
+   "s": 15
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Ile liter liczy alfabet hebrajski?",
+   "opcje": [
+    "22",
+    "24",
+    "26",
+    "20"
+   ],
+   "ok": 0,
+   "wyj": "Wszystkie 22 litery są spółgłoskami (§1.1)."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W którą stronę pisze się po hebrajsku?",
+   "opcje": [
+    "od prawej do lewej",
+    "od lewej do prawej",
+    "z góry na dół"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Ile liter ma osobną formę końcową?",
+   "opcje": [
+    "pięć",
+    "trzy",
+    "sześć",
+    "dwie"
+   ],
+   "ok": 0,
+   "wyj": "Są to <h>כ מ נ פ צ</h> (formy końcowe <h>ך ם ן ף ץ</h>)."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Kropka w „łonie” litery, która zmienia wymowę sześciu liter, nazywa się…",
+   "opcje": [
+    "daghesz",
+    "szewa",
+    "kamec",
+    "metheg"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Która z form końcowych NIE ma „ogona” schodzącego poniżej linii?",
+   "opcje": [
+    "<h>ם</h>",
+    "<h>ך</h>",
+    "<h>ן</h>",
+    "<h>ף</h>"
+   ],
+   "ok": 0,
+   "wyj": "Wszystkie formy końcowe oprócz <h>ם</h> mają ogon poniżej linii."
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj litery do nazw (1).",
+   "pary": [
+    [
+     "<h>א</h>",
+     "ʼĀleph"
+    ],
+    [
+     "<h>ב</h>",
+     "Bēth"
+    ],
+    [
+     "<h>ג</h>",
+     "Gīmel"
+    ],
+    [
+     "<h>ד</h>",
+     "Dāleth"
+    ],
+    [
+     "<h>ה</h>",
+     "Hē"
+    ],
+    [
+     "<h>ו</h>",
+     "Wāw"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj litery do nazw (2).",
+   "pary": [
+    [
+     "<h>ז</h>",
+     "Zāyin"
+    ],
+    [
+     "<h>ח</h>",
+     "Ḥēth"
+    ],
+    [
+     "<h>ט</h>",
+     "Ṭēth"
+    ],
+    [
+     "<h>י</h>",
+     "Yōdh"
+    ],
+    [
+     "<h>כ</h>",
+     "Kaph"
+    ],
+    [
+     "<h>ל</h>",
+     "Lāmedh"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj litery do nazw (3).",
+   "pary": [
+    [
+     "<h>מ</h>",
+     "Mēm"
+    ],
+    [
+     "<h>נ</h>",
+     "Nūn"
+    ],
+    [
+     "<h>ס</h>",
+     "Sāmekh"
+    ],
+    [
+     "<h>ע</h>",
+     "ʻĀyin"
+    ],
+    [
+     "<h>פ</h>",
+     "Pē"
+    ],
+    [
+     "<h>צ</h>",
+     "Çādhē"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj litery do nazw (4).",
+   "pary": [
+    [
+     "<h>ק</h>",
+     "Qōph"
+    ],
+    [
+     "<h>ר</h>",
+     "Rēsh"
+    ],
+    [
+     "<h>שׁ</h>",
+     "Shin"
+    ],
+    [
+     "<h>ת</h>",
+     "Tāw"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj nazwy liter do znaczeń.",
+   "pary": [
+    [
+     "Bēth",
+     "dom"
+    ],
+    [
+     "ʻĀyin",
+     "oko"
+    ],
+    [
+     "Mēm",
+     "woda"
+    ],
+    [
+     "Rēsh",
+     "głowa"
+    ],
+    [
+     "Nūn",
+     "ryba"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jaką wartość liczbową ma litera <h>ק</h> (Qōph)? (liczba)",
+   "odp": [
+    "100"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jaką wartość liczbową ma litera <h>ת</h> (Tāw)?",
+   "odp": [
+    "400"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jaką wartość liczbową ma litera <h>כ</h> (Kaph)?",
+   "odp": [
+    "20"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jaką wartość liczbową ma litera <h>ר</h> (Rēsh)?",
+   "odp": [
+    "200"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jak nazywa się litera <h>מ</h>? (nazwa łacinką, np. Mem)",
+   "odp": [
+    "Mem",
+    "Mēm"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<h>א</h>",
+   "ʼĀleph — ʼ"
+  ],
+  [
+   "<h>ב</h>",
+   "Bēth — b, bh"
+  ],
+  [
+   "<h>ג</h>",
+   "Gīmel — g, gh"
+  ],
+  [
+   "<h>ד</h>",
+   "Dāleth — d, dh"
+  ],
+  [
+   "<h>ה</h>",
+   "Hē — h"
+  ],
+  [
+   "<h>ו</h>",
+   "Wāw (Vāv) — w, v"
+  ],
+  [
+   "<h>ז</h>",
+   "Zāyin — z (jak w ang. zero)"
+  ],
+  [
+   "<h>ח</h>",
+   "Ḥēth — ḥ"
+  ],
+  [
+   "<h>ט</h>",
+   "Ṭēth — ṭ (językowe)"
+  ],
+  [
+   "<h>י</h>",
+   "Yōdh — y"
+  ],
+  [
+   "<h>כ</h>",
+   "Kaph — k, kh"
+  ],
+  [
+   "<h>ל</h>",
+   "Lāmedh — l"
+  ],
+  [
+   "<h>מ</h>",
+   "Mēm — m"
+  ],
+  [
+   "<h>נ</h>",
+   "Nūn — n"
+  ],
+  [
+   "<h>ס</h>",
+   "Sāmekh — s"
+  ],
+  [
+   "<h>ע</h>",
+   "ʻĀyin — ʻ"
+  ],
+  [
+   "<h>פ</h>",
+   "Pē — p, ph"
+  ],
+  [
+   "<h>צ</h>",
+   "Çādhē — ç (ts lub ss)"
+  ],
+  [
+   "<h>ק</h>",
+   "Qōph — q (gardłowe k)"
+  ],
+  [
+   "<h>ר</h>",
+   "Rēsh — r"
+  ],
+  [
+   "<h>שׁ</h>",
+   "Shin, Sin — sh, s"
+  ],
+  [
+   "<h>ת</h>",
+   "Tāw (Tāv) — t, th"
+  ]
+ ],
+ "cwPodrecznik": "Zapisz w transliteracji słowa hebrajskie z ćwiczenia na s. 3 oraz hebrajskimi literami podane transliteracje (bh, b, l, lm, ml, st, shn, lkh, gdh, dgh…). Słowa hebrajskie z ćwiczenia — zob. skan."
+}

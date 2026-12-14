@@ -1,0 +1,286 @@
+{
+ "id": "C02",
+ "par": "§17",
+ "tytul": "Przypadki. Stan construct",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §17, s. 41–44",
+ "strony": [
+  51,
+  52,
+  53,
+  54,
+  55
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "1. Przypadki"
+  },
+  {
+   "t": "p",
+   "x": "Uważa się, że hebrajski miał następujące przypadki. <b>Po pierwsze, mianownik.</b> Język nie ma jednak specjalnej końcówki do wyrażania tego przypadka. W niektórych imionach własnych, zapewne zapożyczonych od sąsiednich plemion, pojawia się końcówka <i>u</i>. (Arabski mianownik kończy się na <i>u</i> lub <i>un</i>.)",
+   "s": 51
+  },
+  {
+   "t": "p",
+   "x": "<b>Po drugie, dopełniacz.</b> Jest to stosunek dwóch elementów, z których pierwszy jest zawsze rzeczownikiem, drugi zaś — choć głównie rzeczownik — może być zaimkiem, a nawet zdaniem. Pierwszy człon stosunku dopełniaczowego jest — jak się mówi — w <b>stanie construct</b>. Jest kwestią sporną, czy ten pierwszy człon miał jakąś wyraźną końcówkę; pojawia się niekiedy w <i>i</i>.¹ Drugi człon nie ma specjalnej końcówki. (Arabski dopełniacz, będący drugim członem, kończy się na <i>i</i> lub <i>in</i>.)",
+   "s": 52
+  },
+  {
+   "t": "p",
+   "x": "<b>Po trzecie, biernik.</b> Również ten przypadek nie jest zwykle wyrażany specjalną końcówką. Są tu jednak dość widoczne ślady końcówki przypadkowej, choć nie jest łatwo powiedzieć, czy ślady te należy uważać za pozostałości pełnego rozwoju, który obecnie zanika, czy za zwykły początkowy zarodek. Ta końcówka biernika to <i>a</i>. (Arabski biernik kończy się na <i>a</i> lub <i>an</i>.)",
+   "s": 52
+  },
+  {
+   "t": "p",
+   "x": "O ile więc można podejrzewać końcówki przypadków, są to trzy dźwięki: <i>a, i, u</i>. Trzy przypadki mogą wydawać się skromnym zasobem do wyrażania stosunków rzeczowników. Ale użycie biernika jest bardzo szerokie: służy często jako locativus, a czasem niemal jako instrumentalis, oraz jako ogólny przypadek sposobu lub przysłówkowy. Także użycie dopełniacza jest nadzwyczaj swobodne.",
+   "s": 52
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Zob. Rdz 49,11 itd. oraz takie imiona własne jak Gabri-el („mąż Boży”) i Melchi-zedek („król sprawiedliwości”). W kilku przypadkach construct kończy się na <i>o</i>.",
+   "s": 52
+  },
+  {
+   "t": "nagl",
+   "x": "2. Stan construct"
+  },
+  {
+   "t": "p",
+   "x": "Gdy rzeczownik jest tak związany w myśli z następującym po nim wyrazem lub zdaniem, że razem tworzą jedną ideę, mówi się, że pierwszy jest w <b>stanie construct</b>, czyli w związku (<i>in construction</i>). Wyraz tak niezależny nazywa się będącym w <b>stanie absolutnym</b>; np. w „syn króla”, „wielki w mocy” wyrazy „syn” i „wielki” są w construct, a „król” i „moc” w absolutnym.",
+   "s": 52
+  },
+  {
+   "t": "p",
+   "x": "Relacja construct odpowiada najbliżej dopełniaczowi, czyli stosunkom wyrażanym przez angielskie <i>of</i>. Ponieważ pierwsza połowa stosunku, jak „syn…”, nie tworzy sama kompletnej idei, nacisk całego wyrażenia leży na drugiej połowie. W ten sposób construct, czyli pierwsza połowa, jest wymawiany tak krótko, jak to możliwe zgodnie z prawami wymowy w języku: każda samogłoska jedynie długa tonowo w wyrazie ulega skróceniu lub utracie (§18), a każda słaba litera poza wyrazem — wyrzuceniu (<i>elision</i>).",
+   "s": 52
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "m. absolutny",
+    "m. construct",
+    "ż. absolutny",
+    "ż. construct"
+   ],
+   "w": [
+    [
+     "l. poj.",
+     "<h>סוּס</h> koń",
+     "<h>סוּס</h>",
+     "<h>סוּסָה</h> klacz",
+     "<h>סוּסַת</h>"
+    ],
+    [
+     "l. mn.",
+     "<h>סוּסִים</h>",
+     "<h>סוּסֵי</h>",
+     "<h>סוּסוֹת</h>",
+     "<h>סוּסוֹת</h>"
+    ],
+    [
+     "dual",
+     "<h>סוּסַיִם</h>",
+     "<h>סוּסֵי</h>",
+     "<h>סוּסָתַיִם</h>",
+     "<h>סוּסָתֵי</h>"
+    ]
+   ],
+   "opis": "Paradygmat rzeczownika (s. 43). ",
+   "s": 53
+  },
+  {
+   "t": "lista",
+   "x": [
+    "W m. l. poj. nie ma zmiany końcówki.",
+    "W m. l. mn. i dualu końcówki <i>īm</i> i <i>ayim</i> tracą słabe <i>m</i> i stają się <i>ē</i>.",
+    "W ż. l. mn. brak zmiany.",
+    "W ż. l. poj. odnawia się pierwotna końcówka (§16 Rem. b); w ż. dualu <i>ayim</i> staje się <i>ē</i>, jak w męskim, a długie tonowe <i>ā</i> ulega utracie (§18)."
+   ],
+   "s": 53
+  },
+  {
+   "t": "nagl",
+   "x": "3. Użycie końcówki biernika"
+  },
+  {
+   "t": "p",
+   "x": "Końcówka biernika zachowała się w jednym szczególnym użyciu: <i>āh</i> dodaje się do wyrazów, aby wyrazić <b>kierunek</b> lub ruch ku. Końcówka w tym użyciu — które jest prawdopodobnie odrodzeniem i rozszerzeniem jej dawnego użycia — nie ma akcentu. Można ją dołączać do liczby mnogiej, a nawet do stanu construct, np. „w stronę góry” (<h>הָהָרָה</h>), „ku niebu” (<h>הַשָּׁמַיְמָה</h>), „do domu Józefa” (<h>בֵּיתָה יוֹסֵף</h>).",
+   "s": 53
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem.</b> To <i>he</i> niektórzy nazywają <b>he locale</b>. Nie można go używać z osobami, a w wielu przypadkach straciło silne znaczenie kierunku i oznacza nie więcej niż „przy” lub „w”. Może nawet dopuszczać przyimek ruchu przed swoim wyrazem.",
+   "s": 53
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Hebrajski",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<h>סוּס הַמֶּלֶךְ</h>",
+     "koń króla / królewski koń"
+    ],
+    [
+     "<h>סוּסֵי הַמֶּלֶךְ</h>",
+     "konie króla / królewskie konie"
+    ],
+    [
+     "<h>סוּסֵי הַמֶּלֶךְ הַטּוֹבִים</h>",
+     "dobre konie króla"
+    ],
+    [
+     "<h>סוּסַת הַמֶּלֶךְ הַטּוֹבָה</h>",
+     "dobra klacz króla"
+    ]
+   ],
+   "opis": "Przykłady z s. 43. ",
+   "s": 53
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguła 1.</b> Wyraz w stanie construct nie przyjmuje rodzajnika. Drugi rzeczownik jest zwykle określony, a pierwszy jest określony przez swój stosunek do niego.",
+   "s": 53
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguła 2.</b> Przymiotnik określający rzeczownik w stanie construct musi stać po całym wyrażeniu złożonym, a ponieważ rzeczownik w construct jest określony, przymiotnik ma rodzajnik.¹",
+   "s": 54
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguła 3.</b> Wyraz „cały” (<i>kōl</i>) jest rzeczownikiem i używa się go w stanie construct (np. „każdy dzień”, „cały dzień”).",
+   "s": 54
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Przymiotnik zgadza się ze swoim rzeczownikiem w rodzaju i liczbie, ale nie w stanie. Construct jest eufoniczny, a także składniowy, i musi być bezpośrednio poprzedzony wyrazem, któremu się podporządkowuje (tak w oryginale: „followed immediately by the word to which it subordinates itself”).",
+   "s": 54
+  },
+  {
+   "t": "skan",
+   "x": "Listy słówek (s. 41 i 44) i zdania hebrajskie z ćwiczeń (s. 41, 44) — zob. skan. Poniżej zdania do przetłumaczenia na hebrajski.",
+   "s": 51
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Pamiętam pieśni, które słyszałem w świątyni. Te wody są gorzkie. Tamte niebiosa są bardzo wysokie. To są osły, które zabiliśmy. Kim są ci książęta i bohaterowie? Usłyszałeś krowy. Bóg pamięta sprawiedliwych. Siedzieliśmy na wzgórzach dwa dni. Nowy król ujrzał dobre krowy nad rzekami we śnie. Sprawiedliwi są jak gwiazdy, które są na firmamencie. Dwa boki. Wziął woły i krowy, i konie, i osły. Usłyszeliśmy wilki wieczorem. Policzyłem gwiazdy, które Bóg umieścił na niebiosach. Woda ze studni. Rozlałaś (ż.) krew.",
+    "Wielki dzień Pana. Dzień Pana jest wielki. Dobra królowa tej ziemi. Cały lud ziemi. Wszystkie dobre osły króla. Dowódca (książę) dokonał przeglądu wszystkich bohaterów walecznych i całego ludu wojennego. W obu bokach świątyni. Poszedłem na północ. Zeszliśmy do szeolu. Poszedł ku górze. Zabiliśmy osła tego człowieka.",
+    "Lud nie pił z wód rzek, bo były krwią.² Prawo Pana jest dobre. Nie zachowałeś przykazań Boga całej ziemi. Duch Boży był nad wodami. Bóg duchów, które należą do wszelkiego ciała. Zburzyłem wszystkie mury miasta. Zachowałeś ubogich ziemi od wszelkiego zła. Jadłeś z drzewa ogrodu."
+   ],
+   "s": 54
+  },
+  {
+   "t": "przyp",
+   "x": "² W zdaniach zależnych z <i>kī</i> („bo, że”) zaimek stawia się na końcu.",
+   "s": 55
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Czy w hebrajskim mianownik ma specjalną końcówkę?",
+   "opcje": [
+    "Nie (poza nielicznymi imionami własnymi)",
+    "Tak, zawsze <i>u</i>",
+    "Tak, <i>a</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W jakim stanie jest pierwszy człon związku dopełniaczowego („syn króla”: „syn”)?",
+   "opcje": [
+    "w stanie construct",
+    "w stanie absolutnym",
+    "w bierniku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W jakim stanie jest drugi człon („król”)?",
+   "opcje": [
+    "w stanie absolutnym",
+    "w stanie construct",
+    "w celowniku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego construct jest wymawiany krótko?",
+   "opcje": [
+    "bo nacisk wyrażenia leży na drugim członie",
+    "bo traci rodzajnik",
+    "bo kończy się na <i>h</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy wyraz w stanie construct przyjmuje rodzajnik?",
+   "opcje": [
+    "Nie",
+    "Tak, zawsze",
+    "Tylko w liczbie mnogiej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Gdzie stoi przymiotnik określający rzeczownik w construct?",
+   "opcje": [
+    "po całym wyrażeniu złożonym, z rodzajnikiem",
+    "przed rzeczownikiem",
+    "między dwoma członami"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest he locale?",
+   "opcje": [
+    "końcówką <i>āh</i> wyrażającą kierunek ku (nie ma akcentu)",
+    "rodzajnikiem",
+    "spójnikiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy he locale można stosować z osobami?",
+   "opcje": [
+    "Nie",
+    "Tak",
+    "Tylko w liczbie mnogiej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z końcówkami <i>īm</i> i <i>ayim</i> w construct (m.)?",
+   "opcje": [
+    "tracą <i>m</i> i stają się <i>ē</i>",
+    "pozostają bez zmian",
+    "zmieniają się w <i>ōth</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest słowo „cały” (<i>kōl</i>) w składni?",
+   "opcje": [
+    "rzeczownikiem używanym w stanie construct",
+    "przymiotnikiem",
+    "przysłówkiem"
+   ],
+   "ok": 0
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "id": "E02",
+ "par": "§30",
+ "tytul": "Trzecia deklinacja",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §30, s. 77–79",
+ "strony": [
+  87,
+  88,
+  89
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "<b>1.</b> Poza wyrazami podobnymi do perfectum, które stanowią główny składnik pierwszej deklinacji, i rzeczownikami pokrewnymi imperfectum i bezokolicznikowi, tworzącymi drugą, jest jeszcze jedna formacja, która wraz z wyrazami za nią idącymi może być nazwana <b>trzecią deklinacją</b>. Jest to imiesłów czynny Qal, <i>qōṭēl</i>, prawdopodobnie późniejszy rozwój i nie występujący we wszystkich czasownikach.",
+   "s": 87
+  },
+  {
+   "t": "p",
+   "x": "<b>Trzecia deklinacja.</b> Typem tej deklinacji jest imiesłów czynny Qal; deklinacja obejmuje wszystkie wyrazy, czy to imiesłowy, czy rzeczowniki, kończące się na <i>ē</i> (cere) z samogłoską niezmienną (z natury lub z pozycji) na miejscu przedtonowym.",
+   "s": 87
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguły fleksji.</b> 1) W wyrazach tej klasy obowiązuje <i>werbalne prawo fleksji</i>, tzn. przy dodatkach samogłoskowych samogłoska tonowa <i>ē</i> ulega utracie.",
+   "s": 87
+  },
+  {
+   "t": "p",
+   "x": "2) Przy dodatkach spółgłoskowych <i>ē</i>, wrzucone w nieakcentowaną zamkniętą (półotwartą) sylabę, staje się samogłoską krótką, tj. <i>e</i> lub <i>i</i>; <i>i</i> szczególnie przy wargowych.",
+   "s": 87
+  },
+  {
+   "t": "skan",
+   "x": "Tabela odmiany (absolutny; construct; z sufiksami samogłoskowymi i spółgłoskowymi) — zob. skan (s. 78).",
+   "s": 88
+  },
+  {
+   "t": "p",
+   "x": "<b>2.</b> Kilka jednosylabowych wyrazów z <i>ē</i> przyłącza się do tej deklinacji; głównymi są <i>bēn</i> „syn” i <i>shēm</i> „imię”, które są nieregularne w liczbie mnogiej.",
+   "s": 88
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem.</b> Wyrazy o formie imiesłowowej zachowują <i>ē</i> w construct, i na ogół inne wyrazy też. Wyrazy o formach <i>mispēd</i> („żałoba”), <i>marbēṣ</i> („barłóg”) zwykle przyjmują <i>a</i>; a <i>a</i> w pierwszej sylabie tej drugiej formy jest ścieńczone do <i>i</i> w pospiesznym construct. W formach gardłowych występuje <i>qotalkha</i>. Zob. Dodatkowe uwagi do trzeciej deklinacji.",
+   "s": 88
+  },
+  {
+   "t": "p",
+   "x": "<b>3.</b> W hebrajskim wiele rzeczowników tworzy się przez dodanie do pnia litery <i>m</i> (por. grecką końcówkę <i>-ma</i>). To <i>m</i> jest prawdopodobnie związane z zaimkiem <i>mā</i> „co”. Dwie najczęstsze formy takich wyrazów to te z samogłoskami <i>i — ā</i>, jak <i>mishpāṭ</i> „sąd”, i <i>a — ē</i>, jak <i>marbēṣ</i> „barłóg”. Wyrazy te wyrażają:",
+   "s": 88
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1) <i>miejsce</i>, gdzie czynność się odbywa, jak „barłóg” (od „leżeć”);",
+    "2) <i>narzędzie</i>, którym się ją wykonuje, jak „klucz” (od „otwierać”);",
+    "3) albo, ogólniej, jakiekolwiek wcielenie czynności, jak „łup” (od „brać”)."
+   ],
+   "s": 88
+  },
+  {
+   "t": "nagl",
+   "x": "Słówka do ćwiczenia (s. 78; formy hebrajskie — zob. skan)"
+  },
+  {
+   "t": "p",
+   "x": "starszy; kapłan; księżyc; ołtarz; żałoba; sąd; barłóg; łup; dziecko; klucz; widły; ten, który przeklina; żaba; niemy; ślepy.",
+   "s": 88
+  },
+  {
+   "t": "p",
+   "x": "<b>Ćwiczenie.</b> Napisz powyższe wyrazy w construct l. poj. oraz z sufiksem samogłoskowym i spółgłoskowym, zauważając, które z nich należą do pierwszej deklinacji; i przetłumacz:",
+   "s": 88
+  },
+  {
+   "t": "lista",
+   "x": [
+    "To jest mój syn, a to synowie mego syna. Posłał żaby na całą ziemię. Wszyscy jego prorocy są niemymi psami, nie mogą szczekać. I mieszkańcy ziemi pójdą w owym dniu jak ślepi, a ich krew będzie rozlana jak proch. Synowie Izraela jedli Paschę z laską w ręku. Oto głowa twego wroga, który szukał twego życia (duszy). Żałoba po zmarłym będzie w wszystkich winnicach. To są ustawy i wyroki, których będziecie przestrzegać w ziemi, do której przechodzicie, ty i twój syn, i syn twego syna. Ich ziemia roiła się od żab w komnatach ich królów."
+   ],
+   "s": 89
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Co jest typem trzeciej deklinacji?",
+   "opcje": [
+    "imiesłów czynny Qal (<i>qōṭēl</i>)",
+    "perfectum Qal",
+    "bezokolicznik absolutny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką samogłoską kończą się wyrazy trzeciej deklinacji?",
+   "opcje": [
+    "<i>ē</i> (cere) z niezmienną samogłoską na miejscu przedtonowym",
+    "<i>ō</i>",
+    "<i>ā</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z tonowym <i>ē</i> przy dodatkach samogłoskowych?",
+   "opcje": [
+    "ulega utracie (werbalne prawo fleksji)",
+    "staje się <i>ō</i>",
+    "przechodzi w <i>ā</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z <i>ē</i> przy dodatkach spółgłoskowych?",
+   "opcje": [
+    "staje się krótkim <i>e</i> lub <i>i</i>",
+    "pozostaje <i>ē</i>",
+    "staje się szewą"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które dwa jednosylabowe wyrazy przyłączają się do tej deklinacji?",
+   "opcje": [
+    "„syn” i „imię”",
+    "„ręka” i „krew”",
+    "„król” i „księga”"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co wyrażają rzeczowniki z przedrostkiem <i>m</i> (typ <i>mishpāṭ</i>)?",
+   "opcje": [
+    "miejsce czynności, narzędzie albo jej wcielenie",
+    "wyłącznie osoby",
+    "tylko przymiotniki"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest znaczenie typu „klucz” (od „otwierać”)?",
+   "opcje": [
+    "narzędzie czynności",
+    "miejsce czynności",
+    "wcielenie czynności"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest znaczenie typu „barłóg” (od „leżeć”)?",
+   "opcje": [
+    "miejsce czynności",
+    "narzędzie",
+    "wcielenie czynności"
+   ],
+   "ok": 0
+  }
+ ]
+}

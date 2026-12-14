@@ -1,0 +1,200 @@
+{
+ "id": "A02",
+ "par": "§2",
+ "tytul": "Dźwięki samogłoskowe. Litery samogłoskowe",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §2, s. 3–5",
+ "strony": [
+  15,
+  16,
+  17
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "1. Dźwięki samogłoskowe"
+  },
+  {
+   "t": "p",
+   "x": "Trzy podstawowe dźwięki samogłoskowe hebrajskiego, jak w innych językach, to <b>A I U</b> (wymawiane jak <i>ah, ee, oo</i>). Przechodzą one kolejne modyfikacje: (a) czyste krótkie, (b) odchylone krótkie, (c) czyste długie, (d) dyftongiczne długie, (e) przedłużenie czystych krótkich do długich tonowych, (f) skrajne skrócenie samogłoski.",
+   "s": 15
+  },
+  {
+   "t": "skan",
+   "x": "Tabela dźwięków samogłoskowych (trzy klasy A, I, U i ich odmiany a–f) — w skanie, bo zawiera znaki z kreskami długości i skrócenia.",
+   "s": 15
+  },
+  {
+   "t": "p",
+   "x": "Ta tabela nie jest wyczerpująca, ale zawiera główne elementy systemu. Zob. Uwagę na s. 4.",
+   "s": 15
+  },
+  {
+   "t": "p",
+   "x": "<b>1) Czyste krótkie.</b> Pierwszy wiersz pokazuje trzy podstawowe dźwięki samogłoskowe <i>a i u</i>, a drugi — ich odchylenie w pokrewne dźwięki krótkie. Samogłoska <i>a</i> przechodzi często w <i>e</i>, a potem dalej w dźwięk, którego oznaczenie nie jest czytelne w rozpoznanym tekście (zob. skan s. 3). Dźwięki <i>e o</i> mają dziś co najmniej równą powszechność z <i>i u</i>.",
+   "s": 15
+  },
+  {
+   "t": "p",
+   "x": "<b>2) Czyste długie.</b> Czyste długie <i>a i u</i> można uznać za powstałe z czystych krótkich przez zwykłe wydłużenie lub podwojenie albo przez zlanie się krótkich samogłosek ze spółgłoskami <i>y, w</i> (np. <i>iy = î</i>, <i>uw = û</i>). Czyste długie <i>a</i> jest mniej częste niż pozostałe; często zamiast niego występuje <i>ô</i>.",
+   "s": 16
+  },
+  {
+   "t": "p",
+   "x": "<b>3) Dyftongiczne długie.</b> Kolejną klasą samogłosek długich są dyftongiczne <i>ê, ô</i>, które powstały z samogłoski <i>a</i> stojącej przed <i>y</i> i <i>w</i> (<i>ay = ê</i>, <i>aw = ô</i>). Hebrajski prawie nie używa dyftongów <i>ai</i> i <i>au</i> (dźwięków z angielskich <i>buy</i> i <i>how</i>), woląc — jak angielski i francuski — dźwięki <i>ê</i> i <i>ô</i>.",
+   "s": 16
+  },
+  {
+   "t": "przyp",
+   "x": "Dźwięki <i>ay</i> często zlewają się w otwarte <i>e</i> z akcentem, zamiast tworzyć dłuższe <i>ê</i>.",
+   "s": 16
+  },
+  {
+   "t": "p",
+   "x": "<b>4) Samogłoski długie tonowe i niewyraźne.</b> Wielka siła akcentu, czyli tonu, wydaje się działać na samogłoski krótkie na dwa sposoby: z jednej strony wydłuża te, które są w jego bezpośrednim sąsiedztwie, dając początek samogłoskom zwanym <b>długimi tonowymi</b> <i>ā ē ō</i>; z drugiej — bardzo skraca te, które są od niego oddalone, dając początek klasie dźwięków, które choć samogłoskowe, są zbyt krótkie i niewyraźne, by pełnić funkcję prawdziwych samogłosek. Najczęstszy z tych niewyraźnych dźwięków to bardzo krótki, nieokreślony dźwięk, najbliższy chyba <i>e</i> w sylabie <i>be</i> wyrazu <i>believe</i>, oznaczany małym znakiem nad linią (ᵊ); inne zbliżają się do wyraźności tak bardzo, że można wykryć ich pokrewieństwo z jedną z trzech samogłosek <i>a e o</i>; są to <i>ă ĕ ŏ</i>.",
+   "s": 16
+  },
+  {
+   "t": "przyp",
+   "x": "Ten sam dźwięk słychać w niemieckich wyrazach zaczynających się od dwóch spółgłosek, np. <i>knie</i>, czyli <i>kᵊnie</i>.",
+   "s": 16
+  },
+  {
+   "t": "uwaga",
+   "x": "W powyższej tabeli litery <i>A I U</i> oznaczają trzy podstawowe, rodzajowe dźwięki samogłoskowe, a małe litery — rzeczywiste dźwięki samogłoskowe języka. Przyjęta notacja jest wygodna. Czyste długie i dyftongiczne (obie klasy są niezmienne) oznacza się cyrkumfleksem (<i>â</i> itd.); długie tonowe (zmienne) — kreską długości (<i>ā</i> itd.); niewyraźne — znakiem krótkości (<i>ă</i> itd.); zwykłe krótkie pozostają bez znaku.",
+   "s": 16
+  },
+  {
+   "t": "nagl",
+   "x": "2. Wokalizacja"
+  },
+  {
+   "t": "p",
+   "x": "Wszystkie alfabety semickie składały się pierwotnie wyłącznie ze znaków spółgłoskowych (§1.1). Dla ich pierwszych prób wokalizacji charakterystyczne jest używanie pewnych słabych spółgłosek do oznaczania samogłosek, szczególnie na końcu wyrazów. Poszczególne dialekty różnią się znacznie stopniem, w jakim tę metodę wokalizacji rozwinęły.",
+   "s": 16
+  },
+  {
+   "t": "nagl",
+   "x": "3. Litery samogłoskowe"
+  },
+  {
+   "t": "p",
+   "x": "Spółgłoski używane w hebrajskim do tego celu to <h>ו י ה א</h>; z tego powodu bywają nazywane <b>literami samogłoskowymi</b> (<i>vowel letters</i>). Mianowicie:",
+   "s": 17
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Dźwięk gardłowy, czyli <i>a</i>, oznaczała gardłowa litera <b>Aleph</b>, gdy nie stała na końcu (choć oznaczanie <i>a</i> nie na końcu było rzadkie), a czasem także na końcu. Końcowe <i>a</i> oznaczano głównie przez <b>He</b>.",
+    "Dźwięki podniebienne, czyli <i>i</i> i <i>e</i>, oznaczała słaba podniebienna litera <b>Yod</b>. Końcowe <i>e</i> oznaczano często przez He, ale nie końcowe <i>i</i>.",
+    "Dźwięki wargowe, czyli <i>u</i> i <i>o</i>, oznaczała słaba wargowa litera <b>Waw</b>. Końcowe <i>o</i> oznaczano często przez He, ale nie końcowe <i>u</i>."
+   ],
+   "s": 17
+  },
+  {
+   "t": "p",
+   "x": "Krótko: <i>i</i> i <i>e</i> (w środku i na końcu) oznaczano przez <h>י</h>; <i>u</i> i <i>o</i> (w środku i na końcu) przez <h>ו</h>; wszystkie samogłoski końcowe (oprócz <i>i</i> i <i>u</i>) przez <h>ה</h>.",
+   "s": 17
+  },
+  {
+   "t": "uwaga",
+   "x": "W tej wokalizacji tekstowej samogłoski drugiej klasy (<i>i, e</i>) i trzeciej (<i>u, o</i>) były niemal zawsze oznaczane literami samogłoskowymi, gdy stały na końcu; mniej jednolicie, gdy stały w środku. W tym ostatnim przypadku oznaczano je często, gdy były dyftongiczne, a także gdy były czystymi długimi (<i>î, û</i>), natomiast nie, gdy były długie tonowe (<i>ē, ō</i>) ani gdy były krótkie. Samogłoski pierwszej klasy (dźwięki <i>a</i>) rzadko były oznaczane, gdy nie stały na końcu, a nawet na końcu nie jednolicie.",
+   "s": 17
+  },
+  {
+   "t": "przyp",
+   "x": "Zob. przyp. 2 na s. 8. Powyższe stwierdzenia o tzw. literach samogłoskowych są ogólne; ich użycia nie sposób zrozumieć bez znajomości historii języka. (1) Prawdopodobnie używano ich z początku głównie na końcu wyrazów, np. do oznaczania sufiksów zaimkowych (§19) i końcówek fleksyjnych, ważnych dla sensu. (2) W środku wyrazów używano ich głównie tam, gdzie <i>w</i> i <i>y</i> były elementami wyrazu, np. tworzyły dyftongi wymawiane później jako samogłoski, albo charakteryzowały pierwiastek (czasowniki ʻAyin Waw i Yod, §40). (3) Później ich użycie rozszerzono na oznaczanie samogłosek długich w ogóle. Panuje więc wielki brak jednolitości. Na ogół najczęściej występują ku końcowi wyrazów, a gdy ta sama długa samogłoska występuje w wyrazie dwa razy, zwykle tylko raz jest zapisana pełnie. Oznaczanie końcowego <i>a</i> przez Aleph jest przeważnie późne (zwykłe w aramejskim). Odnośniki biblijne z przypisu — zob. skan s. 5.",
+   "s": 17
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Które cztery litery nazywa się „literami samogłoskowymi” (<i>vowel letters</i>)?",
+   "opcje": [
+    "<h>ו י ה א</h>",
+    "<h>ב ג ד כ</h>",
+    "<h>ח ט ע ק</h>",
+    "<h>ס צ ר ת</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj literę samogłoskową do dźwięków, które oznaczała.",
+   "pary": [
+    [
+     "<h>א</h>",
+     "dźwięk gardłowy <i>a</i>"
+    ],
+    [
+     "<h>י</h>",
+     "dźwięki podniebienne <i>i, e</i>"
+    ],
+    [
+     "<h>ו</h>",
+     "dźwięki wargowe <i>u, o</i>"
+    ],
+    [
+     "<h>ה</h>",
+     "samogłoski końcowe (oprócz <i>i, u</i>)"
+    ]
+   ]
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Która samogłoska końcowa NIE była oznaczana przez <h>ה</h>?",
+   "opcje": [
+    "<i>i</i>",
+    "<i>a</i>",
+    "<i>e</i>",
+    "<i>o</i>"
+   ],
+   "ok": 0,
+   "wyj": "Końcowe <i>e</i> i <i>o</i> bywały oznaczane przez He, ale nie końcowe <i>i</i> (ani <i>u</i>)."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Samogłoski <i>ê</i> i <i>ô</i>, powstałe z <i>a</i> przed <i>y</i> i <i>w</i>, to…",
+   "opcje": [
+    "dyftongiczne długie",
+    "czyste krótkie",
+    "długie tonowe",
+    "niewyraźne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co według tekstu powoduje powstanie samogłosek długich tonowych?",
+   "opcje": [
+    "wpływ akcentu (tonu) wydłużający samogłoski w jego sąsiedztwie",
+    "dodanie litery <h>ה</h>",
+    "przejście <i>a</i> w <i>u</i>",
+    "zanik spółgłoski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Skrajnie skrócone, niewyraźne dźwięki samogłoskowe powstają…",
+   "opcje": [
+    "z samogłosek oddalonych od akcentu",
+    "z samogłosek stojących pod akcentem",
+    "z liter gardłowych",
+    "z dyftongów"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Pierwotnie alfabety semickie składały się…",
+   "opcje": [
+    "wyłącznie ze znaków spółgłoskowych",
+    "ze spółgłosek i samogłosek",
+    "z samych samogłosek"
+   ],
+   "ok": 0
+  }
+ ]
+}

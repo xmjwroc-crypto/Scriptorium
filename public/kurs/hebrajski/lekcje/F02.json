@@ -1,0 +1,142 @@
+{
+ "id": "F02",
+ "par": "§33",
+ "tytul": "Czasowniki Pe Nun",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §33, s. 83–85",
+ "strony": [
+  93,
+  94,
+  95
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "Litera Nun wykazuje w hebrajskim taką samą słabość jak w innych językach: gdy nie podtrzymuje jej pełna samogłoska, jej dźwięk zwykle ginie w dźwięku następnej spółgłoski (łac. <i>in-licio</i> → <i>illicio</i>).",
+   "s": 93
+  },
+  {
+   "t": "p",
+   "x": "<b>1.</b> Gdy Nun stoi na końcu sylaby (imperfectum Qal, perfectum i imiesłów Niph'al, Hiph'il, Hoph'al), asymiluje się do następnej spółgłoski, która ulega podwojeniu: <i>yin-pol</i> = <i>yippol</i>; <i>han-pil</i> = <i>hippil</i>. (Formy hebrajskie — zob. skan s. 83.)",
+   "s": 93
+  },
+  {
+   "t": "p",
+   "x": "<b>2.</b> Gdy Nun, nie mając własnej pełnej samogłoski, zaczyna wyraz (rozkaźnik, bezokolicznik construct Qal), często zupełnie odpada: <i>gash</i> zamiast <i>ngash</i>.",
+   "s": 93
+  },
+  {
+   "t": "p",
+   "x": "<b>3.</b> Gdy Nun odpada w bezokoliczniku construct, forma ta przyjmuje żeńską końcówkę <i>-t</i> i staje się rzeczownikiem segolatowym z <i>i</i> przy odmianie (§29 Rem. a).",
+   "s": 93
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem.</b> Początkowe Nun zwykle nie odpada w czasownikach z imperfectum na <i>o</i> i prawie nigdy w 2 l. mn. perfectum w żadnym czasowniku. W wielu przypadkach, zwłaszcza w późniejszym stylu, Nun nie jest asymilowane (Pwt 33,9; Iz 58,3; Jr 3,5). Czasownik używany jako paradygmat jest właściwie czasownikiem defektywnym — zob. uwagi końcowe. Nun nie bywa zwykle asymilowane w czasownikach ʻAjin gardłowych, z wyjątkiem Niph'al od „żałować” i okazjonalnie „zstępować”.",
+   "s": 94
+  },
+  {
+   "t": "p",
+   "x": "Czasownik „dać” asymiluje także swoje końcowe Nun w perfectum i bezokoliczniku construct. Ma <i>e</i> w imperfectum i rozkaźniku (formy — zob. skan s. 84).",
+   "s": 94
+  },
+  {
+   "t": "p",
+   "x": "Czasownik „brać” asymiluje spółgłoskę płynną <i>l</i> tak, jakby była Nun (w Qal, Hoph'al); np. w imperfectum.",
+   "s": 94
+  },
+  {
+   "t": "p",
+   "x": "<b>Rzeczowniki od czasowników Pe Nun.</b> Rzeczowniki z przedrostkiem <i>m</i> mają osobną formę, ilustrowaną dwoma przykładami (forma i przykłady — zob. skan s. 84).",
+   "s": 94
+  },
+  {
+   "t": "p",
+   "x": "<b>Słówka (s. 84):</b> wybawić, opowiedzieć, ślubować, upaść, zbliżyć się, dotknąć, postawić, spojrzeć, uderzyć, oszukać, pocałować.",
+   "s": 94
+  },
+  {
+   "t": "nagl",
+   "x": "Ćwiczenie (do przetłumaczenia na hebrajski; część hebrajska — zob. skan s. 84)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Daj. Nie dam mego srebra ani mego złota. Nie rozgłaszajcie tego w Gat. Nie oglądaj się za sobą (ż.), aby Bóg cię nie uderzył. Wybaw mnie, bo ty jesteś moim zbawieniem. Oddajcie chwałę Jehowie. Gdy dałem kobietę mężczyźnie za żonę, wybawię cię, a twój język będzie głosił moją sprawiedliwość. Wąż ją oszukał, a ona wzięła z drzewa i dała swemu mężowi. Bali się zbliżyć, aby nie zostali pobici przed królami. Zesłałeś na mnie głęboki sen. I przybliżył człowieka, i wziął go w ramiona, i pocałował go."
+   ],
+   "s": 95
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z Nun na końcu sylaby (np. w imperfectum Qal)?",
+   "opcje": [
+    "asymiluje się do następnej spółgłoski, która się podwaja",
+    "zawsze odpada",
+    "zamienia się w <i>l</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z początkowym Nun bez własnej pełnej samogłoski (rozkaźnik, bezokolicznik construct Qal)?",
+   "opcje": [
+    "często odpada",
+    "podwaja się",
+    "przechodzi w <i>h</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak zachowuje się bezokolicznik construct, gdy Nun odpada?",
+   "opcje": [
+    "przyjmuje żeńską końcówkę <i>-t</i> (segolat)",
+    "przyjmuje <i>ayim</i>",
+    "pozostaje bez zmian"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które z wymienionych czasowników asymilują końcowe Nun także w perfectum?",
+   "opcje": [
+    "„dać”",
+    "„upaść”",
+    "„zbliżyć się”"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co mówi Davidson o czasowniku „brać”?",
+   "opcje": [
+    "asymiluje spółgłoskę <i>l</i> tak jakby była Nun",
+    "ma dodatkowe Nun",
+    "jest regularny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W którym przypadku Nun zwykle nie odpada?",
+   "opcje": [
+    "w czasownikach z imperfectum na <i>o</i>",
+    "w czasownikach z imperfectum na <i>a</i>",
+    "nigdy nie odpada"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Przykład łacińskiej asymilacji podany w §33 to:",
+   "opcje": [
+    "<i>in-licio</i> → <i>illicio</i>",
+    "<i>ad-fero</i> → <i>affero</i>",
+    "<i>in-mitto</i>"
+   ],
+   "ok": 0
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "id": "F12",
+ "par": "§43",
+ "tytul": "Rzeczowniki od czasowników Podwójne ʻAjin",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §43, s. 107–110",
+ "strony": [
+  117,
+  118,
+  119,
+  120
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "Można powtórzyć te wiersze z Tabeli §6.3:",
+   "s": 117
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Sylaba",
+    "klasa A",
+    "klasa I",
+    "klasa U"
+   ],
+   "w": [
+    [
+     "samogłoski w końcowej zamkniętej akcentowanej",
+     "ā (a)",
+     "ē",
+     "ō"
+    ],
+    [
+     "w niekońcowej ostrej (przed podwojoną literą)",
+     "a",
+     "i",
+     "u"
+    ]
+   ],
+   "opis": "Z Tabeli §6.3 (powtórzone na s. 107). Przykłady: światło, doskonały, zły, koło, zasłona.",
+   "s": 117
+  },
+  {
+   "t": "skan",
+   "x": "Tabela: druga deklinacja rzeczowników od Podwójnych ʻAjin (klasa A, I, U) — absolutny/construct (akcentowany i nieakcentowany), z sufiksami, liczba mnoga. Przykłady: lud, góra, próg, cień, ustawa — Formy hebrajskie — zob. skan obok.",
+   "s": 118
+  },
+  {
+   "t": "p",
+   "x": "<b>1.</b> Akcent wpływa na samogłoski tak, jak pokazuje tabela. W końcowej sylabie akcentowanej <i>ē, ō</i> są niezmienne, lecz ostre <i>a</i> jest częstsze niż <i>ā</i>.",
+   "s": 118
+  },
+  {
+   "t": "p",
+   "x": "<b>2.</b> Jest niewiele wyrazów <i>pierwszej deklinacji</i> i — z jednym czy dwoma wyjątkami, jak „szpik” — wyrazy niepowiększone są wszystkie formy <i>a — a</i> (§18). Takie wyrazy, jak „lud”, „góra” itd., można jednak z równym prawem zaliczyć do pierwszej, jak do drugiej deklinacji. Samogłoska pod przedrostkiem <i>m</i> bywa czasem tracona, a czasem zachowana.",
+   "s": 118
+  },
+  {
+   "t": "p",
+   "x": "<b>3.</b> Jak w czasowniku, wyrazy rozwijają podwojoną literę przy fleksji; miejsce akcentu jest jednak regularne.",
+   "s": 118
+  },
+  {
+   "t": "p",
+   "x": "<b>4.</b> W <i>drugiej deklinacji</i> l. mn. absolutna ma zwykle taką samą formę jak inne formy odmienione, ale czasem pojawia się przedtonowe <i>ā</i>, jak w zwykłych segolatach. Litera bardzo rzadko jest pisana dwa razy w liczbie pojedynczej (Hi 20,7; por. 40,22; Rdz 14,6).",
+   "s": 118
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> Skutki gardłowych widać w wyrazach „zły” i „góra”. Przed podwojoną literą <i>a</i> może być ścieńczone do <i>i</i>. W niektórych przypadkach, np. „próg”, może pozostać wątpliwe, czy <i>i</i> wynika z tej przyczyny, czy <i>a</i> absolutnego nie jest po prostu skutkiem akcentu (§10.5 Rem.), przy czym wyraz jest klasy drugiej.",
+   "s": 118
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> Tę klasę wyrazów najlepiej odróżniać od innych przez znajomość pochodzenia; można jednak zauważyć, że: a) wyrazy tej klasy kończące się na dźwięk <i>a</i> mają zwykle krótkie <i>a</i>, podczas gdy wyrazy innych klas, do których są podobne, jak „ręka” (§18), „stojący” (§41), mają <i>ā</i>; b) wyrazy tej klasy kończące się na dźwięk <i>e</i> odróżniają się od segolatów ʻAjin Jod (jak „nieszczęście”, §41) brakiem <i>j</i>. Zgadzają się całkiem w formie z wyrazami takimi jak „śmierć” (§41), które jednak nie są liczną klasą; c) wyrazy tej klasy kończące się na dźwięk <i>o</i> odróżniają się od przymiotników i segolatów ʻAjin Waw jak „dobry” i „wstań” (§41) brakiem <i>w</i>.",
+   "s": 119
+  },
+  {
+   "t": "p",
+   "x": "<b>Słówka do ćwiczenia (s. 109):</b> lekki; słaby; drobny; gorzki; żywy; zimny; gorący; wzgórze; ogród; książę; wół; dłoń; serce; matka; koniec; strzała; z (przyimek); niedźwiedź; bęben; cały; jarzmo; siła; ciepło; ustawa. Przykład: „nazwał jego imię Set” w trzech wariantach (3 l. mn.; liczba pojedyncza; strona bierna) — zob. skan.",
+   "s": 119
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguła.</b> Nieokreślony podmiot („oni”) można wyrazić: a) 3. osobą l. mn.; b) 3. osobą l. poj.; albo c) stroną bierną — w ostatnim przypadku strona bierna, użyta bezosobowo, zachowuje jeszcze rząd strony czynnej.",
+   "s": 119
+  },
+  {
+   "t": "p",
+   "x": "Przykłady z zaimkiem powtórzonym dla emfazy: „błogosław i mnie, także mnie”; „twoją krew, także twoją”; „do Seta, także jego” (zapis hebrajski — zob. skan).",
+   "s": 119
+  },
+  {
+   "t": "p",
+   "x": "<b>Reguła.</b> Gdy zaimek osobowy powtarza się dla emfazy, powtarza się w formie oddzielnej, prostej.",
+   "s": 119
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Gdy akcent pada na trzecią spółgłoskę, Resz jest wymawiane z chatef patach.",
+   "s": 119
+  },
+  {
+   "t": "nagl",
+   "x": "Ćwiczenie (do przetłumaczenia na hebrajski; część hebrajska — zob. skan s. 109–110)"
+  },
+  {
+   "t": "lista",
+   "x": [
+    "A jej pani była wzgardzona (lekceważona) w jej oczach. Boga nie będziesz lekceważyć (pi'el), a księcia w swoim ludzie nie będziesz przeklinać. I całość położysz na dłonie kapłana i na dłonie jego synów. Pocieszajcie, pocieszajcie mój lud, mówcie do (na) ich serca i wołajcie do nich, że ich wojna jest wypełniona (pełna). Nasz koniec się zbliżył (perf.), nasze dni są pełne. Spierajcie się ze swoją matką, spierajcie się, bo nie jest moją żoną, a ja nie jestem jej mężem. Padniesz na górach Izraela, ty i wszystkie ludy, które są z tobą. Dziecko zostało nam urodzone (pual), syn został nam dany, i nazwano (l. poj.) jego imię: Z-nami-Bóg. I dowódca wojska posłał posłańców do króla, mówiąc: Zawrzyj ze mną przymierze, a oto moja ręka będzie z tobą, by zwrócić do ciebie całego Izraela. I wszedł do swego domu zasmucony, i położył się na łożu, i odwrócił twarz, i nie jadł chleba. Wstań, zejdź naprzeciw króla Izraela i powiedz mu: Tak mówi Pan: Na miejscu, gdzie psy lizały krew Nabota, będą psy lizać twoją krew, także twoją."
+   ],
+   "s": 120
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Które samogłoski są niezmienne w końcowej sylabie zamkniętej akcentowanej?",
+   "opcje": [
+    "<i>ē, ō</i>",
+    "<i>a, i</i>",
+    "<i>ā</i> zawsze"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z podwojoną literą przy fleksji?",
+   "opcje": [
+    "podwojenie się rozwija",
+    "znika",
+    "zamienia się w szewę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie wyrazy można zaliczyć równie dobrze do pierwszej jak do drugiej deklinacji (Rem. 2)?",
+   "opcje": [
+    "np. „lud”, „góra”",
+    "wszystkie imiesłowy",
+    "wszystkie żeńskie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym wyrazy kończące się na <i>e</i> w tej klasie różnią się od segolatów ʻAjin Jod (Rem. b)?",
+   "opcje": [
+    "brakiem <i>j</i>",
+    "brakiem <i>w</i>",
+    "brakiem gardłowej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak można wyrazić nieokreślony podmiot („oni”)?",
+   "opcje": [
+    "3 l. mn., 3 l. poj. albo stroną bierną",
+    "tylko stroną bierną",
+    "tylko 1 l. mn."
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W jakiej formie powtarza się zaimek osobowy dla emfazy?",
+   "opcje": [
+    "w formie oddzielnej, prostej",
+    "jako sufiks",
+    "jako rodzajnik"
+   ],
+   "ok": 0
+  }
+ ]
+}

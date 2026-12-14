@@ -222,7 +222,7 @@ export default function AboutDialog({ db, focusDict, onClose, onDictsChanged }: 
           <p className="small">
             Biblia Tysiąclecia (wyd. IV) jest używana za zgodą wydawcy – Pallottinum. Teksty biblijne w domenie
             publicznej (Wujek, Gdańska, Cylkow, Wulgata) pochodzą z publicznie dostępnych źródeł. Dziękuję twórcom
-            projektów Open Scriptures, MorphGNT, STEPBible (Tyndale House), CenterBLC i wszystkim, którzy udostępnili
+            projektów Open Scriptures, MorphGNT, STEPBible (Tyndale House), CenterBLC, OpenBible.info (dane geograficzne, CC BY 4.0), Natural Earth (podkład map) i wszystkim, którzy udostępnili
             swoje dane na wolnych licencjach.
             Czcionki dołączone do programu: Noto Serif Hebrew (Google) i Gentium Plus (SIL International),
             na licencji SIL Open Font License 1.1.

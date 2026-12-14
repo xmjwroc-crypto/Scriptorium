@@ -1,0 +1,254 @@
+{
+ "id": "C04",
+ "par": "§19",
+ "tytul": "Sufiksy zaimkowe",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §19, s. 48–51",
+ "strony": [
+  58,
+  59,
+  60,
+  61
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "Oddzielne zaimki osobowe służą tylko do wyrażenia mianownika, czyli podmiotu (§12).",
+   "s": 58
+  },
+  {
+   "t": "p",
+   "x": "Hebrajski nie rozwinął w dużym stopniu przymiotnika; zamiast powiedzieć „święta góra”, „srebrny bożek”, mówi „góra świętości”, „bożek srebra” itp. Podobnie zamiast „mój koń” mówi „koń mnie” (<i>horse of me</i>). Zaimków dzierżawczych „mój, twój, jego, nasz” itd. brakuje zupełnie. Ale ponieważ rzeczownik stoi przed zaimkiem w dopełniaczu, wynikły dwa skutki:",
+   "s": 58
+  },
+  {
+   "t": "lista",
+   "x": [
+    "po pierwsze, zaimki nie miały siły rzeczowników i nie mogły utrzymać się jako oddzielne wyrazy, więc zostały przyciągnięte w postaci <b>sufiksów</b> do poprzedzającego je rzeczownika;",
+    "po drugie, sam rzeczownik, który przed wyrazem niezależnym miałby postać construct, ulegał przed tymi lżejszymi dołączonymi fragmentami mniejszemu skróceniu; tylko niektóre bardziej akcentowane sufiksy mają moc wprowadzić go w formę construct."
+   ],
+   "s": 58
+  },
+  {
+   "t": "p",
+   "x": "Dlatego sufiksy dzieli się na <b>lekkie</b> i <b>ciężkie</b>; wszystkie są lekkie, z wyjątkiem tych przy rzeczowniku w liczbie pojedynczej, które wyrażają „wasz” (m. i ż.), oraz tych przy rzeczowniku w liczbie mnogiej, które wyrażają „wasz” i „ich” (m. i ż.). Sufiksy lekkie wpływają na rzeczownik jak końcówka liczby mnogiej lub dualu; ciężkie wprowadzają go w formę stanu construct.",
+   "s": 59
+  },
+  {
+   "t": "p",
+   "x": "Partykuły, jak przyimki i przysłówki, są zwykle rzeczownikami w stanie fragmentarycznym i mogą przyjmować sufiksy, przyłączane do nich dokładnie tak jak do rzeczowników. Zob. §49.",
+   "s": 59
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Rzeczownik w l. poj. („koń”)",
+    "Rzeczownik w l. mn. („konie”)"
+   ],
+   "w": [
+    [
+     "l. poj. 1 wsp. „mój”",
+     "<h>סוּסִי</h>",
+     "<h>סוּסַי</h>"
+    ],
+    [
+     "2 m. „twój”",
+     "<h>סוּסְךָ</h>",
+     "<h>סוּסֶיךָ</h>"
+    ],
+    [
+     "2 ż. „twój”",
+     "<h>סוּסֵךְ</h>",
+     "<h>סוּסַיִךְ</h>"
+    ],
+    [
+     "3 m. „jego”",
+     "<h>סוּסוֹ</h>",
+     "<h>סוּסָיו</h>"
+    ],
+    [
+     "3 ż. „jej”",
+     "<h>סוּסָהּ</h>",
+     "<h>סוּסֶיהָ</h>"
+    ],
+    [
+     "l. mn. 1 wsp. „nasz”",
+     "<h>סוּסֵנוּ</h>",
+     "<h>סוּסֵינוּ</h>"
+    ],
+    [
+     "2 m. „wasz”",
+     "<h>סוּסְכֶם</h>",
+     "<h>סוּסֵיכֶם</h>"
+    ],
+    [
+     "2 ż. „wasz”",
+     "<h>סוּסְכֶן</h>",
+     "<h>סוּסֵיכֶן</h>"
+    ],
+    [
+     "3 m. „ich”",
+     "<h>סוּסָם</h>",
+     "<h>סוּסֵיהֶם</h>"
+    ],
+    [
+     "3 ż. „ich” (ż.)",
+     "<h>סוּסָן</h>",
+     "<h>סוּסֵיהֶן</h>"
+    ]
+   ],
+   "opis": "Rzeczownik z sufiksami — przykład „koń” (s. 49). W podręczniku podano też „słowo” i formy żeńskie („klacz”, „sprawiedliwość”) — zob. skan. ",
+   "s": 59
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>NB.</b> Dual przyjmuje te same sufiksy co liczba mnoga. Sufiksy rzeczowników w liczbie pojedynczej bywają czasem dołączane do rzeczowników żeńskich w l. mn., zwłaszcza 3 os. l. mn. m., np. „ich dusze”.",
+   "s": 59
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. a.</b> Sufiksy 2. osoby <i>-khā, -kh, -khem, -khen</i> pochodzą z <i>-tā, -t, -tem, -ten</i> według zamiany <i>t</i> i <i>k</i>, częstej w językach (§12). W <i>-khā</i> brak daghesz (wg Uwagi na s. 17). W pozostałych osobach fragmentaryczny element zaimka można łatwo rozpoznać.",
+   "s": 60
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. b.</b> Samogłoska pomocnicza między pniem a sufiksem wydaje się we wszystkich przypadkach wywodzić z <i>i</i> lub <i>a</i> (por. §17.1). W 1. i 2. osobie przeważał dźwięk <i>i</i> jako baza: <i>sūsī, sūsᵊkhā, sūsēkh, sūsēnū</i>. Formy z <i>a</i> są rzadkie (Hi 22,20). W 3. osobie przeważał dźwięk <i>a</i>: 3 m. <i>sūsāhu</i> = <i>sūsāw</i> = <i>sūsō</i>; 3 ż. <i>sūsāh</i>; 3 l. mn. <i>sūsāhem</i> lub <i>sūsām</i> (2 Sm 23,6). Formy z <i>e</i> w <i>-ehu, -eha</i> są rzadkie (§45); por. Rdz 1,21.",
+   "s": 60
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Rem. c.</b> Osobliwości są częste (długa lista form osobliwych z odnośnikami do Rdz, Wj, Jr, Ps, Hi, Ez i in.) — zob. skan s. 50. Ogólnie: sufiksy liczby mnogiej bywają pisane bez jod (np. Rdz 33,4; 1 Sm 18,22; Ps 10,5; 24,6), a w niektórych przypadkach znikają końcówki żeńskie.",
+   "s": 60
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>Reguła.</b> Rzeczownik z sufiksem, będąc właściwie w construct i określony, podlega regułom dla construct: <b>nie przyjmuje rodzajnika, a jego przymiotnik go przyjmuje</b> (§17, reguły 1 i 2). Przykłady: „mój dobry koń”, „wasze złe słowa” (zob. skan s. 50).",
+   "s": 60
+  },
+  {
+   "t": "p",
+   "x": "Słówka z s. 50: „twarz” (l. mn.), „syn” (l. mn. „synowie”), „córka” (l. mn. „córki”). Przykłady z sufiksami: „moja twarz”, „twarz tego człowieka”, „przede mną”, „przed tym człowiekiem”, „za mną” (formy hebrajskie — zob. skan).",
+   "s": 60
+  },
+  {
+   "t": "skan",
+   "x": "Ćwiczenie z podręcznika (s. 51): zapisane po hebrajsku słowa z sufiksami do przetłumaczenia — zob. skan.",
+   "s": 61
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "para",
+   "pyt": "Dopasuj sufiks (rzeczownik w l. poj.) do osoby.",
+   "pary": [
+    [
+     "<h>סוּסִי</h>",
+     "mój koń"
+    ],
+    [
+     "<h>סוּסְךָ</h>",
+     "twój koń (m.)"
+    ],
+    [
+     "<h>סוּסוֹ</h>",
+     "jego koń"
+    ],
+    [
+     "<h>סוּסָהּ</h>",
+     "jej koń"
+    ],
+    [
+     "<h>סוּסֵנוּ</h>",
+     "nasz koń"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj sufiks (rzeczownik w l. mn.) do osoby.",
+   "pary": [
+    [
+     "<h>סוּסַי</h>",
+     "moje konie"
+    ],
+    [
+     "<h>סוּסֶיךָ</h>",
+     "twoje konie (m.)"
+    ],
+    [
+     "<h>סוּסָיו</h>",
+     "jego konie"
+    ],
+    [
+     "<h>סוּסֶיהָ</h>",
+     "jej konie"
+    ],
+    [
+     "<h>סוּסֵינוּ</h>",
+     "nasze konie"
+    ]
+   ]
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego hebrajski nie ma zaimków dzierżawczych (mój, twój…)?",
+   "opcje": [
+    "zamiast nich zaimek osobowy dołącza się do rzeczownika jako sufiks",
+    "w ogóle nie wyraża przynależności",
+    "używa rodzajnika"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które sufiksy są „ciężkie”?",
+   "opcje": [
+    "te wyrażające „wasz” przy l. poj. oraz „wasz” i „ich” przy l. mn. rzeczownika",
+    "wszystkie sufiksy 1. osoby",
+    "żadne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Na co wpływają sufiksy lekkie?",
+   "opcje": [
+    "rzeczownik jak końcówka liczby mnogiej lub dualu",
+    "wprowadzają rzeczownik w construct",
+    "zmieniają rodzaj"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy rzeczownik z sufiksem przyjmuje rodzajnik?",
+   "opcje": [
+    "Nie — jest określony i w construct; jego przymiotnik przyjmuje rodzajnik",
+    "Tak, zawsze",
+    "Tylko w liczbie mnogiej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy dual przyjmuje inne sufiksy niż liczba mnoga?",
+   "opcje": [
+    "Nie — te same",
+    "Tak",
+    "Tylko w 3. osobie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy przyimki mogą przyjmować sufiksy?",
+   "opcje": [
+    "Tak, jak rzeczowniki (§49)",
+    "Nie",
+    "Tylko 1. os."
+   ],
+   "ok": 0
+  }
+ ]
+}

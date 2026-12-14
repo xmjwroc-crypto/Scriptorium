@@ -1,0 +1,387 @@
+{
+ "id": "A03",
+ "par": "§3",
+ "tytul": "Znaki samogłoskowe (punkty masoreckie)",
+ "zrodlo": "Davidson, An Introductory Hebrew Grammar (wyd. 18, 1907), §3, s. 6–10",
+ "strony": [
+  18,
+  19,
+  20,
+  21,
+  22
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "red",
+   "x": "W tabeli znaków kółko ◌ oznacza dowolną spółgłoskę, pod (lub nad) którą stoi znak. Nazwy znaków podajemy w pisowni polskiej (qamec = kamec, hireq = chireq itd.)."
+  },
+  {
+   "t": "nagl",
+   "x": "1. Dlaczego powstały znaki samogłoskowe"
+  },
+  {
+   "t": "p",
+   "x": "Dopóki hebrajski był językiem żywym, pomoce w oznaczaniu samogłosek opisane w §2.3, choć skąpe, mogły wystarczać. Gdy jednak język przestał być mówiony i stał się nieznany, potrzebne było pełniejsze oddanie samogłosek, aby czytać poprawnie. Ta konieczność, w połączeniu z ówczesną działalnością literacką, dała początek obecnemu, bardzo kompletnemu systemowi znaków samogłoskowych.",
+   "s": 18
+  },
+  {
+   "t": "p",
+   "x": "Ponieważ wymowa języka nie była wyrażana znakami, lecz przekazywana tradycją, tradycja ta stała się ważną gałęzią nauki. Słowo oznaczające „tradycję” brzmi <b>Masora</b>; obejmowało ono całą krytykę tekstu Pisma, łącznie z wokalizacją i sposobem czytania. Dlatego ci, którzy się tym zajmowali, nazywani są <b>masoretami</b>, a nowy system znaków samogłoskowych, który wprowadzili, nazywa się masoreckim systemem punktacji (punktów masoreckich).",
+   "s": 18
+  },
+  {
+   "t": "p",
+   "x": "Historię tego systemu trudno wyśledzić. Imiona jego twórców są zupełnie nieznane. Tak skomplikowany i doskonały mechanizm znaków mógł dojrzeć tylko bardzo powoli, przez kolejne pokolenia pracowników. System pochodzi prawdopodobnie z VI wieku i następnych; ani Hieronim († 420), ani Talmud (ok. 500 r. n.e.) zdają się nic nie wiedzieć o znakach samogłoskowych. Będąc wynikiem formalnego, naukowego wysiłku oddania wymowy języka, jest on — jak wszystkie systemy notacji samogłosek powstające w podobnych okolicznościach — całkowicie fonetyczny; nowe znaki nie są jednak uważane za integralne części wyrazu i nie umieszcza się ich wśród spółgłosek, lecz — z rzadkimi wyjątkami — pod nimi lub nad nimi, poza wyrazem.",
+   "s": 18
+  },
+  {
+   "t": "p",
+   "x": "Nazwy nadane znakom samogłoskowym mają prawdopodobnie jakiś związek z działaniem ust przy wydawaniu dźwięków. Dźwięki te zawarte są w pierwszej sylabie większości nazw. Wszystkie znaki powstały prawdopodobnie przez rozmaite przekształcenia pojedynczego punktu, czyli kropki.",
+   "s": 19
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Nazwa",
+    "Znak",
+    "Dźwięk",
+    "Rodzaj"
+   ],
+   "w": [
+    [
+     "pathah",
+     "◌ַ",
+     "a (jak <i>a</i> w ang. <i>fat</i>)",
+     "krótka"
+    ],
+    [
+     "seghol",
+     "◌ֶ",
+     "e (jak <i>e</i> w ang. <i>pen</i>)",
+     "krótka"
+    ],
+    [
+     "hireq",
+     "◌ִ",
+     "i (jak <i>i</i> w ang. <i>pin</i>); także długie ī (jak w <i>ravine</i>)",
+     "krótka i długa"
+    ],
+    [
+     "qamec chatuph",
+     "◌ָ",
+     "o (jak <i>o</i> w ang. <i>on</i>)",
+     "krótka"
+    ],
+    [
+     "qibbuc",
+     "◌ֻ",
+     "u (jak <i>u</i> w ang. <i>put</i>)",
+     "krótka"
+    ],
+    [
+     "qamec",
+     "◌ָ",
+     "ā (jak <i>a</i> w ang. <i>small</i>)",
+     "długa"
+    ],
+    [
+     "cere",
+     "◌ֵ",
+     "ē (jak <i>ai</i> w ang. <i>pain</i>)",
+     "długa"
+    ],
+    [
+     "cholem",
+     "◌ֹ",
+     "ō (jak <i>o</i> w ang. <i>bone</i>)",
+     "długa"
+    ],
+    [
+     "szureq",
+     "וּ",
+     "ū (jak <i>u</i> w ang. <i>true</i>)",
+     "długa"
+    ],
+    [
+     "szewa prosta",
+     "◌ְ",
+     "ᵊ (bardzo krótkie, niewyraźne)",
+     "niewyraźna"
+    ],
+    [
+     "chatef pathah",
+     "◌ֲ",
+     "ă",
+     "niewyraźna (szewa złożona)"
+    ],
+    [
+     "chatef seghol",
+     "◌ֱ",
+     "ĕ",
+     "niewyraźna (szewa złożona)"
+    ],
+    [
+     "chatef qamec",
+     "◌ֳ",
+     "ŏ",
+     "niewyraźna (szewa złożona)"
+    ]
+   ],
+   "opis": "2. Tabela zewnętrznych znaków samogłoskowych, czyli punktów masoreckich (odtworzona ze skanu s. 7, gdzie tabela jest obrócona; zbiór znaków zgrupowany tu wg długości, a nie wg klas A–I–U jak w książce).",
+   "s": 19
+  },
+  {
+   "t": "p",
+   "x": "Samogłoski w podanych angielskich wyrazach prawdopodobnie dość dobrze odpowiadają samogłoskom hebrajskim, np. qamec = <i>a</i> w <i>small</i>, pathah = <i>a</i> w <i>fat</i> itd. Zapis <i>â, ā, ă, ē</i> itd. w tabeli jest taki sam jak w tabeli §2 (s. 3).",
+   "s": 20
+  },
+  {
+   "t": "p",
+   "x": "<b>2) Znaki długie i krótkie.</b> Jest pięć znaków krótkich: pathah, seghol, hireq (krótkie), qamec chatuph i qibbuc; oraz pięć długich: qamec, cere, hireq (długie), cholem i szureq. Gdy porównać tę tabelę z tabelą w §2, widać, że masoreci wymyślili tylko jeden znak dla każdego dźwięku długiego, wyrażając tym samym symbolem dźwięk czysty długi, dyftongiczny i długi tonowy.¹",
+   "s": 20
+  },
+  {
+   "t": "p",
+   "x": "Szczególne było także oddawanie samogłosek <i>i</i> oraz <i>u</i>. W przypadku <i>i</i> uznano, że jeden znak (hireq) wystarcza do oddania zarówno jego długiego, jak i krótkiego dźwięku, np. <i>hish-mī-dhām</i> (zniszczył ich). Krótkie <i>u</i> wyraża qibbuc, np. <i>shul-ḥān</i> (stół). Długie <i>u</i> było zwykle już oddane w tekście przez waw, w które wstawiano kropkę, tworząc szureq, np. <i>qûm</i> (wstać). Gdy waw nie było zapisane, <i>u</i> oznaczano qibbucem, np. <i>qûm</i> pisane bez waw.²",
+   "s": 20
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Innymi słowy, ich system był fonetyczny, a nie etymologiczny. — ² Punktatorzy uznają za anomalię, gdy krótkie <i>u</i> jest oddane w tekście przez waw, i zwracają na to uwagę w notatce, np. Rdz 2,25; Iz 51,4; Ps 102,5. To samo dotyczy krótkiego <i>o</i> oddanego przez waw, np. 2 Sm 13,8; Iz 18,4, oraz krótkiego <i>i</i> oddanego przez jod (odnośniki — zob. skan s. 8).",
+   "s": 20
+  },
+  {
+   "t": "p",
+   "x": "<b>3) Samogłoski niewyraźne. Szewa prosta i złożona.</b> Nazwa <b>szewa</b> (<i>sheva</i>), słowo o niepewnym znaczeniu, została nadana najbardziej niewyraźnemu ze wszystkich dźwięków, przypominającemu szybkie <i>e</i> w <i>believe</i> (§2.1.4). Jej znakiem są dwie pionowe kropki. Ta szewa jest tak niewyraźna, że nie można rozpoznać klasy samogłosek, do której należy, więc jest wspólna trzem klasom. Zob. §6, tabela d.",
+   "s": 20
+  },
+  {
+   "t": "p",
+   "x": "Pozostałe trzy samogłoski niewyraźne zbliżały się do wyraźności na tyle, że można było rozpoznać klasę dźwięku, do której należały, choć nie osiągały rangi pełnych samogłosek (§2.1.4). Zdawały się więc stać w połowie drogi między szewą prostą a prawdziwymi samogłoskami i oznacza się je znakami złożonymi z szewy prostej i trzech krótkich samogłosek (pathah, seghol, qamec chatuph). Dlatego często nazywa się je <b>szewami złożonymi</b>. Ponieważ są też dźwiękami o wyraźnie samogłoskowym charakterze krótkich samogłosek, często nazywa się je szybkimi lub pospiesznymi samogłoskami krótkimi: <i>chatef pathah, chatef seghol, chatef qamec</i>. Ten szczególny stopień dźwięczności słyszano głównie w połączeniu ze spółgłoskami zwanymi gardłowymi, §8.¹",
+   "s": 21
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Zwykłe spółgłoski bywały jednak czasem wymawiane z otwartszym dźwiękiem chatef: (1) gdy litera się powtarza, szewa pod pierwszą jest zwykle chatef pathah (np. Rdz 9,14; Iz 1,23); (2) po samogłosce długiej (np. Rdz 2,12; 3,17; 27,26); także ze względów eufonicznych (Rdz 32,18). Por. §36 Rem. b.",
+   "s": 21
+  },
+  {
+   "t": "uwaga",
+   "x": "Znak szewy prostej stawia się też pod każdą spółgłoską bez własnej samogłoski, jeśli jest ona wymawiana i nie stoi na końcu (§5.6). Szewa w tej pozycji nazywa się <b>niemą</b> (<i>silent</i>), bo nie ma dźwięku.",
+   "s": 21
+  },
+  {
+   "t": "p",
+   "x": "<b>4) Położenie znaku samogłoski.</b> Znak samogłoski stoi pod spółgłoską, po której samogłoska jest wymawiana. Wyjątkiem jest <b>cholem</b>, który stoi nad lewym rogiem spółgłoski, po której następuje, oraz <b>szureq</b>, który ma znak złożony (waw z kropką). Końcowe kaph występuje tylko z qamecem i szewą, i te znaki bierze w swoje „łono”.",
+   "s": 21
+  },
+  {
+   "t": "p",
+   "x": "Cholem poprzedzający szin zlewa się z jego kropką (np. <i>mō-she</i>, Mojżesz); cholem następujący po sin zlewa się z jego kropką (np. <i>sō-nē</i>, nienawidzący). Powstały w ten sposób znak czyta się <i>sho</i> na początku sylaby, a w innych miejscach — <i>os</i> (np. <i>shō-mēr</i>, strażnik; <i>tir-pōs</i>, depczesz).",
+   "s": 21
+  },
+  {
+   "t": "przyp",
+   "x": "Końcowe <i>a</i> bywa czasem pisane defektywnie po <h>ה</h> (przykłady: Rdz 41,24; 19,33.36; 37,7; Wj 1,18–19; Rt 1,9.12); forma w Rdz 4,23 (Wj 2,20) jest dodatkowo skrócona. — Gdy cholem poprzedza literę <h>א</h> jako spoczynkową, kropkę stawia się na jej prawym szczycie (np. <i>bō</i>), gdy po niej następuje — na lewym (np. <i>ʼōbh</i>). Gdy <h>א</h> nie jest spoczynkowa, cholem stoi na swoim miejscu (np. <i>bō-ʼām</i>).",
+   "s": 21
+  },
+  {
+   "t": "uwaga",
+   "x": "Oprócz braków wspomnianych w pkt 2) tego paragrafu, innym brakiem systemu masoreckiego jest niezdolność odróżnienia znakiem długiego <i>a</i> od krótkiego <i>o</i> (qamec i qamec chatuph) — samogłosek pokrewnych jakością, lecz różnych ilością. Zwracając uwagę na reguły sylaby (§5) i metheg (§10.2), uczący się zwykle będzie wiedział, który z dwóch dźwięków oznacza znak w danym miejscu. (1) Reguły sylaby pokazują, że gdy qamec stoi w sylabie zamkniętej nieakcentowanej, jest to <i>o</i>, np. <i>vay-ya-qom</i> („i wstał”), <i>kol-ha-ʻām</i> („cały lud”, §10.4). (2) Reguły metheg pokazują, że <i>hokh-mah</i> to „mądrość”, a <i>hā-khᵉ-māh</i> — „jest mądra” itd. (3) Tylko znajomość form nauczy, że <i>po-ʻo-lo</i> to „jego dzieło”, por. §29 z §36 i §31. Gramatycy żydowscy utrzymują, że qamec w takich przypadkach jest <i>a</i>, wbrew analogii form w regularnym pierwiastku mocnym (zob. Baer–Delitzsch, Job, przedmowa s. vi). Dalsze przykłady i odnośniki — zob. skan s. 10.",
+   "s": 22
+  },
+  {
+   "t": "skan",
+   "x": "Ćwiczenie z podręcznika (s. 6 i 10): zapisywanie słów hebrajskich literami łacińskimi i odwrotnie — zob. skan.",
+   "s": 18
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "para",
+   "pyt": "Dopasuj znak do nazwy (1).",
+   "pary": [
+    [
+     "◌ַ",
+     "pathah"
+    ],
+    [
+     "◌ֶ",
+     "seghol"
+    ],
+    [
+     "◌ִ",
+     "hireq"
+    ],
+    [
+     "◌ֻ",
+     "qibbuc"
+    ],
+    [
+     "◌ֹ",
+     "cholem"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj znak do nazwy (2).",
+   "pary": [
+    [
+     "◌ָ",
+     "qamec"
+    ],
+    [
+     "◌ֵ",
+     "cere"
+    ],
+    [
+     "וּ",
+     "szureq"
+    ],
+    [
+     "◌ְ",
+     "szewa prosta"
+    ],
+    [
+     "◌ֲ",
+     "chatef pathah"
+    ]
+   ]
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak masoreci oddali długie i krótkie <i>i</i>?",
+   "opcje": [
+    "jednym znakiem hireq",
+    "dwoma różnymi znakami",
+    "przez samo jod, bez znaku"
+   ],
+   "ok": 0,
+   "wyj": "Jeden znak hireq oddaje zarówno krótkie, jak i długie <i>i</i> (§3.2)."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Ile jest znaków samogłoskowych krótkich w tabeli §3?",
+   "opcje": [
+    "pięć",
+    "trzy",
+    "siedem",
+    "dziesięć"
+   ],
+   "ok": 0,
+   "wyj": "Pięć krótkich: pathah, seghol, hireq, qamec chatuph, qibbuc; pięć długich: qamec, cere, hireq, cholem, szureq."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest szewa złożona (chatef)?",
+   "opcje": [
+    "znakiem złożonym z szewy prostej i krótkiej samogłoski",
+    "samogłoską długą",
+    "dwiema szewami prostymi obok siebie",
+    "znakiem akcentu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które z wymienionych słów oznacza całość tradycji dotyczącej tekstu Pisma, w tym wokalizacji i sposobu czytania?",
+   "opcje": [
+    "Masora",
+    "Targum",
+    "Talmud",
+    "Midrasz"
+   ],
+   "ok": 0,
+   "wyj": "Podręcznik: słowo „tradycja” = Masora; stąd „masoreci”."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Od którego wieku pochodzi prawdopodobnie system punktacji masoreckiej (wg Davidsona)?",
+   "opcje": [
+    "VI wieku i późniejszych",
+    "I wieku p.n.e.",
+    "III wieku n.e.",
+    "XII wieku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Gdzie stoi znak samogłoski względem spółgłoski?",
+   "opcje": [
+    "zwykle pod spółgłoską, po której samogłoska jest wymawiana",
+    "zawsze przed spółgłoską",
+    "zawsze nad spółgłoską"
+   ],
+   "ok": 0,
+   "wyj": "Wyjątki: cholem (nad lewym rogiem) i szureq (waw z kropką)."
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jak nazywa się znak złożony z dwóch pionowych kropek (najbardziej niewyraźna samogłoska)? (wpisz nazwę)",
+   "odp": [
+    "szewa",
+    "sheva",
+    "szwa",
+    "sh'va",
+    "shva"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "◌ַ",
+   "pathah"
+  ],
+  [
+   "◌ֶ",
+   "seghol"
+  ],
+  [
+   "◌ִ",
+   "hireq"
+  ],
+  [
+   "◌ָ",
+   "qamec chatuph"
+  ],
+  [
+   "◌ֻ",
+   "qibbuc"
+  ],
+  [
+   "◌ָ",
+   "qamec"
+  ],
+  [
+   "◌ֵ",
+   "cere"
+  ],
+  [
+   "◌ֹ",
+   "cholem"
+  ],
+  [
+   "וּ",
+   "szureq"
+  ],
+  [
+   "◌ְ",
+   "szewa prosta"
+  ],
+  [
+   "◌ֲ",
+   "chatef pathah"
+  ],
+  [
+   "◌ֱ",
+   "chatef seghol"
+  ],
+  [
+   "◌ֳ",
+   "chatef qamec"
+  ]
+ ]
+}
