@@ -37,6 +37,9 @@ jobs:
       - run: npm ci
 
       - name: Zbuduj instalator (Intel + Apple Silicon)
+        env:
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
         run: npm run tauri build -- --target universal-apple-darwin
 
       - name: Wgraj instalator jako artefakt
@@ -45,5 +48,7 @@ jobs:
           name: Scriptorium-macOS
           path: |
             src-tauri/target/universal-apple-darwin/release/bundle/dmg/*.dmg
+            src-tauri/target/universal-apple-darwin/release/bundle/macos/*.tar.gz
+            src-tauri/target/universal-apple-darwin/release/bundle/macos/*.tar.gz.sig
           if-no-files-found: error
           retention-days: 14
