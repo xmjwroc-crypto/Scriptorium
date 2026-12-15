@@ -1,0 +1,782 @@
+{
+ "id": "D01",
+ "par": "Lekcja XIII",
+ "tytul": "Futurum czynne i medialne oznajmujące",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XIII, s. 74–80",
+ "strony": [
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "150. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἀναβλέπω, fut. ἀναβλέψω</g>",
+     "patrzę w górę, odzyskuję wzrok"
+    ],
+    [
+     "<g>βήσομαι, dep. fut. od βαίνω</g>",
+     "pójdę"
+    ],
+    [
+     "<g>γενήσομαι, dep. fut. od γίνομαι</g>",
+     "stanę się"
+    ],
+    [
+     "<g>γνώσομαι, dep. fut. od γινώσκω</g>",
+     "poznam"
+    ],
+    [
+     "<g>διδάξω, fut. od διδάσκω</g>",
+     "nauczę"
+    ],
+    [
+     "<g>διώκω, fut. διώξω</g>",
+     "ścigam, prześladuję"
+    ],
+    [
+     "<g>δοξάζω, fut. δοξάσω</g>",
+     "uwielbiam"
+    ],
+    [
+     "<g>ἐλεύσομαι, dep. fut. od ἔρχομαι</g>",
+     "przyjdę, pójdę"
+    ],
+    [
+     "<g>ἕξω, fut. od ἔχω</g>",
+     "będę miał (zwróć uwagę na przydech)"
+    ],
+    [
+     "<g>κηρύσσω, fut. κηρύξω</g>",
+     "głoszę, ogłaszam"
+    ],
+    [
+     "<g>λήμψομαι, dep. fut. od λαμβάνω</g>",
+     "wezmę"
+    ],
+    [
+     "<g>προσεύχομαι, dep., fut. προσεύξομαι</g>",
+     "modlę się"
+    ],
+    [
+     "<g>τυφλός, ὁ</g>",
+     "niewidomy"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XIII (s. 74).",
+   "s": 84
+  },
+  {
+   "t": "p",
+   "x": "<b>151.</b> Czas teraźniejszy i imperfectum we wszystkich trzech stronach tworzy się od <i>tematu czasu teraźniejszego</i>, do którego dodaje się końcówki osobowe połączone z tematem samogłoską zmienną <g>ο</g>/<g>ε</g>.",
+   "s": 84
+  },
+  {
+   "t": "p",
+   "x": "Ale futurum czynne i medialne tworzy się od <i>tematu czasu przyszłego</i>, który powstaje przez dodanie do tematu czasownika przyrostka czasu <g>σ</g>. Tak więc, podczas gdy <g>λυ-</g> jest tematem czasownika (który w przypadku <g>λύω</g> jest też tematem czasu teraźniejszego), <g>λυσ-</g> jest tematem czasu przyszłego.",
+   "s": 84
+  },
+  {
+   "t": "p",
+   "x": "<b>152.</b> Futurum, będąc czasem pierwotnym, ma pierwotne końcówki osobowe jak czas teraźniejszy. Samogłoska zmienna jest także taka sama. Dlatego futurum czynne i medialne oznajmujące odmienia się dokładnie jak czas teraźniejszy czynny i medialny, z tą różnicą, że futurum ma na początku <g>λυσ-</g> zamiast <g>λυ-</g>.",
+   "s": 84
+  },
+  {
+   "t": "p",
+   "x": "<b>153.</b> Pamiętamy, że w czasie teraźniejszym i imperfectum medium i passivum są takie same w formie. Ale w futurum strona bierna jest zupełnie inna niż medialna i zostanie zachowana do późniejszej lekcji. <g>λύσομαι</g> znaczy więc „rozwiążę dla siebie”, ale nie znaczy „zostanę rozwiązany”.",
+   "s": 85
+  },
+  {
+   "t": "p",
+   "x": "<b>154.</b> Futurum czynne oznajmujące od <g>λύω</g> jest następujące:",
+   "s": 85
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>λύσω</g> — rozwiążę",
+     "<g>λύσομεν</g> — rozwiążemy"
+    ],
+    [
+     "2.",
+     "<g>λύσεις</g> — rozwiążesz",
+     "<g>λύσετε</g> — rozwiążecie"
+    ],
+    [
+     "3.",
+     "<g>λύσει</g> — rozwiąże",
+     "<g>λύσουσι(ν)</g> — rozwiążą"
+    ]
+   ],
+   "opis": "Paradygmat: futurum czynne od λύω (s. 75).",
+   "s": 85
+  },
+  {
+   "t": "p",
+   "x": "<b>155.</b> Futurum medialne oznajmujące od <g>λύω</g> jest następujące:",
+   "s": 85
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>λύσομαι</g> — rozwiążę dla siebie",
+     "<g>λυσόμεθα</g> — rozwiążemy dla siebie"
+    ],
+    [
+     "2.",
+     "<g>λύσῃ</g> — rozwiążesz dla siebie",
+     "<g>λύσεσθε</g> — rozwiążecie dla siebie"
+    ],
+    [
+     "3.",
+     "<g>λύσεται</g> — rozwiąże dla siebie",
+     "<g>λύσονται</g> — rozwiążą dla siebie"
+    ]
+   ],
+   "opis": "Paradygmat: futurum medialne od λύω (s. 75).",
+   "s": 85
+  },
+  {
+   "t": "nagl",
+   "x": "156. Futurum czynne i medialne tematów kończących się na spółgłoskę"
+  },
+  {
+   "t": "p",
+   "x": "Gdy temat czasownika kończy się na spółgłoskę, dodanie przyrostka czasu <g>σ</g> zestawia dwie spółgłoski. Zachodzą wtedy następujące zmiany:",
+   "s": 85
+  },
+  {
+   "t": "p",
+   "x": "(1) <g>π</g>, <g>β</g>, <g>φ</g> (zwane spółgłoskami <i>wargowymi</i>, bo wymawia się je za pomocą warg) tworzą z następującym <g>σ</g> spółgłoskę podwójną <g>ψ</g> (ps).",
+   "s": 85
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: futurum od <g>πέμπω</g> to <g>πέμψω</g>, a od <g>γράφω</g> — <g>γράψω</g>.",
+   "s": 86
+  },
+  {
+   "t": "p",
+   "x": "(2) <g>κ</g>, <g>γ</g>, <g>χ</g> (zwane spółgłoskami <i>podniebiennymi</i>, bo wymawia się je za pomocą podniebienia) tworzą z następującym <g>σ</g> spółgłoskę podwójną <g>ξ</g> (ks).",
+   "s": 86
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: futurum od <g>ἄγω</g> to <g>ἄξω</g>, a od <g>ἄρχω</g> — <g>ἄρξω</g>.",
+   "s": 86
+  },
+  {
+   "t": "p",
+   "x": "(3) <g>τ</g>, <g>δ</g>, <g>θ</g> (zwane spółgłoskami <i>zębowymi</i>, bo tworzy się je za pomocą języka) wypadają przed <g>σ</g>.",
+   "s": 86
+  },
+  {
+   "t": "p",
+   "x": "Przykład: futurum od <g>πείθω</g> to <g>πείσω</g>.",
+   "s": 86
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Rodzaj spółgłoski",
+    "Spółgłoski tematu",
+    "Z σ daje",
+    "Przykład"
+   ],
+   "w": [
+    [
+     "wargowe",
+     "<g>π, β, φ</g>",
+     "<g>ψ</g>",
+     "<g>πέμπω → πέμψω</g>"
+    ],
+    [
+     "podniebienne",
+     "<g>κ, γ, χ</g>",
+     "<g>ξ</g>",
+     "<g>ἄγω → ἄξω</g>"
+    ],
+    [
+     "zębowe",
+     "<g>τ, δ, θ</g>",
+     "(wypadają)",
+     "<g>πείθω → πείσω</g>"
+    ]
+   ],
+   "opis": "Zestawienie zmian przed przyrostkiem σ (tabela dodana przez redakcję).",
+   "s": 86
+  },
+  {
+   "t": "nagl",
+   "x": "Tworzenie tematu czasu przyszłego i innych tematów czasowników"
+  },
+  {
+   "t": "p",
+   "x": "<b>157.</b> W przypadku wielu czasowników temat czasownika różni się od tematu czasu teraźniejszego.",
+   "s": 86
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) Temat czasownika <g>κηρύσσω</g> to nie <g>κηρυσσ-</g>, lecz <g>κηρυκ-</g>. Od <g>κηρυκ-</g> tworzy się futurum <g>κηρύξω</g> według reguły z §156. (2) Temat czasownika <g>βαπτίζω</g> to nie <g>βαπτιζ-</g>, lecz <g>βαπτιδ-</g>. Od <g>βαπτιδ-</g> tworzy się futurum <g>βαπτίσω</g> według reguły z §156.",
+   "s": 86
+  },
+  {
+   "t": "p",
+   "x": "<b>158.</b> Ogólnie futurum czasownika greckiego nie może być z pewnością utworzone według żadnych reguł; trzeba je sprawdzić w słowniku dla każdego czasownika osobno, tak liczne są nieregularności.",
+   "s": 86
+  },
+  {
+   "t": "p",
+   "x": "<b>159.</b> Czasownik grecki jest w większości niezmiernie regularny w wyprowadzaniu poszczególnych form oznaczających stronę, tryb, osobę i liczbę z podstawowych tematów czasowych. Ale tworzenie tych podstawowych tematów czasowych z tematu czasownika (a jeszcze bardziej z tematu czasu teraźniejszego) jest często niezmiernie nieregularne. Podstawowych tematów czasowych, z których tworzy się całą resztę czasownika, jest sześć. Tych sześć, podanych z końcówką osobową pierwszej osoby liczby pojedynczej oznajmującego, nazywa się <i>częściami głównymi</i>. Dotychczas poznano tylko dwie z sześciu części głównych czasownika <g>λύω</g>. Od pierwszej z części głównych, <g>λύω</g>, tworzy się cały czas teraźniejszy i imperfectum we wszystkich trzech stronach; od drugiej, <g>λύσω</g>, całe futurum czynne i medialne. Czas teraźniejszy i imperfectum razem tworzą <i>system czasu teraźniejszego</i>; futurum czynne i medialne tworzą <i>system futurum</i>.",
+   "s": 86
+  },
+  {
+   "t": "p",
+   "x": "<b>160.</b> Regularność czasownika greckiego w tworzeniu poszczególnych form w obrębie każdego systemu czasowego od pierwszej formy tego systemu oraz wielką nieregularność w tworzeniu samych pierwszych form można zilustrować bardzo nieregularnym czasownikiem <g>ἔρχομαι</g>. Uczeń z pewnością nigdy by się nie spodziewał, że futurum od <g>ἔρχομαι</g> będzie <g>ἐλεύσομαι</g>; ale gdy dowiedział się ze słownika, że <g>ἐλεύσομαι</g> jest pierwszą osobą liczby pojedynczej futurum, trzecią osobę liczby mnogiej, <g>ἐλεύσονται</g>, można z niego wyprowadzić dokładnie tak, jak <g>λύσονται</g> wyprowadza się z <g>λύσομαι</g>, które z kolei wyprowadza się z <g>λύσω</g>.",
+   "s": 87
+  },
+  {
+   "t": "p",
+   "x": "<b>161.</b> Od tego miejsca zakłada się, że uczeń będzie korzystał ze słowniczków ogólnych na końcu książki. Sposób ich użycia można zilustrować następująco:",
+   "s": 87
+  },
+  {
+   "t": "p",
+   "x": "(1) Przypuśćmy, że chce się przetłumaczyć „zaczną” na grecki. Pierwszym krokiem jest odszukanie wyrazu „zaczynać” w słowniczku angielsko-greckim. Tam powiedziane jest, że „zaczynać” wyraża się stroną medialną od <g>ἄρχω</g>. Następnym krokiem jest odszukanie wyrazu <g>ἄρχω</g> w słowniczku grecko-angielskim. Tam podane są części główne. Drugą z części głównych jest futurum <g>ἄρξω</g>. Jest to futurum, którego szukamy, bo „zaczną” jest czasem przyszłym. Ale znaczenie „zaczynać” ma strona medialna od <g>ἄρχω</g>. Szukamy więc futurum medialnego oznajmującego, trzeciej osoby liczby mnogiej. Można je wyprowadzić od <g>ἄρξω</g> przez analogię do <g>λύω</g>. Jeśli sięgnie się do paradygmatu <g>λύω</g>, okaże się, że futurum medialne oznajmujące, trzecia osoba liczby mnogiej, tworzy się od drugiej z części głównych, zachowując <g>λυσ-</g> z <g>λύσω</g> i dodając <g>-ονται</g> zamiast <g>-ω</g>. Postępując tak samo z <g>ἄρξω</g>, zachowujemy <g>ἀρξ-</g> i dodajemy <g>-ονται</g>. Tak więc <g>ἄρξονται</g> jest szukaną formą.",
+   "s": 88
+  },
+  {
+   "t": "p",
+   "x": "(2) Jeśli w ćwiczeniach z greckiego na angielski znajdzie się formę <g>σώσει</g>, uczeń naturalnie odgadnie, że drugie <g>σ</g> jest znakiem futurum, tak jak <g>σ</g> w <g>λύσει</g>. Będzie więc szukał czasowników zaczynających się od <g>σω-</g>. Bez trudu znajdzie <g>σώζω</g>, a jego futurum (druga z części głównych) okaże się <g>σώσω</g>, którego <g>σώσει</g> jest oczywiście po prostu trzecią osobą liczby pojedynczej.",
+   "s": 88
+  },
+  {
+   "t": "p",
+   "x": "(3) Podobnie, jeśli uczeń zobaczy formę <g>ἄξω</g>, powinien od razu domyślić się, że <g>σ</g> ukryte w spółgłosce podwójnej <g>ξ</g> jest <g>σ</g> futurum. Czas teraźniejszy będzie więc naturalnie <g>ἄκω</g> albo <g>ἄγω</g> albo <g>ἄχω</g>. Może być konieczne wypróbowanie wszystkich trzech w słowniku, aż się odkryje, że poprawne jest <g>ἄγω</g>.",
+   "s": 88
+  },
+  {
+   "t": "p",
+   "x": "Oczywiście te procesy wkrótce staną się drugą naturą i będą wykonywane bez myślenia o poszczególnych krokach.",
+   "s": 88
+  },
+  {
+   "t": "p",
+   "x": "<b>162.</b> Trudniejsze formy będą wymienione osobno w słowniczkach, z odsyłaczami do czasowników, od których pochodzą.",
+   "s": 88
+  },
+  {
+   "t": "p",
+   "x": "<b>163.</b> Ale formy czasowników złożonych nie będą tak wymienione. Na przykład, jeśli uczeń zobaczy w ćwiczeniach <g>ἀπελεύσεσθε</g>, powinien zauważyć, że <g>ἀπ-</g> jest oczywiście przyimkiem <g>ἀπό</g> z elidowaną końcową samogłoską. Forma prosta, po odjęciu przyimka, to <g>ἐλεύσεσθε</g>. Pierwsza osoba liczby pojedynczej byłaby <g>ἐλεύσομαι</g>. Forma ta zostanie znaleziona w słowniku grecko-angielskim i będzie oznaczona jako futurum od <g>ἔρχομαι</g>. Ponieważ więc <g>ἐλεύσεσθε</g> pochodzi od <g>ἔρχομαι</g>, <g>ἀπελεύσεσθε</g> będzie pochodzić od <g>ἀπέρχομαι</g> i to jest czasownik, którego uczeń musi ostatecznie szukać.",
+   "s": 88
+  },
+  {
+   "t": "nagl",
+   "x": "164. Futurum deponentne niektórych czasowników"
+  },
+  {
+   "t": "p",
+   "x": "Niektóre czasowniki są deponentne w jednym czasie, ale nie w innym.",
+   "s": 89
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>βαίνω</g> ma futurum w formie medialnej, <g>βήσομαι</g>. Jest więc deponentne w futurum, ale nie w czasie teraźniejszym.",
+   "s": 89
+  },
+  {
+   "t": "nagl",
+   "x": "165. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 89
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>ἄξει ὁ κύριος τοὺς μαθητὰς αὐτοῦ εἰς τὴν βασιλείαν.</g>",
+    "2. <g>γνωσόμεθα καὶ τοὺς ἀγαθοὺς καὶ τοὺς πονηρούς.</g>",
+    "3. <g>λήμψεσθε τὰ πλοῖα ἐκ τῆς θαλάσσης.</g>",
+    "4. <g>λύσεις τοὺς δούλους.</g>",
+    "5. <g>ἕξουσιν οἱ πονηροὶ οὐδὲ χαρὰν οὐδὲ εἰρήνην.</g>",
+    "6. <g>ἐν ἐκείνῃ τῇ ὥρᾳ ἐλεύσεται ὁ υἱὸς τοῦ ἀνθρώπου¹ σὺν τοῖς ἀγγέλοις αὐτοῦ.</g>",
+    "7. <g>ἁμαρτωλοὶ ἐστέ, γενήσεσθε δὲ μαθηταὶ τοῦ κυρίου.</g>",
+    "8. <g>διώκουσιν οἱ πονηροὶ τοὺς προφήτας, ἀλλ' ἐν ταῖς ἡμέραις τοῦ υἱοῦ τοῦ ἀνθρώπου οὐκέτι διώξουσιν αὐτούς.</g>",
+    "9. <g>προσεύξῃ τῷ θεῷ σου καὶ δοξάσεις αὐτόν.</g>",
+    "10. <g>τότε γνώσεσθε ὅτι αὐτός ἐστιν ὁ κύριος.</g>",
+    "11. <g>ταῦτα γνώσομαι οὐδὲ ἐγώ.</g>",
+    "12. <g>ἄλλους διδάξει ὁ δοῦλος, ἀλλ' ἐμὲ διδάξει ὁ διδάσκαλος ὁ πιστός.</g>",
+    "13. <g>ἐκεῖνα λήμψονται οἱ ἀπόστολοι, ταῦτα δὲ καὶ οἱ ἀδελφοί.</g>",
+    "14. <g>διὰ τοῦ λόγου τοῦ κυρίου ἀναβλέψουσιν οἱ τυφλοὶ οὗτοι.</g>",
+    "15. <g>ὁ προφήτης αὐτὸς γράψει ταῦτα ἐν ταῖς γραφαῖς.</g>",
+    "16. <g>ἐλεύσονται κακαὶ ἡμέραι.</g>",
+    "17. <g>ἀπελεύσῃ καὶ σὺ εἰς τὰς ὁδοὺς τῶν πονηρῶν καὶ διδάξεις οὕτως τοὺς ἀνθρώπους.</g>",
+    "18. <g>κηρύξουσιν καὶ αὐτοὶ τὸ εὐαγγέλιον ἐν τούτῳ τῷ κόσμῳ τῷ κακῷ.</g>",
+    "19. <g>ἐλεύσεται καὶ αὕτη πρὸς αὐτόν, καὶ αὐτὸς διδάξει αὐτήν.</g>",
+    "20. <g>ἐκηρύσσετο τὸ εὐαγγέλιον ἐν ταῖς ἡμέραις ταῖς κακαῖς, κηρύσσεται δὲ καὶ νῦν, ἀλλ' ἐν ἐκείνῃ τῇ ἡμέρᾳ ἐλεύσεται ὁ κύριος αὐτός.</g>"
+   ],
+   "s": 89
+  },
+  {
+   "t": "przyp",
+   "x": "¹ <g>ὁ υἱὸς τοῦ ἀνθρώπου</g>, „Syn Człowieczy”. Jest to forma, w której to wyrażenie występuje w Ewangeliach jako samookreślenie Jezusa.",
+   "s": 89
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 90
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. The Church will send servants to me.",
+    "2. These women will become good.",
+    "3. These words I shall write in a book.",
+    "4. These things will come into the world in those days.",
+    "5. Now he is not yet teaching me, but in that hour he shall both teach me and know me.",
+    "6. They were pursuing these women in the evil days, and they will pursue them even into the other places.",
+    "7. Then will blind men pray to the Lord, but evil men will not pray.",
+    "8. The gifts were being taken by us from the children, but we shall take them no longer.",
+    "9. We shall pray for (in behalf of) the same children in the Church.",
+    "10. In this world we have death, but in the kingdom of God we shall have both love and glory.",
+    "11. Then we were being taught by the apostles, but in that day we also shall teach.",
+    "13. In those days I was persecuting you, but now ye shall persecute me.",
+    "14. Thou wilt not go down to the sea, but wilt pursue these women with their children into the desert.",
+    "15. They were preaching this gospel, but now they will no longer preach it.",
+    "16. These things are evil, but you will have good things in that day.",
+    "17. The Lord will come to His Church in glory."
+   ],
+   "s": 90
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Od jakiego tematu tworzy się futurum?",
+   "opcje": [
+    "od tematu czasu przyszłego (temat czasownika + σ)",
+    "od tematu czasu teraźniejszego",
+    "od tematu aorystu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest temat czasu przyszłego czasownika <g>λύω</g>?",
+   "opcje": [
+    "<g>λυσ-</g>",
+    "<g>λυ-</g>",
+    "<g>λυθ-</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie końcówki ma futurum?",
+   "opcje": [
+    "pierwotne, jak czas teraźniejszy",
+    "wtórne, jak imperfectum",
+    "własne, zupełnie inne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>λύσομαι</g>?",
+   "opcje": [
+    "rozwiążę dla siebie",
+    "zostanę rozwiązany",
+    "rozwiązuję"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy futurum bierne jest takie samo jak medialne?",
+   "opcje": [
+    "nie — omówione w późniejszej lekcji",
+    "tak",
+    "tylko w 3. os."
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 2. os. lp futurum czynnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύσεις</g>",
+    "<g>λύσῃ</g>",
+    "<g>λύεις</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lm futurum czynnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύσουσι(ν)</g>",
+    "<g>λύσονται</g>",
+    "<g>λύουσι(ν)</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 1. os. lm futurum medialnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λυσόμεθα</g>",
+    "<g>λύσομεν</g>",
+    "<g>λύσομαι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 2. os. lp futurum medialnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύσῃ</g>",
+    "<g>λύσεις</g>",
+    "<g>λύσεται</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi futurum od <g>πέμπω</g>?",
+   "opcje": [
+    "<g>πέμψω</g>",
+    "<g>πέμξω</g>",
+    "<g>πέσω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi futurum od <g>γράφω</g>?",
+   "opcje": [
+    "<g>γράψω</g>",
+    "<g>γράξω</g>",
+    "<g>γράσω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi futurum od <g>ἄγω</g>?",
+   "opcje": [
+    "<g>ἄξω</g>",
+    "<g>ἄψω</g>",
+    "<g>ἄσω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi futurum od <g>ἄρχω</g>?",
+   "opcje": [
+    "<g>ἄρξω</g>",
+    "<g>ἄρψω</g>",
+    "<g>ἄρσω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi futurum od <g>πείθω</g>?",
+   "opcje": [
+    "<g>πείσω</g>",
+    "<g>πείψω</g>",
+    "<g>πείξω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się ze spółgłoskami zębowymi (τ, δ, θ) przed σ?",
+   "opcje": [
+    "wypadają",
+    "tworzą ψ",
+    "tworzą ξ"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co tworzą spółgłoski wargowe (π, β, φ) z σ?",
+   "opcje": [
+    "<g>ψ</g>",
+    "<g>ξ</g>",
+    "<g>ζ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co tworzą spółgłoski podniebienne (κ, γ, χ) z σ?",
+   "opcje": [
+    "<g>ξ</g>",
+    "<g>ψ</g>",
+    "<g>ζ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest temat czasownika <g>κηρύσσω</g>?",
+   "opcje": [
+    "<g>κηρυκ-</g>",
+    "<g>κηρυσσ-</g>",
+    "<g>κηρυγ-</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Ile jest podstawowych tematów czasowych (części głównych) czasownika?",
+   "opcje": [
+    "sześć",
+    "trzy",
+    "dwanaście"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest futurum od <g>ἔρχομαι</g>?",
+   "opcje": [
+    "<g>ἐλεύσομαι</g>",
+    "<g>ἔρξομαι</g>",
+    "<g>ἐρχήσομαι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest futurum od <g>ἔχω</g>?",
+   "opcje": [
+    "<g>ἕξω</g>",
+    "<g>ἔξω</g>",
+    "<g>ἔχσω</g>"
+   ],
+   "ok": 0,
+   "wyj": "Zwróć uwagę na przydech mocny."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest futurum od <g>γινώσκω</g>?",
+   "opcje": [
+    "<g>γνώσομαι</g>",
+    "<g>γινώσω</g>",
+    "<g>γνώσω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>προσεύξῃ</g>?",
+   "opcje": [
+    "pomodlisz się",
+    "modliłeś się",
+    "modlisz się"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὁ υἱὸς τοῦ ἀνθρώπου</g>?",
+   "opcje": [
+    "Syn Człowieczy",
+    "syn człowieka (jakiś)",
+    "synowie ludzi"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.1) Zapisz po grecku: „The Church will send servants to me.”",
+   "odp": [
+    "ἡ ἐκκλησία πέμψει δούλους πρός με"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.3) Zapisz po grecku: „These words I shall write in a book.”",
+   "odp": [
+    "τούτους τοὺς λόγους γράψω ἐν βιβλίῳ",
+    "τοὺς λόγους τούτους γράψω ἐν βιβλίῳ"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.17) Zapisz po grecku: „The Lord will come to His Church in glory.”",
+   "odp": [
+    "ὁ κύριος ἐλεύσεται πρὸς τὴν ἐκκλησίαν αὐτοῦ ἐν δόξῃ"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „I shall loose”.",
+   "odp": [
+    "λύσω"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „they will loose” (czynne).",
+   "odp": [
+    "λύσουσι",
+    "λύσουσιν"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj czasowniki do ich futurum.",
+   "pary": [
+    [
+     "<g>πέμπω</g>",
+     "<g>πέμψω</g>"
+    ],
+    [
+     "<g>γράφω</g>",
+     "<g>γράψω</g>"
+    ],
+    [
+     "<g>ἄγω</g>",
+     "<g>ἄξω</g>"
+    ],
+    [
+     "<g>ἄρχω</g>",
+     "<g>ἄρξω</g>"
+    ],
+    [
+     "<g>πείθω</g>",
+     "<g>πείσω</g>"
+    ],
+    [
+     "<g>κηρύσσω</g>",
+     "<g>κηρύξω</g>"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy futurum od λύω.",
+   "pary": [
+    [
+     "<g>λύσω</g>",
+     "1. lp czynne"
+    ],
+    [
+     "<g>λύσεις</g>",
+     "2. lp czynne"
+    ],
+    [
+     "<g>λύσει</g>",
+     "3. lp czynne"
+    ],
+    [
+     "<g>λύσομαι</g>",
+     "1. lp medialne"
+    ],
+    [
+     "<g>λύσῃ</g>",
+     "2. lp medialne"
+    ],
+    [
+     "<g>λύσονται</g>",
+     "3. lm medialne"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἀναβλέπω, fut. ἀναβλέψω</g>",
+   "patrzę w górę, odzyskuję wzrok"
+  ],
+  [
+   "<g>βήσομαι, dep. fut. od βαίνω</g>",
+   "pójdę"
+  ],
+  [
+   "<g>γενήσομαι, dep. fut. od γίνομαι</g>",
+   "stanę się"
+  ],
+  [
+   "<g>γνώσομαι, dep. fut. od γινώσκω</g>",
+   "poznam"
+  ],
+  [
+   "<g>διδάξω, fut. od διδάσκω</g>",
+   "nauczę"
+  ],
+  [
+   "<g>διώκω, fut. διώξω</g>",
+   "ścigam, prześladuję"
+  ],
+  [
+   "<g>δοξάζω, fut. δοξάσω</g>",
+   "uwielbiam"
+  ],
+  [
+   "<g>ἐλεύσομαι, dep. fut. od ἔρχομαι</g>",
+   "przyjdę, pójdę"
+  ],
+  [
+   "<g>ἕξω, fut. od ἔχω</g>",
+   "będę miał (zwróć uwagę na przydech)"
+  ],
+  [
+   "<g>κηρύσσω, fut. κηρύξω</g>",
+   "głoszę, ogłaszam"
+  ],
+  [
+   "<g>λήμψομαι, dep. fut. od λαμβάνω</g>",
+   "wezmę"
+  ],
+  [
+   "<g>προσεύχομαι, dep., fut. προσεύξομαι</g>",
+   "modlę się"
+  ],
+  [
+   "<g>τυφλός, ὁ</g>",
+   "niewidomy"
+  ]
+ ]
+}

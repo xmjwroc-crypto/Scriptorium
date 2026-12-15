@@ -1,0 +1,134 @@
+{
+ "id": "A01",
+ "par": "Wstęp",
+ "tytul": "Język Nowego Testamentu",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Introduction, s. 1–6",
+ "strony": [
+  12,
+  13,
+  14,
+  15,
+  16,
+  17
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "W okresie klasycznym język grecki dzielił się na wiele dialektów, z których trzy wielkie rodziny to dorycka, eolska i jońska. W piątym wieku przed Chrystusem jedna gałąź rodziny jońskiej, attycka, zdobyła przewagę, zwłaszcza jako język prozy literackiej. Dialekt attycki był językiem Aten w ich chwale — językiem Tukidydesa, Platona, Demostenesa i większości innych wielkich greckich prozaików.",
+   "s": 12
+  },
+  {
+   "t": "p",
+   "x": "Różne przyczyny sprawiły, że dialekt attycki zdominował świat grecki. Na pierwszym miejscu trzeba postawić geniusz pisarzy ateńskich. Nie bez wpływu była jednak także polityczna i handlowa doniosłość Aten. Tłumy obcych stykały się z Atenami przez rząd, wojnę i handel, a ateńskie kolonie rozszerzały też wpływ miasta-matki. Imperium Ateńskie wkrótce wprawdzie rozpadło się. Ateny zostały podbite najpierw przez Spartę w wojnie peloponeskiej, a potem, w połowie czwartego wieku przed Chrystusem, razem z innymi miastami greckimi dostały się pod panowanie króla Macedonii, Filipa. Ale wpływ dialektu attyckiego przetrwał utratę władzy politycznej; język Aten stał się też językiem jej zdobywców.",
+   "s": 12
+  },
+  {
+   "t": "p",
+   "x": "Macedonia nie była pierwotnie królestwem greckim, ale przyjęła panującą wówczas cywilizację, czyli cywilizację ateńską. Nauczycielem syna Filipa, Aleksandra Wielkiego, był Arystoteles, filozof grecki; a ten fakt jest tylko jednym ze świadectw ówczesnych warunków. Z zadziwiającą szybkością Aleksander został panem całego świata wschodniego, a triumfy oręża macedońskiego były też triumfami języka greckiego w jego formie attyckiej. Imperium Aleksandra wprawdzie zaraz po jego śmierci w 323 r. przed Chr. rozpadło się; ale królestwa, na które się podzieliło, były — przynajmniej jeśli chodzi o dwór i warstwy rządzące — królestwami greckimi. Podbój macedoński oznaczał więc nic innego jak hellenizację Wschodu, a w każdym razie oznaczał ogromny postęp w tym kierunku.",
+   "s": 12
+  },
+  {
+   "t": "p",
+   "x": "Rezultat w dziedzinie języka był natychmiastowy i trwały. Język grecki stał się językiem świata. Nie był już teraz tylko językiem Grecji; był to język, którego należało się nauczyć, jeśli chciało się brać udział w sprawach większego, zjednoczonego świata. Taki rozwój wydarzeń musiał oczywiście mieć wpływ na sam język. Język, który staje się językiem obcych, nie może zachować się bez zmian. Zmiany te dotyczyły z jednej strony dialektów. Dialekt attycki, który zwyciężył, nie był już czystym attyckim, lecz zawierał wiele elementów przejętych z innych dialektów, zwłaszcza z jońskiego. Takie zmiany były nieuniknione, gdy dialekt attycki został wprowadzony wśród ludów, które mówiły innymi dialektami greckimi. Mniej ważny, bez wątpienia, niż wpływ dialektów greckich, a o wiele mniej ważny, niż można było oczekiwać, był wpływ języków obcych. Ale działały też potężnie wpływy subtelniejsze i mniej uchwytne. Język jest odbiciem intelektualnych i duchowych nawyków ludu, który się nim posługuje. Proza attycka odbija na przykład życie duchowe małego miasta-państwa, zjednoczonego gorącym patriotyzmem i wspaniałą tradycją literacką. Ale po czasach Aleksandra dialekt attycki nie był już językiem małej grupy obywateli żyjących w najściślejszej więzi duchowej; stał się raczej środkiem wymiany dla ludów o najrozmaitszym charakterze. Nic więc dziwnego, że język nowej kosmopolitycznej epoki bardzo różnił się od pierwotnego dialektu attyckiego, na którym był oparty.",
+   "s": 13
+  },
+  {
+   "t": "p",
+   "x": "Ten nowy język światowy, który zapanował po Aleksandrze, nazywano, nie bez słuszności, „koine”. Słowo <i>koine</i> znaczy „wspólny”; jest to więc nienajgorsze określenie języka, który był wspólnym środkiem wymiany dla ludów tak różnych. Koine jest zatem greckim językiem światowym, który panował od około 300 r. przed Chr. do końca starożytnej historii, około 500 r. po Chr.",
+   "s": 13
+  },
+  {
+   "t": "p",
+   "x": "Nowy Testament został napisany w okresie koine. Językowo biorąc, jest on ściśle związany z greckim przekładem Starego Testamentu zwanym „Septuagintą”, dokonanym w Aleksandrii w wiekach tuż przed erą chrześcijańską, oraz z pewnymi pismami chrześcijańskimi z początku drugiego wieku po Chrystusie, zwykle łączonymi pod nazwą „Ojców Apostolskich”. W obrębie tej potrójnej grupy język Nowego Testamentu jest wprawdzie bez trudu najwyższy. Ale jeśli chodzi o samo narzędzie wyrazu, pisma tej grupy należą do siebie.",
+   "s": 13
+  },
+  {
+   "t": "p",
+   "x": "Gdzie więc, w rozwoju koine, należy umieścić całą tę grupę?",
+   "s": 14
+  },
+  {
+   "t": "p",
+   "x": "Zawsze zauważano, że język Nowego Testamentu uderzająco różni się od wielkich attyckich prozaików, takich jak Tukidydes, Platon czy Demostenes. Ten fakt nie dziwi. Łatwo go wyjaśnić upływem wieków i ważnymi zmianami, które pociągnęło za sobą powstanie nowego kosmopolityzmu. Ale inny fakt jest bardziej zaskakujący. Okazuje się mianowicie, że język Nowego Testamentu różni się nie tylko od języka attyckich prozaików sprzed czterech wieków, lecz także od języka pisarzy greckich właśnie z tego okresu, w którym powstał Nowy Testament. Greka Nowego Testamentu bardzo się na przykład różni od greki Plutarcha.",
+   "s": 14
+  },
+  {
+   "t": "p",
+   "x": "Tę różnicę wyjaśniano dawniej niekiedy hipotezą, że Nowy Testament został napisany w dialekcie żydowsko-greckim — formie greki bardzo silnie ukształtowanej przez języki semickie, hebrajski i aramejski. Ale w ostatnich latach coraz bardziej weszło w modę inne wyjaśnienie. Ważnego impulsu dało mu odkrycie w Egipcie „papirusów nieliterackich”. Przez większą część czasu koine znano do niedawna uczonym prawie wyłącznie z literatury. Ale w ciągu ostatnich dwudziestu lub trzydziestu lat odkryto w Egipcie, gdzie suche powietrze zachowało nawet kruchy materiał pisarski starożytności, wielkie liczby dokumentów, takich jak testamenty, pokwitowania, petycje i prywatne listy. Dokumenty te nie są „literaturą”. Wiele z nich miało być tylko raz przeczytanych, a potem wyrzuconych. Ukazują więc nie wypolerowany język ksiąg, lecz rzeczywisty mówiony język życia codziennego. A z powodu ich ważnej odmienności od języka takich pisarzy jak Plutarch odsłoniły z nową jasnością ciekawy fakt, że w okresie koine istniała szeroka przepaść między językiem literatury a językiem codziennym. Literaci tego okresu naśladowali wielkie wzory attyckie z mniejszą lub większą dokładnością; podtrzymywali sztuczną tradycję literacką. Natomiast mało znani autorzy papirusów nieliterackich niczego nie naśladowali, lecz po prostu wyrażali się bez afektacji językiem ulicy.",
+   "s": 14
+  },
+  {
+   "t": "p",
+   "x": "Okazuje się jednak, że język Nowego Testamentu w różnych punktach, w których różni się od literatury nawet okresu koine, zgadza się z papirusami nieliterackimi. To odkrycie nasunęło nową hipotezę dla wyjaśnienia pozornej osobliwości języka Nowego Testamentu. Przypuszcza się teraz, że wrażenie osobliwości, jakie grecki Nowego Testamentu wywarł na umysłach współczesnych czytelników, wynika po prostu z tego, że do niedawna nasza znajomość mówionego, w odróżnieniu od literackiego, języka okresu koine była tak ograniczona. W rzeczywistości, jak się mówi, Nowy Testament jest napisany po prostu w popularnej formie koine, którą mówiono w miastach całego świata greckojęzycznego.",
+   "s": 15
+  },
+  {
+   "t": "p",
+   "x": "Ta hipoteza niewątpliwie zawiera duży pierwiastek prawdy. Niewątpliwie język Nowego Testamentu nie jest sztucznym językiem ksiąg ani żydowsko-greckim żargonem, lecz naturalnym, żywym językiem epoki. Nie należy jednak lekceważyć wpływu semickiego. Pisarze Nowego Testamentu byli prawie wszyscy Żydami i wszyscy pozostawali pod silnym wpływem Starego Testamentu. W szczególności, jeśli chodzi o język, podlegali wpływowi Septuaginty, a Septuaginta — jak większość starożytnych przekładów — podlegała wpływowi języka oryginału. Septuaginta zrobiła wiele w kierunku stworzenia słownictwa greckiego do wyrażania najgłębszych spraw religii Izraela. I to słownictwo wywarło głęboki wpływ na Nowy Testament. Nie należy też pomijać oryginalności pisarzy Nowego Testamentu. Znaleźli się pod wpływem nowych przekonań, które przeobrażały, a te nowe przekonania wywarły skutek w dziedzinie języka. Zwykłym słowom trzeba było nadać nowe i wyższe znaczenia, a zwykli ludzie zostali wyniesieni do wyższej rzeczywistości przez nowe i chwalebne doświadczenie. Nic więc dziwnego, że mimo podobieństw językowych w szczegółach księgi Nowego Testamentu są nawet pod względem formy ogromnie różne od listów odkrytych w Egipcie. Pisarze Nowego Testamentu użyli wspólnego, żywego języka swego czasu. Ale użyli go do wyrażenia niezwykłych myśli, a sam język został w tym procesie do pewnego stopnia przekształcony. List do Hebrajczyków pokazuje, że nawet świadoma sztuka mogła stać się narzędziem głębokiej szczerości, a listy Pawła, nawet najkrótsze i najprostsze z nich, nie są zwykłymi prywatnymi notatkami przeznaczonymi do wyrzucenia, jak listy odkryte na śmietnikach Egiptu, lecz listami skierowanymi przez apostoła do Kościoła Bożego. Kosmopolityczny język popularny świata grecko-rzymskiego dobrze służył swemu celowi w historii. Zburzył bariery rasowe i językowe. A w jednym punkcie swego życia stał się wzniosły.",
+   "s": 16
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Który dialekt grecki uzyskał w V wieku przed Chr. przewagę jako język prozy literackiej?",
+   "opcje": [
+    "attycki",
+    "dorycki",
+    "eolski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się grecki język światowy, który panował od ok. 300 r. przed Chr. do ok. 500 r. po Chr.?",
+   "opcje": [
+    "koine",
+    "attycki",
+    "dorycki"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy słowo <i>koine</i>?",
+   "opcje": [
+    "wspólny",
+    "wielki",
+    "dawny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Z jakim greckim przekładem Starego Testamentu jest językowo ściśle związany Nowy Testament?",
+   "opcje": [
+    "z Septuagintą",
+    "z Wulgatą",
+    "z Targumem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co odkryto w Egipcie, co zmieniło spojrzenie na język Nowego Testamentu?",
+   "opcje": [
+    "papirusy nieliterackie (testamenty, pokwitowania, petycje, listy prywatne)",
+    "rękopisy Platona",
+    "zwoje znad Morza Martwego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co według Machena należy mimo tego uwzględniać przy ocenie języka Nowego Testamentu?",
+   "opcje": [
+    "wpływ semicki (zwłaszcza Septuaginty) i oryginalność pisarzy",
+    "wyłącznie wpływ łaciny",
+    "wyłącznie wpływ attycki"
+   ],
+   "ok": 0
+  }
+ ]
+}

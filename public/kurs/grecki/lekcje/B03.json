@@ -1,0 +1,927 @@
+{
+ "id": "B03",
+ "par": "Lekcja VI",
+ "tytul": "Rodzajnik. Przymiotniki deklinacji pierwszej i drugiej. Zgodność. Użycie rodzajnika. Pozycja przydawkowa i orzecznikowa. Przymiotnik jako rzeczownik",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson VI, s. 33–38",
+ "strony": [
+  43,
+  44,
+  45,
+  46,
+  47,
+  48
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "60. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἀγαθός, ή, όν</g>",
+     "dobry"
+    ],
+    [
+     "<g>ἄλλος, η, ο</g>",
+     "inny"
+    ],
+    [
+     "<g>δίκαιος, α, ον</g>",
+     "sprawiedliwy"
+    ],
+    [
+     "<g>ἐγείρω</g>",
+     "podnoszę, budzę"
+    ],
+    [
+     "<g>ἔρημος, ἡ</g>",
+     "pustynia"
+    ],
+    [
+     "<g>ἔσχατος, η, ον</g>",
+     "ostatni"
+    ],
+    [
+     "<g>κακός, ή, όν</g>",
+     "zły"
+    ],
+    [
+     "<g>καλός, ή, όν</g>",
+     "dobry, piękny"
+    ],
+    [
+     "<g>κύριος, ὁ</g>",
+     "pan, Pan"
+    ],
+    [
+     "<g>μικρός, ά, όν</g>",
+     "mały"
+    ],
+    [
+     "<g>νεκρός, ά, όν</g>",
+     "umarły"
+    ],
+    [
+     "<g>ὁ, ἡ, τό</g>",
+     "rodzajnik: ten, ta, to"
+    ],
+    [
+     "<g>ὁδός, ἡ</g>",
+     "droga"
+    ],
+    [
+     "<g>πιστός, ή, όν</g>",
+     "wierny"
+    ],
+    [
+     "<g>πρῶτος, η, ον</g>",
+     "pierwszy"
+    ]
+   ],
+   "opis": "Słownictwo lekcji VI (s. 33). W oryginale przy „kalós” podano znaczenia „good, beautiful”.",
+   "s": 43
+  },
+  {
+   "t": "p",
+   "x": "Zauważmy, że <g>ἔρημος</g> i <g>ὁδός</g> są rodzaju żeńskiego, chociaż prawie wszystkie rzeczowniki drugiej deklinacji na <g>-ος</g> są rodzaju męskiego.",
+   "s": 43
+  },
+  {
+   "t": "p",
+   "x": "<b>61.</b> Odmiana przymiotnika <g>ἀγαθός</g>, „dobry”, jest następująca:",
+   "s": 43
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "M lp",
+    "Ż lp",
+    "N lp",
+    "M lm",
+    "Ż lm",
+    "N lm"
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>ἀγαθός</g>",
+     "<g>ἀγαθή</g>",
+     "<g>ἀγαθόν</g>",
+     "<g>ἀγαθοί</g>",
+     "<g>ἀγαθαί</g>",
+     "<g>ἀγαθά</g>"
+    ],
+    [
+     "G.",
+     "<g>ἀγαθοῦ</g>",
+     "<g>ἀγαθῆς</g>",
+     "<g>ἀγαθοῦ</g>",
+     "<g>ἀγαθῶν</g>",
+     "<g>ἀγαθῶν</g>",
+     "<g>ἀγαθῶν</g>"
+    ],
+    [
+     "D.",
+     "<g>ἀγαθῷ</g>",
+     "<g>ἀγαθῇ</g>",
+     "<g>ἀγαθῷ</g>",
+     "<g>ἀγαθοῖς</g>",
+     "<g>ἀγαθαῖς</g>",
+     "<g>ἀγαθοῖς</g>"
+    ],
+    [
+     "A.",
+     "<g>ἀγαθόν</g>",
+     "<g>ἀγαθήν</g>",
+     "<g>ἀγαθόν</g>",
+     "<g>ἀγαθούς</g>",
+     "<g>ἀγαθάς</g>",
+     "<g>ἀγαθά</g>"
+    ],
+    [
+     "V.",
+     "<g>ἀγαθέ</g>",
+     "<g>ἀγαθή</g>",
+     "<g>ἀγαθόν</g>",
+     "(jak N.)",
+     "(jak N.)",
+     "(jak N.)"
+    ]
+   ],
+   "opis": "Paradygmat: ἀγαθός (s. 33).",
+   "s": 43
+  },
+  {
+   "t": "p",
+   "x": "<b>62.</b> Ta deklinacja, jak wszystkie deklinacje przymiotników, rodzajnika itd., ma być wyuczona w poprzek, a nie w pionowych kolumnach — to znaczy mianownik liczby pojedynczej ma być podany we wszystkich trzech rodzajach, zanim poda się dopełniacz, a dopełniacz liczby pojedynczej we wszystkich trzech rodzajach, zanim poda się celownik, i tak dalej.",
+   "s": 44
+  },
+  {
+   "t": "p",
+   "x": "Zauważmy, że rodzaj męski przymiotnika <g>ἀγαθός</g> odmienia się dokładnie jak rzeczownik męski drugiej deklinacji, żeński dokładnie jak rzeczownik żeński pierwszej deklinacji na <g>η</g>, a nijaki dokładnie jak rzeczownik nijaki drugiej deklinacji.",
+   "s": 44
+  },
+  {
+   "t": "p",
+   "x": "Naucz się odmiany <g>μικρός</g>, „mały”, i <g>δίκαιος</g>, „sprawiedliwy” (w §§569, 570). Zauważ, że w rodzaju żeńskim tych przymiotników stoi długie <g>α</g>, a nie <g>η</g>, gdy poprzedzającą literą jest <g>ρ</g> albo samogłoska (porównaj §55). Akcent w dopełniaczu liczby mnogiej rodzaju żeńskiego wszystkich przymiotników drugiej i pierwszej deklinacji idzie za zwykłą regułą rzeczownika, a nie za regułą szczególną dla rzeczowników pierwszej deklinacji (§51).",
+   "s": 44
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "M lp",
+    "Ż lp",
+    "N lp",
+    "M lm",
+    "Ż lm",
+    "N lm"
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>μικρός</g>",
+     "<g>μικρά</g>",
+     "<g>μικρόν</g>",
+     "<g>μικροί</g>",
+     "<g>μικραί</g>",
+     "<g>μικρά</g>"
+    ],
+    [
+     "G.",
+     "<g>μικροῦ</g>",
+     "<g>μικρᾶς</g>",
+     "<g>μικροῦ</g>",
+     "<g>μικρῶν</g>",
+     "<g>μικρῶν</g>",
+     "<g>μικρῶν</g>"
+    ],
+    [
+     "D.",
+     "<g>μικρῷ</g>",
+     "<g>μικρᾷ</g>",
+     "<g>μικρῷ</g>",
+     "<g>μικροῖς</g>",
+     "<g>μικραῖς</g>",
+     "<g>μικροῖς</g>"
+    ],
+    [
+     "A.",
+     "<g>μικρόν</g>",
+     "<g>μικράν</g>",
+     "<g>μικρόν</g>",
+     "<g>μικρούς</g>",
+     "<g>μικράς</g>",
+     "<g>μικρά</g>"
+    ],
+    [
+     "V.",
+     "<g>μικρέ</g>",
+     "<g>μικρά</g>",
+     "<g>μικρόν</g>",
+     "(jak N.)",
+     "(jak N.)",
+     "(jak N.)"
+    ]
+   ],
+   "opis": "Paradygmat: μικρός (Paradygmaty §569, s. 230).",
+   "s": 43
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "M lp",
+    "Ż lp",
+    "N lp",
+    "M lm",
+    "Ż lm",
+    "N lm"
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>δίκαιος</g>",
+     "<g>δικαία</g>",
+     "<g>δίκαιον</g>",
+     "<g>δίκαιοι</g>",
+     "<g>δίκαιαι</g>",
+     "<g>δίκαια</g>"
+    ],
+    [
+     "G.",
+     "<g>δικαίου</g>",
+     "<g>δικαίας</g>",
+     "<g>δικαίου</g>",
+     "<g>δικαίων</g>",
+     "<g>δικαίων</g>",
+     "<g>δικαίων</g>"
+    ],
+    [
+     "D.",
+     "<g>δικαίῳ</g>",
+     "<g>δικαίᾳ</g>",
+     "<g>δικαίῳ</g>",
+     "<g>δικαίοις</g>",
+     "<g>δικαίαις</g>",
+     "<g>δικαίοις</g>"
+    ],
+    [
+     "A.",
+     "<g>δίκαιον</g>",
+     "<g>δικαίαν</g>",
+     "<g>δίκαιον</g>",
+     "<g>δικαίους</g>",
+     "<g>δικαίας</g>",
+     "<g>δίκαια</g>"
+    ],
+    [
+     "V.",
+     "<g>δίκαιε</g>",
+     "<g>δικαία</g>",
+     "<g>δίκαιον</g>",
+     "(jak N.)",
+     "(jak N.)",
+     "(jak N.)"
+    ]
+   ],
+   "opis": "Paradygmat: δίκαιος (Paradygmaty §570, s. 231).",
+   "s": 43
+  },
+  {
+   "t": "p",
+   "x": "<b>63.</b> Odmiana rodzajnika jest następująca:",
+   "s": 44
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "M lp",
+    "Ż lp",
+    "N lp",
+    "M lm",
+    "Ż lm",
+    "N lm"
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>ὁ</g>",
+     "<g>ἡ</g>",
+     "<g>τό</g>",
+     "<g>οἱ</g>",
+     "<g>αἱ</g>",
+     "<g>τά</g>"
+    ],
+    [
+     "G.",
+     "<g>τοῦ</g>",
+     "<g>τῆς</g>",
+     "<g>τοῦ</g>",
+     "<g>τῶν</g>",
+     "<g>τῶν</g>",
+     "<g>τῶν</g>"
+    ],
+    [
+     "D.",
+     "<g>τῷ</g>",
+     "<g>τῇ</g>",
+     "<g>τῷ</g>",
+     "<g>τοῖς</g>",
+     "<g>ταῖς</g>",
+     "<g>τοῖς</g>"
+    ],
+    [
+     "A.",
+     "<g>τόν</g>",
+     "<g>τήν</g>",
+     "<g>τό</g>",
+     "<g>τούς</g>",
+     "<g>τάς</g>",
+     "<g>τά</g>"
+    ]
+   ],
+   "opis": "Odmiana rodzajnika (s. 34). Rodzajnik nie ma wołacza.",
+   "s": 44
+  },
+  {
+   "t": "p",
+   "x": "<b>64.</b> Formy <g>ὁ</g>, <g>ἡ</g>, <g>οἱ</g>, <g>αἱ</g> są <i>proklitykami</i>. Proklityk to wyraz, który tak ściśle łączy się z następującym, że nie ma własnego akcentu.",
+   "s": 44
+  },
+  {
+   "t": "p",
+   "x": "<b>65.</b> Zauważmy, że poza (1) tymi nieregularnymi formami proklitycznymi, (2) formą <g>τό</g> w mianowniku i bierniku liczby pojedynczej (zamiast <g>τόν</g>) oraz (3) brakiem wołacza, rodzajnik odmienia się jak przymiotnik <g>ἀγαθός</g>.",
+   "s": 44
+  },
+  {
+   "t": "nagl",
+   "x": "66. Zgodność"
+  },
+  {
+   "t": "p",
+   "x": "Przymiotniki, łącznie z rodzajnikiem, zgadzają się z rzeczownikami, które określają, w rodzaju, liczbie i przypadku.",
+   "s": 45
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>ὁ λόγος</g>, <g>τοῦ λόγου</g>, <g>τῷ λόγῳ</g>, <g>βλέπω τὸν λόγον</g>, <g>οἱ λόγοι</g>, <g>τῶν λόγων</g>, <g>τοῖς λόγοις</g>, <g>βλέπω τοὺς λόγους</g>. (2) <g>τὸ δῶρον</g>, <g>τοῦ δώρου</g> itd. (3) <g>ἡ ὥρα</g>, <g>τῆς ὥρας</g>, <g>τῇ ὥρᾳ</g>, <g>βλέπω τὴν ὥραν</g>, <g>αἱ ὧραι</g> itd. (4) <g>ἡ ὁδός</g> (zob. §60), <g>τῆς ὁδοῦ</g>, <g>τῇ ὁδῷ</g>, <g>βλέπω τὴν ὁδόν</g>, <g>αἱ ὁδοί</g>, <g>τῶν ὁδῶν</g>, <g>ταῖς ὁδοῖς</g>, <g>βλέπω τὰς ὁδούς</g>. (5) <g>καλὸς λόγος</g> itd., <g>καλὴ ὥρα</g>, <g>καλὴ ὁδός</g> itd.",
+   "s": 45
+  },
+  {
+   "t": "nagl",
+   "x": "67. Użycie rodzajnika"
+  },
+  {
+   "t": "p",
+   "x": "Użycie rodzajnika w greckim odpowiada z grubsza użyciu rodzajnika określonego w angielskim. Tak więc <g>λόγος</g> znaczy „słowo” (jakieś), <g>ὁ λόγος</g> — „to słowo”, <g>λόγοι</g> — „słowa”, <g>οἱ λόγοι</g> — „te słowa”. Różnice między greckim a angielskim użyciem rodzajnika trzeba poznawać przez obserwację, w miarę jak się pojawiają. Na razie obecność lub brak greckiego rodzajnika należy zawsze starannie oddawać w przekładzie angielskim.",
+   "s": 45
+  },
+  {
+   "t": "nagl",
+   "x": "Przymiotniki w użyciu przydawkowym i orzecznikowym"
+  },
+  {
+   "t": "p",
+   "x": "<b>68.</b> Przymiotników używa się na dwa różne sposoby: (1) przydawkowo, (2) orzecznikowo.",
+   "s": 45
+  },
+  {
+   "t": "p",
+   "x": "W wyrażeniu „dobre słowo” przymiotnik „dobre” jest przydawką; mówi, <i>jakie</i> słowo mamy na myśli. Nie mówimy o wszystkich słowach ani o jakimkolwiek słowie, lecz tylko o słowie <i>dobrym</i>.",
+   "s": 45
+  },
+  {
+   "t": "p",
+   "x": "W zdaniu „słowo jest dobre” przymiotnik „dobre” jest orzecznikiem; razem z czasownikiem „jest” wypowiada coś o podmiocie, „słowie”.",
+   "s": 45
+  },
+  {
+   "t": "p",
+   "x": "<b>69.</b> W greckim rozróżnienie między przymiotnikiem przydawkowym a orzecznikowym jest nieporównanie ważniejsze niż w angielskim; w istocie, jak się później okaże, niektóre z najważniejszych i najbardziej charakterystycznych części gramatyki greckiej opierają się na tym rozróżnieniu.",
+   "s": 46
+  },
+  {
+   "t": "p",
+   "x": "<b>70.</b> „Dobre słowo” można wyrazić w greckim na dwa pospolite sposoby — albo przez <g>ὁ ἀγαθὸς λόγος</g>, albo przez <g>ὁ λόγος ὁ ἀγαθός</g>. Zauważymy, że charakterystyczne dla tej <i>pozycji przydawkowej</i> przymiotnika greckiego jest to, że przymiotnik stoi bezpośrednio po rodzajniku. Pierwsza z tych dwóch możliwości, <g>ὁ ἀγαθὸς λόγος</g>, jest zupełnie jak w angielskim; ma szyk (1) rodzajnik, (2) przymiotnik przydawkowy, (3) rzeczownik, i jest dosłownym przekładem „dobrego słowa”. Druga, <g>ὁ λόγος ὁ ἀγαθός</g>, znaczy dosłownie „słowo — mianowicie dobre”. Ale jest ona oczywiście znacznie powszechniejsza niż ten niezgrabny sposób wyrażania w angielskim i podobnie jak <g>ὁ ἀγαθὸς λόγος</g> należy ją tłumaczyć po prostu „dobre słowo”.",
+   "s": 46
+  },
+  {
+   "t": "p",
+   "x": "<b>71.</b> „Słowo jest dobre” można wyrazić w greckim na dwa sposoby — albo przez <g>ὁ λόγος ἀγαθός</g>, albo przez <g>ἀγαθὸς ὁ λόγος</g> (zwykła spójka, znaczy „jest”, może być pominięta). Charakterystyczne dla tej <i>pozycji orzecznikowej</i> przymiotnika w greckim jest to, że przymiotnik <i>nie</i> stoi bezpośrednio po rodzajniku.",
+   "s": 46
+  },
+  {
+   "t": "p",
+   "x": "<b>72.</b> Rzecz można podsumować następująco:",
+   "s": 46
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Pozycja",
+    "Zapis",
+    "Znaczenie"
+   ],
+   "w": [
+    [
+     "Pozycja przydawkowa przymiotnika",
+     "<g>ὁ ἀγαθὸς λόγος</g> albo <g>ὁ λόγος ὁ ἀγαθός</g>",
+     "dobre słowo"
+    ],
+    [
+     "Pozycja orzecznikowa przymiotnika",
+     "<g>ὁ λόγος ἀγαθός</g> albo <g>ἀγαθὸς ὁ λόγος</g>",
+     "słowo jest dobre"
+    ]
+   ],
+   "opis": "Zestawienie z §72 (s. 36).",
+   "s": 46
+  },
+  {
+   "t": "p",
+   "x": "<b>73.</b> Uczeń powinien utrwalić tę różnicę w pamięci przez uważne czytanie na głos powyższych i podobnych wyrażeń, aż na przykład <g>ἀγαθὸς ὁ λόγος</g> zacznie znaczyć dla niego, nawet bez świadomego tłumaczenia, „dobre (jest) słowo” i całkowicie oddzieli się od myśli „dobre słowo”. Jeśli się tej rady usłucha, zostanie położony mocny fundament pod opanowanie dużej części składni greckiej.",
+   "s": 46
+  },
+  {
+   "t": "p",
+   "x": "<b>74.</b> Należy zauważyć, że rozróżnienie między pozycją przydawkową a orzecznikową przymiotnika można w greckim przeprowadzić tylko wtedy, gdy rzeczownik ma rodzajnik. <g>ἀγαθὸς λόγος</g> albo <g>λόγος ἀγαθός</g> (rzeczownik bez rodzajnika) może znaczyć albo „dobre słowo” (przydawka), albo „słowo jest dobre” (orzecznik).",
+   "s": 47
+  },
+  {
+   "t": "nagl",
+   "x": "75. Użycie przymiotnika jako rzeczownika"
+  },
+  {
+   "t": "p",
+   "x": "Przymiotnika można używać jak rzeczownika, zwłaszcza z rodzajnikiem.",
+   "s": 47
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>ἀγαθός</g> może znaczyć „dobry człowiek”; <g>ἀγαθή</g> — „dobra kobieta”; <g>ἀγαθόν</g> — „dobra rzecz”; <g>ἀγαθοί</g> — „dobrzy ludzie”; <g>ἀγαθαί</g> — „dobre kobiety”; <g>ἀγαθά</g> — „dobre rzeczy”. (2) <g>ὁ ἀγαθός</g> znaczy „ten dobry człowiek”; <g>ἡ ἀγαθή</g> — „ta dobra kobieta”; <g>τὸ ἀγαθόν</g> — „ta dobra rzecz”; <g>οἱ ἀγαθοί</g> — „ci dobrzy ludzie”; <g>αἱ ἀγαθαί</g> — „te dobre kobiety”; <g>τὰ ἀγαθά</g> — „te dobre rzeczy”.",
+   "s": 47
+  },
+  {
+   "t": "p",
+   "x": "Czasem w liczbie mnogiej rodzaju męskiego także angielski, podobnie jak grecki, może użyć przymiotnika jak rzeczownika bez dodawania słowa „ludzie”. Tak więc <g>οἱ ἀγαθοί</g> można przetłumaczyć „dobrzy”, co znaczy „dobrzy ludzie”; <g>οἱ νεκροί</g> — „umarli”, co znaczy „umarli ludzie” itd.",
+   "s": 47
+  },
+  {
+   "t": "nagl",
+   "x": "76. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia (w ćw. 4 <g>λύω</g> bywa tłumaczone także „niszczę”):",
+   "s": 47
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>ἀγαθὴ ἡ ἐκκλησία καὶ ἡ βασιλεία κακή.</g>",
+    "2. <g>ἡ κακὴ καρδία τῶν ἀνθρώπων γινώσκει θάνατον.</g>",
+    "3. <g>οἱ ἀπόστολοι βλέπουσι τοὺς μικροὺς οἴκους καὶ τὰς κακὰς ὁδούς.</g>",
+    "4. <g>οἱ δοῦλοι οἱ κακοὶ λύουσι τὸν οἶκον τοῦ ἀποστόλου.</g>",
+    "5. <g>οἱ κακοὶ λύουσι τὸ ἱερόν.</g>",
+    "6. <g>ὁ κύριος τῆς ζωῆς ἐγείρει τοὺς νεκρούς.</g> (przypis oryginału: rzeczowniki abstrakcyjne i takie jak <g>ζωή</g> często mają rodzajnik tam, gdzie w angielskim go nie ma)",
+    "7. <g>οἱ λόγοι τῆς ἀληθείας διδάσκουσι τοὺς ἄλλους ἀποστόλους.</g>",
+    "8. <g>οἱ δίκαιοι λαμβάνουσι τὰ δῶρα τοῦ κυρίου τὰ καλά.</g>",
+    "9. <g>ὁ κακὸς βλέπει τὴν ἔρημον καὶ τοὺς ἐσχάτους οἴκους.</g>",
+    "10. <g>πρῶτοι οἱ δοῦλοι· ἔσχατοι οἱ κύριοι.</g>",
+    "11. <g>τῇ ἐκκλησίᾳ τῇ μικρᾷ γράφει ὁ κύριος λόγον ἀγαθόν.</g>",
+    "12. <g>τοὺς πιστοὺς βλέπει ὁ πιστός.</g>",
+    "13. <g>ἔσχατοι οἱ δοῦλοι οἱ κακοί· πρῶτοι οἱ υἱοὶ οἱ ἀγαθοί.</g>",
+    "14. <g>ὁ υἱὸς τοῦ ἐσχάτου ἀδελφοῦ βλέπει τὰς καλὰς ἐκκλησίας τοῦ κυρίου.</g>",
+    "15. <g>ἄλλην παραβολὴν λέγομεν τῇ κακῇ βασιλείᾳ.</g>",
+    "16. <g>πρώτη ἡ ἐκκλησία· ἐσχάτη ἡ ἄλλη βασιλεία.</g>",
+    "17. <g>ταῖς πισταῖς λέγει ὁ κύριος παραβολὴν καλὴν καὶ τοῖς πιστοῖς.</g>",
+    "18. <g>ὁ ἀγαθὸς γράφει ἀγαθά· ὁ κακὸς κακά.</g>",
+    "19. <g>ἀγαθὸς ὁ δοῦλος καὶ λέγει καλά.</g>",
+    "20. <g>ἡ ἀλήθεια πιστὴ καὶ ἡ ὥρα κακή.</g>"
+   ],
+   "s": 47
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 48
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. To the first church the Lord writes the first parable.",
+    "2. The good woman sees the ways of the desert.",
+    "3. The good things are first and the bad things last.",
+    "4. Death is bad and life is good.",
+    "5. The Lord of the kingdom raises up the faithful men and the faithful women.",
+    "6. The good know the bad, and the bad the good.",
+    "7. The good words we say to the Church, and the bad words we write to the brethren.",
+    "8. Thou seest the good days of the Lord of life.",
+    "9. The roads are good and the men bad.",
+    "10. The first gift is last and the last (gift) first.",
+    "11. The good servants know the truth and the glory of the Lord.",
+    "12. The last day takes the bad servants.",
+    "13. The men are destroying the beautiful temples and the small houses.",
+    "14. The righteous have another house.",
+    "15. The church is taking the other house.",
+    "16. I know the other ways.",
+    "17. The Lord is saying the other parable to the first church."
+   ],
+   "s": 48
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Z czym zgadza się przymiotnik (łącznie z rodzajnikiem)?",
+   "opcje": [
+    "z rzeczownikiem w rodzaju, liczbie i przypadku",
+    "tylko w rodzaju",
+    "tylko w przypadku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy rodzajnik ma wołacz?",
+   "opcje": [
+    "nie",
+    "tak, jak mianownik",
+    "tak, jak biernik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὁ λόγος</g>?",
+   "opcje": [
+    "to słowo",
+    "słowo",
+    "słowa"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>λόγοι</g>?",
+   "opcje": [
+    "słowa",
+    "te słowa",
+    "to słowo"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>οἱ λόγοι</g>?",
+   "opcje": [
+    "te słowa",
+    "słowa",
+    "to słowo"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się wyraz, który łączy się tak ściśle z następującym, że nie ma własnego akcentu?",
+   "opcje": [
+    "proklityk",
+    "enklityk",
+    "spójnik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które formy rodzajnika są proklitykami?",
+   "opcje": [
+    "<g>ὁ, ἡ, οἱ, αἱ</g>",
+    "<g>τοῦ, τῆς</g>",
+    "<g>τόν, τήν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak odmienia się rodzaj męski przymiotnika <g>ἀγαθός</g>?",
+   "opcje": [
+    "jak rzeczownik męski deklinacji drugiej",
+    "jak rzeczownik żeński deklinacji pierwszej",
+    "jak rzeczownik nijaki deklinacji trzeciej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest forma żeńska <g>μικρός</g> w mianowniku lp?",
+   "opcje": [
+    "<g>μικρά</g>",
+    "<g>μικρή</g>",
+    "<g>μικρόν</g>"
+   ],
+   "ok": 0,
+   "wyj": "Po ρ stoi długie α, nie η (porównaj §55)."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest forma żeńska <g>δίκαιος</g> w mianowniku lp?",
+   "opcje": [
+    "<g>δικαία</g>",
+    "<g>δικαίη</g>",
+    "<g>δίκαιον</g>"
+   ],
+   "ok": 0,
+   "wyj": "Po samogłosce (ι) stoi α, nie η."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które wyrażenie jest w pozycji przydawkowej?",
+   "opcje": [
+    "<g>ὁ ἀγαθὸς λόγος</g>",
+    "<g>ὁ λόγος ἀγαθός</g>",
+    "<g>ἀγαθὸς ὁ λόγος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które wyrażenie jest też w pozycji przydawkowej?",
+   "opcje": [
+    "<g>ὁ λόγος ὁ ἀγαθός</g>",
+    "<g>ὁ λόγος ἀγαθός</g>",
+    "<g>ἀγαθὸς ὁ λόγος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które wyrażenie jest w pozycji orzecznikowej?",
+   "opcje": [
+    "<g>ὁ λόγος ἀγαθός</g>",
+    "<g>ὁ ἀγαθὸς λόγος</g>",
+    "<g>ὁ λόγος ὁ ἀγαθός</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀγαθὸς ὁ λόγος</g>?",
+   "opcje": [
+    "słowo jest dobre",
+    "dobre słowo",
+    "dobre słowa"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὁ ἀγαθὸς λόγος</g>?",
+   "opcje": [
+    "dobre słowo",
+    "słowo jest dobre",
+    "dobre jest słowa"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Kiedy da się rozróżnić pozycję przydawkową i orzecznikową?",
+   "opcje": [
+    "gdy rzeczownik ma rodzajnik",
+    "zawsze",
+    "tylko w liczbie mnogiej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>οἱ ἀγαθοί</g> (rzeczownikowo)?",
+   "opcje": [
+    "dobrzy (ludzie)",
+    "dobre rzeczy",
+    "dobre kobiety"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>τὰ ἀγαθά</g>?",
+   "opcje": [
+    "te dobre rzeczy",
+    "ci dobrzy ludzie",
+    "te dobre kobiety"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>οἱ νεκροί</g>?",
+   "opcje": [
+    "umarli",
+    "święci",
+    "słudzy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakiego rodzaju jest <g>ὁδός</g> i <g>ἔρημος</g>?",
+   "opcje": [
+    "żeńskiego",
+    "męskiego",
+    "nijakiego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.4) Zapisz po grecku: „Death is bad and life is good.”",
+   "odp": [
+    "κακὸς ὁ θάνατος καὶ ἀγαθὴ ἡ ζωή",
+    "ὁ θάνατος κακὸς καὶ ἡ ζωὴ ἀγαθή"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.9) Zapisz po grecku: „The roads are good and the men bad.”",
+   "odp": [
+    "αἱ ὁδοὶ ἀγαθαὶ καὶ οἱ ἄνθρωποι κακοί",
+    "ἀγαθαὶ αἱ ὁδοὶ καὶ κακοὶ οἱ ἄνθρωποι"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.14) Zapisz po grecku: „The righteous have another house.”",
+   "odp": [
+    "οἱ δίκαιοι ἔχουσιν ἄλλον οἶκον",
+    "οἱ δίκαιοι ἔχουσι ἄλλον οἶκον"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.16) Zapisz po grecku: „I know the other ways.”",
+   "odp": [
+    "γινώσκω τὰς ἄλλας ὁδούς"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Wpisz biernik liczby pojedynczej rodzaju żeńskiego rodzajnika.",
+   "odp": [
+    "τήν",
+    "τὴν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Wpisz dopełniacz liczby mnogiej rodzajnika (wszystkie rodzaje).",
+   "odp": [
+    "τῶν"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj przymiotniki do znaczeń.",
+   "pary": [
+    [
+     "<g>ἀγαθός</g>",
+     "dobry"
+    ],
+    [
+     "<g>ἄλλος</g>",
+     "inny"
+    ],
+    [
+     "<g>δίκαιος</g>",
+     "sprawiedliwy"
+    ],
+    [
+     "<g>ἔσχατος</g>",
+     "ostatni"
+    ],
+    [
+     "<g>κακός</g>",
+     "zły"
+    ],
+    [
+     "<g>μικρός</g>",
+     "mały"
+    ],
+    [
+     "<g>νεκρός</g>",
+     "umarły"
+    ],
+    [
+     "<g>πιστός</g>",
+     "wierny"
+    ],
+    [
+     "<g>πρῶτος</g>",
+     "pierwszy"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy rodzajnika do przypadków.",
+   "pary": [
+    [
+     "<g>τοῦ</g>",
+     "dopełniacz lp (M/N)"
+    ],
+    [
+     "<g>τῇ</g>",
+     "celownik lp (Ż)"
+    ],
+    [
+     "<g>τούς</g>",
+     "biernik lm (M)"
+    ],
+    [
+     "<g>αἱ</g>",
+     "mianownik lm (Ż)"
+    ],
+    [
+     "<g>τά</g>",
+     "mianownik/biernik lm (N)"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἀγαθός, ή, όν</g>",
+   "dobry"
+  ],
+  [
+   "<g>ἄλλος, η, ο</g>",
+   "inny"
+  ],
+  [
+   "<g>δίκαιος, α, ον</g>",
+   "sprawiedliwy"
+  ],
+  [
+   "<g>ἐγείρω</g>",
+   "podnoszę, budzę"
+  ],
+  [
+   "<g>ἔρημος, ἡ</g>",
+   "pustynia"
+  ],
+  [
+   "<g>ἔσχατος, η, ον</g>",
+   "ostatni"
+  ],
+  [
+   "<g>κακός, ή, όν</g>",
+   "zły"
+  ],
+  [
+   "<g>καλός, ή, όν</g>",
+   "dobry, piękny"
+  ],
+  [
+   "<g>κύριος, ὁ</g>",
+   "pan, Pan"
+  ],
+  [
+   "<g>μικρός, ά, όν</g>",
+   "mały"
+  ],
+  [
+   "<g>νεκρός, ά, όν</g>",
+   "umarły"
+  ],
+  [
+   "<g>ὁ, ἡ, τό</g>",
+   "rodzajnik: ten, ta, to"
+  ],
+  [
+   "<g>ὁδός, ἡ</g>",
+   "droga"
+  ],
+  [
+   "<g>πιστός, ή, όν</g>",
+   "wierny"
+  ],
+  [
+   "<g>πρῶτος, η, ον</g>",
+   "pierwszy"
+  ]
+ ]
+}

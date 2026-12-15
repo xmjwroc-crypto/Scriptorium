@@ -1,0 +1,1044 @@
+{
+ "id": "G05",
+ "par": "Lekcja XXXII",
+ "tytul": "Koniugacja τίθημι, ἀφίημι, δείκνυμι i ἀπόλλυμι. Biernik z bezokolicznikiem po ὥστε. Tryb łączący po ἕως",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XXXII, s. 210–215",
+ "strony": [
+  220,
+  221,
+  222,
+  223,
+  224,
+  225
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "523. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἀνοίγω (formy podstawowe tego czasownika i innych zob. w słowniku ogólnym)</g>",
+     "otwieram"
+    ],
+    [
+     "<g>ἀπόλλυμι lub ἀπολλύω; medium</g>",
+     "niszczę; ginę"
+    ],
+    [
+     "<g>ἀρχή, ἡ</g>",
+     "początek"
+    ],
+    [
+     "<g>ἀφίημι (gdy znaczy „przebaczam”, bierze biernik rzeczy przebaczonej i celownik osoby, której się przebacza)</g>",
+     "puszczam, pozwalam, zostawiam, przebaczam"
+    ],
+    [
+     "<g>δείκνυμι i δεικνύω</g>",
+     "pokazuję"
+    ],
+    [
+     "<g>εὑρίσκω</g>",
+     "znajduję"
+    ],
+    [
+     "<g>ἐπιτίθημι (z biernikiem rzeczy kładzionej i celownikiem osoby lub rzeczy, na którą się kładzie)</g>",
+     "kładę na"
+    ],
+    [
+     "<g>ἕως, przysł. z dop.; spójnik</g>",
+     "aż do, dopóki; podczas gdy, dopóki nie"
+    ],
+    [
+     "<g>καθώς, przysł.</g>",
+     "tak jak"
+    ],
+    [
+     "<g>καιρός, ὁ</g>",
+     "czas, wyznaczony czas, pora"
+    ],
+    [
+     "<g>μνημεῖον, τό</g>",
+     "grób"
+    ],
+    [
+     "<g>μόνον, przysł.</g>",
+     "tylko"
+    ],
+    [
+     "<g>πῦρ, πυρός, τό</g>",
+     "ogień"
+    ],
+    [
+     "<g>σημεῖον, τό</g>",
+     "znak"
+    ],
+    [
+     "<g>στόμα, στόματος, τό</g>",
+     "usta"
+    ],
+    [
+     "<g>τίθημι; τίθημι τὴν ψυχήν</g>",
+     "kładę, stawiam; oddaję życie"
+    ],
+    [
+     "<g>ὑπάγω</g>",
+     "odchodzę"
+    ],
+    [
+     "<g>χαίρω (ἐχάρην, aor. 2. bierny — „radowałem się”)</g>",
+     "raduję się"
+    ],
+    [
+     "<g>χρόνος, ὁ (zwłaszcza okres czasu, w odróżnieniu od καιρός, określonego lub wyznaczonego czasu)</g>",
+     "czas"
+    ],
+    [
+     "<g>ὧδε, przysł.</g>",
+     "tutaj, tu"
+    ],
+    [
+     "<g>ὥσπερ, przysł.</g>",
+     "tak jak"
+    ],
+    [
+     "<g>ὥστε, spójnik</g>",
+     "tak że"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XXXII (s. 210).",
+   "s": 220
+  },
+  {
+   "t": "nagl",
+   "x": "Koniugacja τίθημι"
+  },
+  {
+   "t": "p",
+   "x": "<b>524.</b> Formy podstawowe czasownika na <g>-μι</g> <g>τίθημι</g>, „kładę, stawiam”, są następujące:",
+   "s": 221
+  },
+  {
+   "t": "p",
+   "x": "<g>τίθημι, θήσω, ἔθηκα, τέθεικα, τέθειμαι, ἐτέθην</g>.",
+   "s": 221
+  },
+  {
+   "t": "p",
+   "x": "<b>525.</b> Temat to <g>θε-</g>. System czasu teraźniejszego jest reduplikowany tak samo jak w <g>δίδωμι</g>. Futurum jest regularne. Aoryst pierwszy jest regularny, z tą różnicą, że (jak w <g>δίδωμι</g>) ma <g>κ</g> zamiast <g>σ</g>. Perfectum czynne i perfectum medialne są regularne, z tą różnicą, że <g>θε-</g> wydłuża się do <g>θει-</g>, a nie do <g>θη-</g>. Aoryst bierny jest regularny, z tą różnicą, że (1) końcowa samogłoska tematu nie wydłuża się, a (2) temat <g>θε-</g> zmienia się w <g>τε-</g>, aby uniknąć dwóch <g>θ</g> w kolejnych sylabach.",
+   "s": 221
+  },
+  {
+   "t": "p",
+   "x": "<b>526.</b> Nauczmy się strony czynnej systemu czasu teraźniejszego <g>τίθημι</g> w §598.",
+   "s": 221
+  },
+  {
+   "t": "p",
+   "x": "<b>527.</b> Postępowanie z tematem i końcówkami w systemie czasu teraźniejszego jest bardzo podobne jak w <g>δίδωμι</g>. Deklinacja imiesłowu <g>τιθείς</g> jest taka jak <g>λυθείς</g>, imiesłowu aorystu biernego od <g>λύω</g>.",
+   "s": 221
+  },
+  {
+   "t": "p",
+   "x": "<b>528.</b> Nauczmy się strony czynnej systemu aorystu <g>τίθημι</g> w §599.",
+   "s": 221
+  },
+  {
+   "t": "p",
+   "x": "<b>529.</b> Podobnie jak <g>δίδωμι</g>, <g>τίθημι</g> ma aoryst pierwszy czynny w trybie oznajmującym, a aoryst drugi czynny w pozostałych trybach. Imiesłów aorystu drugiego <g>θείς</g> odmienia się jak imiesłów czasu teraźniejszego <g>τιθείς</g>.",
+   "s": 221
+  },
+  {
+   "t": "p",
+   "x": "<b>530.</b> Czas teraźniejszy medialny i aoryst medialny od <g>τίθημι</g> można łatwo rozpoznać, gdy się pojawią, jeśli pamięta się, że aoryst drugi ma sam temat czasownika <g>θε-</g>, podczas gdy czas teraźniejszy ma temat <g>τιθε-</g>. Tak więc jeśli napotka się formę <g>ἀνεθέμην</g>, uczeń powinien widzieć, że",
+   "s": 221
+  },
+  {
+   "t": "p",
+   "x": "<g>ἀν-</g> jest oczywiście przyimkiem <g>ἀνα-</g>, <g>ε</g> jest augmentem, <g>θε</g> jest tematem <g>τίθημι</g>, a <g>-μην</g> jest końcówką poboczną w pierwszej osobie liczby pojedynczej medium. Zatem forma ta jest aorystem drugim medialnym oznajmującym, pierwszej osoby liczby pojedynczej. Z drugiej strony <g>ἐτίθεντο</g> należy do systemu czasu teraźniejszego, ponieważ ma <g>τι-</g>, które jest znakiem systemu czasu teraźniejszego; jest to imperfectum, a nie praesens, ponieważ ma augment i końcówkę poboczną. Jest to oczywiście imperfectum medialne lub bierne oznajmujące, trzecia osoba liczby mnogiej.",
+   "s": 222
+  },
+  {
+   "t": "nagl",
+   "x": "Koniugacja ἀφίημι"
+  },
+  {
+   "t": "p",
+   "x": "<b>531.</b> <g>ἀφίημι</g>, „puszczam, pozwalam, zostawiam, przebaczam”, jest czasownikiem złożonym z przyimka <g>ἀπό</g> (<g>ἀφ'</g> przed przydechem mocnym) i czasownika na <g>-μι</g> <g>ἵημι</g>. Tematem <g>ἵημι</g> jest <g>ἑ-</g>.",
+   "s": 222
+  },
+  {
+   "t": "p",
+   "x": "<b>532.</b> Formy zwykle można rozpoznać, jeśli się pamięta, że <g>ἱ-</g> przed tematem <g>ἑ-</g> jest znakiem systemu czasu teraźniejszego, a krótkie formy z samym <g>ἑ-</g> są aorystem drugim. Tak więc <g>ἀφείς</g> jest oczywiście imiesłowem aorystu drugiego (<g>εἵς</g> pochodzi z tematu <g>ἑ-</g> tak jak <g>θείς</g> z tematu <g>θε-</g>). W trybie oznajmującym jest aoryst pierwszy czynny na <g>κ</g> zamiast <g>σ</g>, jak w <g>δίδωμι</g> i <g>τίθημι</g>. Nieregularne formy <g>ἀφίημι</g> można znaleźć w słownikach i gramatykach podręcznych.",
+   "s": 222
+  },
+  {
+   "t": "nagl",
+   "x": "533. Koniugacja δείκνυμι i ἀπόλλυμι"
+  },
+  {
+   "t": "p",
+   "x": "Te dwa czasowniki mają pewne formy na <g>-μι</g> w systemie czasu teraźniejszego. Formy na <g>-μι</g> można rozpoznać po tym, że dodają końcówkę osobową bezpośrednio do tematu czasu teraźniejszego. Temat czasu teraźniejszego kończy się na <g>υ</g>. Zarówno <g>δείκνυμι</g>, jak i <g>ἀπόλλυμι</g> bywają też niekiedy odmieniane jak czasowniki na <g>-ω</g> nawet w systemie czasu teraźniejszego. Zob. słownictwo.",
+   "s": 222
+  },
+  {
+   "t": "nagl",
+   "x": "Biernik z bezokolicznikiem po ὥστε"
+  },
+  {
+   "t": "p",
+   "x": "<b>534.</b> Po <g>ὥστε</g>, „tak że”, wyrażającym skutek, następuje niekiedy biernik z bezokolicznikiem.",
+   "s": 223
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>ἐθεράπευσεν αὐτούς· ὥστε τὸν ὄχλον θαυμάσαι…</g>, „uzdrowił ich; tak że tłum się zdumiał…”",
+   "s": 223
+  },
+  {
+   "t": "p",
+   "x": "<b>535.</b> Akcent <g>ὥστε</g> pozornie narusza ogólne reguły akcentu. Ale pierwotnie <g>τε</g> było enklityką oddzielną od <g>ὡς</g>. Tak samo <g>ὥσπερ</g> i <g>οὔτε</g> (to ostatnie zob. w słownictwie lekcji XXXIII).",
+   "s": 223
+  },
+  {
+   "t": "nagl",
+   "x": "536. Tryb łączący z ἕως ἄν"
+  },
+  {
+   "t": "p",
+   "x": "Spójnik <g>ἕως</g>, gdy znaczy „dopóki nie”, łączy się z trybem łączącym z <g>ἄν</g>, z wyjątkiem wypadku, gdy czasownik, który wprowadza, odnosi się do rzeczywistego zdarzenia w czasie przeszłym. <g>ἄν</g> bywa niekiedy pomijane. Gdy <g>ἕως</g> znaczy „podczas gdy”, łączy się z trybem oznajmującym. Wyrażenie <g>ἕως οὗ</g>, w którym <g>ἕως</g> jest przyimkiem, a <g>οὗ</g> dopełniaczem liczby pojedynczej rodzaju nijakiego zaimka względnego, ma to samo znaczenie co samo <g>ἕως</g> (spójnik).",
+   "s": 223
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>μείνατε ἕως ἂν ἔλθω</g>, „pozostańcie, dopóki nie przyjdę”. (2) <g>ἔμεινεν ἕως οὗ ἦλθον</g>, „pozostał, dopóki nie przyszedłem” (rzeczywiste zdarzenie w czasie przeszłym).",
+   "s": 223
+  },
+  {
+   "t": "nagl",
+   "x": "537. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 223
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>διὰ τοῦτό με ὁ πατὴρ ἀγαπᾷ ὅτι ἐγὼ τίθημι τὴν ψυχήν μου, ἵνα πάλιν λάβω αὐτήν. οὐδεὶς ἦρεν αὐτὴν ἀπ' ἐμοῦ, ἀλλ' ἐγὼ τίθημι αὐτὴν ἀπ' ἐμαυτοῦ. ἐξουσίαν ἔχω θεῖναι αὐτήν, καὶ ἐξουσίαν ἔχω πάλιν λαβεῖν αὐτήν· ταύτην τὴν ἐντολὴν ἔλαβον παρὰ τοῦ πατρός μου.</g>",
+    "2. <g>αὕτη ἐστὶν ἡ ἐντολὴ ἡ ἐμή, ἵνα ἀγαπᾶτε ἀλλήλους καθὼς ἠγάπησα ὑμᾶς. μείζονα ταύτης ἀγάπην οὐδεὶς ἔχει, ἵνα τις τὴν ψυχὴν αὐτοῦ θῇ ὑπὲρ τῶν φίλων¹ αὐτοῦ.</g>",
+    "3. <g>ἀλλὰ ἐλθὼν ἐπίθες τὴν χεῖρά σου ἐπ' αὐτὴν καὶ ζήσεται.</g>",
+    "4. <g>ὁ δὲ Ἰησοῦς εἶπεν Ἄφετε τὰ παιδία καὶ μὴ κωλύετε² αὐτὰ ἐλθεῖν πρός με· τῶν γὰρ τοιούτων³ ἐστὶν ἡ βασιλεία τῶν οὐρανῶν. καὶ ἐπιθεὶς τὰς χεῖρας αὐτοῖς ἐπορεύθη ἐκεῖθεν⁴.</g>",
+    "5. <g>καὶ προσευξάμενοι ἐπέθηκαν αὐτοῖς τὰς χεῖρας.</g>",
+    "6. <g>τότε ἐπετίθεσαν τὰς χεῖρας ἐπ' αὐτούς, καὶ ἐλάμβανον πνεῦμα ἅγιον.</g>",
+    "7. <g>ἀκούσαντες δὲ ἐβαπτίσθησαν εἰς τὸ ὄνομα τοῦ κυρίου Ἰησοῦ· καὶ ἐπιθέντος αὐτοῖς τοῦ Παύλου⁵ χεῖρας ἦλθε τὸ πνεῦμα τὸ ἅγιον ἐπ' αὐτούς.</g>",
+    "8. <g>ζωοποιεῖ⁶ ὁ υἱὸς τοῦ θεοῦ ὃν θέλει.</g>",
+    "9. <g>ὑμεῖς ὃ ἠκούσατε ἀπ' ἀρχῆς⁷, ἐν ὑμῖν μενέτω. ἐὰν ἐν ὑμῖν μείνῃ ὃ ἀπ' ἀρχῆς ἠκούσατε, καὶ ὑμεῖς ἐν τῷ υἱῷ καὶ ἐν τῷ πατρὶ μενεῖτε.</g>",
+    "10. <g>καὶ ἐγένετο ὡσεὶ⁸ νεκρός, ὥστε τοὺς πολλοὺς λέγειν ὅτι ἀπέθανεν.</g>",
+    "11. <g>ἴσθι ἐκεῖ ἕως ἂν εἴπω σοι· μέλλει γὰρ Ἡρῴδης⁹ ζητεῖν τὸ παιδίον τοῦ ἀπολέσαι αὐτό.</g>",
+    "12. <g>Κύριε, σῶσον, ἀπολλύμεθα.</g>",
+    "13. <g>καὶ ἀνοίξας τὸ βιβλίον εὗρεν τὸν τόπον.</g>",
+    "14. <g>τὰ δὲ ἐκπορευόμενα ἐκ τοῦ στόματος ἐκ τῆς καρδίας ἐξέρχεται.</g>",
+    "15. <g>οὐ περὶ τούτων δὲ ἐρωτῶ μόνον, ἀλλὰ καὶ περὶ τῶν πιστευόντων διὰ τοῦ λόγου αὐτῶν εἰς ἐμέ, ἵνα πάντες ἓν ὦσιν, καθὼς σύ, πατήρ,¹⁰ ἐν ἐμοὶ κἀγὼ ἐν σοί, ἵνα καὶ αὐτοὶ ἐν ἡμῖν ὦσιν, ἵνα ὁ κόσμος πιστεύῃ ὅτι σύ με ἀπέστειλας.</g>",
+    "16. <g>εἶπεν οὖν ὁ Ἰησοῦς Ἔτι χρόνον μικρὸν μεθ' ὑμῶν εἰμι καὶ ὑπάγω πρὸς τὸν πέμψαντά με.</g>",
+    "17. <g>ὅτε δὲ ἤγγισεν ὁ καιρὸς τῶν καρπῶν, ἀπέστειλεν τοὺς δούλους αὐτοῦ.</g>",
+    "18. <g>αὐτὸς δὲ σωθήσεται, οὕτως δὲ ὡς διὰ πυρός.</g>"
+   ],
+   "s": 223
+  },
+  {
+   "t": "przyp",
+   "x": "¹ <g>φίλος, ὁ</g>, „przyjaciel”.",
+   "s": 224
+  },
+  {
+   "t": "przyp",
+   "x": "² <g>κωλύω</g>, „przeszkadzam”.",
+   "s": 224
+  },
+  {
+   "t": "przyp",
+   "x": "³ <g>τοιοῦτος, τοιαύτη, τοιοῦτο</g>, „taki”. Często używane z rodzajnikiem.",
+   "s": 224
+  },
+  {
+   "t": "przyp",
+   "x": "⁴ <g>ἐκεῖθεν</g>, przysł., „stamtąd”.",
+   "s": 224
+  },
+  {
+   "t": "przyp",
+   "x": "⁵ <g>Παῦλος, ὁ</g>, „Paweł”.",
+   "s": 224
+  },
+  {
+   "t": "przyp",
+   "x": "⁶ <g>ζωοποιέω</g>, „ożywiam, czynię żywym”.",
+   "s": 224
+  },
+  {
+   "t": "przyp",
+   "x": "⁷ W wielu takich wyrażeniach rodzajnik jest w grece pomijany tam, gdzie w angielskim jest użyty.",
+   "s": 224
+  },
+  {
+   "t": "przyp",
+   "x": "⁸ <g>ὡσεί</g> jest wzmocnioną formą <g>ὡς</g>.",
+   "s": 224
+  },
+  {
+   "t": "przyp",
+   "x": "⁹ <g>Ἡρῴδης, ου, ὁ</g>, „Herod”.",
+   "s": 224
+  },
+  {
+   "t": "przyp",
+   "x": "¹⁰ <g>πατήρ</g> ma formę wołacza <g>πάτερ</g>. Ale nawet takie rzeczowniki niekiedy używają mianownika w funkcji wołacza.",
+   "s": 224
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 225
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. This commandment he laid upon them, that they should lay down their lives in behalf of their brethren.",
+    "2. If ye forgive those who persecute you, I also will forgive you.",
+    "3. When the men had found him who had done this thing they left him and went away.",
+    "4. Having put the body into the tomb he went away.",
+    "5. We saw those who were laying down their lives in behalf of the children.",
+    "6. The women saw where the body was placed.",
+    "7. We shall question him until he answers us.",
+    "8. We ought to give thanks to Him who has forgiven us our sins.",
+    "9. We did not know Him, but He knew us.",
+    "10. Give me the body in order that I may place it in a tomb.",
+    "11. He showed all things to you, in order that you might place them in your hearts.",
+    "12. The apostle answered and said to those who were questioning him that he would not put these gifts into the temple.",
+    "13. After we had seen the sign which Jesus had shown to us, we believed on Him."
+   ],
+   "s": 225
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest temat <g>τίθημι</g>?",
+   "opcje": [
+    "<g>θε-</g>",
+    "<g>τιθε-</g>",
+    "<g>θη-</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Futurum od <g>τίθημι</g>:",
+   "opcje": [
+    "<g>θήσω</g>",
+    "<g>θέσω</g>",
+    "<g>τίθησω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst pierwszy od <g>τίθημι</g>:",
+   "opcje": [
+    "<g>ἔθηκα</g>",
+    "<g>ἔθεκα</g>",
+    "<g>ἔθησα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Perfectum czynne od <g>τίθημι</g>:",
+   "opcje": [
+    "<g>τέθεικα</g>",
+    "<g>τέθηκα</g>",
+    "<g>θέθεικα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Perfectum medialne od <g>τίθημι</g>:",
+   "opcje": [
+    "<g>τέθειμαι</g>",
+    "<g>τέθημαι</g>",
+    "<g>τέθεμαι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst bierny od <g>τίθημι</g>:",
+   "opcje": [
+    "<g>ἐτέθην</g>",
+    "<g>ἐθέθην</g>",
+    "<g>ἐθήθην</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego w aoryście biernym θε- zmienia się w τε-?",
+   "opcje": [
+    "by uniknąć dwóch θ w sąsiednich sylabach",
+    "bo to wyjątek bez przyczyny",
+    "bo tak wymaga augment"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Znakiem systemu praesens <g>τίθημι</g> jest:",
+   "opcje": [
+    "reduplikacja τι-",
+    "przedrostek δι-",
+    "augment"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst <g>τίθημι</g> w trybie oznajmującym:",
+   "opcje": [
+    "pierwszy (z -κ-)",
+    "drugi",
+    "bierny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst w trybie łączącym, rozkazującym, bezokoliczniku i imiesłowie:",
+   "opcje": [
+    "drugi",
+    "pierwszy",
+    "medialny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imiesłów aorystu drugiego od <g>τίθημι</g>:",
+   "opcje": [
+    "<g>θείς</g>",
+    "<g>τιθείς</g>",
+    "<g>θέντος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imiesłów praesens od <g>τίθημι</g>:",
+   "opcje": [
+    "<g>τιθείς</g>",
+    "<g>θείς</g>",
+    "<g>τίθεις</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Deklinacja <g>τιθείς</g> jest jak:",
+   "opcje": [
+    "<g>λυθείς</g>",
+    "<g>λύων</g>",
+    "<g>λελυκώς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <g>ἀνεθέμην</g>?",
+   "opcje": [
+    "aoryst 2. medialny ozn., 1. os. lp",
+    "imperfectum bierne",
+    "perfectum medialne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <g>ἐτίθεντο</g>?",
+   "opcje": [
+    "imperfectum med./bierne, 3. os. lm",
+    "aoryst 2. medialny",
+    "perfectum czynne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest <g>ἀφίημι</g>?",
+   "opcje": [
+    "czasownikiem złożonym z ἀπό i ἵημι",
+    "czasownikiem na -ω",
+    "przymiotnikiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest temat <g>ἵημι</g>?",
+   "opcje": [
+    "<g>ἑ-</g>",
+    "<g>ἱ-</g>",
+    "<g>ηἱ-</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imiesłów aorystu drugiego od <g>ἀφίημι</g>:",
+   "opcje": [
+    "<g>ἀφείς</g>",
+    "<g>ἀφιείς</g>",
+    "<g>ἀφῶν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀφίημι</g> z biernikiem rzeczy i celownikiem osoby?",
+   "opcje": [
+    "przebaczam",
+    "zostawiam",
+    "puszczam"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czasowniki <g>δείκνυμι</g> i <g>ἀπόλλυμι</g> mają temat czasu teraźniejszego na:",
+   "opcje": [
+    "<g>υ</g>",
+    "<g>ο</g>",
+    "<g>ε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy <g>δείκνυμι</g> może być odmieniane jak czasownik na -ω?",
+   "opcje": [
+    "tak, niekiedy",
+    "nie, nigdy",
+    "tylko w aoryście"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Po <g>ὥστε</g> może następować:",
+   "opcje": [
+    "biernik z bezokolicznikiem",
+    "dopełniacz",
+    "tryb rozkazujący"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὥστε</g>?",
+   "opcje": [
+    "tak że",
+    "tak jak",
+    "dopóki"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὥσπερ</g>?",
+   "opcje": [
+    "tak jak",
+    "tak że",
+    "tylko"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Spójnik <g>ἕως</g> w znaczeniu „dopóki nie” łączy się z:",
+   "opcje": [
+    "trybem łączącym z ἄν",
+    "zawsze trybem oznajmującym",
+    "bezokolicznikiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Kiedy <g>ἕως</g> łączy się z trybem oznajmującym?",
+   "opcje": [
+    "gdy znaczy „podczas gdy” lub chodzi o rzeczywiste zdarzenie przeszłe",
+    "nigdy",
+    "zawsze"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>μείνατε ἕως ἂν ἔλθω</g>?",
+   "opcje": [
+    "pozostańcie, dopóki nie przyjdę",
+    "pozostał, aż przyszedłem",
+    "przyjdę, gdy zostaniecie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἔμεινεν ἕως οὗ ἦλθον</g>?",
+   "opcje": [
+    "pozostał, dopóki nie przyszedłem",
+    "pozostańcie, dopóki nie przyjdę",
+    "pozostanie, aż przyjdę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἕως οὗ</g>?",
+   "opcje": [
+    "to samo co spójnik ἕως",
+    "którego dom",
+    "dopóki nie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀνοίγω</g>?",
+   "opcje": [
+    "otwieram",
+    "zamykam",
+    "znajduję"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀπόλλυμι</g> (act.)?",
+   "opcje": [
+    "niszczę",
+    "giną",
+    "szukam"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀπόλλυμαι</g> (med.)?",
+   "opcje": [
+    "giną, ginę",
+    "niszczę",
+    "odnajduję"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀρχή</g>?",
+   "opcje": [
+    "początek",
+    "koniec",
+    "władca"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>εὑρίσκω</g>?",
+   "opcje": [
+    "znajduję",
+    "szukam",
+    "tracę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>καθώς</g>?",
+   "opcje": [
+    "tak jak",
+    "ponieważ",
+    "gdzie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>καιρός</g>?",
+   "opcje": [
+    "wyznaczony czas, pora",
+    "okres czasu",
+    "rok"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>χρόνος</g>?",
+   "opcje": [
+    "okres czasu",
+    "wyznaczony moment",
+    "dzień"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>μνημεῖον</g>?",
+   "opcje": [
+    "grób",
+    "świątynia",
+    "ołtarz"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>πῦρ</g>?",
+   "opcje": [
+    "ogień",
+    "woda",
+    "ziemia"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>σημεῖον</g>?",
+   "opcje": [
+    "znak",
+    "słowo",
+    "cud"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>στόμα</g>?",
+   "opcje": [
+    "usta",
+    "oko",
+    "ucho"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὑπάγω</g>?",
+   "opcje": [
+    "odchodzę",
+    "przychodzę",
+    "pozostaję"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὧδε</g>?",
+   "opcje": [
+    "tutaj",
+    "tam",
+    "stamtąd"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>χαίρω</g>?",
+   "opcje": [
+    "raduję się",
+    "smucę się",
+    "boję się"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐπιτίθημι</g>?",
+   "opcje": [
+    "kładę na",
+    "zdejmuję",
+    "daję"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>τίθημι τὴν ψυχήν</g>?",
+   "opcje": [
+    "oddaję życie",
+    "zbawiam duszę",
+    "kładę duszę na stole"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lp od <g>πῦρ</g>:",
+   "opcje": [
+    "<g>πυρός</g>",
+    "<g>πύρους</g>",
+    "<g>πύρος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lp od <g>στόμα</g>:",
+   "opcje": [
+    "<g>στόματος</g>",
+    "<g>στόμους</g>",
+    "<g>στόμης</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Biernik z bezokolicznikiem po ὥστε wyraża:",
+   "opcje": [
+    "skutek",
+    "cel",
+    "czas"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy akcent ὥστε narusza ogólne reguły?",
+   "opcje": [
+    "pozornie tak; τε była enklityką",
+    "tak, naprawdę",
+    "nie ma akcentu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Zdanie <g>ἐθεράπευσεν αὐτούς· ὥστε τὸν ὄχλον θαυμάσαι</g> znaczy:",
+   "opcje": [
+    "uzdrowił ich; tak że tłum się zdumiał",
+    "uzdrowił tłum",
+    "uzdrowili go, aby się zdumiał"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „kładę” (1. os. lp czasu teraźniejszego).",
+   "odp": [
+    "τίθημι"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „położyłem” (aoryst, 1. os. lp).",
+   "odp": [
+    "ἔθηκα"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „tak jak”.",
+   "odp": [
+    "καθώς"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „tak że”.",
+   "odp": [
+    "ὥστε"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy podstawowe τίθημι.",
+   "pary": [
+    [
+     "<g>θήσω</g>",
+     "futurum"
+    ],
+    [
+     "<g>ἔθηκα</g>",
+     "aoryst"
+    ],
+    [
+     "<g>τέθεικα</g>",
+     "perfectum czynne"
+    ],
+    [
+     "<g>τέθειμαι</g>",
+     "perfectum medialne"
+    ],
+    [
+     "<g>ἐτέθην</g>",
+     "aoryst bierny"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj wyrazy.",
+   "pary": [
+    [
+     "<g>καιρός</g>",
+     "wyznaczony czas"
+    ],
+    [
+     "<g>χρόνος</g>",
+     "okres czasu"
+    ],
+    [
+     "<g>ὧδε</g>",
+     "tutaj"
+    ],
+    [
+     "<g>ὥστε</g>",
+     "tak że"
+    ],
+    [
+     "<g>ὥσπερ</g>",
+     "tak jak"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj czasowniki.",
+   "pary": [
+    [
+     "<g>τίθημι</g>",
+     "kładę"
+    ],
+    [
+     "<g>ἀφίημι</g>",
+     "puszczam, przebaczam"
+    ],
+    [
+     "<g>δείκνυμι</g>",
+     "pokazuję"
+    ],
+    [
+     "<g>ἀπόλλυμι</g>",
+     "niszczę"
+    ],
+    [
+     "<g>ἀνοίγω</g>",
+     "otwieram"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἀνοίγω (formy podstawowe tego czasownika i innych zob. w słowniku ogólnym)</g>",
+   "otwieram"
+  ],
+  [
+   "<g>ἀπόλλυμι lub ἀπολλύω; medium</g>",
+   "niszczę; ginę"
+  ],
+  [
+   "<g>ἀρχή, ἡ</g>",
+   "początek"
+  ],
+  [
+   "<g>ἀφίημι (gdy znaczy „przebaczam”, bierze biernik rzeczy przebaczonej i celownik osoby, której się przebacza)</g>",
+   "puszczam, pozwalam, zostawiam, przebaczam"
+  ],
+  [
+   "<g>δείκνυμι i δεικνύω</g>",
+   "pokazuję"
+  ],
+  [
+   "<g>εὑρίσκω</g>",
+   "znajduję"
+  ],
+  [
+   "<g>ἐπιτίθημι (z biernikiem rzeczy kładzionej i celownikiem osoby lub rzeczy, na którą się kładzie)</g>",
+   "kładę na"
+  ],
+  [
+   "<g>ἕως, przysł. z dop.; spójnik</g>",
+   "aż do, dopóki; podczas gdy, dopóki nie"
+  ],
+  [
+   "<g>καθώς, przysł.</g>",
+   "tak jak"
+  ],
+  [
+   "<g>καιρός, ὁ</g>",
+   "czas, wyznaczony czas, pora"
+  ],
+  [
+   "<g>μνημεῖον, τό</g>",
+   "grób"
+  ],
+  [
+   "<g>μόνον, przysł.</g>",
+   "tylko"
+  ],
+  [
+   "<g>πῦρ, πυρός, τό</g>",
+   "ogień"
+  ],
+  [
+   "<g>σημεῖον, τό</g>",
+   "znak"
+  ],
+  [
+   "<g>στόμα, στόματος, τό</g>",
+   "usta"
+  ],
+  [
+   "<g>τίθημι; τίθημι τὴν ψυχήν</g>",
+   "kładę, stawiam; oddaję życie"
+  ],
+  [
+   "<g>ὑπάγω</g>",
+   "odchodzę"
+  ],
+  [
+   "<g>χαίρω (ἐχάρην, aor. 2. bierny — „radowałem się”)</g>",
+   "raduję się"
+  ],
+  [
+   "<g>χρόνος, ὁ (zwłaszcza okres czasu, w odróżnieniu od καιρός, określonego lub wyznaczonego czasu)</g>",
+   "czas"
+  ],
+  [
+   "<g>ὧδε, przysł.</g>",
+   "tutaj, tu"
+  ],
+  [
+   "<g>ὥσπερ, przysł.</g>",
+   "tak jak"
+  ],
+  [
+   "<g>ὥστε, spójnik</g>",
+   "tak że"
+  ]
+ ]
+}

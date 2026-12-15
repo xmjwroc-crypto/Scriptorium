@@ -1,0 +1,1060 @@
+{
+ "id": "G06",
+ "par": "Lekcja XXXIII",
+ "tytul": "Koniugacja ἵστημι i οἶδα. Tryb życzący. Warunki niezgodne z faktem. Użycia γίνομαι",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XXXIII, s. 216–221",
+ "strony": [
+  226,
+  227,
+  228,
+  229,
+  230,
+  231
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "538. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἀνίστημι (przechodnie: w czasie teraźniejszym, futurum i aoryście pierwszym czynnym; nieprzechodnie: w aoryście drugim i perfectum czynnym oraz w medium)</g>",
+     "stawiam, wzbudzam; wstaję, powstaję"
+    ],
+    [
+     "<g>δοκέω</g>",
+     "wydaje mi się, sądzę"
+    ],
+    [
+     "<g>δύναμαι, dep. (system czasu teraźniejszego odmienia się jak medium od ἵστημι)</g>",
+     "mogę, potrafię"
+    ],
+    [
+     "<g>δύναμις, δυνάμεως, ἡ</g>",
+     "moc, cud"
+    ],
+    [
+     "<g>ἔβην, aor. 2. (forma na -μι) od βαίνω (odmieniany jak aoryst 2. od ἵστημι)</g>",
+     "poszedłem"
+    ],
+    [
+     "<g>ἕτερος, α, ον (czasem, lecz nie zawsze, oznacza różnicę rodzaju, podczas gdy ἄλλος oznacza często zwykłą różnicę liczbową)</g>",
+     "inny"
+    ],
+    [
+     "<g>ἵστημι, przechodnie: w czasie teraźniejszym, futurum i aoryście pierwszym czynnym; nieprzechodnie: w perfectum (które ma znaczenie teraźniejsze = „stoję”) i w aoryście drugim</g>",
+     "stawiam; stoję"
+    ],
+    [
+     "<g>κάθημαι, dep. (forma na -μι; imiesłów czasu teraźniejszego καθήμενος, siedzący)</g>",
+     "siedzę"
+    ],
+    [
+     "<g>οἶδα, perf. 2. użyte jako praesens</g>",
+     "wiem"
+    ],
+    [
+     "<g>ὅλος, η, ον, przym.</g>",
+     "cały"
+    ],
+    [
+     "<g>ὅμοιος, α, ον (z celownikiem tego, do czego jest coś podobne)</g>",
+     "podobny"
+    ],
+    [
+     "<g>οὔτε (οὔτε… οὔτε…)</g>",
+     "i nie, ani (ani… ani…)"
+    ],
+    [
+     "<g>παραγίνομαι (παραγίνομαι εἰς τὴν πόλιν)</g>",
+     "staję blisko, przybywam, przychodzę (przybywam do miasta)"
+    ],
+    [
+     "<g>φανερόω</g>",
+     "ujawniam, okazuję"
+    ],
+    [
+     "<g>φημί (czasownik na -μι z tematem φα-; znacznie rzadszy niż λέγω)</g>",
+     "mówię"
+    ],
+    [
+     "<g>ὡς, przysł. i spójnik (niektóre inne użycia zostały już poznane)</g>",
+     "jak, kiedy"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XXXIII (s. 216).",
+   "s": 226
+  },
+  {
+   "t": "nagl",
+   "x": "Koniugacja ἵστημι"
+  },
+  {
+   "t": "p",
+   "x": "<b>539.</b> Formy podstawowe czasownika na <g>-μι</g> <g>ἵστημι</g>, „stawiam”, są następujące:",
+   "s": 227
+  },
+  {
+   "t": "p",
+   "x": "<g>ἵστημι, στήσω, ἔστησα, ἕστηκα, ἕσταμαι, ἐστάθην</g>, aor. 2. czynny <g>ἔστην</g>.",
+   "s": 227
+  },
+  {
+   "t": "p",
+   "x": "<b>540.</b> Temat to <g>στα-</g>. System czasu teraźniejszego jest reduplikowany przez dodanie przedrostka <g>ἱ-</g>. Systemy futurum i aorystu pierwszego są zupełnie regularne; <g>στα-</g> tematu wydłuża się do <g>στη-</g> przed <g>σ</g> przyrostków czasów. Perfectum czynne jest regularne, z tą różnicą, że <g>ε-</g> reduplikacji ma przydech mocny. Perfectum medialne i bierne zachowuje <g>στα-</g> tematu bez zmiany zamiast wydłużać jego samogłoskę. Aoryst bierny również zachowuje <g>στα-</g>, ale poza tym jest regularny.",
+   "s": 227
+  },
+  {
+   "t": "p",
+   "x": "<b>541.</b> Nauczmy się strony czynnej systemu czasu teraźniejszego <g>ἵστημι</g> w §600.",
+   "s": 227
+  },
+  {
+   "t": "p",
+   "x": "<b>542.</b> Postępowanie z tematem i końcówkami w systemie czasu teraźniejszego jest bardzo podobne jak w <g>δίδωμι</g> i <g>τίθημι</g>. Deklinacja imiesłowu <g>ἱστάς</g> jest taka jak <g>λύσας</g>, imiesłowu aorystu czynnego od <g>λύω</g>, z wyjątkiem akcentu.",
+   "s": 227
+  },
+  {
+   "t": "p",
+   "x": "<b>543.</b> Nauczmy się form medialnych i biernych systemu czasu teraźniejszego <g>ἵστημι</g> w §600. Zauważymy, że końcówki dołącza się bezpośrednio do reduplikowanego tematu <g>ἱστα-</g>, z wyjątkiem trybu łączącego.",
+   "s": 227
+  },
+  {
+   "t": "p",
+   "x": "<b>544.</b> <g>ἵστημι</g> różni się od <g>δίδωμι</g> i <g>τίθημι</g> tym, że ma kompletny aoryst drugi czynny, jak również kompletny aoryst pierwszy czynny. Aoryst pierwszy znaczy „postawiłem” (przechodnie), a aoryst drugi „stanąłem” (nieprzechodnie).",
+   "s": 227
+  },
+  {
+   "t": "p",
+   "x": "<b>545.</b> Nauczmy się aorystu drugiego czynnego <g>ἵστημι</g> w §601.",
+   "s": 227
+  },
+  {
+   "t": "p",
+   "x": "<b>546.</b> Zauważymy, że koniugacja jest bardzo podobna do koniugacji aorystu biernego od <g>λύω</g>. Imiesłów <g>στάς</g> odmienia się jak imiesłów czasu teraźniejszego <g>ἱστάς</g>.",
+   "s": 228
+  },
+  {
+   "t": "p",
+   "x": "<b>547.</b> Aoryst drugi medialny od <g>ἵστημι</g> nie występuje.",
+   "s": 228
+  },
+  {
+   "t": "p",
+   "x": "<b>548.</b> Oprócz imiesłowu perfectum czynnego pierwszego, <g>ἑστηκώς</g>, <g>ἵστημι</g> ma imiesłów perfectum drugiego <g>ἑστώς, ἑστῶσα, ἑστός</g>, dop. <g>ἑστῶτος</g> itd. Zarówno <g>ἑστηκώς</g>, jak i <g>ἑστώς</g> znaczą „stojący”.",
+   "s": 228
+  },
+  {
+   "t": "p",
+   "x": "<b>549.</b> Nauczmy się koniugacji <g>οἶδα</g>, „wiem” (perfectum drugie użyte jako praesens; czas zaprzeszły <g>ᾔδειν</g> jest używany jako imperfectum), w §603.",
+   "s": 228
+  },
+  {
+   "t": "nagl",
+   "x": "550. Tryb życzący (optativus)"
+  },
+  {
+   "t": "p",
+   "x": "W okresie klasycznym język grecki miał jeszcze jeden tryb, optativus, oprócz tych, których się uczyliśmy. W grece Nowego Testamentu większość klasycznych użyć optativu praktycznie zanikła. Optativus zachował się jeszcze dla wyrażenia życzenia. Tak <g>μὴ γένοιτο</g> (<g>γένοιτο</g> jest aorystem drugim optativu, 3. os. lp, od <g>γίνομαι</g>) znaczy „niech się to nie stanie, uchowaj Boże”. Te nieliczne inne formy optativu w Nowym Testamencie można zauważać, gdy się pojawią.",
+   "s": 228
+  },
+  {
+   "t": "nagl",
+   "x": "551. Warunki niezgodne z faktem"
+  },
+  {
+   "t": "p",
+   "x": "Warunki niezgodne z faktem wyraża się czasami pobocznymi trybu oznajmującego zarówno w protasis, jak i w apodosis. Protasis wprowadza <g>εἰ</g>, a apodosis ma partykułę <g>ἄν</g>, która jednak bywa niekiedy pomijana.",
+   "s": 228
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>κύριε, εἰ ἦς ὧδε, οὐκ ἂν ἀπέθανεν ὁ ἀδελφός μου</g>, „Panie, gdybyś tu był, mój brat by nie umarł”.",
+   "s": 228
+  },
+  {
+   "t": "nagl",
+   "x": "Użycia γίνομαι"
+  },
+  {
+   "t": "p",
+   "x": "<b>552.</b> Dotąd w ćwiczeniach zwykle można było tłumaczyć <g>γίνομαι</g> słowem „stawać się”. Ale bardzo często w Nowym Testamencie takie tłumaczenie jest niemożliwe. Słowo „stawać się” wymaga orzecznika w mianowniku, ale w bardzo wielu wypadkach <g>γίνομαι</g> nie ma orzecznika w mianowniku. W takich wypadkach znaczy „zdarzać się, powstawać, dziać się, pojawiać się, wynikać, być uczynionym”. Czasem można je tłumaczyć słowami „przyjść” lub „być”.",
+   "s": 229
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>ἐν ἐκείναις ταῖς ἡμέραις ἐγένετο ἱερεύς τις</g>, „w owych dniach był (pojawił się w historii) pewien kapłan”. (2) <g>πάντα δι' αὐτοῦ ἐγένετο</g>, „wszystko stało się (lub zostało uczynione) przez Niego”. (3) <g>εἶδεν τὰ γενόμενα</g>, „zobaczył to, co się stało”. (4) <g>φωνὴ ἐγένετο ἐκ τῶν οὐρανῶν</g>, „głos rozległ się z niebios”. [Ale nie należy sądzić, że <g>γίνομαι</g> jest czasownikiem ruchu.]",
+   "s": 229
+  },
+  {
+   "t": "p",
+   "x": "<b>553.</b> Użycie <g>καὶ ἐγένετο</g> i <g>ἐγένετο δέ</g>, znaczące „i stało się”, wymaga szczególnego komentarza. Są trzy formy tego użycia, które można zilustrować następująco.¹",
+   "s": 229
+  },
+  {
+   "t": "p",
+   "x": "(1) <g>καὶ ἐγένετο αὐτὸν ἐλθεῖν</g>, „i stało się, że przyszedł”. Tu biernik z bezokolicznikiem zależy od <g>ἐγένετο</g> w sposób, który jest przynajmniej na wzór zwykłego użycia greckiego.",
+   "s": 229
+  },
+  {
+   "t": "p",
+   "x": "(2) <g>καὶ ἐγένετο καὶ ἦλθεν</g>, „i stało się, i przyszedł”. Dosłowny przekład angielski jest tu nie do zniesienia, a grecki również nie zgadza się ze zwykłym użyciem języka greckiego, lecz pochodzi z idiomu hebrajskiego.",
+   "s": 229
+  },
+  {
+   "t": "p",
+   "x": "(3) <g>καὶ ἐγένετο ἦλθεν</g>, „i stało się, przyszedł”. To również nie jest zwykłe użycie greckie, <g>ἦλθεν</g> jest pozostawione bez konstrukcji. Zarówno (2), jak i (3), jak również (1), można tłumaczyć swobodnie „i stało się, że przyszedł”.",
+   "s": 230
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Ta metoda ilustrowania jest zaczerpnięta w istocie od J. H. Moultona, <i>Grammar of New Testament Greek</i>, t. I, „Prolegomena”, wyd. 2, 1906, s. 16.",
+   "s": 229
+  },
+  {
+   "t": "nagl",
+   "x": "554. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 230
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>διὰ τοῦτο ὁ κόσμος οὐ γινώσκει ἡμᾶς ὅτι οὐκ ἔγνω αὐτόν. Ἀγαπητοί, νῦν τέκνα θεοῦ ἐσμεν, καὶ οὔπω ἐφανερώθη τί ἐσόμεθα. οἴδαμεν ὅτι ἐὰν φανερωθῇ ὅμοιοι αὐτῷ ἐσόμεθα, ὅτι ὀψόμεθα αὐτὸν καθώς ἐστιν.</g>",
+    "2. <g>ἔλεγον οὖν αὐτῷ Ποῦ ἐστιν ὁ πατήρ σου; ἀπεκρίθη Ἰησοῦς Οὔτε ἐμὲ οἴδατε οὔτε τὸν πατέρα μου· εἰ ἐμὲ ᾔδειτε, καὶ τὸν πατέρα μου ἂν ᾔδειτε.</g>",
+    "3. <g>ζητήσετέ με καὶ οὐχ εὑρήσετε, καὶ ὅπου εἰμὶ ἐγὼ ὑμεῖς οὐ δύνασθε ἐλθεῖν.</g>",
+    "3. <g>καὶ συνέρχεται πάλιν ὁ ὄχλος, ὥστε μὴ δύνασθαι αὐτοὺς μηδὲ ἄρτον φαγεῖν.</g>",
+    "4. <g>ἠκούσατε ὅτι ἐγὼ εἶπον ὑμῖν Ὑπάγω καὶ ἔρχομαι πρὸς ὑμᾶς. εἰ ἠγαπᾶτέ με, ἐχάρητε ἂν ὅτι πορεύομαι πρὸς τὸν πατέρα, ὅτι ὁ πατὴρ μείζων μού ἐστιν.</g>",
+    "5. <g>εὗρεν ἄλλους ἑστῶτας καὶ λέγει αὐτοῖς Τί ὧδε ἑστήκατε ὅλην τὴν ἡμέραν;</g>",
+    "6. <g>προφήτην ὑμῖν ἀναστήσει κύριος ὁ θεὸς ἐκ τῶν ἀδελφῶν ὑμῶν ὡς ἐμέ· αὐτοῦ ἀκούσεσθε¹ κατὰ πάντα ὅσα ἂν λαλήσῃ ὑμῖν.</g>",
+    "7. <g>καὶ ἀναστὰς ὁ ἀρχιερεὺς εἶπεν αὐτῷ Οὐδὲν ἀποκρίνῃ;</g>",
+    "8. <g>τότε οὖν εἰσῆλθεν καὶ ὁ ἄλλος μαθητὴς ὁ ἐλθὼν πρῶτος εἰς τὸ μνημεῖον, καὶ εἶδεν καὶ ἐπίστευσεν· οὐδέπω² γὰρ ᾔδεισαν τὴν γραφήν, ὅτι δεῖ αὐτὸν ἐκ νεκρῶν ἀναστῆναι.</g>",
+    "9. <g>εἰ ἐν Σοδόμοις³ ἐγενήθησαν αἱ δυνάμεις αἱ γενόμεναι ἐν σοί, ἔμεινεν ἂν μέχρι⁴ τῆς σήμερον⁵.</g>",
+    "10. <g>ἔδωκεν αὐτοῖς δύναμιν καὶ ἐξουσίαν ἐπὶ πάντα τὰ δαιμόνια.</g>",
+    "11. <g>ἐγένετο δὲ ἐν τῷ βαπτισθῆναι ἅπαντα⁶ τὸν λαὸν καὶ Ἰησοῦ βαπτισθέντος καὶ προσευχομένου ἀνεῳχθῆναι τὸν οὐρανόν, καὶ καταβῆναι τὸ πνεῦμα τὸ ἅγιον.</g>",
+    "12. <g>ἐγένετο δὲ ἐν ταῖς ἡμέραις ἐκείναις ἐξελθεῖν αὐτὸν εἰς τὰ ὄρη προσεύξασθαι.</g>",
+    "13. <g>ἐξῆλθον δὲ ἰδεῖν τὸ γεγονός, καὶ ἦλθον πρὸς τὸν Ἰησοῦν, καὶ εὗρον καθήμενον τὸν ἄνθρωπον ἀφ' οὗ τὰ δαιμόνια ἐξῆλθον.</g>",
+    "14. <g>καὶ ἐγένετο ἐν τῷ εἶναι αὐτὸν ἐν τόπῳ τινὶ προσευχόμενον, ὡς ἐπαύσατο⁷, εἶπέν τις τῶν μαθητῶν αὐτοῦ πρὸς αὐτόν Κύριε δίδαξον ἡμᾶς προσεύχεσθαι, καθὼς καὶ Ἰωάνης⁸ ἐδίδαξεν τοὺς μαθητὰς αὐτοῦ.</g>",
+    "15. <g>ὁ δὲ ἔφη αὐτῷ Ἀγαπήσεις κύριον τὸν θεόν σου ἐν ὅλῃ τῇ καρδίᾳ σου.</g>",
+    "16. <g>δοκεῖτε ὅτι εἰρήνην παρεγενόμην δοῦναι ἐν τῇ γῇ;</g>",
+    "17. <g>περὶ τίνος ὁ προφήτης λέγει τοῦτο; περὶ ἑαυτοῦ ἢ περὶ ἑτέρου τινός;</g>",
+    "18. <g>αὐτὸς ὑμᾶς βαπτίσει ἐν πνεύματι ἁγίῳ καὶ πυρί.</g>"
+   ],
+   "s": 230
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 231
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. He forgave those who had risen up against their king.",
+    "2. We know that those who are sitting in the house will not go out until they see the apostle.",
+    "3. When Jesus had gone down from the mountain, the disciples saw the man sitting in the house.",
+    "4. We saw the apostles standing in the presence of the chief priests.",
+    "5. When the women had arrived in the city they saw Jesus doing many miracles.",
+    "6. In those days there rose up a certain king who did not know us.",
+    "7. Thou hast manifested Thyself to those who are sitting in darkness.",
+    "8. When he had seen these things he did not know what he was saying.",
+    "10. We are not able to know all these things unless the Lord manifests them to us.",
+    "11. We have found the One who is able to take away our sins.",
+    "12. We know that no one is able to do what the king does."
+   ],
+   "s": 231
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Przyszłość od <g>ἀκούω</g> jest tu deponens.",
+   "s": 231
+  },
+  {
+   "t": "przyp",
+   "x": "² <g>οὐδέπω</g>, „jeszcze nie”.",
+   "s": 231
+  },
+  {
+   "t": "przyp",
+   "x": "³ <g>Σόδομα, ων, τά</g>, liczba mnoga w znaczeniu pojedynczym, „Sodoma”.",
+   "s": 231
+  },
+  {
+   "t": "przyp",
+   "x": "⁴ <g>μέχρι</g> z dopełniaczem, „aż do”.",
+   "s": 231
+  },
+  {
+   "t": "przyp",
+   "x": "⁵ <g>σήμερον</g>, przysł., „dziś”; <g>ἡ σήμερον</g> (należy dopowiedzieć <g>ἡμέρα</g>), „dzisiaj”.",
+   "s": 231
+  },
+  {
+   "t": "przyp",
+   "x": "⁶ <g>ἅπας, ἅπασα, ἅπαν</g>, „wszystek” (wzmocniona forma <g>πᾶς</g>).",
+   "s": 231
+  },
+  {
+   "t": "przyp",
+   "x": "⁷ <g>παύομαι</g> (medium), „przestaję”.",
+   "s": 231
+  },
+  {
+   "t": "przyp",
+   "x": "⁸ <g>Ἰωάνης, ου, ὁ</g>, „Jan”.",
+   "s": 231
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest temat <g>ἵστημι</g>?",
+   "opcje": [
+    "<g>στα-</g>",
+    "<g>ἱστα-</g>",
+    "<g>στη-</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Futurum od <g>ἵστημι</g>:",
+   "opcje": [
+    "<g>στήσω</g>",
+    "<g>στάσω</g>",
+    "<g>ἱστήσω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst pierwszy od <g>ἵστημι</g>:",
+   "opcje": [
+    "<g>ἔστησα</g>",
+    "<g>ἔστασα</g>",
+    "<g>ἔστην</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst drugi od <g>ἵστημι</g>:",
+   "opcje": [
+    "<g>ἔστην</g>",
+    "<g>ἔστησα</g>",
+    "<g>ἐστάθην</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Perfectum czynne od <g>ἵστημι</g>:",
+   "opcje": [
+    "<g>ἕστηκα</g>",
+    "<g>ἔστηκα</g>",
+    "<g>στέστηκα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Perfectum medialne od <g>ἵστημι</g>:",
+   "opcje": [
+    "<g>ἕσταμαι</g>",
+    "<g>ἕστημαι</g>",
+    "<g>ἔσταμαι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst bierny od <g>ἵστημι</g>:",
+   "opcje": [
+    "<g>ἐστάθην</g>",
+    "<g>ἐστήθην</g>",
+    "<g>ἔστην</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy aoryst pierwszy <g>ἔστησα</g>?",
+   "opcje": [
+    "postawiłem (przechodnie)",
+    "stanąłem",
+    "stoję"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy aoryst drugi <g>ἔστην</g>?",
+   "opcje": [
+    "stanąłem (nieprzechodnie)",
+    "postawiłem",
+    "stawiam"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy perfectum <g>ἕστηκα</g>?",
+   "opcje": [
+    "stoję",
+    "postawiłem",
+    "stanę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Znakiem systemu praesens <g>ἵστημι</g> jest:",
+   "opcje": [
+    "przedrostek ἱ-",
+    "przedrostek δι-",
+    "augment"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Reduplikacja w perfectum <g>ἕστηκα</g> ma:",
+   "opcje": [
+    "przydech mocny",
+    "przydech łagodny",
+    "akcent ciężki"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imiesłów perfectum pierwszy:",
+   "opcje": [
+    "<g>ἑστηκώς</g>",
+    "<g>ἱστάς</g>",
+    "<g>στάς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imiesłów perfectum drugi:",
+   "opcje": [
+    "<g>ἑστώς, ἑστῶσα, ἑστός</g>",
+    "<g>ἑστηκώς</g>",
+    "<g>στάς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lp (m.) imiesłowu perfectum drugiego:",
+   "opcje": [
+    "<g>ἑστῶτος</g>",
+    "<g>ἑστηκότος</g>",
+    "<g>στάντος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imiesłów aorystu drugiego od <g>ἵστημι</g>:",
+   "opcje": [
+    "<g>στάς</g>",
+    "<g>ἱστάς</g>",
+    "<g>στήσας</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imiesłów praesens od <g>ἵστημι</g>:",
+   "opcje": [
+    "<g>ἱστάς</g>",
+    "<g>στάς</g>",
+    "<g>ἵστης</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Deklinacja <g>ἱστάς</g> jest jak:",
+   "opcje": [
+    "<g>λύσας</g>",
+    "<g>λελυκώς</g>",
+    "<g>λυθείς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym różni się <g>ἵστημι</g> od <g>δίδωμι</g> i <g>τίθημι</g>?",
+   "opcje": [
+    "ma pełny aoryst 1. i 2. czynny",
+    "nie ma aorystu",
+    "nie ma futurum"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy istnieje aoryst drugi medialny od <g>ἵστημι</g>?",
+   "opcje": [
+    "nie",
+    "tak",
+    "tylko w liczbie mnogiej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>οἶδα</g>?",
+   "opcje": [
+    "wiem",
+    "widziałem",
+    "znałem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest <g>οἶδα</g> morfologicznie?",
+   "opcje": [
+    "perfectum drugie użyte jako praesens",
+    "praesens",
+    "aoryst"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czas zaprzeszły <g>ᾔδειν</g> jest używany jako:",
+   "opcje": [
+    "imperfectum",
+    "praesens",
+    "futurum"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀνίστημι</g> przechodnie?",
+   "opcje": [
+    "stawiam, wzbudzam",
+    "wstaję",
+    "stoję"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀνίστημι</g> nieprzechodnie (aor. 2., perf., medium)?",
+   "opcje": [
+    "wstaję, powstaję",
+    "wzbudzam",
+    "kładę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>δύναμαι</g>?",
+   "opcje": [
+    "mogę",
+    "daję",
+    "stoję"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "System praesens <g>δύναμαι</g> odmienia się jak:",
+   "opcje": [
+    "medium od ἵστημι",
+    "medium od λύω",
+    "praesens od δίδωμι"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>δύναμις</g>?",
+   "opcje": [
+    "moc, cud",
+    "władza",
+    "księga"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>κάθημαι</g>?",
+   "opcje": [
+    "siedzę",
+    "stoję",
+    "leżę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>καθήμενος</g>?",
+   "opcje": [
+    "siedzący",
+    "stojący",
+    "leżący"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἔβην</g>?",
+   "opcje": [
+    "poszedłem",
+    "przyszedłem",
+    "stanąłem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὅμοιος</g>?",
+   "opcje": [
+    "podobny",
+    "inny",
+    "wielki"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Przypadek po <g>ὅμοιος</g>:",
+   "opcje": [
+    "celownik",
+    "dopełniacz",
+    "biernik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὅλος</g>?",
+   "opcje": [
+    "cały",
+    "wielu",
+    "każdy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>οὔτε… οὔτε</g>?",
+   "opcje": [
+    "ani… ani",
+    "albo… albo",
+    "i… i"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>φανερόω</g>?",
+   "opcje": [
+    "ujawniam",
+    "ukrywam",
+    "widzę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>φημί</g>?",
+   "opcje": [
+    "mówię",
+    "daję",
+    "wiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>παραγίνομαι</g>?",
+   "opcje": [
+    "przybywam",
+    "odchodzę",
+    "staję się"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>δοκέω</g>?",
+   "opcje": [
+    "wydaje mi się, sądzę",
+    "wiem",
+    "daję"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym różni się <g>ἕτερος</g> od <g>ἄλλος</g>?",
+   "opcje": [
+    "ἕτερος często oznacza różnicę rodzaju, ἄλλος zwykłą liczbową",
+    "nie różnią się",
+    "odwrotnie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co wyraża optativus w NT?",
+   "opcje": [
+    "życzenie",
+    "rozkaz",
+    "warunek"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>μὴ γένοιτο</g>?",
+   "opcje": [
+    "niech się to nie stanie, uchowaj Boże",
+    "stało się",
+    "stanie się"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest <g>γένοιτο</g>?",
+   "opcje": [
+    "aoryst 2. optativu, 3. os. lp od γίνομαι",
+    "aoryst 2. ind. od γίνομαι",
+    "praesens od γίνομαι"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Warunki niezgodne z faktem wyraża się:",
+   "opcje": [
+    "czasami pobocznymi trybu oznajmującego w protasis i apodosis",
+    "trybem łączącym",
+    "trybem rozkazującym"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co wprowadza protasis w warunku niezgodnym z faktem?",
+   "opcje": [
+    "<g>εἰ</g>",
+    "<g>ἐάν</g>",
+    "<g>ἵνα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Partykuła w apodosis:",
+   "opcje": [
+    "<g>ἄν</g>",
+    "<g>μή</g>",
+    "<g>οὐ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy <g>ἄν</g> bywa pomijane w apodosis?",
+   "opcje": [
+    "tak, niekiedy",
+    "nigdy",
+    "zawsze"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>κύριε, εἰ ἦς ὧδε, οὐκ ἂν ἀπέθανεν ὁ ἀδελφός μου</g>?",
+   "opcje": [
+    "Panie, gdybyś tu był, mój brat by nie umarł",
+    "Panie, jesteś tu i brat umarł",
+    "Panie, mój brat umarł, bo cię tu nie było"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy <g>γίνομαι</g> zawsze znaczy „stawać się”?",
+   "opcje": [
+    "nie, często „zdarzać się”, „być”",
+    "tak",
+    "tylko z orzecznikiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>εἶδεν τὰ γενόμενα</g>?",
+   "opcje": [
+    "zobaczył to, co się stało",
+    "zobaczył, co się stanie",
+    "zobaczył, kto się stał"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>πάντα δι' αὐτοῦ ἐγένετο</g>?",
+   "opcje": [
+    "wszystko stało się przez Niego",
+    "wszystko wyszło od Niego",
+    "wszystko jest Jego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>φωνὴ ἐγένετο ἐκ τῶν οὐρανῶν</g>?",
+   "opcje": [
+    "głos rozległ się z niebios",
+    "głos stał się niebem",
+    "głos odszedł"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy <g>γίνομαι</g> jest czasownikiem ruchu?",
+   "opcje": [
+    "nie",
+    "tak",
+    "tylko w aoryście"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>καὶ ἐγένετο αὐτὸν ἐλθεῖν</g>?",
+   "opcje": [
+    "i stało się, że przyszedł",
+    "i on pozwolił",
+    "i przyszedł"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Źródłem konstrukcji <g>καὶ ἐγένετο καὶ ἦλθεν</g> jest:",
+   "opcje": [
+    "idiom hebrajski",
+    "zwykły grecki idiom",
+    "łaciński idiom"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀφ' οὗ</g> w zdaniu 13?",
+   "opcje": [
+    "skąd, od którego",
+    "z którym",
+    "dlatego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „stanąłem” (aoryst drugi od ἵστημι).",
+   "odp": [
+    "ἔστην"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „wiem” (praesens od οἶδα, 1. os. lp).",
+   "odp": [
+    "οἶδα"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „mogę” (1. os. lp od δύναμαι).",
+   "odp": [
+    "δύναμαι"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „postawiłem” (aoryst pierwszy, 1. os. lp od ἵστημι).",
+   "odp": [
+    "ἔστησα"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy podstawowe ἵστημι.",
+   "pary": [
+    [
+     "<g>στήσω</g>",
+     "futurum"
+    ],
+    [
+     "<g>ἔστησα</g>",
+     "aoryst 1. (przech.)"
+    ],
+    [
+     "<g>ἕστηκα</g>",
+     "perfectum czynne"
+    ],
+    [
+     "<g>ἕσταμαι</g>",
+     "perfectum medialne"
+    ],
+    [
+     "<g>ἐστάθην</g>",
+     "aoryst bierny"
+    ],
+    [
+     "<g>ἔστην</g>",
+     "aoryst 2. (nieprzech.)"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj wyrazy.",
+   "pary": [
+    [
+     "<g>κάθημαι</g>",
+     "siedzę"
+    ],
+    [
+     "<g>δύναμαι</g>",
+     "mogę"
+    ],
+    [
+     "<g>οἶδα</g>",
+     "wiem"
+    ],
+    [
+     "<g>φημί</g>",
+     "mówię"
+    ],
+    [
+     "<g>δοκέω</g>",
+     "sądzę"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj przymiotniki i imiesłowy.",
+   "pary": [
+    [
+     "<g>ὅλος</g>",
+     "cały"
+    ],
+    [
+     "<g>ὅμοιος</g>",
+     "podobny"
+    ],
+    [
+     "<g>ἕτερος</g>",
+     "inny"
+    ],
+    [
+     "<g>καθήμενος</g>",
+     "siedzący"
+    ],
+    [
+     "<g>ἑστώς</g>",
+     "stojący"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἀνίστημι (przechodnie: w czasie teraźniejszym, futurum i aoryście pierwszym czynnym; nieprzechodnie: w aoryście drugim i perfectum czynnym oraz w medium)</g>",
+   "stawiam, wzbudzam; wstaję, powstaję"
+  ],
+  [
+   "<g>δοκέω</g>",
+   "wydaje mi się, sądzę"
+  ],
+  [
+   "<g>δύναμαι, dep. (system czasu teraźniejszego odmienia się jak medium od ἵστημι)</g>",
+   "mogę, potrafię"
+  ],
+  [
+   "<g>δύναμις, δυνάμεως, ἡ</g>",
+   "moc, cud"
+  ],
+  [
+   "<g>ἔβην, aor. 2. (forma na -μι) od βαίνω (odmieniany jak aoryst 2. od ἵστημι)</g>",
+   "poszedłem"
+  ],
+  [
+   "<g>ἕτερος, α, ον (czasem, lecz nie zawsze, oznacza różnicę rodzaju, podczas gdy ἄλλος oznacza często zwykłą różnicę liczbową)</g>",
+   "inny"
+  ],
+  [
+   "<g>ἵστημι, przechodnie: w czasie teraźniejszym, futurum i aoryście pierwszym czynnym; nieprzechodnie: w perfectum (które ma znaczenie teraźniejsze = „stoję”) i w aoryście drugim</g>",
+   "stawiam; stoję"
+  ],
+  [
+   "<g>κάθημαι, dep. (forma na -μι; imiesłów czasu teraźniejszego καθήμενος, siedzący)</g>",
+   "siedzę"
+  ],
+  [
+   "<g>οἶδα, perf. 2. użyte jako praesens</g>",
+   "wiem"
+  ],
+  [
+   "<g>ὅλος, η, ον, przym.</g>",
+   "cały"
+  ],
+  [
+   "<g>ὅμοιος, α, ον (z celownikiem tego, do czego jest coś podobne)</g>",
+   "podobny"
+  ],
+  [
+   "<g>οὔτε (οὔτε… οὔτε…)</g>",
+   "i nie, ani (ani… ani…)"
+  ],
+  [
+   "<g>παραγίνομαι (παραγίνομαι εἰς τὴν πόλιν)</g>",
+   "staję blisko, przybywam, przychodzę (przybywam do miasta)"
+  ],
+  [
+   "<g>φανερόω</g>",
+   "ujawniam, okazuję"
+  ],
+  [
+   "<g>φημί (czasownik na -μι z tematem φα-; znacznie rzadszy niż λέγω)</g>",
+   "mówię"
+  ],
+  [
+   "<g>ὡς, przysł. i spójnik (niektóre inne użycia zostały już poznane)</g>",
+   "jak, kiedy"
+  ]
+ ]
+}

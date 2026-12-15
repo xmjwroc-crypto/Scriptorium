@@ -1,0 +1,803 @@
+{
+ "id": "B04",
+ "par": "Lekcja VII",
+ "tytul": "Rzeczowniki rodzaju męskiego deklinacji pierwszej. Przyimki",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson VII, s. 39–43",
+ "strony": [
+  49,
+  50,
+  51,
+  52,
+  53
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "77. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἄγγελος, ὁ</g>",
+     "anioł, posłaniec"
+    ],
+    [
+     "<g>ἄγω</g>",
+     "prowadzę"
+    ],
+    [
+     "<g>ἀπό, z gen.</g>",
+     "od, z"
+    ],
+    [
+     "<g>βάλλω</g>",
+     "rzucam, kładę"
+    ],
+    [
+     "<g>διά, z gen.</g>",
+     "przez"
+    ],
+    [
+     "<g>διά, z acc.</g>",
+     "z powodu"
+    ],
+    [
+     "<g>εἰς, z acc.</g>",
+     "do, w (ruch)"
+    ],
+    [
+     "<g>ἐκ (ἐξ przed samogłoską), z gen.</g>",
+     "z, ze (wewnątrz)"
+    ],
+    [
+     "<g>ἐν, z dat.</g>",
+     "w"
+    ],
+    [
+     "<g>θεός, ὁ</g>",
+     "bóg, Bóg"
+    ],
+    [
+     "<g>κόσμος, ὁ</g>",
+     "świat"
+    ],
+    [
+     "<g>λίθος, ὁ</g>",
+     "kamień"
+    ],
+    [
+     "<g>μαθητής, ὁ</g>",
+     "uczeń"
+    ],
+    [
+     "<g>μένω</g>",
+     "pozostaję"
+    ],
+    [
+     "<g>μετά, z gen.</g>",
+     "z"
+    ],
+    [
+     "<g>μετά, z acc.</g>",
+     "po"
+    ],
+    [
+     "<g>οὐρανός, ὁ</g>",
+     "niebo"
+    ],
+    [
+     "<g>πέμπω</g>",
+     "posyłam"
+    ],
+    [
+     "<g>πρός, z acc.</g>",
+     "do, ku"
+    ],
+    [
+     "<g>προφήτης, ὁ</g>",
+     "prorok"
+    ],
+    [
+     "<g>τέκνον, τό</g>",
+     "dziecko"
+    ],
+    [
+     "<g>τόπος, ὁ</g>",
+     "miejsce"
+    ],
+    [
+     "<g>φέρω</g>",
+     "niosę, przynoszę"
+    ]
+   ],
+   "opis": "Słownictwo lekcji VII (s. 39). Przy θεός oryginał dodaje: gdy znaczy „Bóg”, θεός może mieć rodzajnik.",
+   "s": 49
+  },
+  {
+   "t": "p",
+   "x": "<b>78.</b> Rzeczowniki pierwszej deklinacji kończące się na <g>-ης</g> są rodzaju męskiego.",
+   "s": 49
+  },
+  {
+   "t": "p",
+   "x": "<b>79.</b> Odmiana <g>προφήτης</g>, <g>ὁ</g>, „prorok”, jest następująca:",
+   "s": 49
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>προφήτης</g>",
+     "<g>προφῆται</g>"
+    ],
+    [
+     "G.",
+     "<g>προφήτου</g>",
+     "<g>προφητῶν</g>"
+    ],
+    [
+     "D.",
+     "<g>προφήτῃ</g>",
+     "<g>προφήταις</g>"
+    ],
+    [
+     "A.",
+     "<g>προφήτην</g>",
+     "<g>προφήτας</g>"
+    ],
+    [
+     "V.",
+     "<g>προφῆτα</g>",
+     "<g>(jak N.)</g>"
+    ]
+   ],
+   "opis": "Paradygmat: προφήτης (s. 39).",
+   "s": 49
+  },
+  {
+   "t": "p",
+   "x": "Zauważymy, że chociaż <g>προφήτης</g> jest rodzaju męskiego, jest prawdziwym rzeczownikiem pierwszej deklinacji, zupełnie jak rzeczownik żeński pierwszej deklinacji, z wyjątkiem mianownika, dopełniacza i wołacza liczby pojedynczej.",
+   "s": 50
+  },
+  {
+   "t": "p",
+   "x": "<g>μαθητής</g> odmienia się jak <g>προφήτης</g>, z wyjątkiem akcentu.",
+   "s": 50
+  },
+  {
+   "t": "nagl",
+   "x": "Przyimki"
+  },
+  {
+   "t": "p",
+   "x": "<b>80.</b> Przyimki wyrażają stosunek. Tak więc w zdaniu „książka jest w biurku” przyimek „w” wyraża pewien stosunek między książką a biurkiem. W zdaniu „książka jest na biurku” wyrażony jest inny stosunek (przez przyimek „na”). W polskim rzeczowniki po przyimkach stoją w różnych przypadkach (w angielskim — zawsze w tym samym, tzw. „objective”). W greckim różne przyimki biorą różne przypadki.",
+   "s": 50
+  },
+  {
+   "t": "p",
+   "x": "<b>81.</b> Przyimek <g>ἐν</g>, znaczący „w”, zawsze bierze celownik. Tak więc „w domu” wyraża się przez <g>ἐν τῷ οἴκῳ</g>; „w prawdzie” przez <g>ἐν τῇ ἀληθείᾳ</g> itd. Przyimek <g>εἰς</g>, znaczący „do, w”, bierze zawsze biernik. Tak więc „do domu” wyraża się przez <g>εἰς τὸν οἶκον</g>. Wreszcie przyimek <g>ἀπό</g> bierze zawsze dopełniacz. Tak więc „od domu” wyraża się przez <g>ἀπὸ τοῦ οἴκου</g>.",
+   "s": 50
+  },
+  {
+   "t": "p",
+   "x": "<b>82.</b> Te trzy przyimki ilustrują ogólną zasadę, że dopełniacz jest przypadkiem <i>oddzielenia</i>, celownik — przypadkiem <i>spoczynku w miejscu</i>, a biernik — przypadkiem <i>ruchu ku miejscu</i>. Przyimki wyrażające oddzielenie biorą naturalnie dopełniacz, przyimki wyrażające spoczynek w miejscu — celownik, a przyimki wyrażające ruch ku miejscu — biernik.",
+   "s": 50
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przyimek",
+    "Przypadek",
+    "Znaczenie",
+    "Idea"
+   ],
+   "w": [
+    [
+     "<g>ἀπό</g>",
+     "dopełniacz",
+     "od, z",
+     "oddzielenie"
+    ],
+    [
+     "<g>ἐν</g>",
+     "celownik",
+     "w",
+     "spoczynek w miejscu"
+    ],
+    [
+     "<g>εἰς</g>",
+     "biernik",
+     "do, w",
+     "ruch ku miejscu"
+    ]
+   ],
+   "opis": "Zestawienie trzech podstawowych przyimków (§81–82). Tabela dodana przez redakcję.",
+   "s": 50
+  },
+  {
+   "t": "p",
+   "x": "<b>83.</b> Ale bardzo wielka liczba użyć przyimków nie da się sprowadzić do żadnej takiej ogólnej reguły. Tak więc wiele przyimków, które nie wyrażają żadnej idei oddzielenia, bierze dopełniacz.",
+   "s": 50
+  },
+  {
+   "t": "p",
+   "x": "<b>84.</b> Należy zauważyć, że <g>ἐν</g>, <g>εἰς</g> i <g>ἐκ</g> są wszystkie proklitykami (zob. §64).",
+   "s": 51
+  },
+  {
+   "t": "p",
+   "x": "<b>85.</b> <g>ἐν</g>, <g>εἰς</g>, <g>ἐκ</g> i <g>ἀπό</g> biorą każdy tylko jeden przypadek, a <g>πρός</g> nie jest zwykle używane z żadnym przypadkiem prócz biernika. Ale wiele innych przyimków bierze kilka przypadków. Te, które biorą kilka przypadków, mają często zupełnie inne znaczenie z jednym przypadkiem niż z innym. Tak więc <g>διά</g> z dopełniaczem znaczy „przez”; <g>διά</g> z biernikiem — „z powodu”; <g>μετά</g> z dopełniaczem znaczy „z”; <g>μετά</g> z biernikiem — „po”.",
+   "s": 51
+  },
+  {
+   "t": "p",
+   "x": "<b>86.</b> Ucząc się słowniczków, jest zupełnie niewystarczające uczyć się, jak tłumaczy się przyimki; trzeba także uczyć się, z jakim przypadkiem są łączone w danym znaczeniu. Tak więc zupełnie niewystarczające jest mówić, że <g>ἐν</g> znaczy „w”. Raczej należy mówić, że „<g>ἐν</g> z celownikiem” znaczy „w”. Wyrażenie „<g>ἐν</g> z celownikiem” powinno tworzyć w umyśle ucznia jedną absolutnie niepodzielną ideę; <g>ἐν</g> nie powinno być nigdy myślane w oderwaniu od swojego przypadku. W ten sam sposób, ale jeszcze bardziej oczywiście, zupełnie niewystarczające jest mówić, że <g>μετά</g> znaczy „z” albo „po”. Raczej należy mówić, że „<g>μετά</g> z dopełniaczem” znaczy „z”, a „<g>μετά</g> z biernikiem” znaczy „po”. Tę samą metodę należy stosować do wszystkich przyimków.",
+   "s": 51
+  },
+  {
+   "t": "p",
+   "x": "<b>87.</b> Dalszą ważną zasadą jest zasada <i>dokładności</i> w uczeniu się znaczeń przyimków. Prawdą jest, że żadne angielskie słowo ani wyrażenie nie jest w stanie przetłumaczyć we wszystkich przypadkach pojedynczego przyimka greckiego. Czasem na przykład <g>ἐν</g> z celownikiem nie może być przetłumaczone przez „in” po angielsku. Ale właściwą metodą jest nauczyć się najpierw zwykłego znaczenia, zanim przejdzie się do niezwykłego. Odwrócenie tej metody doprowadzi do beznadziejnego zamieszania. Niech więc uczeń, o ile chodzi o przyimki, trzyma się na razie sztywno przekładów podanych w słowniczkach. W ten sposób wytworzy się poczucie rzeczywiście podstawowego znaczenia przyimków, a dalej będzie można badać znaczenia pochodne bez zamieszania.",
+   "s": 52
+  },
+  {
+   "t": "p",
+   "x": "<b>88.</b> Wreszcie należy zauważyć wagę tego przedmiotu. Niewiele rzeczy jest bardziej koniecznych dla poprawnego rozumienia Nowego Testamentu niż dokładne zaznajomienie z pospolitymi przyimkami. Przyimki należy więc zawsze wyodrębniać ze słowniczków do szczególnej uwagi, a gdy uczy się nowych przyimków, należy powtarzać stare.",
+   "s": 52
+  },
+  {
+   "t": "nagl",
+   "x": "89. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 52
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>οἱ μαθηταὶ τῶν προφητῶν μένουσιν ἐν τῷ κόσμῳ.</g>",
+    "2. <g>οἱ κακοὶ βάλλουσι λίθους εἰς τὸν οἶκον τῶν μαθητῶν.</g>",
+    "3. <g>ὁ θεὸς πέμπει τοὺς ἀγγέλους εἰς τὸν κόσμον.</g>",
+    "4. <g>ὁ προφήτης πέμπει τοὺς μαθητὰς τοῦ κυρίου ἐκ τῶν οἴκων εἰς τὴν ἐκκλησίαν.</g>",
+    "5. <g>ὁ θεὸς ἐγείρει τοὺς νεκροὺς ἐκ θανάτου.</g>",
+    "6. <g>λαμβάνετε τὰ καλὰ δῶρα ἀπὸ τῶν τέκνων.</g>",
+    "7. <g>ἄγομεν τὰ τέκνα ἐκ τῶν οἴκων.</g>",
+    "8. <g>μετὰ τοὺς ἀγγέλους πέμπει ὁ θεὸς τὸν υἱόν.</g>",
+    "9. <g>μετὰ τῶν ἀγγέλων ἄγει ὁ κύριος τοὺς δικαίους εἰς τὸν οὐρανόν.</g>",
+    "10. <g>διὰ τῶν ὁδῶν τῆς ἐρήμου φέρουσιν οἱ δοῦλοι τὰ δῶρα εἰς ἄλλον τόπον.</g>",
+    "11. <g>διὰ τῶν γραφῶν τῶν προφητῶν γινώσκομεν τὸν κύριον.</g>",
+    "12. <g>διὰ τὴν δόξαν τοῦ θεοῦ ἐγείρει ὁ κύριος τοὺς νεκρούς.</g>",
+    "13. <g>φέρουσιν τοὺς νεκροὺς εἰς τὴν ἔρημον.</g>",
+    "14. <g>οἱ μαθηταὶ διδάσκουσι τὰ ἀγαθὰ τέκνα ἐν τῇ ἐκκλησίᾳ.</g>",
+    "15. <g>ὁ κύριος λέγει παραβολὴν τοῖς μαθηταῖς ἐν τῷ ἱερῷ.</g>",
+    "16. <g>διὰ τὴν ἀλήθειαν βλέπουσιν οἱ προφῆται τὸν θάνατον.</g>",
+    "17. <g>ἀπὸ τῆς ἐρήμου ἄγουσιν οἱ μαθηταὶ τοὺς ἀγαθοὺς δούλους καὶ τοὺς υἱοὺς τῶν προφητῶν πρὸς τοὺς μικροὺς οἴκους τῶν μαθητῶν.</g>",
+    "18. <g>διὰ τὴν βασιλείαν τοῦ θεοῦ φέρομεν τὰ κακά.</g>",
+    "19. <g>διὰ τὰς ψυχὰς τῶν ἀδελφῶν βλέπει κακά.</g>",
+    "20. <g>καλὸς ὁ οὐρανός· κακὸς ὁ κόσμος.</g>"
+   ],
+   "s": 52
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 53
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. In the world we have death, and in the Church life.",
+    "2. The prophets lead the righteous disciples of the Lord into the way of the desert.",
+    "3. The child is throwing a stone into the little house.",
+    "4. The man is saying a good word to the disciples and is leading the disciples to the Lord.",
+    "5. The disciples are remaining in the church and are saying a parable to the other prophets.",
+    "6. Through the voice of the prophet the Lord is teaching the disciples.",
+    "7. On account of the Church the disciples and the apostles write good words to the brethren.",
+    "8. On account of the children the prophet is sending the evil men into the desert.",
+    "9. After the Lord the apostle sees the disciple.",
+    "10. The prophets are teaching the disciples with the children.",
+    "11. They are bringing the disciples to the Lord.",
+    "12. The Lord is remaining with the prophet in another place.",
+    "13. The righteous are leading the disciples through the desert to the Lord.",
+    "14. We see the days of the Son of God in the evil world.",
+    "15. Evil are the days; good are the churches.",
+    "16. Through the word of the Lord, God raises the dead."
+   ],
+   "s": 53
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jakiego rodzaju są rzeczowniki pierwszej deklinacji na <g>-ης</g>?",
+   "opcje": [
+    "męskiego",
+    "żeńskiego",
+    "nijakiego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest celownik liczby pojedynczej od <g>προφήτης</g>?",
+   "opcje": [
+    "<g>προφήτῃ</g>",
+    "<g>προφήτου</g>",
+    "<g>προφήτην</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest biernik liczby mnogiej od <g>προφήτης</g>?",
+   "opcje": [
+    "<g>προφήτας</g>",
+    "<g>προφήτους</g>",
+    "<g>προφῆται</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest wołacz liczby pojedynczej od <g>προφήτης</g>?",
+   "opcje": [
+    "<g>προφῆτα</g>",
+    "<g>προφήτης</g>",
+    "<g>προφήτε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest dopełniacz liczby pojedynczej od <g>προφήτης</g>?",
+   "opcje": [
+    "<g>προφήτου</g>",
+    "<g>προφήτης</g>",
+    "<g>προφήτας</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest dopełniacz liczby mnogiej od <g>προφήτης</g>?",
+   "opcje": [
+    "<g>προφητῶν</g>",
+    "<g>προφήτων</g>",
+    "<g>προφήταις</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki przypadek bierze <g>ἐν</g>?",
+   "opcje": [
+    "celownik",
+    "dopełniacz",
+    "biernik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki przypadek bierze <g>εἰς</g>?",
+   "opcje": [
+    "biernik",
+    "celownik",
+    "dopełniacz"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki przypadek bierze <g>ἀπό</g>?",
+   "opcje": [
+    "dopełniacz",
+    "celownik",
+    "biernik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki przypadek bierze <g>ἐκ</g>?",
+   "opcje": [
+    "dopełniacz",
+    "biernik",
+    "celownik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki przypadek bierze <g>πρός</g> (zwykle)?",
+   "opcje": [
+    "biernik",
+    "dopełniacz",
+    "celownik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który przypadek jest ogólnie przypadkiem oddzielenia?",
+   "opcje": [
+    "dopełniacz",
+    "celownik",
+    "biernik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który przypadek jest ogólnie przypadkiem spoczynku w miejscu?",
+   "opcje": [
+    "celownik",
+    "dopełniacz",
+    "biernik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który przypadek jest ogólnie przypadkiem ruchu ku miejscu?",
+   "opcje": [
+    "biernik",
+    "dopełniacz",
+    "celownik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>διά</g> z dopełniaczem?",
+   "opcje": [
+    "przez",
+    "z powodu",
+    "po"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>διά</g> z biernikiem?",
+   "opcje": [
+    "z powodu",
+    "przez",
+    "z"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>μετά</g> z dopełniaczem?",
+   "opcje": [
+    "z",
+    "po",
+    "do"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>μετά</g> z biernikiem?",
+   "opcje": [
+    "po",
+    "z",
+    "przez"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które przyimki są proklitykami?",
+   "opcje": [
+    "<g>ἐν, εἰς, ἐκ</g>",
+    "<g>ἀπό, διά, μετά</g>",
+    "<g>πρός, διά</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak powinno się uczyć przyimków?",
+   "opcje": [
+    "razem z przypadkiem, z którym są łączone",
+    "bez przypadków",
+    "tylko po polsku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak powiedzieć „w domu”?",
+   "opcje": [
+    "<g>ἐν τῷ οἴκῳ</g>",
+    "<g>εἰς τὸν οἶκον</g>",
+    "<g>ἀπὸ τοῦ οἴκου</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak powiedzieć „do domu”?",
+   "opcje": [
+    "<g>εἰς τὸν οἶκον</g>",
+    "<g>ἐν τῷ οἴκῳ</g>",
+    "<g>ἀπὸ τοῦ οἴκου</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak powiedzieć „od domu”?",
+   "opcje": [
+    "<g>ἀπὸ τοῦ οἴκου</g>",
+    "<g>ἐν τῷ οἴκῳ</g>",
+    "<g>εἰς τὸν οἶκον</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὁ θεὸς πέμπει τοὺς ἀγγέλους εἰς τὸν κόσμον</g>?",
+   "opcje": [
+    "Bóg posyła aniołów na świat",
+    "aniołowie posyłają Boga",
+    "Bóg widzi świat"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>καλὸς ὁ οὐρανός</g>?",
+   "opcje": [
+    "piękne (jest) niebo",
+    "piękne niebo",
+    "piękny świat"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.9) Zapisz po grecku: „After the Lord the apostle sees the disciple.”",
+   "odp": [
+    "μετὰ τὸν κύριον ὁ ἀπόστολος βλέπει τὸν μαθητήν",
+    "μετὰ τὸν κύριον βλέπει ὁ ἀπόστολος τὸν μαθητήν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.11) Zapisz po grecku: „They are bringing the disciples to the Lord.”",
+   "odp": [
+    "φέρουσι τοὺς μαθητὰς πρὸς τὸν κύριον",
+    "φέρουσιν τοὺς μαθητὰς πρὸς τὸν κύριον"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.16) Zapisz po grecku: „Through the word of the Lord, God raises the dead.”",
+   "odp": [
+    "διὰ τοῦ λόγου τοῦ κυρίου ὁ θεὸς ἐγείρει τοὺς νεκρούς"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „in the world”.",
+   "odp": [
+    "ἐν τῷ κόσμῳ"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „from the desert”.",
+   "odp": [
+    "ἀπὸ τῆς ἐρήμου"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj przyimki do przypadków i znaczeń.",
+   "pary": [
+    [
+     "<g>ἀπό</g>",
+     "gen. — od, z"
+    ],
+    [
+     "<g>ἐκ</g>",
+     "gen. — z, ze"
+    ],
+    [
+     "<g>ἐν</g>",
+     "dat. — w"
+    ],
+    [
+     "<g>εἰς</g>",
+     "acc. — do, w"
+    ],
+    [
+     "<g>πρός</g>",
+     "acc. — do, ku"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj rzeczowniki do znaczeń.",
+   "pary": [
+    [
+     "<g>ἄγγελος</g>",
+     "anioł, posłaniec"
+    ],
+    [
+     "<g>θεός</g>",
+     "bóg, Bóg"
+    ],
+    [
+     "<g>κόσμος</g>",
+     "świat"
+    ],
+    [
+     "<g>λίθος</g>",
+     "kamień"
+    ],
+    [
+     "<g>μαθητής</g>",
+     "uczeń"
+    ],
+    [
+     "<g>οὐρανός</g>",
+     "niebo"
+    ],
+    [
+     "<g>προφήτης</g>",
+     "prorok"
+    ],
+    [
+     "<g>τέκνον</g>",
+     "dziecko"
+    ],
+    [
+     "<g>τόπος</g>",
+     "miejsce"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj czasowniki do znaczeń.",
+   "pary": [
+    [
+     "<g>ἄγω</g>",
+     "prowadzę"
+    ],
+    [
+     "<g>βάλλω</g>",
+     "rzucam, kładę"
+    ],
+    [
+     "<g>μένω</g>",
+     "pozostaję"
+    ],
+    [
+     "<g>πέμπω</g>",
+     "posyłam"
+    ],
+    [
+     "<g>φέρω</g>",
+     "niosę, przynoszę"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἄγγελος, ὁ</g>",
+   "anioł, posłaniec"
+  ],
+  [
+   "<g>ἄγω</g>",
+   "prowadzę"
+  ],
+  [
+   "<g>ἀπό, z gen.</g>",
+   "od, z"
+  ],
+  [
+   "<g>βάλλω</g>",
+   "rzucam, kładę"
+  ],
+  [
+   "<g>διά, z gen.</g>",
+   "przez"
+  ],
+  [
+   "<g>διά, z acc.</g>",
+   "z powodu"
+  ],
+  [
+   "<g>εἰς, z acc.</g>",
+   "do, w (ruch)"
+  ],
+  [
+   "<g>ἐκ (ἐξ przed samogłoską), z gen.</g>",
+   "z, ze (wewnątrz)"
+  ],
+  [
+   "<g>ἐν, z dat.</g>",
+   "w"
+  ],
+  [
+   "<g>θεός, ὁ</g>",
+   "bóg, Bóg"
+  ],
+  [
+   "<g>κόσμος, ὁ</g>",
+   "świat"
+  ],
+  [
+   "<g>λίθος, ὁ</g>",
+   "kamień"
+  ],
+  [
+   "<g>μαθητής, ὁ</g>",
+   "uczeń"
+  ],
+  [
+   "<g>μένω</g>",
+   "pozostaję"
+  ],
+  [
+   "<g>μετά, z gen.</g>",
+   "z"
+  ],
+  [
+   "<g>μετά, z acc.</g>",
+   "po"
+  ],
+  [
+   "<g>οὐρανός, ὁ</g>",
+   "niebo"
+  ],
+  [
+   "<g>πέμπω</g>",
+   "posyłam"
+  ],
+  [
+   "<g>πρός, z acc.</g>",
+   "do, ku"
+  ],
+  [
+   "<g>προφήτης, ὁ</g>",
+   "prorok"
+  ],
+  [
+   "<g>τέκνον, τό</g>",
+   "dziecko"
+  ],
+  [
+   "<g>τόπος, ὁ</g>",
+   "miejsce"
+  ],
+  [
+   "<g>φέρω</g>",
+   "niosę, przynoszę"
+  ]
+ ]
+}

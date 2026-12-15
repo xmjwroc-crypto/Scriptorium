@@ -1,0 +1,758 @@
+{
+ "id": "C04",
+ "par": "Lekcja XI",
+ "tytul": "Imperfectum czynne oznajmujące. Imperfectum od εἰμί. Akcent ἔστι(ν)",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XI, s. 64–68",
+ "strony": [
+  74,
+  75,
+  76,
+  77,
+  78
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "121. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>αἴρω</g>",
+     "podnoszę, zabieram"
+    ],
+    [
+     "<g>ἀναβαίνω</g>",
+     "wstępuję (ἀνα- = w górę)"
+    ],
+    [
+     "<g>ἀποθνῄσκω</g>",
+     "umieram"
+    ],
+    [
+     "<g>ἀποκτείνω</g>",
+     "zabijam"
+    ],
+    [
+     "<g>ἀποστέλλω</g>",
+     "posyłam z poleceniem"
+    ],
+    [
+     "<g>ἄρτος, ὁ</g>",
+     "chleb, bochen"
+    ],
+    [
+     "<g>βαίνω</g>",
+     "idę"
+    ],
+    [
+     "<g>ἐσθίω</g>",
+     "jem"
+    ],
+    [
+     "<g>κατά, z gen.</g>",
+     "przeciwko"
+    ],
+    [
+     "<g>κατά, z acc.</g>",
+     "według"
+    ],
+    [
+     "<g>καταβαίνω</g>",
+     "schodzę"
+    ],
+    [
+     "<g>μέν … δέ</g>",
+     "z jednej strony … z drugiej"
+    ],
+    [
+     "<g>οὐκέτι</g>",
+     "już nie"
+    ],
+    [
+     "<g>παρά, z gen.</g>",
+     "od"
+    ],
+    [
+     "<g>παρά, z dat.</g>",
+     "przy, u"
+    ],
+    [
+     "<g>παρά, z acc.</g>",
+     "obok"
+    ],
+    [
+     "<g>παραλαμβάνω</g>",
+     "przyjmuję, zabieram ze sobą"
+    ],
+    [
+     "<g>σύν, z dat.</g>",
+     "z"
+    ],
+    [
+     "<g>συνάγω</g>",
+     "zgromadzam"
+    ],
+    [
+     "<g>τότε</g>",
+     "wtedy"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XI (s. 64). Uwagi oryginału: ἀποστέλλω „posyłam z poleceniem” (πέμπω jest ogólnym czasownikiem „posyłam”); βαίνω samo nie występuje w NT, lecz złożenia z różnymi przyimkami są niezmiernie częste; κατά ma w NT wiele znaczeń (pierwotnie „w dół”); μέν … δέ używa się w kontrastach, μέν często najlepiej zostawić bez przekładu, a δέ oddać przez „lecz”; σύν jest bliskim synonimem μετά z gen.",
+   "s": 74
+  },
+  {
+   "t": "p",
+   "x": "<b>122.</b> W czasie teraźniejszym nie ma w greckim osobnej formy czasownika wskazującej czynność trwającą — nie ma różnicy między „rozwiązuję” a „rozwiązuję właśnie”. Ale w czasie przeszłym rozróżnienie jest dokonywane jeszcze ostrzej niż w polskim.",
+   "s": 75
+  },
+  {
+   "t": "p",
+   "x": "Czas, który w trybie oznajmującym jest używany jako zwykły czas przeszły, nazywa się <i>aorystem</i>. Będzie on omówiony w Lekcji XIV. Czas oznaczający czynność trwającą w czasie przeszłym nazywa się <i>imperfectum</i> (niedokonanym).",
+   "s": 75
+  },
+  {
+   "t": "p",
+   "x": "Aoryst czynny oznajmujący od <g>λύω</g> znaczy „rozwiązałem” itd., natomiast imperfectum czynne oznajmujące znaczy „rozwiązywałem” itd. To rozróżnienie należy uważnie obserwować.",
+   "s": 75
+  },
+  {
+   "t": "p",
+   "x": "<b>123.</b> Imperfectum czynne oznajmujące od <g>λύω</g> jest następujące:",
+   "s": 75
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>ἔλυον</g> — rozwiązywałem",
+     "<g>ἐλύομεν</g> — rozwiązywaliśmy"
+    ],
+    [
+     "2.",
+     "<g>ἔλυες</g> — rozwiązywałeś",
+     "<g>ἐλύετε</g> — rozwiązywaliście"
+    ],
+    [
+     "3.",
+     "<g>ἔλυε(ν)</g> — rozwiązywał",
+     "<g>ἔλυον</g> — rozwiązywali"
+    ]
+   ],
+   "opis": "Paradygmat: imperfectum czynne od λύω (s. 65).",
+   "s": 75
+  },
+  {
+   "t": "p",
+   "x": "<b>124.</b> Imperfectum oznajmujące, podobnie jak oznajmujące innych czasów <i>wtórnych</i> (zob. §20, przypis), umieszcza na początku tematu czasownika <i>augment</i>.",
+   "s": 75
+  },
+  {
+   "t": "p",
+   "x": "<b>125.</b> W czasownikach zaczynających się od spółgłoski augment polega na przedrostku <g>ἐ-</g> dołączonym do tematu.",
+   "s": 75
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>ἔλυον</g>, „rozwiązywałem”; <g>ἐγίνωσκον</g>, „znałem”.",
+   "s": 75
+  },
+  {
+   "t": "p",
+   "x": "<b>126.</b> W czasownikach zaczynających się od samogłoski augment polega na wydłużeniu tej samogłoski. Ale <g>α</g> wydłuża się nie na długie <g>α</g>, lecz na <g>η</g>.",
+   "s": 75
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: imperfectum od <g>ἐγείρω</g> to <g>ἤγειρον</g>; od <g>ἀκούω</g> — <g>ἤκουον</g>; od <g>αἴρω</g> — <g>ἦρον</g>.",
+   "s": 75
+  },
+  {
+   "t": "p",
+   "x": "<b>127.</b> Końcówki osobowe strony czynnej czasów <i>wtórnych</i> są następujące:",
+   "s": 76
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>-ν</g>",
+     "<g>-μεν</g>"
+    ],
+    [
+     "2.",
+     "<g>-ς</g>",
+     "<g>-τε</g>"
+    ],
+    [
+     "3.",
+     "brak",
+     "<g>-ν</g> (lub <g>-σαν</g>)"
+    ]
+   ],
+   "opis": "Końcówki osobowe czasów wtórnych, strona czynna (s. 66).",
+   "s": 76
+  },
+  {
+   "t": "p",
+   "x": "<b>128.</b> Samogłoska zmienna (stojąca między tematem a końcówkami osobowymi) jest w imperfectum, tak jak w czasie teraźniejszym, <g>ο</g> przed <g>μ</g> i <g>ν</g> oraz <g>ε</g> przed innymi literami.",
+   "s": 76
+  },
+  {
+   "t": "p",
+   "x": "<b>129.</b> Trzecia osoba liczby pojedynczej, <g>ἔλυε(ν)</g>, ma ruchome <g>ν</g> (w warunkach wymienionych w §44).",
+   "s": 76
+  },
+  {
+   "t": "p",
+   "x": "<b>130.</b> Zauważmy, że pierwsza osoba liczby pojedynczej i trzecia osoba liczby mnogiej mają tę samą formę. Tylko kontekst może rozstrzygnąć, czy <g>ἔλυον</g> znaczy „rozwiązywałem”, czy „rozwiązywali”.",
+   "s": 76
+  },
+  {
+   "t": "nagl",
+   "x": "Augment czasowników złożonych"
+  },
+  {
+   "t": "p",
+   "x": "<b>131.</b> W czasownikach złożonych (zob. §117) augment stoi po przyimku i przed tematem. Jeśli przyimek kończy się samogłoską, samogłoska ta jest zwykle odrzucana zarówno przed czasownikiem zaczynającym się od samogłoski, jak i przed augmentem.",
+   "s": 76
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: imperfectum od <g>ἐκβάλλω</g> to <g>ἐξέβαλλον</g>; od <g>ἀποκτείνω</g> — <g>ἀπέκτεινον</g>; od <g>ἀπάγω</g> — <g>ἀπῆγον</g>.",
+   "s": 76
+  },
+  {
+   "t": "p",
+   "x": "<b>132.</b> Należy zauważyć, że akcent nie cofa się poza augment. Tak więc <g>ἀπῆγον</g> jest poprawne, nie <g>ἄπηγον</g>.",
+   "s": 76
+  },
+  {
+   "t": "nagl",
+   "x": "133. Imperfectum oznajmujące od εἰμί"
+  },
+  {
+   "t": "p",
+   "x": "Imperfectum oznajmujące od <g>εἰμί</g> jest następujące:",
+   "s": 76
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>ἤμην</g> — byłem",
+     "<g>ἦμεν</g> — byliśmy"
+    ],
+    [
+     "2.",
+     "<g>ἦς</g> — byłeś",
+     "<g>ἦτε</g> — byliście"
+    ],
+    [
+     "3.",
+     "<g>ἦν</g> — był",
+     "<g>ἦσαν</g> — byli"
+    ]
+   ],
+   "opis": "Paradygmat: imperfectum od εἰμί (s. 66).",
+   "s": 76
+  },
+  {
+   "t": "nagl",
+   "x": "134. Akcent ἔστι(ν)"
+  },
+  {
+   "t": "p",
+   "x": "Po <g>οὐκ</g> i pewnych innych wyrazach trzecia osoba liczby pojedynczej czasu teraźniejszego oznajmującego od <g>εἰμί</g> ma akcent na pierwszej sylabie. Nie dotyczy to innych form <g>εἰμί</g>. Tak więc <g>οὐκ ἔστιν</g>, ale <g>οὐκ ἐσμέν</g> itd.",
+   "s": 77
+  },
+  {
+   "t": "nagl",
+   "x": "135. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 77
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>ἠκούομεν τῆς φωνῆς αὐτοῦ ἐν ἐκείναις ταῖς ἡμέραις, νῦν δὲ οὐκέτι ἀκούομεν αὐτῆς.</g>",
+    "2. <g>ὁ δὲ μαθητὴς τοῦ κυρίου ἔλεγε παραβολὴν τοῖς ἀδελφοῖς αὐτοῦ.</g>",
+    "3. <g>ἀπέκτεινον οἱ δοῦλοι τὰ τέκνα σὺν τοῖς μαθηταῖς.</g>",
+    "4. <g>τότε μὲν κατέβαινον εἰς τὸν οἶκον, νῦν δὲ οὐκέτι καταβαίνω.</g>",
+    "5. <g>παρελαμβάνετε τὸν ἄρτον παρὰ τῶν δούλων καὶ ἠσθίετε αὐτόν.</g>",
+    "6. <g>διὰ τὴν ἀλήθειαν ἀπέθνῃσκον οἱ μαθηταὶ ἐν ταῖς ἡμέραις ἐκείναις.</g>",
+    "7. <g>συνήγαγεν οὗτος ὁ ἀπόστολος εἰς τὴν ἐκκλησίαν τοὺς μαθητὰς τοῦ κυρίου ἡμῶν.</g>",
+    "8. <g>νῦν μὲν διδασκόμεθα ὑπὸ τῶν ἀποστόλων, τότε δὲ ἐδιδάσκομεν ἡμεῖς τὴν ἐκκλησίαν.</g>",
+    "9. <g>ὁ κύριος ἡμῶν ἦρε τὰς ἁμαρτίας ἡμῶν.</g>",
+    "10. <g>τότε μὲν ἀνέβαινον εἰς τὸ ἱερόν, νῦν δὲ οὐκέτι ἀναβαίνουσιν.</g>",
+    "11. <g>πονηροὶ ἦτε, ἀγαθοὶ δὲ ἐστέ.</g>",
+    "12. <g>ὑμεῖς μέν ἐστε ἀγαθοί, ἡμεῖς δέ ἐσμεν πονηροί.</g>",
+    "13. <g>τότε ἤμην ἐν τῷ ἱερῷ καὶ ἐδίδασκέ με ὁ κύριος.</g>",
+    "14. <g>λέγομεν ὑμῖν ὅτι ἐν τῷ οἴκῳ ὑμῶν ἦμεν.</g>",
+    "15. <g>ἐξέβαλλες αὐτοὺς ἐκ τοῦ ἱεροῦ.</g>",
+    "16. <g>ἀπέστελλον οἱ ἄνθρωποι τοὺς δούλους αὐτῶν πρός με.</g>",
+    "17. <g>ὁ κύριος ἀπέστελλεν ἀγγέλους πρὸς ἡμᾶς.</g>",
+    "18. <g>ἐν τῷ κόσμῳ ἦν καὶ ὁ κόσμος οὐκ ἔβλεπεν αὐτόν.</g>",
+    "19. <g>δοῦλος ἦς τοῦ πονηροῦ, ἀλλὰ νῦν οὐκέτι εἶ δοῦλος.</g>",
+    "20. <g>τοῦτό ἐστι τὸ δῶρον τοῦ ἀνθρώπου, καλὸν δὲ οὐκ ἔστιν.</g>"
+   ],
+   "s": 77
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 77
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. The servant was saying these words against them.",
+    "2. According to the word of the apostle, they were going up into the temple.",
+    "3. The Lord was in His temple.",
+    "4. They were killing our children.",
+    "5. Ye were dying in those days on account of the kingdom of God.",
+    "6. Thou wast taking away the sins of Thy disciples.",
+    "7. The prophet was sending the same servants into the small house.",
+    "8. We are no longer sinners, because we are being saved by the Lord from the sin of our hearts.",
+    "9. I was receiving this bread from the apostle's servants.",
+    "10. Then he was writing these things to his brethren.",
+    "11. In that hour we were in the desert with the Lord.",
+    "12. They are good, but they were evil.",
+    "13. Thou wast good, but we were sinners.",
+    "14. Then I was a servant, but now I am a son.",
+    "15. The sons of the prophets were gathering these things together into the temple.",
+    "16. Now I am being sent by the Lord to the children of the disciples, but then I was sending the righteous men into the desert."
+   ],
+   "s": 78
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się czas oznaczający czynność trwającą w przeszłości?",
+   "opcje": [
+    "imperfectum",
+    "aoryst",
+    "perfectum"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy imperfectum <g>ἔλυον</g>?",
+   "opcje": [
+    "rozwiązywałem (lub: rozwiązywali)",
+    "rozwiązałem",
+    "rozwiązuję"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co to jest augment?",
+   "opcje": [
+    "przedrostek/wydłużenie samogłoski na początku tematu w czasach wtórnych",
+    "końcówka osobowa",
+    "przyimek"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest augment w czasownikach zaczynających się spółgłoską?",
+   "opcje": [
+    "<g>ἐ-</g>",
+    "<g>η-</g>",
+    "<g>ο-</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co się dzieje z samogłoską czasownika zaczynającego się samogłoską?",
+   "opcje": [
+    "wydłuża się (α → η)",
+    "zanika",
+    "podwaja się"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest imperfectum od <g>ἀκούω</g> (1. os. lp)?",
+   "opcje": [
+    "<g>ἤκουον</g>",
+    "<g>ἔκουον</g>",
+    "<g>ἀκούον</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest imperfectum od <g>ἐγείρω</g> (1. os. lp)?",
+   "opcje": [
+    "<g>ἤγειρον</g>",
+    "<g>ἔγειρον</g>",
+    "<g>ἐγείρον</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest imperfectum od <g>αἴρω</g> (1. os. lp)?",
+   "opcje": [
+    "<g>ἦρον</g>",
+    "<g>ἔρον</g>",
+    "<g>αἶρον</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie są końcówki osobowe czynne czasów wtórnych (lp 1–3)?",
+   "opcje": [
+    "<g>-ν, -ς, (brak)</g>",
+    "<g>-ω, -εις, -ει</g>",
+    "<g>-μι, -σι, -τι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie są końcówki osobowe czynne czasów wtórnych (lm 1–3)?",
+   "opcje": [
+    "<g>-μεν, -τε, -ν (-σαν)</g>",
+    "<g>-ομεν, -ετε, -ουσι</g>",
+    "<g>-μεθα, -σθε, -ντο</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Która forma ma ruchome <g>ν</g> w imperfectum czynnym?",
+   "opcje": [
+    "3. os. lp <g>ἔλυε(ν)</g>",
+    "1. os. lp",
+    "2. os. lm"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które formy imperfectum czynnego są takie same?",
+   "opcje": [
+    "1. os. lp i 3. os. lm",
+    "2. os. lp i 2. os. lm",
+    "3. os. lp i 3. os. lm"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest imperfectum od <g>ἐκβάλλω</g>?",
+   "opcje": [
+    "<g>ἐξέβαλλον</g>",
+    "<g>ἐκέβαλλον</g>",
+    "<g>ἔκβαλλον</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest imperfectum od <g>ἀπάγω</g> (1. os. lp)?",
+   "opcje": [
+    "<g>ἀπῆγον</g>",
+    "<g>ἄπηγον</g>",
+    "<g>ἀπάγον</g>"
+   ],
+   "ok": 0,
+   "wyj": "Akcent nie cofa się poza augment."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἦν</g>?",
+   "opcje": [
+    "był",
+    "jest",
+    "będzie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἦτε</g>?",
+   "opcje": [
+    "byliście",
+    "jesteście",
+    "byliśmy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἤμην</g>?",
+   "opcje": [
+    "byłem",
+    "jestem",
+    "był"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka forma <g>εἰμί</g> ma akcent na 1. sylabie po <g>οὐκ</g>?",
+   "opcje": [
+    "<g>οὐκ ἔστιν</g>",
+    "<g>οὐκ ἐσμέν</g>",
+    "<g>οὐκ ἐστέ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>μέν … δέ</g>?",
+   "opcje": [
+    "z jednej strony … z drugiej",
+    "zarówno … jak i",
+    "ani … ani"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>κατά</g> z dopełniaczem?",
+   "opcje": [
+    "przeciwko",
+    "według",
+    "przez"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>κατά</g> z biernikiem?",
+   "opcje": [
+    "według",
+    "przeciwko",
+    "pod"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>σύν</g> z celownikiem?",
+   "opcje": [
+    "z",
+    "po",
+    "przeciwko"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.3) Zapisz po grecku: „The Lord was in His temple.”",
+   "odp": [
+    "ὁ κύριος ἦν ἐν τῷ ἱερῷ αὐτοῦ"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.4) Zapisz po grecku: „They were killing our children.”",
+   "odp": [
+    "ἀπέκτεινον τὰ τέκνα ἡμῶν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.13) Zapisz po grecku: „Thou wast good, but we were sinners.”",
+   "odp": [
+    "ἀγαθὸς ἦς, ἡμεῖς δὲ ἁμαρτωλοὶ ἦμεν",
+    "ἀγαθὸς ἦς, ἁμαρτωλοὶ δὲ ἦμεν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.14) Zapisz po grecku: „Then I was a servant, but now I am a son.”",
+   "odp": [
+    "τότε δοῦλος ἤμην, νῦν δὲ υἱός εἰμι",
+    "τότε μὲν δοῦλος ἤμην, νῦν δὲ υἱός εἰμι"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „we were loosing”.",
+   "odp": [
+    "ἐλύομεν"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy imperfectum od λύω.",
+   "pary": [
+    [
+     "<g>ἔλυον</g>",
+     "1. lp"
+    ],
+    [
+     "<g>ἔλυες</g>",
+     "2. lp"
+    ],
+    [
+     "<g>ἔλυε</g>",
+     "3. lp"
+    ],
+    [
+     "<g>ἐλύομεν</g>",
+     "1. lm"
+    ],
+    [
+     "<g>ἐλύετε</g>",
+     "2. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy imperfectum od εἰμί.",
+   "pary": [
+    [
+     "<g>ἤμην</g>",
+     "byłem"
+    ],
+    [
+     "<g>ἦς</g>",
+     "byłeś"
+    ],
+    [
+     "<g>ἦν</g>",
+     "był"
+    ],
+    [
+     "<g>ἦμεν</g>",
+     "byliśmy"
+    ],
+    [
+     "<g>ἦτε</g>",
+     "byliście"
+    ],
+    [
+     "<g>ἦσαν</g>",
+     "byli"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>αἴρω</g>",
+   "podnoszę, zabieram"
+  ],
+  [
+   "<g>ἀναβαίνω</g>",
+   "wstępuję (ἀνα- = w górę)"
+  ],
+  [
+   "<g>ἀποθνῄσκω</g>",
+   "umieram"
+  ],
+  [
+   "<g>ἀποκτείνω</g>",
+   "zabijam"
+  ],
+  [
+   "<g>ἀποστέλλω</g>",
+   "posyłam z poleceniem"
+  ],
+  [
+   "<g>ἄρτος, ὁ</g>",
+   "chleb, bochen"
+  ],
+  [
+   "<g>βαίνω</g>",
+   "idę"
+  ],
+  [
+   "<g>ἐσθίω</g>",
+   "jem"
+  ],
+  [
+   "<g>κατά, z gen.</g>",
+   "przeciwko"
+  ],
+  [
+   "<g>κατά, z acc.</g>",
+   "według"
+  ],
+  [
+   "<g>καταβαίνω</g>",
+   "schodzę"
+  ],
+  [
+   "<g>μέν … δέ</g>",
+   "z jednej strony … z drugiej"
+  ],
+  [
+   "<g>οὐκέτι</g>",
+   "już nie"
+  ],
+  [
+   "<g>παρά, z gen.</g>",
+   "od"
+  ],
+  [
+   "<g>παρά, z dat.</g>",
+   "przy, u"
+  ],
+  [
+   "<g>παρά, z acc.</g>",
+   "obok"
+  ],
+  [
+   "<g>παραλαμβάνω</g>",
+   "przyjmuję, zabieram ze sobą"
+  ],
+  [
+   "<g>σύν, z dat.</g>",
+   "z"
+  ],
+  [
+   "<g>συνάγω</g>",
+   "zgromadzam"
+  ],
+  [
+   "<g>τότε</g>",
+   "wtedy"
+  ]
+ ]
+}

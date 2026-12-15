@@ -1,0 +1,702 @@
+{
+ "id": "C05",
+ "par": "Lekcja XII",
+ "tytul": "Imperfectum medialne i bierne. Podmiot nijaki w liczbie mnogiej. Użycie καί i οὐδέ",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XII, s. 69–73",
+ "strony": [
+  79,
+  80,
+  81,
+  82,
+  83
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "136. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἀπέρχομαι, dep.</g>",
+     "odchodzę"
+    ],
+    [
+     "<g>βιβλίον, τό</g>",
+     "księga"
+    ],
+    [
+     "<g>δαιμόνιον, τό</g>",
+     "demon"
+    ],
+    [
+     "<g>δέχομαι, dep.</g>",
+     "przyjmuję"
+    ],
+    [
+     "<g>ἐκπορεύομαι, dep.</g>",
+     "wychodzę"
+    ],
+    [
+     "<g>ἔργον, τό</g>",
+     "dzieło, czyn"
+    ],
+    [
+     "<g>ἔτι, przysł.</g>",
+     "jeszcze, nadal"
+    ],
+    [
+     "<g>θάλασσα, ἡ</g>",
+     "jezioro, morze"
+    ],
+    [
+     "<g>καί, spój.</g>",
+     "i, także, nawet; καὶ … καί: zarówno … jak i"
+    ],
+    [
+     "<g>κατέρχομαι, dep.</g>",
+     "schodzę"
+    ],
+    [
+     "<g>οὐδέ, spój.</g>",
+     "i nie, ani, nawet nie; οὐδέ … οὐδέ: ani … ani"
+    ],
+    [
+     "<g>οὔπω, przysł.</g>",
+     "jeszcze nie"
+    ],
+    [
+     "<g>περί, z gen.</g>",
+     "o, dotyczący; z acc.: wokół"
+    ],
+    [
+     "<g>πλοῖον, τό</g>",
+     "łódź"
+    ],
+    [
+     "<g>συνέρχομαι, dep.</g>",
+     "schodzę się"
+    ],
+    [
+     "<g>ὑπέρ, z gen.</g>",
+     "w imieniu; z acc.: ponad"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XII (s. 69).",
+   "s": 79
+  },
+  {
+   "t": "p",
+   "x": "<b>137.</b> Podobnie jak w czasie teraźniejszym, tak i w imperfectum strony medialna i bierna mają tę samą formę.",
+   "s": 79
+  },
+  {
+   "t": "p",
+   "x": "<b>138.</b> Imperfectum medialne oznajmujące od <g>λύω</g> jest następujące:",
+   "s": 79
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>ἐλυόμην</g> — rozwiązywałem dla siebie",
+     "<g>ἐλυόμεθα</g> — rozwiązywaliśmy dla siebie"
+    ],
+    [
+     "2.",
+     "<g>ἐλύου</g> — rozwiązywałeś dla siebie",
+     "<g>ἐλύεσθε</g> — rozwiązywaliście dla siebie"
+    ],
+    [
+     "3.",
+     "<g>ἐλύετο</g> — rozwiązywał dla siebie",
+     "<g>ἐλύοντο</g> — rozwiązywali dla siebie"
+    ]
+   ],
+   "opis": "Paradygmat: imperfectum medialne od λύω (s. 69).",
+   "s": 79
+  },
+  {
+   "t": "p",
+   "x": "<b>139.</b> Końcówki osobowe medium w czasach wtórnych są następujące:",
+   "s": 80
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>-μην</g>",
+     "<g>-μεθα</g>"
+    ],
+    [
+     "2.",
+     "<g>-σο</g>",
+     "<g>-σθε</g>"
+    ],
+    [
+     "3.",
+     "<g>-το</g>",
+     "<g>-ντο</g>"
+    ]
+   ],
+   "opis": "Końcówki osobowe medium czasów wtórnych (s. 70).",
+   "s": 80
+  },
+  {
+   "t": "p",
+   "x": "<b>140.</b> Samogłoska zmienna jest, jak w czynnym imperfectum i we wszystkich trzech stronach czasu teraźniejszego, <g>ο</g> przed <g>μ</g> i <g>ν</g> oraz <g>ε</g> przed innymi literami.",
+   "s": 80
+  },
+  {
+   "t": "p",
+   "x": "<b>141.</b> W drugiej osobie liczby pojedynczej <g>ἐλύου</g> jest formą skróconą zamiast pierwotnego <g>ἐλύεσο</g>.",
+   "s": 80
+  },
+  {
+   "t": "p",
+   "x": "<b>142.</b> Należy starannie wymawiać wyraźnie zarówno długą samogłoskę w ultimie formy <g>ἐλυόμην</g>, jak i akcent na penulcie.",
+   "s": 80
+  },
+  {
+   "t": "p",
+   "x": "<b>143.</b> Imperfectum bierne oznajmujące od <g>λύω</g> jest następujące:",
+   "s": 80
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>ἐλυόμην</g> — byłem rozwiązywany",
+     "<g>ἐλυόμεθα</g> — byliśmy rozwiązywani"
+    ],
+    [
+     "2.",
+     "<g>ἐλύου</g> — byłeś rozwiązywany",
+     "<g>ἐλύεσθε</g> — byliście rozwiązywani"
+    ],
+    [
+     "3.",
+     "<g>ἐλύετο</g> — był rozwiązywany",
+     "<g>ἐλύοντο</g> — byli rozwiązywani"
+    ]
+   ],
+   "opis": "Paradygmat: imperfectum bierne od λύω (s. 70).",
+   "s": 80
+  },
+  {
+   "t": "p",
+   "x": "<b>144.</b> Czasowniki, które w czasie teraźniejszym są deponentne, są deponentne także w imperfectum.",
+   "s": 80
+  },
+  {
+   "t": "p",
+   "x": "Przykład: imperfectum oznajmujące od <g>ἔρχομαι</g>, „przychodzę”, to <g>ἠρχόμην</g>, „przychodziłem”.",
+   "s": 80
+  },
+  {
+   "t": "nagl",
+   "x": "145. Podmiot rodzaju nijakiego w liczbie mnogiej"
+  },
+  {
+   "t": "p",
+   "x": "Podmiot rodzaju nijakiego w liczbie mnogiej może mieć swój czasownik w liczbie pojedynczej.",
+   "s": 80
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>τὰ δαιμόνια ἐξέρχεται</g>, „demony wychodzą”; <g>ταῦτά ἐστι τὰ καλὰ δῶρα</g>, „to są dobre dary”.",
+   "s": 80
+  },
+  {
+   "t": "p",
+   "x": "Ten dziwny idiom nie jest jednak w żadnym razie niezmienny w greckim Nowego Testamentu; podmiot nijaki w liczbie mnogiej często ma czasownik w liczbie mnogiej, jak każdy inny czasownik w liczbie mnogiej.",
+   "s": 81
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>τὰ τέκνα σῴζονται</g>, „dzieci są zbawiane”.",
+   "s": 81
+  },
+  {
+   "t": "nagl",
+   "x": "Użycie καί i οὐδέ"
+  },
+  {
+   "t": "p",
+   "x": "<b>146.</b> Proste łączące użycie <g>καί</g>, w którym znaczy „i”, było już omówione. Ale <g>καί</g> ma także inne użycia. Często znaczy „także” albo „nawet”. Gdy jest tak użyte, stoi przed wyrazem, z którym jest logicznie związane. W przypadku „także” szyk polski jest odwrotny do greckiego; w przypadku „nawet” jest taki sam jak grecki.",
+   "s": 81
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>τοῦτο δὲ καὶ ἐγὼ λέγω</g>, „ale to ja także mówię”; <g>γινώσκουσι καὶ τὰ τέκνα τὸν νόμον</g>, „nawet dzieci znają prawo”.",
+   "s": 81
+  },
+  {
+   "t": "p",
+   "x": "<b>147.</b> <g>οὐδέ</g>, podobnie jak <g>καί</g>, jest często po prostu łączące i znaczy „i nie” albo „ani”. Ale podobnie jak <g>καί</g> ma inne użycia. Często znaczy „nawet nie”.",
+   "s": 81
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>τοῦτο δὲ οὐ λέγω ἐγὼ οὐδὲ λέγουσιν αὐτὸ οἱ ἄλλοι</g>, „ale tego ja nie mówię, ani inni tego nie mówią” (proste łączące użycie <g>οὐδέ</g>); <g>τὴν δόξαν τοῦ θεοῦ βλέπουσιν οὐδὲ οἱ μαθηταί</g>, „nawet uczniowie nie widzą chwały Bożej”.",
+   "s": 81
+  },
+  {
+   "t": "p",
+   "x": "<b>148.</b> Wreszcie <g>καὶ … καί</g> i <g>οὐδέ … οὐδέ</g> są używane korelatywnie i znaczą odpowiednio „zarówno … jak i” oraz „ani … ani”.",
+   "s": 81
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>τοῦτο λέγουσιν καὶ οἱ ἀπόστολοι καὶ οἱ δοῦλοι</g>, „zarówno apostołowie, jak i słudzy to mówią”; (2) <g>τοῦτο λέγουσιν οὐδὲ οἱ ἀπόστολοι οὐδὲ οἱ δοῦλοι</g>, „ani apostołowie, ani słudzy tego nie mówią”.",
+   "s": 81
+  },
+  {
+   "t": "nagl",
+   "x": "149. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 82
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>ἐγράφοντο οὗτοι οἱ λόγοι ἐν βιβλίῳ.</g>",
+    "2. <g>ἐδιδασκόμην ὑπ' αὐτοῦ ἐκ τῶν βιβλίων τῶν προφητῶν.</g>",
+    "3. <g>ἐν ἐκείναις ταῖς ἡμέραις καὶ ἐδιδασκόμεθα ὑπ' αὐτοῦ καὶ ἐδιδάσκομεν τοὺς ἄλλους, ἀλλὰ νῦν οὐδὲ διδασκόμεθα οὐδὲ διδάσκομεν.</g>",
+    "4. <g>ἀπήρχοντο οἱ ἁμαρτωλοὶ πρὸς τὴν θάλασσαν.</g>",
+    "5. <g>ἐξεπορεύετο πρὸς αὐτὸν ἡ ἐκκλησία, ἀλλὰ νῦν οὐκέτι ἐκπορεύεται.</g>",
+    "6. <g>οὔπω βλέπομεν τὸν κύριον ἐν τῇ δόξῃ αὐτοῦ, ἀλλὰ ἐδιδασκόμεθα ὑπ' αὐτοῦ καὶ ἐν ταῖς ἡμέραις ταῖς κακαῖς.</g>",
+    "7. <g>ἐλέγετο ἐν τῷ ἱερῷ καλὸς λόγος περὶ τούτου τοῦ ἀποστόλου.</g>",
+    "8. <g>περὶ αὐτὸν ἐβλέπετο ἡ δόξα αὐτοῦ.</g>",
+    "9. <g>ἐφέρετο τὰ δῶρα καὶ πρὸς τοὺς πονηρούς.</g>",
+    "10. <g>ἐδέχου τὰ βιβλία ἀπὸ τῶν προφητῶν.</g>",
+    "11. <g>συνήρχοντο οἱ μαθηταὶ πρὸς τοῦτον.</g>",
+    "12. <g>τὰ ἔργα τοῦ πονηροῦ πονηρά ἐστιν.</g>",
+    "13. <g>οὐδὲ αὐτὸς πονηρὸς οὐδὲ τὰ ἔργα πονηρά.</g>",
+    "14. <g>ὑπὲρ τῆς ἐκκλησίας αὐτοῦ ἀπέθνῃσκεν ὁ κύριος.</g>",
+    "15. <g>οὐκ ἔστιν μαθητὴς ὑπὲρ τὸν διδάσκαλον αὐτοῦ οὐδὲ δοῦλος ὑπὲρ τὸν κύριον αὐτοῦ.</g>",
+    "16. <g>ἐν τῷ πλοίῳ ἤγον πρὸς τὸν κύριον διὰ τῆς θαλάσσης.</g>",
+    "17. <g>ἐξήρχεσθε ἐκ τῶν οἴκων ὑμῶν.</g>",
+    "18. <g>ταῦτα τὰ δαιμόνια ἐξήρχετο διὰ τοῦ λόγου αὐτοῦ.</g>",
+    "19. <g>ἠκούοντο καὶ ἤκουον· ἀκούονται καὶ ἀκούουσιν.</g>",
+    "20. <g>ἠρχόμην πρὸς τὸν κύριον, ἤγον δὲ καὶ τοὺς ἄλλους.</g>"
+   ],
+   "s": 82
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 82
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. Those words were being heard by the same apostle, but now they are no longer being heard.",
+    "2. These books were being written by him in behalf of his servants.",
+    "3. I was not yet being taught by this man, but I was leading the others to him.",
+    "4. Ye are not above me nor am I above you.",
+    "5. Thou wast sending others to him and wast being sent by him to others.",
+    "6. The demons were going out of the children.",
+    "7. Ye were coming in and going out in the church.",
+    "8. We were not yet going away to the sinners, but were still hearing the voice of the apostle and were being taught concerning the Lord out of the books of the prophets.",
+    "9. They were going down to the sea and were going through it in boats.",
+    "10. Neither the evil nor the good were answering the Lord.",
+    "11. We were both seeing and hearing these disciples.",
+    "12. Thou wast being saved by the word of the Lord.",
+    "13. Not by your works but by the Lord were ye being saved from your sins.",
+    "14. Not even the good are saved by works.",
+    "15. Through the word of the Lord we were becoming good disciples.",
+    "16. Thou wast not dying in behalf of him, but he was dying in behalf of thee."
+   ],
+   "s": 83
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Czy imperfectum medialne i bierne mają tę samą formę?",
+   "opcje": [
+    "tak",
+    "nie",
+    "tylko w 3. os."
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie są końcówki medium czasów wtórnych (lp 1–3)?",
+   "opcje": [
+    "<g>-μην, -σο, -το</g>",
+    "<g>-μαι, -σαι, -ται</g>",
+    "<g>-ν, -ς, brak</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie są końcówki medium czasów wtórnych (lm 1–3)?",
+   "opcje": [
+    "<g>-μεθα, -σθε, -ντο</g>",
+    "<g>-μεν, -τε, -ν</g>",
+    "<g>-μεθα, -σθε, -νται</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 2. os. lp imperfectum medialnego/biernego od <g>λύω</g>?",
+   "opcje": [
+    "<g>ἐλύου</g>",
+    "<g>ἐλύετο</g>",
+    "<g>ἐλύεσθε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lp imperfectum medialnego/biernego od <g>λύω</g>?",
+   "opcje": [
+    "<g>ἐλύετο</g>",
+    "<g>ἐλύοντο</g>",
+    "<g>ἔλυε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 1. os. lp imperfectum medialnego/biernego od <g>λύω</g>?",
+   "opcje": [
+    "<g>ἐλυόμην</g>",
+    "<g>ἐλυόμεθα</g>",
+    "<g>ἔλυον</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lm imperfectum medialnego/biernego od <g>λύω</g>?",
+   "opcje": [
+    "<g>ἐλύοντο</g>",
+    "<g>ἐλύετο</g>",
+    "<g>ἔλυον</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy czasowniki deponentne w czasie teraźniejszym są deponentne w imperfectum?",
+   "opcje": [
+    "tak",
+    "nie",
+    "tylko część"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest imperfectum od <g>ἔρχομαι</g> (1. os. lp)?",
+   "opcje": [
+    "<g>ἠρχόμην</g>",
+    "<g>ἔρχομην</g>",
+    "<g>ἐρχόμην</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak zachowuje się czasownik przy podmiocie nijakim w lm?",
+   "opcje": [
+    "często stoi w liczbie pojedynczej",
+    "zawsze w liczbie mnogiej",
+    "nie ma formy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>τὰ δαιμόνια ἐξέρχεται</g>?",
+   "opcje": [
+    "demony wychodzą",
+    "demon wychodzi",
+    "demon wchodzi"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>καί</g> przed wyrazem w funkcji „nawet”?",
+   "opcje": [
+    "nawet",
+    "i nie",
+    "lecz"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>οὐδέ</g> w prostym użyciu łączącym?",
+   "opcje": [
+    "i nie, ani",
+    "i",
+    "lecz"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>οὐδέ … οὐδέ</g>?",
+   "opcje": [
+    "ani … ani",
+    "zarówno … jak i",
+    "z jednej strony … z drugiej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>καὶ … καί</g>?",
+   "opcje": [
+    "zarówno … jak i",
+    "ani … ani",
+    "nie … lecz"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὑπέρ</g> z dopełniaczem?",
+   "opcje": [
+    "w imieniu, za",
+    "ponad",
+    "pod"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>περί</g> z dopełniaczem?",
+   "opcje": [
+    "o, dotyczący",
+    "wokół",
+    "przez"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>οὔπω</g>?",
+   "opcje": [
+    "jeszcze nie",
+    "już nie",
+    "jeszcze"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἔτι</g>?",
+   "opcje": [
+    "jeszcze, nadal",
+    "już nie",
+    "wtedy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.6) Zapisz po grecku: „The demons were going out of the children.”",
+   "odp": [
+    "τὰ δαιμόνια ἐξήρχετο ἐκ τῶν τέκνων",
+    "τὰ δαιμόνια ἐξήρχοντο ἐκ τῶν τέκνων"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.10) Zapisz po grecku: „Neither the evil nor the good were answering the Lord.”",
+   "odp": [
+    "οὐδὲ οἱ πονηροὶ οὐδὲ οἱ ἀγαθοὶ ἀπεκρίνοντο τῷ κυρίῳ"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.12) Zapisz po grecku: „Thou wast being saved by the word of the Lord.”",
+   "odp": [
+    "ἐσῴζου ὑπὸ τοῦ λόγου τοῦ κυρίου",
+    "ἐσώζου ὑπὸ τοῦ λόγου τοῦ κυρίου",
+    "ἐσῴζου τῷ λόγῳ τοῦ κυρίου"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „we were being taught”.",
+   "odp": [
+    "ἐδιδασκόμεθα"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy imperfectum medialnego/biernego od λύω.",
+   "pary": [
+    [
+     "<g>ἐλυόμην</g>",
+     "1. lp"
+    ],
+    [
+     "<g>ἐλύου</g>",
+     "2. lp"
+    ],
+    [
+     "<g>ἐλύετο</g>",
+     "3. lp"
+    ],
+    [
+     "<g>ἐλυόμεθα</g>",
+     "1. lm"
+    ],
+    [
+     "<g>ἐλύεσθε</g>",
+     "2. lm"
+    ],
+    [
+     "<g>ἐλύοντο</g>",
+     "3. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj słownictwo.",
+   "pary": [
+    [
+     "<g>βιβλίον</g>",
+     "księga"
+    ],
+    [
+     "<g>δαιμόνιον</g>",
+     "demon"
+    ],
+    [
+     "<g>ἔργον</g>",
+     "dzieło"
+    ],
+    [
+     "<g>θάλασσα</g>",
+     "morze, jezioro"
+    ],
+    [
+     "<g>πλοῖον</g>",
+     "łódź"
+    ],
+    [
+     "<g>δέχομαι</g>",
+     "przyjmuję"
+    ],
+    [
+     "<g>ἀπέρχομαι</g>",
+     "odchodzę"
+    ],
+    [
+     "<g>συνέρχομαι</g>",
+     "schodzę się"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἀπέρχομαι, dep.</g>",
+   "odchodzę"
+  ],
+  [
+   "<g>βιβλίον, τό</g>",
+   "księga"
+  ],
+  [
+   "<g>δαιμόνιον, τό</g>",
+   "demon"
+  ],
+  [
+   "<g>δέχομαι, dep.</g>",
+   "przyjmuję"
+  ],
+  [
+   "<g>ἐκπορεύομαι, dep.</g>",
+   "wychodzę"
+  ],
+  [
+   "<g>ἔργον, τό</g>",
+   "dzieło, czyn"
+  ],
+  [
+   "<g>ἔτι, przysł.</g>",
+   "jeszcze, nadal"
+  ],
+  [
+   "<g>θάλασσα, ἡ</g>",
+   "jezioro, morze"
+  ],
+  [
+   "<g>καί, spój.</g>",
+   "i, także, nawet; καὶ … καί: zarówno … jak i"
+  ],
+  [
+   "<g>κατέρχομαι, dep.</g>",
+   "schodzę"
+  ],
+  [
+   "<g>οὐδέ, spój.</g>",
+   "i nie, ani, nawet nie; οὐδέ … οὐδέ: ani … ani"
+  ],
+  [
+   "<g>οὔπω, przysł.</g>",
+   "jeszcze nie"
+  ],
+  [
+   "<g>περί, z gen.</g>",
+   "o, dotyczący; z acc.: wokół"
+  ],
+  [
+   "<g>πλοῖον, τό</g>",
+   "łódź"
+  ],
+  [
+   "<g>συνέρχομαι, dep.</g>",
+   "schodzę się"
+  ],
+  [
+   "<g>ὑπέρ, z gen.</g>",
+   "w imieniu; z acc.: ponad"
+  ]
+ ]
+}

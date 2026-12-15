@@ -1,0 +1,839 @@
+{
+ "id": "E02",
+ "par": "Lekcja XVIII",
+ "tytul": "Imiesłowy czasu teraźniejszego. Użycie imiesłowów",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XVIII, s. 102–112",
+ "strony": [
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "225. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>προσέρχομαι, dep.</g>",
+     "przychodzę do, idę do (z celownikiem)"
+    ],
+    [
+     "<g>ὤν, οὖσα, ὄν</g>",
+     "będący; imiesłów czasu teraźniejszego od εἰμί (deklinacja zob. §580)"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XVIII (s. 102).",
+   "s": 112
+  },
+  {
+   "t": "p",
+   "x": "<b>226.</b> Deklinacja <g>λύων, λύουσα, λῦον</g>, „rozwiązujący”, imiesłowu czasu teraźniejszego strony czynnej od <g>λύω</g>, jest następująca:",
+   "s": 112
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Rodzaj męski",
+    "Rodzaj żeński",
+    "Rodzaj nijaki"
+   ],
+   "w": [
+    [
+     "lp N.V.",
+     "<g>λύων</g>",
+     "<g>λύουσα</g>",
+     "<g>λῦον</g>"
+    ],
+    [
+     "G.",
+     "<g>λύοντος</g>",
+     "<g>λυούσης</g>",
+     "<g>λύοντος</g>"
+    ],
+    [
+     "D.",
+     "<g>λύοντι</g>",
+     "<g>λυούσῃ</g>",
+     "<g>λύοντι</g>"
+    ],
+    [
+     "A.",
+     "<g>λύοντα</g>",
+     "<g>λύουσαν</g>",
+     "<g>λῦον</g>"
+    ],
+    [
+     "lm N.V.",
+     "<g>λύοντες</g>",
+     "<g>λύουσαι</g>",
+     "<g>λύοντα</g>"
+    ],
+    [
+     "G.",
+     "<g>λυόντων</g>",
+     "<g>λυουσῶν</g>",
+     "<g>λυόντων</g>"
+    ],
+    [
+     "D.",
+     "<g>λύουσι(ν)</g>",
+     "<g>λυούσαις</g>",
+     "<g>λύουσι(ν)</g>"
+    ],
+    [
+     "A.",
+     "<g>λύοντας</g>",
+     "<g>λυούσας</g>",
+     "<g>λύοντα</g>"
+    ]
+   ],
+   "opis": "Imiesłów czasu teraźniejszego czynny od λύω (s. 102).",
+   "s": 112
+  },
+  {
+   "t": "p",
+   "x": "<b>227.</b> Deklinację tę, podobnie jak deklinacje innych przymiotników, należy uczyć się poziomo, a nie kolumnami. Zob. §61.",
+   "s": 112
+  },
+  {
+   "t": "p",
+   "x": "<b>228.</b> Zauważymy, że rodzaj męski i nijaki odmieniają się według deklinacji trzeciej (męski dokładnie jak <g>ἄρχων</g>), a żeński według deklinacji pierwszej (jak <g>δόξα</g>). Akcent w dopełniaczu liczby mnogiej rodzaju żeńskiego idzie za regułą <i>rzeczownikową</i> deklinacji pierwszej, nie przymiotnikową (zob. §§51, 62).",
+   "s": 112
+  },
+  {
+   "t": "p",
+   "x": "<b>229.</b> Pamiętamy, że w bierniku liczby mnogiej <g>α</g> w końcówce jest krótkie w deklinacji trzeciej, a długie w pierwszej.",
+   "s": 113
+  },
+  {
+   "t": "p",
+   "x": "<b>230.</b> Deklinacja <g>λυόμενος, η, ον</g>, „rozwiązujący dla siebie”, imiesłowu czasu teraźniejszego strony medialnej, oraz <g>λυόμενος, η, ον</g>, „rozwiązywany”, imiesłowu czasu teraźniejszego strony biernej od <g>λύω</g>, jest następująca:",
+   "s": 113
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Rodzaj męski",
+    "Rodzaj żeński",
+    "Rodzaj nijaki"
+   ],
+   "w": [
+    [
+     "lp N.V.",
+     "<g>λυόμενος</g>",
+     "<g>λυομένη</g>",
+     "<g>λυόμενον</g>"
+    ],
+    [
+     "G.",
+     "<g>λυομένου</g>",
+     "<g>λυομένης</g>",
+     "<g>λυομένου</g>"
+    ],
+    [
+     "D.",
+     "<g>λυομένῳ</g>",
+     "<g>λυομένῃ</g>",
+     "<g>λυομένῳ</g>"
+    ],
+    [
+     "A.",
+     "<g>λυόμενον</g>",
+     "<g>λυομένην</g>",
+     "<g>λυόμενον</g>"
+    ],
+    [
+     "lm N.V.",
+     "<g>λυόμενοι</g>",
+     "<g>λυόμεναι</g>",
+     "<g>λυόμενα</g>"
+    ],
+    [
+     "G.",
+     "<g>λυομένων</g>",
+     "<g>λυομένων</g>",
+     "<g>λυομένων</g>"
+    ],
+    [
+     "D.",
+     "<g>λυομένοις</g>",
+     "<g>λυομέναις</g>",
+     "<g>λυομένοις</g>"
+    ],
+    [
+     "A.",
+     "<g>λυομένους</g>",
+     "<g>λυομένας</g>",
+     "<g>λυόμενα</g>"
+    ]
+   ],
+   "opis": "Imiesłów czasu teraźniejszego medialny i bierny od λύω (s. 103).",
+   "s": 113
+  },
+  {
+   "t": "p",
+   "x": "Zauważymy, że ta deklinacja jest jak deklinacja przymiotników drugiej i pierwszej deklinacji.",
+   "s": 113
+  },
+  {
+   "t": "p",
+   "x": "<b>231.</b> Imiesłowy czasu teraźniejszego tworzy się od tematu czasu teraźniejszego czasownika (zob. §151). Imiesłowy czasu teraźniejszego każdego regularnego czasownika można utworzyć, dodając <g>-ων</g>, <g>-ουσα</g>, <g>-ον</g> oraz <g>-ομενος</g>, <g>-ομένη</g>, <g>-όμενον</g> do tematu czasu teraźniejszego tego czasownika.",
+   "s": 113
+  },
+  {
+   "t": "nagl",
+   "x": "232. Użycie imiesłowów"
+  },
+  {
+   "t": "p",
+   "x": "Imiesłowy są przymiotnikami odczasownikowymi. Jako przymiotniki mają rodzaj, liczbę i przypadek i podobnie jak inne przymiotniki zgadzają się w rodzaju, liczbie i przypadku z rzeczownikami, które określają. Z drugiej strony, ponieważ mają udział w naturze czasowników, (a) mają czas i stronę, (b) przyjmują, jak inne części czasownika, określenia przysłówkowe i (c) jeśli są imiesłowami czasownika przechodniego, mogą brać dopełnienie bliższe.",
+   "s": 113
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>ὁ ἀπόστολος λέγων ταῦτα ἐν τῷ ἱερῷ βλέπει τὸν κύριον</g>, „apostoł, mówiąc to w świątyni, widzi Pana”. Tu imiesłów <g>λέγων</g>, który znaczy „mówiący”, zgadza się z <g>ἀπόστολος</g>, który jest w mianowniku liczby pojedynczej i jest rzeczownikiem rodzaju męskiego. Imiesłów musi więc być w mianowniku liczby pojedynczej rodzaju męskiego. Z drugiej strony imiesłów wystarcza czasownikowi, by mieć czas i stronę. Jest w czasie teraźniejszym, bo czynność, którą oznacza, przedstawiona jest jako trwająca w tym samym czasie co czynność czasownika głównego <g>βλέπει</g>; jest w stronie czynnej, bo przedstawia <i>apostoła</i> jako czyniącego coś, a nie jako tego, z kim się coś czyni. Ma też określenie przysłówkowe <g>ἐν τῷ ἱερῷ</g> i dopełnienie bliższe <g>ταῦτα</g>. Z drugiej strony nie ma podmiotu, jaki miałby czasownik w trybie skończonym (np. oznajmującym); bo rzeczownik <g>ἀπόστολος</g>, który oznacza osobę przedstawioną jako wykonującą czynność oznaczoną imiesłowem, nie jest podmiotem imiesłowu, lecz rzeczownikiem, z którym imiesłów, jak każdy inny przymiotnik, się zgadza.",
+   "s": 114
+  },
+  {
+   "t": "p",
+   "x": "(2) <g>βλέπομεν τὸν ἀπόστολον λέγοντα ταῦτα ἐν τῷ ἱερῷ</g>, „widzimy apostoła mówiącego to w świątyni”. Tu rzeczownik, z którym zgadza się imiesłów, jest w bierniku liczby pojedynczej rodzaju męskiego. Imiesłów musi więc być również w bierniku liczby pojedynczej rodzaju męskiego. Ale jego dopełnienie bliższe i określenie przysłówkowe są takie same jak w (1).",
+   "s": 114
+  },
+  {
+   "t": "p",
+   "x": "(3) <g>προσερχόμεθα τῷ ἀποστόλῳ λέγοντι ταῦτα ἐν τῷ ἱερῷ</g>, „podchodzimy do apostoła, gdy on mówi to w świątyni”. Tu imiesłów <g>λέγοντι</g> zgadza się z rzeczownikiem rodzaju męskiego w celowniku liczby pojedynczej i musi więc sam być w celowniku liczby pojedynczej rodzaju męskiego. Ale w tym przykładzie zupełnie niemożliwe jest przetłumaczenie imiesłowu dosłownie. Przekład „podchodzimy do apostoła mówiąc to w świątyni” w ogóle by się nie nadawał, bo w tym polskim zdaniu imiesłów „mówiąc” rozumiałoby się jako zgadzający się nie z „apostołem”, lecz z podmiotem zdania, „my”. Trzeba więc zrezygnować z wszelkich prób tłumaczenia imiesłowu „dosłownie”. Zamiast tego musimy wyrazić myśl, którą wyraża imiesłów grecki, w zupełnie inny sposób — przez zdanie czasowe. Gdy takich zdań czasowych używa się do tłumaczenia greckiego imiesłowu <i>czasu teraźniejszego</i>, wprowadza się je zwykle słowem „gdy” („podczas gdy”). Taki swobodny przekład byłby lepszy od dosłownego nawet w przykładzie (1), choć tam dosłowny nie był absolutnie niemożliwy. Lepiej byłoby przetłumaczyć <g>ὁ ἀπόστολος λέγων ταῦτα ἐν τῷ ἱερῷ βλέπει τὸν κύριον</g> jako „gdy apostoł mówi to w świątyni, widzi Pana”.",
+   "s": 114
+  },
+  {
+   "t": "p",
+   "x": "(4) <g>διδασκομένῳ ὑπὸ τοῦ ἀποστόλου προσέρχονται αὐτῷ οἱ δοῦλοι</g>, „gdy on jest nauczany przez apostoła, słudzy przychodzą do niego”. Tu <g>διδασκομένῳ</g> zgadza się z <g>αὐτῷ</g>, który, jak <g>τῷ ἀποστόλῳ</g> w poprzednim przykładzie, stoi w celowniku przy czasowniku <g>προσέρχομαι</g>. <g>διδασκομένῳ</g> jest imiesłowem czasu teraźniejszego <i>strony biernej</i> od <g>διδάσκω</g>.",
+   "s": 115
+  },
+  {
+   "t": "nagl",
+   "x": "233. Czas imiesłowu"
+  },
+  {
+   "t": "p",
+   "x": "Czas imiesłowu jest względny wobec czasu czasownika głównego.",
+   "s": 115
+  },
+  {
+   "t": "p",
+   "x": "Imiesłów czasu teraźniejszego jest więc użyty wtedy, gdy czynność, którą oznacza, przedstawiona jest jako zachodząca w tym samym czasie co czynność oznaczona przez czasownik główny, bez względu na to, czy czynność czasownika głównego jest przeszła, teraźniejsza czy przyszła.",
+   "s": 115
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>διδασκομένῳ ὑπὸ τοῦ ἀποστόλου προσῆλθον αὐτῷ οἱ δοῦλοι</g>, „gdy był nauczany przez apostoła, słudzy przyszli do niego”. Tu czynność oznaczona przez imiesłów <g>διδασκομένῳ</g>, choć jest przeszła względem chwili, w której zdanie jest wypowiadane lub pisane, jest teraźniejsza względem czasu czasownika głównego — to znaczy nauczanie trwało w tym samym czasie co przyjście sług. Dlatego użyto imiesłowu czasu <i>teraźniejszego</i>.",
+   "s": 116
+  },
+  {
+   "t": "p",
+   "x": "(2) <g>πορευομένῳ ἐν τῇ ὁδῷ προσῆλθον αὐτῷ οἱ μαθηταὶ αὐτοῦ</g>, „gdy szedł drogą, przyszli do niego jego uczniowie”. Zauważymy, że imiesłowy czasownika deponentnego <g>πορεύομαι</g>, jak inne formy tego czasownika, mają znaczenie czynne, choć formę bierną. Poza tym ten przykład jest jak (1).",
+   "s": 116
+  },
+  {
+   "t": "p",
+   "x": "(3) <g>πορευόμενος ἐν τῇ ὁδῷ εἶδεν τυφλόν</g>, „gdy szedł drogą, zobaczył niewidomego”. Zauważymy tu, że imiesłów często zgadza się z niewyrażonym podmiotem czasownika. Podobnie <g>λέγων ταῦτα εἶδεν τυφλόν</g> znaczy „gdy mówił to, zobaczył niewidomego”, a <g>λέγοντες ταῦτα εἴδετε τυφλόν</g> znaczy „gdy mówiliście to, zobaczyliście niewidomego”.",
+   "s": 116
+  },
+  {
+   "t": "nagl",
+   "x": "234. Imiesłów przydawkowy"
+  },
+  {
+   "t": "p",
+   "x": "Imiesłów, jak każdy inny przymiotnik, może stać w pozycji przydawkowej.",
+   "s": 116
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) Pamiętamy (zob. §70), że <g>ὁ ἀγαθὸς ἀπόστολος</g> znaczy „dobry apostoł”. Dokładnie tak samo <g>ὁ λέγων ταῦτα ἐν τῷ ἱερῷ ἀπόστολος</g> znaczy „mówiący-to-w-świątyni apostoł”. Imiesłów (wraz ze swoimi określeniami) jest tu przymiotnikiem w pozycji przydawkowej; zajmuje dokładnie miejsce przymiotnika przydawkowego <g>ἀγαθός</g> w wyrażeniu <g>ὁ ἀγαθὸς ἀπόστολος</g>.",
+   "s": 116
+  },
+  {
+   "t": "p",
+   "x": "Częściej jednak umieszcza się imiesłów przydawkowy (wraz z jego określeniami) w drugim z dwóch alternatywnych miejsc, w których może stać przymiotnik przydawkowy. Zwykłym szykiem byłoby więc <g>ὁ ἀπόστολος ὁ λέγων ταῦτα ἐν τῷ ἱερῷ</g>. Tu <g>λέγων ταῦτα ἐν τῷ ἱερῷ</g> zajmuje dokładnie miejsce <g>ἀγαθός</g> w wyrażeniu <g>ὁ ἀπόστολος ὁ ἀγαθός</g>, które jest jednym z dwóch sposobów wyrażenia „dobry apostoł”.",
+   "s": 117
+  },
+  {
+   "t": "p",
+   "x": "Oczywiście „dosłowny” przekład, „mówiący-to-w-świątyni apostoł”, nie jest dobrą polszczyzną. Idiomatycznym sposobem wyrażenia tej samej myśli jest „apostoł, który mówi to w świątyni”.",
+   "s": 117
+  },
+  {
+   "t": "p",
+   "x": "Różnicę między tym przydawkowym użyciem imiesłowu a użyciem z przykładu (1) w §232 trzeba zauważyć bardzo uważnie. W zdaniu <g>ὁ ἀπόστολος λέγων ταῦτα ἐν τῷ ἱερῷ βλέπει τὸν κύριον</g> imiesłów <g>λέγων</g>, stojąc w <i>orzeczniku</i>, a nie w pozycji przydawkowej, wiąże się tylko luźno z <g>ὁ ἀπόστολος</g> (choć się z nim zgadza) i naprawdę określa także czasownik <g>βλέπει</g> — to znaczy mówi, kiedy zachodziła czynność oznaczona przez <g>βλέπει</g>. Ale dodanie jednego małego słowa <g>ὁ</g> przed <g>λέγων</g> czyni ogromną różnicę w znaczeniu. Gdy to słowo zostanie dodane, mamy zdanie <g>ὁ ἀπόστολος ὁ λέγων ταῦτα ἐν τῷ ἱερῷ βλέπει τὸν κύριον</g>, „apostoł, który mówi to w świątyni, widzi Pana”. Tu <g>λέγων</g> stoi w pozycji przydawkowej i w żaden sposób nie określa czasownika <g>βλέπει</g>; mówi natomiast, <i>który</i> apostoł jest mowa. Przypuśćmy, że ktoś pyta nas, o którym apostole mówimy. Moglibyśmy odpowiedzieć: „Nie o dobrym apostole ani o złym, ani o wielkim apostole, ani o małym, lecz o mówiącym-to-w-świątyni apostole”. Widać, że imiesłów przydawkowy wskazuje tego konkretnego apostoła, o którym mówimy.",
+   "s": 118
+  },
+  {
+   "t": "p",
+   "x": "(2) Porównajmy <g>εἶδον τοὺς ἀποστόλους λέγοντας ταῦτα</g>, „widziałem apostołów, gdy mówili to” lub „widziałem apostołów mówiących to”, z <g>εἶδον τοὺς ἀποστόλους τοὺς λέγοντας ταῦτα</g>, „widziałem apostołów, <i>którzy</i> mówili to”. W tym drugim wypadku imiesłów (przydawkowy) mówi, <i>o jakich</i> apostołach mówimy.",
+   "s": 118
+  },
+  {
+   "t": "nagl",
+   "x": "235. Użycie imiesłowu jako rzeczownika"
+  },
+  {
+   "t": "p",
+   "x": "Imiesłów, jak każdy inny przymiotnik, może być użyty rzeczownikowo z rodzajnikiem.",
+   "s": 118
+  },
+  {
+   "t": "p",
+   "x": "Pamiętamy, że <g>ὁ ἀγαθός</g> znaczy „dobry człowiek”; <g>ἡ ἀγαθή</g> — „dobra kobieta”; <g>τὸ ἀγαθόν</g> — „dobra rzecz”; <g>οἱ ἀγαθοί</g> — „dobrzy ludzie” itd. Dokładnie tak samo <g>ὁ λέγων ταῦτα ἐν τῷ ἱερῷ</g> znaczy „mówiący-to-w-świątyni człowiek”. Imiesłów (wraz ze swoimi określeniami), tak jak przymiotnik, mówi, o <i>jakim</i> człowieku mowa. Ale jak wyrazić tę samą myśl idiomatyczną polszczyzną? Istnieje kilka blisko pokrewnych sposobów — na przykład „człowiek, który mówi to w świątyni”, albo „ten, kto mówi to w świątyni”, albo „ktoś, kto mówi to w świątyni”. Należy jednak zauważyć, że żaden z tych zwrotów nie jest dosłownym przekładem greki. Greckie <g>ὁ</g> nie znaczy „człowiek”, „ten” ani „ktoś”. Znaczy „(ten)” jako zwykły rodzajnik, tak prosty jak rodzajnik w wyrażeniu „ten kot”, „ten pies” czy „ten dom”. Ale w polszczyźnie przy imiesłowie rzeczownikowym nie używamy rodzajnika. Musimy więc oddać myśl greckiego <g>ὁ λέγων</g> zwrotem, którego poszczególne części nie mają absolutnie nic wspólnego z poszczególnymi częściami wyrażenia greckiego. Tylko całkowite znaczenie polskiego zwrotu jest takie samo jak całkowite znaczenie zwrotu greckiego.",
+   "s": 118
+  },
+  {
+   "t": "p",
+   "x": "Należy także przyjrzeć się następującym przykładom:",
+   "s": 119
+  },
+  {
+   "t": "lista",
+   "x": [
+    "(1) <g>εἶδον τὸν λέγοντα ταῦτα ἐν τῷ ἱερῷ</g>, „widziałem tego, który mówił to w świątyni”. Tu greka używa imiesłowu czasu teraźniejszego, bo czas czynności oznaczonej imiesłowem jest ten sam co czynności czasownika głównego, choć czynność czasownika głównego jest tu przeszła.",
+    "(2) <g>εἶδον τοὺς λέγοντας ταῦτα</g>, „widziałem tych, którzy mówili to”.",
+    "(3) <g>ὁ ἀδελφὸς τῆς λεγούσης ταῦτα δοῦλός ἐστιν</g>, „brat kobiety, która mówi to, jest sługą”.",
+    "(4) <g>ὁ πιστεύων εἰς τὸν ἐγείροντα τοὺς νεκροὺς σῴζεται</g>, „ten, kto wierzy w Tego, który wskrzesza umarłych, jest zbawiany”.",
+    "(5) <g>τὸ σῴζον τοὺς ἀνθρώπους τὸ θέλημα τοῦ θεοῦ ἐστιν</g>, „to, co zbawia ludzi, jest wolą Boga”.",
+    "(6) <g>τὰ βλεπόμενα οὐ μένει εἰς τὸν αἰῶνα</g>, „rzeczy widziane nie trwają na wieki”."
+   ],
+   "s": 119
+  },
+  {
+   "t": "p",
+   "x": "<b>236.</b> Następujące zestawienie może okazać się przydatne:",
+   "s": 119
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Strona",
+    "Imiesłów czasu teraźniejszego",
+    "Znaczenie"
+   ],
+   "w": [
+    [
+     "czynna",
+     "<g>λύων</g>",
+     "rozwiązujący"
+    ],
+    [
+     "medialna",
+     "<g>λυόμενος</g>",
+     "rozwiązujący dla siebie"
+    ],
+    [
+     "bierna",
+     "<g>λυόμενος</g>",
+     "będący rozwiązywanym"
+    ]
+   ],
+   "opis": "Imiesłowy czasu teraźniejszego (s. 109).",
+   "s": 119
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Strona",
+    "Z rodzajnikiem",
+    "Możliwe przekłady"
+   ],
+   "w": [
+    [
+     "czynna",
+     "<g>ὁ λύων</g> — „rozwiązujący człowiek”",
+     "człowiek, który rozwiązuje; ten, kto rozwiązuje"
+    ],
+    [
+     "medialna",
+     "<g>ὁ λυόμενος</g> — „rozwiązujący-dla-siebie człowiek”",
+     "człowiek, który rozwiązuje dla siebie; ten, kto rozwiązuje dla siebie"
+    ],
+    [
+     "bierna",
+     "<g>ὁ λυόμενος</g> — „rozwiązywany człowiek”",
+     "człowiek, który jest rozwiązywany; ten, kto jest rozwiązywany"
+    ],
+    [
+     "czynna",
+     "<g>τὸ λῦον</g> — „rozwiązująca rzecz”",
+     "rzecz, która rozwiązuje; to, co rozwiązuje"
+    ],
+    [
+     "czynna",
+     "<g>οἱ λύοντες</g> — „rozwiązujący ludzie”",
+     "ludzie, którzy rozwiązują; ci, którzy rozwiązują"
+    ]
+   ],
+   "opis": "Imiesłowy czasu teraźniejszego z rodzajnikiem (s. 109–110).",
+   "s": 119
+  },
+  {
+   "t": "p",
+   "x": "<b>237.</b> Należy zauważyć, że polskie „ten” w zwrocie „ten, kto rozwiązuje” nie jest prawdziwym — z pewnością nie zwykłym — zaimkiem osobowym, lecz tylko lekkim poprzednikiem zaimka względnego „kto”. Nie ma własnej wartości, lecz łączy się możliwie ściśle z „kto”, tworząc zwrot „ten, kto”. Język grecki, co może się nam wydawać dziwne, nie ma takiego lekkiego poprzednika zaimka względnego. Zwykłym greckim sposobem wyrażenia myśli „ten, kto rozwiązuje” jest więc użycie rodzajnika z imiesłowem i powiedzenie „rozwiązujący człowiek”, <g>ὁ λύων</g>. Podobnie „to” w zwrocie „to, co rozwiązuje” i „ci” w zwrocie „ci, którzy rozwiązują” nie są naprawdę przymiotnikami ani zaimkami wskazującymi; nie „wskazują” niczego. Różnią się bardzo, na przykład, od zaimków wskazujących w zwrotach „tamten dom po drugiej stronie ulicy” czy „tamte drzewa tam, na kampusie”. Te „tamten” i „tamte” mogłyby być połączone z wskazującym palcem; są prawdziwymi zaimkami wskazującymi. Ale „to” i „ci” w zwrotach „to, co rozwiązuje” czy „ci, którzy rozwiązują” są po prostu lekkimi poprzednikami zaimka względnego, i greka nie ma na nie odpowiednika. Takie zwroty trzeba więc odlać w zupełnie inną formę, zanim da się je przetłumaczyć na grecki.",
+   "s": 120
+  },
+  {
+   "t": "p",
+   "x": "<b>238.</b> Angielskie słowo <i>that</i> ma wiele szeroko różniących się użyć. Jest (1) spójnikiem, (2) przymiotnikiem lub zaimkiem wskazującym, (3) lekkim poprzednikiem zaimka względnego i (4) zaimkiem względnym jak <i>which</i>.",
+   "s": 121
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <i>I know that that which saves the men that receive that gospel is the will of God</i>. Tu pierwsze <i>that</i> jest spójnikiem; drugie — lekkim poprzednikiem zaimka względnego; trzecie — zaimkiem względnym; czwarte — prawdziwym zaimkiem wskazującym. Język grecki ma inny sposób wyrażania każdego z tych użyć <i>that</i>. Zdanie po grecku brzmiałoby: <g>γινώσκω ὅτι τὸ σῶζον τοὺς δεχομένους ἐκεῖνο τὸ εὐαγγέλιον τὸ θέλημα τοῦ θεοῦ ἐστιν.</g>",
+   "s": 121
+  },
+  {
+   "t": "p",
+   "x": "Dwa użycia angielskiego słowa <i>those</i> można zilustrować zdaniem <i>those who believe will receive those good men</i>, <g>οἱ πιστεύοντες δέξονται ἐκείνους τοὺς ἀγαθούς</g>.",
+   "s": 121
+  },
+  {
+   "t": "p",
+   "x": "<b>239.</b> Znaczenia tej lekcji i dwóch następnych niemal nie da się przecenić. Jeśli uczeń nie zrozumie dokładnie użycia imiesłowów, będzie zupełnie niemożliwe, by kiedykolwiek opanował dalsze lekcje albo czytał Nowy Testament po grecku. Imiesłów jest absolutnie kluczową sprawą w nauce greki.",
+   "s": 121
+  },
+  {
+   "t": "nagl",
+   "x": "240. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 121
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>διωκόμενοι ὑπὸ τοῦ ἄρχοντος προσευχόμεθα τῷ θεῷ.</g>",
+    "2. <g>ὁ σὲ δεχόμενος δέχεται καὶ τὸν κύριον.</g>",
+    "3. <g>ταῦτα λέγομεν τοῖς πορευομένοις εἰς τὸν οἶκον περὶ τοῦ ἐγείροντος τοὺς νεκρούς.</g>",
+    "4. <g>ἐξερχομένοις ἐκ τῆς ἐκκλησίας λέγει ἡμῖν ταῦτα.</g>",
+    "5. <g>αἱ ἐκκλησίαι αἱ διωκόμεναι ὑπὸ τῶν ἀρχόντων πιστεύουσιν εἰς τὸν κύριον.</g>",
+    "6. <g>οἱ πιστεύοντες εἰς τὸν κύριον σῴζονται.</g>",
+    "7. <g>γινώσκει ὁ θεὸς τὰ γραφόμενα ἐν τῷ βιβλίῳ τῆς ζωῆς.</g>",
+    "8. <g>ἐξήλθομεν πρὸς αὐτοὺς ἄγοντες τὰ τέκνα.</g>",
+    "9. <g>εἴδομεν τοὺς λαμβάνοντας τὰ δῶρα ἀπὸ τῶν τέκνων.</g>",
+    "10. <g>οὗτός ἐστιν ὁ ἄρχων ὁ δεχόμενός με εἰς τὸν οἶκον αὐτοῦ.</g>",
+    "11. <g>ἅγιοί εἰσιν οἱ πιστεύοντες εἰς τὸν κύριον καὶ σῳζόμενοι ὑπ' αὐτοῦ.</g>",
+    "12. <g>τοῦτό ἐστι τὸ πνεῦμα τὸ σῶζον ἡμᾶς.</g>",
+    "13. <g>ἦσαν ἐν τῷ οἴκῳ τῷ λυομένῳ ὑπὸ τοῦ ἄρχοντος.</g>",
+    "14. <g>ἦσαν ἐν τῷ οἴκῳ λυομένῳ ὑπὸ τοῦ ἄρχοντος.</g>",
+    "15. <g>αὕτη ἐστὶν ἡ ἐκκλησία ἡ πιστεύουσα εἰς τὸν κύριον.</g>",
+    "16. <g>διδασκόμενοι ὑπὸ τοῦ κυρίου ἐπορεύεσθε ἐν τῇ ὁδῷ τῇ ἀναβαινούσῃ εἰς τὴν ἔρημον.</g>",
+    "17. <g>ἐκηρύχθη ὑπ' αὐτῶν τὸ εὐαγγέλιον τὸ σῶζον τοὺς ἁμαρτωλούς.</g>",
+    "18. <g>τοῦτό ἐστιν τὸ εὐαγγέλιον τὸ κηρυσσόμενον ἐν τῷ κόσμῳ καὶ σῶζον τοὺς ἀνθρώπους.</g>",
+    "19. <g>ἦλθον πρὸς αὐτὸν βαπτίζοντα τοὺς μαθητάς.</g>",
+    "20. <g>ἔτι ὄντα ἐν τῷ ἱερῷ εἴδομεν αὐτόν.</g>"
+   ],
+   "s": 121
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 122
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. While he was still in the¹ flesh the Lord was saving those who were believing on Him.",
+    "2. While we were being taught in the temple we were being persecuted by the ruler.",
+    "3. Those who are being saved by the Lord know Him who saves them.",
+    "4. Those who were proclaiming these things received, themselves also, the things which were being proclaimed by them.",
+    "5. She who is receiving the Lord into her house sees the face of the One who saves her.",
+    "6. While He was still teaching in the temple we saw Him.",
+    "7. While we were teaching in the temple we saw the One who saves us.",
+    "8. The hope that is seen is not hope.",
+    "9. The Lord said to those who were believing on Him that God saves sinners.",
+    "10. The brothers of those who persecute the disciples have not hope.",
+    "11. Those who say these things do not know the One who saves the Church.",
+    "12. We were cast out by the ruler who persecutes the Church.",
+    "13. This is the voice which is being heard by those who believe in the Lord.",
+    "14. While I was remaining in the house, I saw the women who were taking gifts from the disciples.",
+    "15. Being preached by those who believe in the Lord, the gospel will lead men into the Church.",
+    "16. The faithful ones will see the Lord going up into heaven."
+   ],
+   "s": 122
+  },
+  {
+   "t": "przyp",
+   "x": "¹ W takich wyrażeniach rodzajnik jest w grece często pomijany.",
+   "s": 122
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jak tworzy się imiesłów czasu teraźniejszego czynny?",
+   "opcje": [
+    "temat czasu teraźniejszego + -ων, -ουσα, -ον",
+    "temat aorystu + -σας",
+    "temat futurum + -ων"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak tworzy się imiesłów czasu teraźniejszego medialny/bierny?",
+   "opcje": [
+    "temat czasu teraźniejszego + -ομενος, -ομένη, -όμενον",
+    "temat + -μενος bez samogłoski",
+    "+ -ουσα"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Według jakich deklinacji odmienia się λύων, λύουσα, λῦον?",
+   "opcje": [
+    "męski i nijaki: III, żeński: I",
+    "wszystkie: II",
+    "wszystkie: III"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Według jakich deklinacji odmienia się λυόμενος, η, ον?",
+   "opcje": [
+    "jak przymiotniki II i I deklinacji",
+    "III deklinacji",
+    "tylko I"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest forma mianownika lp rodzaju żeńskiego od <g>λύων</g>?",
+   "opcje": [
+    "<g>λύουσα</g>",
+    "<g>λύων</g>",
+    "<g>λῦον</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest dopełniacz lp rodzaju męskiego od <g>λύων</g>?",
+   "opcje": [
+    "<g>λύοντος</g>",
+    "<g>λυούσης</g>",
+    "<g>λύοντι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest dopełniacz lp rodzaju żeńskiego od <g>λύων</g>?",
+   "opcje": [
+    "<g>λυούσης</g>",
+    "<g>λύοντος</g>",
+    "<g>λυούσῃ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest celownik lm rodzaju męskiego od <g>λύων</g>?",
+   "opcje": [
+    "<g>λύουσι(ν)</g>",
+    "<g>λυούσαις</g>",
+    "<g>λύοντσι(ν)</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest biernik lm rodzaju żeńskiego od <g>λύων</g>?",
+   "opcje": [
+    "<g>λυούσας</g>",
+    "<g>λύοντας</g>",
+    "<g>λύουσαν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest mianownik lm rodzaju męskiego od <g>λυόμενος</g>?",
+   "opcje": [
+    "<g>λυόμενοι</g>",
+    "<g>λυόμεναι</g>",
+    "<g>λυόμενα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest biernik lp rodzaju żeńskiego od <g>λυόμενος</g>?",
+   "opcje": [
+    "<g>λυομένην</g>",
+    "<g>λυόμενον</g>",
+    "<g>λυομένη</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest znaczenie czasu imiesłowu czasu teraźniejszego?",
+   "opcje": [
+    "czynność równoczesna z czasownikiem głównym",
+    "czynność przeszła",
+    "czynność przyszła"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy czas imiesłowu jest bezwzględny?",
+   "opcje": [
+    "nie — względny wobec czasownika głównego",
+    "tak",
+    "tylko w aorystcie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak najlepiej tłumaczyć imiesłów czasu teraźniejszego (bez rodzajnika) w zdaniu?",
+   "opcje": [
+    "zdaniem czasowym z „gdy”",
+    "bezpośrednim imiesłowem polskim",
+    "jako rzeczownik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὁ ἀπόστολος ὁ λέγων ταῦτα</g>?",
+   "opcje": [
+    "apostoł, który mówi to",
+    "apostoł, mówiąc to",
+    "apostoł powiedział to"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co zmienia dodanie <g>ὁ</g> przed <g>λέγων</g>?",
+   "opcje": [
+    "imiesłów staje się przydawką, określa który apostoł",
+    "nic",
+    "imiesłów staje się czasownikiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὁ λέγων</g>?",
+   "opcje": [
+    "ten, kto mówi",
+    "mówiąc",
+    "będzie mówił"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>οἱ πιστεύοντες</g>?",
+   "opcje": [
+    "ci, którzy wierzą",
+    "wierząc",
+    "uwierzyli"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>τὸ σῶζον</g>?",
+   "opcje": [
+    "to, co zbawia",
+    "zbawiając",
+    "został zbawiony"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>τὰ βλεπόμενα</g>?",
+   "opcje": [
+    "rzeczy widziane",
+    "widzący",
+    "widzieli"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy greckie <g>ὁ</g> w <g>ὁ λέγων</g> znaczy „ten, kto”?",
+   "opcje": [
+    "nie — to zwykły rodzajnik",
+    "tak",
+    "tak, jest zaimkiem wskazującym"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy greka ma lekki poprzednik zaimka względnego („ten, który”)?",
+   "opcje": [
+    "nie",
+    "tak",
+    "tylko w liczbie mnogiej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Z czym imiesłów się zgadza?",
+   "opcje": [
+    "w rodzaju, liczbie i przypadku z rzeczownikiem, który określa",
+    "tylko w rodzaju",
+    "z podmiotem zdania zawsze"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki przypadek bierze <g>προσέρχομαι</g>?",
+   "opcje": [
+    "celownik",
+    "biernik",
+    "dopełniacz"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὤν, οὖσα, ὄν</g>?",
+   "opcje": [
+    "będący",
+    "który był",
+    "który będzie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.8) Zapisz po grecku: „The hope that is seen is not hope.”",
+   "odp": [
+    "ἡ ἐλπὶς ἡ βλεπομένη οὐκ ἔστιν ἐλπίς",
+    "ἐλπὶς βλεπομένη οὐκ ἔστιν ἐλπίς",
+    "ἡ βλεπομένη ἐλπὶς οὐκ ἔστιν ἐλπίς"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „the one who believes” (mianownik, rodzaj męski).",
+   "odp": [
+    "ὁ πιστεύων"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „those who say” (mianownik lm, rodzaj męski).",
+   "odp": [
+    "οἱ λέγοντες"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „the one who saves” (mianownik lp, rodzaj męski).",
+   "odp": [
+    "ὁ σῴζων",
+    "ὁ σῶζων"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj imiesłowy do znaczeń.",
+   "pary": [
+    [
+     "<g>λύων</g>",
+     "rozwiązujący"
+    ],
+    [
+     "<g>λυόμενος</g>",
+     "rozwiązujący dla siebie / będący rozwiązywanym"
+    ],
+    [
+     "<g>ὁ λύων</g>",
+     "ten, kto rozwiązuje"
+    ],
+    [
+     "<g>τὸ λῦον</g>",
+     "to, co rozwiązuje"
+    ],
+    [
+     "<g>οἱ λύοντες</g>",
+     "ci, którzy rozwiązują"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy imiesłowu λύων.",
+   "pary": [
+    [
+     "<g>λύουσα</g>",
+     "mian. lp r. żeński"
+    ],
+    [
+     "<g>λύοντος</g>",
+     "dop. lp r. męski"
+    ],
+    [
+     "<g>λυούσης</g>",
+     "dop. lp r. żeński"
+    ],
+    [
+     "<g>λύοντες</g>",
+     "mian. lm r. męski"
+    ],
+    [
+     "<g>λυουσῶν</g>",
+     "dop. lm r. żeński"
+    ],
+    [
+     "<g>λύουσαι</g>",
+     "mian. lm r. żeński"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>προσέρχομαι, dep.</g>",
+   "przychodzę do, idę do (z celownikiem)"
+  ],
+  [
+   "<g>ὤν, οὖσα, ὄν</g>",
+   "będący; imiesłów czasu teraźniejszego od εἰμί (deklinacja zob. §580)"
+  ]
+ ]
+}

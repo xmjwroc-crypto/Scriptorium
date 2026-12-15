@@ -1,0 +1,442 @@
+{
+ "id": "grecki",
+ "tytul": "Grecki Nowego Testamentu — kurs",
+ "podtytul": "Polskie opracowanie podręcznika J. G. Machena z ćwiczeniami i quizami",
+ "zrodlo": "J. Gresham Machen, New Testament Greek for Beginners, New York: Macmillan 1923 (książka w domenie publicznej)",
+ "licencja": "Oryginał jest w domenie publicznej; polskie tłumaczenie i ćwiczenia opracowano na potrzeby programu.",
+ "etykiety": {
+  "12": 1,
+  "13": 2,
+  "14": 3,
+  "15": 4,
+  "16": 5,
+  "17": 6,
+  "19": 9,
+  "20": 10,
+  "21": 11,
+  "22": 12,
+  "23": 13,
+  "24": 14,
+  "25": 15,
+  "26": 16,
+  "27": 17,
+  "28": 18,
+  "29": 19,
+  "30": 20,
+  "31": 21,
+  "32": 22,
+  "33": 23,
+  "34": 24,
+  "35": 25,
+  "36": 26,
+  "37": 27,
+  "38": 28,
+  "39": 29,
+  "40": 30,
+  "41": 31,
+  "42": 32,
+  "43": 33,
+  "44": 34,
+  "45": 35,
+  "46": 36,
+  "47": 37,
+  "48": 38,
+  "49": 39,
+  "50": 40,
+  "51": 41,
+  "52": 42,
+  "53": 43,
+  "54": 44,
+  "55": 45,
+  "56": 46,
+  "57": 47,
+  "58": 48,
+  "59": 49,
+  "60": 50,
+  "61": 51,
+  "62": 52,
+  "63": 53,
+  "64": 54,
+  "65": 55,
+  "66": 56,
+  "67": 57,
+  "68": 58,
+  "69": 59,
+  "70": 60,
+  "71": 61,
+  "72": 62,
+  "73": 63,
+  "74": 64,
+  "75": 65,
+  "76": 66,
+  "77": 67,
+  "78": 68,
+  "79": 69,
+  "80": 70,
+  "81": 71,
+  "82": 72,
+  "83": 73,
+  "84": 74,
+  "85": 75,
+  "86": 76,
+  "87": 77,
+  "88": 78,
+  "89": 79,
+  "90": 80,
+  "91": 81,
+  "92": 82,
+  "93": 83,
+  "94": 84,
+  "95": 85,
+  "96": 86,
+  "97": 87,
+  "98": 88,
+  "99": 89,
+  "100": 90,
+  "101": 91,
+  "102": 92,
+  "103": 93,
+  "104": 94,
+  "105": 95,
+  "106": 96,
+  "107": 97,
+  "108": 98,
+  "109": 99,
+  "110": 100,
+  "111": 101,
+  "112": 102,
+  "113": 103,
+  "114": 104,
+  "115": 105,
+  "116": 106,
+  "117": 107,
+  "118": 108,
+  "119": 109,
+  "120": 110,
+  "121": 111,
+  "122": 112,
+  "123": 113,
+  "124": 114,
+  "125": 115,
+  "126": 116,
+  "127": 117,
+  "128": 118,
+  "129": 119,
+  "130": 120,
+  "131": 121,
+  "132": 122,
+  "133": 123,
+  "134": 124,
+  "135": 125,
+  "136": 126,
+  "137": 127,
+  "138": 128,
+  "139": 129,
+  "140": 130,
+  "141": 131,
+  "142": 132,
+  "143": 133,
+  "144": 134,
+  "145": 135,
+  "146": 136,
+  "147": 137,
+  "148": 138,
+  "149": 139,
+  "150": 140,
+  "151": 141,
+  "152": 142,
+  "153": 143,
+  "154": 144,
+  "155": 145,
+  "156": 146,
+  "157": 147,
+  "158": 148,
+  "159": 149,
+  "160": 150,
+  "161": 151,
+  "162": 152,
+  "163": 153,
+  "164": 154,
+  "165": 155,
+  "166": 156,
+  "167": 157,
+  "168": 158,
+  "169": 159,
+  "170": 160,
+  "171": 161,
+  "172": 162,
+  "173": 163,
+  "174": 164,
+  "175": 165,
+  "176": 166,
+  "177": 167,
+  "178": 168,
+  "179": 169,
+  "180": 170,
+  "181": 171,
+  "182": 172,
+  "183": 173,
+  "184": 174,
+  "185": 175,
+  "186": 176,
+  "187": 177,
+  "188": 178,
+  "189": 179,
+  "190": 180,
+  "191": 181,
+  "192": 182,
+  "193": 183,
+  "194": 184,
+  "195": 185,
+  "196": 186,
+  "197": 187,
+  "198": 188,
+  "199": 189,
+  "200": 190,
+  "201": 191,
+  "202": 192,
+  "203": 193,
+  "204": 194,
+  "205": 195,
+  "206": 196,
+  "207": 197,
+  "208": 198,
+  "209": 199,
+  "210": 200,
+  "211": 201,
+  "212": 202,
+  "213": 203,
+  "214": 204,
+  "215": 205,
+  "216": 206,
+  "217": 207,
+  "218": 208,
+  "219": 209,
+  "220": 210,
+  "221": 211,
+  "222": 212,
+  "223": 213,
+  "224": 214,
+  "225": 215,
+  "226": 216,
+  "227": 217,
+  "228": 218,
+  "229": 219,
+  "230": 220,
+  "231": 221
+ },
+ "moduly": [
+  {
+   "id": "A",
+   "tytul": "Moduł A — Wstęp, alfabet, akcent, czas teraźniejszy (Wstęp, lekcje I–III)",
+   "lekcje": [
+    {
+     "id": "A01",
+     "par": "Wstęp",
+     "tytul": "Język Nowego Testamentu"
+    },
+    {
+     "id": "A02",
+     "par": "Lekcja I",
+     "tytul": "Alfabet"
+    },
+    {
+     "id": "A03",
+     "par": "Lekcja II",
+     "tytul": "Akcent"
+    },
+    {
+     "id": "A04",
+     "par": "Lekcja III",
+     "tytul": "Czas teraźniejszy strony czynnej trybu oznajmującego"
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "tytul": "Moduł B — Deklinacje I i II, rodzajnik, przymiotniki (lekcje IV–VII)",
+   "lekcje": [
+    {
+     "id": "B01",
+     "par": "Lekcja IV",
+     "tytul": "Deklinacja druga. Szyk wyrazów. Ruchome ν"
+    },
+    {
+     "id": "B02",
+     "par": "Lekcja V",
+     "tytul": "Deklinacja pierwsza"
+    },
+    {
+     "id": "B03",
+     "par": "Lekcja VI",
+     "tytul": "Rodzajnik. Przymiotniki deklinacji pierwszej i drugiej. Zgodność. Użycie rodzajnika. Pozycja przydawkowa i orzecznikowa. Przymiotnik jako rzeczownik"
+    },
+    {
+     "id": "B04",
+     "par": "Lekcja VII",
+     "tytul": "Rzeczowniki rodzaju męskiego deklinacji pierwszej. Przyimki"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "tytul": "Moduł C — Zaimki, strona medialna i bierna, imperfekt (lekcje VIII–XII)",
+   "lekcje": [
+    {
+     "id": "C01",
+     "par": "Lekcja VIII",
+     "tytul": "Enklityki. Zaimki osobowe. Czas teraźniejszy od εἰμί"
+    },
+    {
+     "id": "C02",
+     "par": "Lekcja IX",
+     "tytul": "Zaimki wskazujące. Dalsze użycia αὐτός"
+    },
+    {
+     "id": "C03",
+     "par": "Lekcja X",
+     "tytul": "Czas teraźniejszy medialny i bierny. ὑπό z dopełniaczem. Celownik narzędzia. Czasowniki deponentne i złożone"
+    },
+    {
+     "id": "C04",
+     "par": "Lekcja XI",
+     "tytul": "Imperfectum czynne oznajmujące. Imperfectum od εἰμί. Akcent ἔστι(ν)"
+    },
+    {
+     "id": "C05",
+     "par": "Lekcja XII",
+     "tytul": "Imperfectum medialne i bierne. Podmiot nijaki w liczbie mnogiej. Użycie καί i οὐδέ"
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "tytul": "Moduł D — Czas przyszły i aoryst (lekcje XIII–XVI)",
+   "lekcje": [
+    {
+     "id": "D01",
+     "par": "Lekcja XIII",
+     "tytul": "Futurum czynne i medialne oznajmujące"
+    },
+    {
+     "id": "D02",
+     "par": "Lekcja XIV",
+     "tytul": "Aoryst pierwszy czynny i medialny oznajmujący. Konstrukcje z πιστεύω"
+    },
+    {
+     "id": "D03",
+     "par": "Lekcja XV",
+     "tytul": "Aoryst drugi czynny i medialny oznajmujący"
+    },
+    {
+     "id": "D04",
+     "par": "Lekcja XVI",
+     "tytul": "Aoryst bierny oznajmujący. Futurum bierne oznajmujące"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "tytul": "Moduł E — Deklinacja III i imiesłowy (lekcje XVII–XX)",
+   "lekcje": [
+    {
+     "id": "E01",
+     "par": "Lekcja XVII",
+     "tytul": "Deklinacja trzecia"
+    },
+    {
+     "id": "E02",
+     "par": "Lekcja XVIII",
+     "tytul": "Imiesłowy czasu teraźniejszego. Użycie imiesłowów"
+    },
+    {
+     "id": "E03",
+     "par": "Lekcja XIX",
+     "tytul": "Imiesłowy aorystu czynne i medialne. Przeczenia οὐ i μή"
+    },
+    {
+     "id": "E04",
+     "par": "Lekcja XX",
+     "tytul": "Imiesłów aorystu bierny. Genetivus absolutus"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "tytul": "Moduł F — Tryb łączący, bezokolicznik, czasowniki ściągnięte i płynne, zaimki (lekcje XXI–XXVII)",
+   "lekcje": [
+    {
+     "id": "F01",
+     "par": "Lekcja XXI",
+     "tytul": "Tryb łączący"
+    },
+    {
+     "id": "F02",
+     "par": "Lekcja XXII",
+     "tytul": "Bezokolicznik czasu teraźniejszego i aorystu. Bezokolicznik z rodzajnikiem. Mowa zależna. Imiona własne"
+    },
+    {
+     "id": "F03",
+     "par": "Lekcja XXIII",
+     "tytul": "Czasowniki ściągnięte"
+    },
+    {
+     "id": "F04",
+     "par": "Lekcja XXIV",
+     "tytul": "Futurum i aoryst pierwszy czynne i medialne czasowników płynnych. Futurum od εἰμί. Zaimki zwrotne"
+    },
+    {
+     "id": "F05",
+     "par": "Lekcja XXV",
+     "tytul": "Dalsze rzeczowniki trzeciej deklinacji. Przymiotniki trzeciej deklinacji na -ης, -ες"
+    },
+    {
+     "id": "F06",
+     "par": "Lekcja XXVI",
+     "tytul": "Deklinacja πᾶς, πολύς, μέγας i liczebniki. Przydawkowe i rzeczownikowe użycie wyrażeń przyimkowych i dopełniacza. Biernik rozciągłości w przestrzeni i czasie"
+    },
+    {
+     "id": "F07",
+     "par": "Lekcja XXVII",
+     "tytul": "Zaimki pytajne, nieokreślone i względne. Pytania deliberatywne. Zdania względne warunkowe"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "tytul": "Moduł G — Tryb rozkazujący, perfekt, stopniowanie, czasowniki na -μι, optativ (lekcje XXVIII–XXXIII)",
+   "lekcje": [
+    {
+     "id": "G01",
+     "par": "Lekcja XXVIII",
+     "tytul": "Tryb rozkazujący"
+    },
+    {
+     "id": "G02",
+     "par": "Lekcja XXIX",
+     "tytul": "Czas perfectum. Powtórzenie λύω"
+    },
+    {
+     "id": "G03",
+     "par": "Lekcja XXX",
+     "tytul": "Stopniowanie przymiotników. Deklinacja μείζων. Dopełniacz porównania i użycie ἤ. Przysłówki. Dopełniacz z przysłówkami miejsca, dopełniacz czasu, dopełniacz bezokolicznika z rodzajnikiem wyrażający cel. Celownik zakresu. Biernik określający. Celownik czasu. Przymiotniki dzierżawcze. μή jako spójnik. ἵνα z trybem łączącym. μή z trybem oznajmującym w pytaniach oczekujących odpowiedzi przeczącej"
+    },
+    {
+     "id": "G04",
+     "par": "Lekcja XXXI",
+     "tytul": "Koniugacja δίδωμι. Aoryst drugi od γινώσκω. Rodzajnik przed μέν i δέ. Imiesłów aorystu oznaczający tę samą czynność co czasownik główny. Końcówki aorystu pierwszego przy tematach aorystu drugiego"
+    },
+    {
+     "id": "G05",
+     "par": "Lekcja XXXII",
+     "tytul": "Koniugacja τίθημι, ἀφίημι, δείκνυμι i ἀπόλλυμι. Biernik z bezokolicznikiem po ὥστε. Tryb łączący po ἕως"
+    },
+    {
+     "id": "G06",
+     "par": "Lekcja XXXIII",
+     "tytul": "Koniugacja ἵστημι i οἶδα. Tryb życzący. Warunki niezgodne z faktem. Użycia γίνομαι"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,690 @@
+{
+ "id": "C02",
+ "par": "Lekcja IX",
+ "tytul": "Zaimki wskazujące. Dalsze użycia αὐτός",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson IX, s. 52–56",
+ "strony": [
+  62,
+  63,
+  64,
+  65,
+  66
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "101. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἀγάπη, ἡ</g>",
+     "miłość"
+    ],
+    [
+     "<g>ἁμαρτία, ἡ</g>",
+     "grzech"
+    ],
+    [
+     "<g>βαπτίζω</g>",
+     "chrzczę"
+    ],
+    [
+     "<g>διδάσκαλος, ὁ</g>",
+     "nauczyciel"
+    ],
+    [
+     "<g>ἐκεῖνος, η, ο</g>",
+     "ów, tamten"
+    ],
+    [
+     "<g>ἐπαγγελία, ἡ</g>",
+     "obietnica"
+    ],
+    [
+     "<g>εὐαγγέλιον, τό</g>",
+     "Ewangelia"
+    ],
+    [
+     "<g>κρίνω</g>",
+     "sądzę"
+    ],
+    [
+     "<g>νῦν, przysł.</g>",
+     "teraz"
+    ],
+    [
+     "<g>οὗτος, αὕτη, τοῦτο</g>",
+     "ten"
+    ],
+    [
+     "<g>οὕτως, przysł.</g>",
+     "tak, w ten sposób"
+    ],
+    [
+     "<g>πονηρός, ά, όν</g>",
+     "zły"
+    ],
+    [
+     "<g>πρόσωπον, τό</g>",
+     "twarz"
+    ],
+    [
+     "<g>χαρά, ἡ</g>",
+     "radość"
+    ]
+   ],
+   "opis": "Słownictwo lekcji IX (s. 52).",
+   "s": 62
+  },
+  {
+   "t": "p",
+   "x": "<b>102.</b> Odmiana <g>οὗτος</g>, „ten”, jest następująca:",
+   "s": 62
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "M lp",
+    "Ż lp",
+    "N lp",
+    "M lm",
+    "Ż lm",
+    "N lm"
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>οὗτος</g>",
+     "<g>αὕτη</g>",
+     "<g>τοῦτο</g>",
+     "<g>οὗτοι</g>",
+     "<g>αὗται</g>",
+     "<g>ταῦτα</g>"
+    ],
+    [
+     "G.",
+     "<g>τούτου</g>",
+     "<g>ταύτης</g>",
+     "<g>τούτου</g>",
+     "<g>τούτων</g>",
+     "<g>τούτων</g>",
+     "<g>τούτων</g>"
+    ],
+    [
+     "D.",
+     "<g>τούτῳ</g>",
+     "<g>ταύτῃ</g>",
+     "<g>τούτῳ</g>",
+     "<g>τούτοις</g>",
+     "<g>ταύταις</g>",
+     "<g>τούτοις</g>"
+    ],
+    [
+     "A.",
+     "<g>τοῦτον</g>",
+     "<g>ταύτην</g>",
+     "<g>τοῦτο</g>",
+     "<g>τούτους</g>",
+     "<g>ταύτας</g>",
+     "<g>ταῦτα</g>"
+    ]
+   ],
+   "opis": "Paradygmat: οὗτος (s. 52).",
+   "s": 62
+  },
+  {
+   "t": "p",
+   "x": "Zagadkowe zmiany między <g>ου</g> i <g>αυ</g> w pierwszej sylabie tego wyrazu można utrwalić w pamięci, jeśli zauważy się, że samogłoska typu <i>o</i> (w dyftongu <g>ου</g>) stoi w pierwszej sylabie tam, gdzie samogłoska typu <i>o</i> (<g>ο</g> albo jego długi odpowiednik <g>ω</g>) stoi w drugiej sylabie, a samogłoska typu <i>a</i> (w dyftongu <g>αυ</g>) stoi w pierwszej sylabie tam, gdzie samogłoska typu <i>a</i> (<g>α</g> albo blisko spokrewnione <g>η</g>) stoi w drugiej sylabie.",
+   "s": 62
+  },
+  {
+   "t": "p",
+   "x": "<b>103.</b> Odmiana <g>ἐκεῖνος</g>, „ów”, jest taka jak odmiana przymiotników na <g>-ος, -η, -ον</g>, z wyjątkiem tego, że w mianowniku i bierniku liczby pojedynczej rodzaju nijakiego stoi <g>ἐκεῖνο</g> zamiast <g>ἐκεῖνον</g>.",
+   "s": 62
+  },
+  {
+   "t": "nagl",
+   "x": "104. Użycie οὗτος i ἐκεῖνος"
+  },
+  {
+   "t": "p",
+   "x": "1. <g>οὗτος</g> i <g>ἐκεῖνος</g> są często używane z rzeczownikami. Gdy są tak używane, rzeczownik, przy którym stoją, ma rodzajnik, a one same stoją w pozycji orzecznikowej, nie przydawkowej (zob. §§68–74).",
+   "s": 63
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: „to słowo” — <g>οὗτος ὁ λόγος</g> albo <g>ὁ λόγος οὗτος</g>; „tamto słowo” — <g>ἐκεῖνος ὁ λόγος</g> albo <g>ὁ λόγος ἐκεῖνος</g>; „widzę ten Kościół” — <g>βλέπω ταύτην τὴν ἐκκλησίαν</g> (albo <g>τὴν ἐκκλησίαν ταύτην</g>); „te słowa” — <g>οὗτοι οἱ λόγοι</g> albo <g>οἱ λόγοι οὗτοι</g>; „tamte słowa” — <g>ἐκεῖνοι οἱ λόγοι</g> albo <g>οἱ λόγοι ἐκεῖνοι</g>; „to dobre słowo” — <g>οὗτος ὁ καλὸς λόγος</g> albo <g>ὁ καλὸς λόγος οὗτος</g>.",
+   "s": 63
+  },
+  {
+   "t": "p",
+   "x": "2. <g>οὗτος</g> i <g>ἐκεῖνος</g> są często używane samodzielnie, bez rzeczowników.",
+   "s": 63
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>οὗτος</g>, „ten człowiek” (albo „ta osoba”); <g>αὕτη</g>, „ta kobieta”; <g>τοῦτο</g>, „ta rzecz”; <g>οὗτοι</g>, „ci ludzie”; <g>αὗται</g>, „te kobiety”; <g>ταῦτα</g>, „te rzeczy”.",
+   "s": 63
+  },
+  {
+   "t": "nagl",
+   "x": "105. Dalsze użycia αὐτός"
+  },
+  {
+   "t": "p",
+   "x": "Oprócz użycia jako zaimek osobowy trzeciej osoby, <g>αὐτός</g> jest używany także w następujący sposób:",
+   "s": 63
+  },
+  {
+   "t": "p",
+   "x": "1. Ma użycie <i>wzmacniające</i> przy rzeczownikach. Gdy jest tak użyty, stoi w pozycji orzecznikowej.",
+   "s": 63
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>αὐτὸς ὁ ἀπόστολος</g> albo <g>ὁ ἀπόστολος αὐτός</g>, „sam apostoł”; <g>αὐτὴ ἡ ἐκκλησία</g> albo <g>ἡ ἐκκλησία αὐτή</g>, „sam Kościół”; <g>αὐτὸ τὸ δῶρον</g> albo <g>τὸ δῶρον αὐτό</g>, „sam dar”.",
+   "s": 63
+  },
+  {
+   "t": "p",
+   "x": "2. Jest często używany z rzeczownikami w znaczeniu „ten sam”. Gdy jest tak użyty, stoi w pozycji przydawkowej.",
+   "s": 63
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>ὁ αὐτὸς ἀπόστολος</g> albo <g>ὁ ἀπόστολος ὁ αὐτός</g>, „ten sam apostoł”; <g>ἡ αὐτὴ ἐκκλησία</g> albo <g>ἡ ἐκκλησία ἡ αὐτή</g>, „ten sam Kościół” itd.",
+   "s": 63
+  },
+  {
+   "t": "p",
+   "x": "3. W użyciu wzmacniającym często towarzyszy zaimkom albo niewyrażonemu podmiotowi czasownika.",
+   "s": 63
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>αὐτὸς ἐγὼ λέγω</g> albo <g>αὐτὸς λέγω</g>, „ja sam mówię”; <g>αὐτὸς σὺ λέγεις</g> albo <g>αὐτὸς λέγεις</g>, „ty sam mówisz”; <g>αὐτὸς λέγει</g>, „on sam mówi”; <g>αὐτὴ λέγει</g>, „ona sama mówi”; <g>αὐτὸ λέγει</g>, „ono samo mówi”; <g>αὐτοὶ ἡμεῖς λέγομεν</g> albo <g>αὐτοὶ λέγομεν</g>, „my sami mówimy”; <g>αὐτοὶ ὑμεῖς λέγετε</g> albo <g>αὐτοὶ λέγετε</g>, „wy sami mówicie”; <g>αὐτοὶ λέγουσιν</g>, „oni sami mówią”.",
+   "s": 64
+  },
+  {
+   "t": "nagl",
+   "x": "106. Przegląd"
+  },
+  {
+   "t": "p",
+   "x": "Główne użycia przymiotników i dotychczas poznanych zaimków można powtórzyć następująco:",
+   "s": 64
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Polski",
+    "Grecki"
+   ],
+   "w": [
+    [
+     "dobre słowo",
+     "<g>ὁ καλὸς λόγος</g> albo <g>ὁ λόγος ὁ καλός</g>"
+    ],
+    [
+     "słowo jest dobre",
+     "<g>καλὸς ὁ λόγος</g> albo <g>ὁ λόγος καλός</g>"
+    ],
+    [
+     "to słowo",
+     "<g>οὗτος ὁ λόγος</g> albo <g>ὁ λόγος οὗτος</g>"
+    ],
+    [
+     "tamto słowo",
+     "<g>ἐκεῖνος ὁ λόγος</g> albo <g>ὁ λόγος ἐκεῖνος</g>"
+    ],
+    [
+     "samo słowo",
+     "<g>αὐτὸς ὁ λόγος</g> albo <g>ὁ λόγος αὐτός</g>"
+    ],
+    [
+     "to samo słowo",
+     "<g>ὁ αὐτὸς λόγος</g> albo <g>ὁ λόγος ὁ αὐτός</g>"
+    ],
+    [
+     "moje słowo",
+     "<g>ὁ λόγος μου</g>"
+    ],
+    [
+     "jego słowo",
+     "<g>ὁ λόγος αὐτοῦ</g>"
+    ],
+    [
+     "widzę go",
+     "<g>βλέπω αὐτόν</g>"
+    ],
+    [
+     "widzę tego człowieka",
+     "<g>βλέπω τοῦτον</g>"
+    ],
+    [
+     "widzę te rzeczy",
+     "<g>βλέπω ταῦτα</g>"
+    ]
+   ],
+   "opis": "Przegląd użyć przymiotników i zaimków (§106, s. 54).",
+   "s": 64
+  },
+  {
+   "t": "nagl",
+   "x": "107. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 65
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>οὗτοι οἱ διδάσκαλοι κρίνουσιν αὐτὸν τὸν ἀπόστολον.</g>",
+    "2. <g>ὁ δὲ αὐτὸς διδάσκαλος ἔχει τὴν αὐτὴν χαρὰν ἐν τῇ καρδίᾳ αὐτοῦ.</g>",
+    "3. <g>νῦν λαμβάνω αὐτὸς τὸ αὐτὸ εὐαγγέλιον ἀπὸ τοῦ κυρίου μου.</g>",
+    "4. <g>οὗτος βλέπει ἐκεῖνον καὶ κρίνει αὐτόν.</g>",
+    "5. <g>μετὰ ταῦτα ἔχετε αὐτοὶ τὴν ἀγάπην τοῦ κυρίου ἐν ταῖς καρδίαις ὑμῶν.</g>",
+    "6. <g>οὗτοι ἔχουσι χαράν, ἐκεῖνοι δὲ ἔχουσιν ἁμαρτίαν.</g>",
+    "7. <g>αὕτη δέ ἐστιν ἡ φωνὴ τοῦ κυρίου αὐτοῦ.</g>",
+    "8. <g>οὕτως γινώσκομεν τοῦτον καὶ βλέπομεν τὸ πρόσωπον αὐτοῦ.</g>",
+    "9. <g>λαμβάνομεν ταῦτα τὰ δῶρα ἀπὸ τοῦ αὐτοῦ καὶ βλέπομεν αὐτόν.</g>",
+    "10. <g>αὐτὸς βαπτίζεις ἐκεῖνον καὶ εἶ ἀδελφὸς αὐτοῦ.</g>",
+    "11. <g>εἰς τὴν αὐτὴν ἐκκλησίαν ἄγομεν τούτους τοὺς διδασκάλους ἡμῶν τοὺς ἀγαθούς.</g>",
+    "12. <g>αὐτὸς ἐγὼ ἔχω ταύτην τὴν ἐπαγγελίαν τοῦ κυρίου μου.</g>",
+    "13. <g>αὕτη βλέπει τὸ πρόσωπον τοῦ κυρίου αὐτῆς.</g>",
+    "14. <g>αὕτη γινώσκει αὐτὴν τὴν ἀλήθειαν.</g>",
+    "15. <g>ἀγαθή ἐστιν ἡ ἐπαγγελία σου καὶ ἀγαθὴ εἶ αὕτη.</g>",
+    "16. <g>ἐκεῖνοί εἰσιν μαθηταὶ τοῦ αὐτοῦ διδασκάλου.</g>",
+    "17. <g>οὗτός ἐστιν διδάσκαλος ἐκείνου, ἐκεῖνος δὲ τούτου.</g>",
+    "18. <g>οὗτος διδάσκει τοὺς ἀγαθοὺς καὶ αὐτός ἐστιν ἀγαθός.</g>",
+    "19. <g>μετὰ τὰς ἡμέρας ἐκείνας διδάσκαλοί ἐσμεν τούτων τῶν δούλων.</g>",
+    "20. <g>μετὰ τῶν πιστῶν ἔχομεν ἐπαγγελίας ἀγαθάς, οἱ δὲ πονηροὶ βλέπουσιν ἡμέρας κακάς.</g>"
+   ],
+   "s": 65
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 65
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. These churches know the Lord Himself.",
+    "2. The same disciples know Him and see His face.",
+    "3. Those teachers judge the same churches and lead them into the same joy.",
+    "4. We ourselves have this sin in our hearts.",
+    "5. This is the love of our God.",
+    "6. These are the faithful churches of our Lord.",
+    "7. The apostle himself baptizes his brothers and leads them to thee.",
+    "8. Through this gospel we have life.",
+    "9. On account of these teachers we see death.",
+    "10. He Himself knows us and from Him we receive this promise.",
+    "11. On account of the same gospel we ourselves send these apostles to you.",
+    "12. Into this world he sends the Lord himself.",
+    "13. I see this man and the brethren see him.",
+    "14. Now we are baptizing those disciples of our Lord and are sending the same disciples into the desert.",
+    "14. My disciples know my voice and bring these things to me.",
+    "15. Through these things we bring the same gospel into the same world.",
+    "16. We are disciples of the Lord, but ye are disciples of the evil one.",
+    "17. This sin leads our children into death.",
+    "18. The sins of these churches are leading other men into the same sins.",
+    "19. His disciples have this sin in their hearts and are teaching men so.",
+    "20. I know the sins of the disciples and the disciples themselves."
+   ],
+   "s": 66
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest forma <g>οὗτος</g> w mianowniku lm rodzaju męskiego?",
+   "opcje": [
+    "<g>οὗτοι</g>",
+    "<g>αὗται</g>",
+    "<g>ταῦτα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest forma <g>οὗτος</g> w mianowniku lp rodzaju żeńskiego?",
+   "opcje": [
+    "<g>αὕτη</g>",
+    "<g>αὐτή</g>",
+    "<g>οὗτη</g>"
+   ],
+   "ok": 0,
+   "wyj": "Uwaga: <g>αὕτη</g> (ta) z przydechem mocnym i ostrym akcentem różni się od <g>αὐτή</g> (ona)."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest forma <g>οὗτος</g> w dopełniaczu lp rodzaju żeńskiego?",
+   "opcje": [
+    "<g>ταύτης</g>",
+    "<g>τούτης</g>",
+    "<g>τούτου</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest forma <g>οὗτος</g> w bierniku lm rodzaju nijakiego?",
+   "opcje": [
+    "<g>ταῦτα</g>",
+    "<g>τοῦτο</g>",
+    "<g>τούτους</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Gdy <g>οὗτος</g> lub <g>ἐκεῖνος</g> stoi przy rzeczowniku, w jakiej pozycji jest?",
+   "opcje": [
+    "orzecznikowej (rzeczownik ma rodzajnik)",
+    "przydawkowej",
+    "bez rodzajnika przy rzeczowniku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak powiedzieć „to słowo”?",
+   "opcje": [
+    "<g>οὗτος ὁ λόγος</g>",
+    "<g>ὁ οὗτος λόγος</g>",
+    "<g>οὗτος λόγος ὁ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>οὗτοι</g> (samodzielnie)?",
+   "opcje": [
+    "ci ludzie",
+    "te rzeczy",
+    "te kobiety"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ταῦτα</g> (samodzielnie)?",
+   "opcje": [
+    "te rzeczy",
+    "ci ludzie",
+    "te kobiety"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>αὐτὸς ὁ ἀπόστολος</g>?",
+   "opcje": [
+    "sam apostoł",
+    "ten sam apostoł",
+    "jego apostoł"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὁ αὐτὸς ἀπόστολος</g>?",
+   "opcje": [
+    "ten sam apostoł",
+    "sam apostoł",
+    "on jest apostołem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka pozycja <g>αὐτός</g> oznacza „ten sam”?",
+   "opcje": [
+    "przydawkowa",
+    "orzecznikowa",
+    "żadna"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka pozycja <g>αὐτός</g> oznacza „sam” (wzmocnienie)?",
+   "opcje": [
+    "orzecznikowa",
+    "przydawkowa",
+    "żadna"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>αὐτὸς λέγει</g>?",
+   "opcje": [
+    "on sam mówi",
+    "ten sam mówi",
+    "on mówi to samo"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>αὐτοὶ λέγομεν</g>?",
+   "opcje": [
+    "my sami mówimy",
+    "oni sami mówią",
+    "wy sami mówicie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐκεῖνος ὁ λόγος</g>?",
+   "opcje": [
+    "tamto słowo",
+    "to słowo",
+    "samo słowo"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które wyrażenie znaczy „to samo słowo”?",
+   "opcje": [
+    "<g>ὁ αὐτὸς λόγος</g>",
+    "<g>αὐτὸς ὁ λόγος</g>",
+    "<g>οὗτος ὁ λόγος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które wyrażenie znaczy „sam sługa”?",
+   "opcje": [
+    "<g>αὐτὸς ὁ δοῦλος</g>",
+    "<g>ὁ αὐτὸς δοῦλος</g>",
+    "<g>ὁ δοῦλος αὐτοῦ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.5) Zapisz po grecku: „This is the love of our God.”",
+   "odp": [
+    "αὕτη ἐστὶν ἡ ἀγάπη τοῦ θεοῦ ἡμῶν",
+    "αὕτη ἡ ἀγάπη ἐστὶ τοῦ θεοῦ ἡμῶν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.8) Zapisz po grecku: „Through this gospel we have life.”",
+   "odp": [
+    "διὰ τούτου τοῦ εὐαγγελίου ἔχομεν ζωήν",
+    "διὰ τοῦ εὐαγγελίου τούτου ἔχομεν ζωήν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.17) Zapisz po grecku: „This sin leads our children into death.”",
+   "odp": [
+    "αὕτη ἡ ἁμαρτία ἄγει τὰ τέκνα ἡμῶν εἰς θάνατον",
+    "αὕτη ἡ ἁμαρτία ἄγει τὰ τέκνα ἡμῶν εἰς τὸν θάνατον"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.20) Zapisz po grecku: „I know the sins of the disciples.”",
+   "odp": [
+    "γινώσκω τὰς ἁμαρτίας τῶν μαθητῶν"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj słownictwo.",
+   "pary": [
+    [
+     "<g>ἀγάπη</g>",
+     "miłość"
+    ],
+    [
+     "<g>ἁμαρτία</g>",
+     "grzech"
+    ],
+    [
+     "<g>βαπτίζω</g>",
+     "chrzczę"
+    ],
+    [
+     "<g>διδάσκαλος</g>",
+     "nauczyciel"
+    ],
+    [
+     "<g>ἐπαγγελία</g>",
+     "obietnica"
+    ],
+    [
+     "<g>εὐαγγέλιον</g>",
+     "Ewangelia"
+    ],
+    [
+     "<g>κρίνω</g>",
+     "sądzę"
+    ],
+    [
+     "<g>νῦν</g>",
+     "teraz"
+    ],
+    [
+     "<g>οὕτως</g>",
+     "tak"
+    ],
+    [
+     "<g>πρόσωπον</g>",
+     "twarz"
+    ],
+    [
+     "<g>χαρά</g>",
+     "radość"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy <g>οὗτος</g>.",
+   "pary": [
+    [
+     "<g>οὗτος</g>",
+     "M lp N."
+    ],
+    [
+     "<g>αὕτη</g>",
+     "Ż lp N."
+    ],
+    [
+     "<g>τοῦτο</g>",
+     "N lp N./A."
+    ],
+    [
+     "<g>ταῦτα</g>",
+     "N lm N./A."
+    ],
+    [
+     "<g>τούτων</g>",
+     "G lm"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἀγάπη, ἡ</g>",
+   "miłość"
+  ],
+  [
+   "<g>ἁμαρτία, ἡ</g>",
+   "grzech"
+  ],
+  [
+   "<g>βαπτίζω</g>",
+   "chrzczę"
+  ],
+  [
+   "<g>διδάσκαλος, ὁ</g>",
+   "nauczyciel"
+  ],
+  [
+   "<g>ἐκεῖνος, η, ο</g>",
+   "ów, tamten"
+  ],
+  [
+   "<g>ἐπαγγελία, ἡ</g>",
+   "obietnica"
+  ],
+  [
+   "<g>εὐαγγέλιον, τό</g>",
+   "Ewangelia"
+  ],
+  [
+   "<g>κρίνω</g>",
+   "sądzę"
+  ],
+  [
+   "<g>νῦν, przysł.</g>",
+   "teraz"
+  ],
+  [
+   "<g>οὗτος, αὕτη, τοῦτο</g>",
+   "ten"
+  ],
+  [
+   "<g>οὕτως, przysł.</g>",
+   "tak, w ten sposób"
+  ],
+  [
+   "<g>πονηρός, ά, όν</g>",
+   "zły"
+  ],
+  [
+   "<g>πρόσωπον, τό</g>",
+   "twarz"
+  ],
+  [
+   "<g>χαρά, ἡ</g>",
+   "radość"
+  ]
+ ]
+}

@@ -1,0 +1,673 @@
+{
+ "id": "A02",
+ "par": "Lekcja I",
+ "tytul": "Alfabet",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson I, s. 9–12",
+ "strony": [
+  19,
+  20,
+  21,
+  22
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "<b>1.</b> Alfabet grecki jest następujący:",
+   "s": 19
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Wielka",
+    "Mała",
+    "Nazwa",
+    "Wymowa"
+   ],
+   "w": [
+    [
+     "<g>Α</g>",
+     "<g>α</g>",
+     "Alfa",
+     "a jak w ang. <i>father</i>"
+    ],
+    [
+     "<g>Β</g>",
+     "<g>β</g>",
+     "Beta",
+     "b"
+    ],
+    [
+     "<g>Γ</g>",
+     "<g>γ</g>",
+     "Gamma",
+     "g jak w ang. <i>got</i> (przypis 1)"
+    ],
+    [
+     "<g>Δ</g>",
+     "<g>δ</g>",
+     "Delta",
+     "d"
+    ],
+    [
+     "<g>Ε</g>",
+     "<g>ε</g>",
+     "Epsilon",
+     "e jak w ang. <i>get</i>"
+    ],
+    [
+     "<g>Ζ</g>",
+     "<g>ζ</g>",
+     "Dzeta",
+     "dz"
+    ],
+    [
+     "<g>Η</g>",
+     "<g>η</g>",
+     "Eta",
+     "a jak w ang. <i>late</i>"
+    ],
+    [
+     "<g>Θ</g>",
+     "<g>θ</g>",
+     "Theta",
+     "th"
+    ],
+    [
+     "<g>Ι</g>",
+     "<g>ι</g>",
+     "Jota",
+     "i jak w ang. <i>pit</i>, ee jak w ang. <i>feet</i>"
+    ],
+    [
+     "<g>Κ</g>",
+     "<g>κ</g>",
+     "Kappa",
+     "k"
+    ],
+    [
+     "<g>Λ</g>",
+     "<g>λ</g>",
+     "Lambda",
+     "l"
+    ],
+    [
+     "<g>Μ</g>",
+     "<g>μ</g>",
+     "Mi",
+     "m"
+    ],
+    [
+     "<g>Ν</g>",
+     "<g>ν</g>",
+     "Ni",
+     "n"
+    ],
+    [
+     "<g>Ξ</g>",
+     "<g>ξ</g>",
+     "Ksi",
+     "x"
+    ],
+    [
+     "<g>Ο</g>",
+     "<g>ο</g>",
+     "Omikron",
+     "o jak w ang. <i>obey</i>"
+    ],
+    [
+     "<g>Π</g>",
+     "<g>π</g>",
+     "Pi",
+     "p"
+    ],
+    [
+     "<g>Ρ</g>",
+     "<g>ρ</g>",
+     "Rho",
+     "r (przypis 2)"
+    ],
+    [
+     "<g>Σ</g>",
+     "<g>σ (ς)</g>",
+     "Sigma",
+     "s (przypis 3)"
+    ],
+    [
+     "<g>Τ</g>",
+     "<g>τ</g>",
+     "Tau",
+     "t"
+    ],
+    [
+     "<g>Υ</g>",
+     "<g>υ</g>",
+     "Ypsilon",
+     "franc. <i>u</i> lub niem. <i>ü</i>"
+    ],
+    [
+     "<g>Φ</g>",
+     "<g>φ</g>",
+     "Fi",
+     "ph"
+    ],
+    [
+     "<g>Χ</g>",
+     "<g>χ</g>",
+     "Chi",
+     "niem. <i>ch</i> w <i>Ach</i>"
+    ],
+    [
+     "<g>Ψ</g>",
+     "<g>ψ</g>",
+     "Psi",
+     "ps"
+    ],
+    [
+     "<g>Ω</g>",
+     "<g>ω</g>",
+     "Omega",
+     "o jak w ang. <i>note</i>"
+    ]
+   ],
+   "opis": "Alfabet grecki (s. 9). Nazwy liter podane po polsku (w oryginale po angielsku: Alpha, Beta, Gamma, Delta, Epsilon, Zeta, Eta, Theta, Iota, Kappa, Lambda, Mu, Nu, Xi, Omicron, Pi, Rho, Sigma, Tau, Upsilon, Phi, Chi, Psi, Omega).",
+   "s": 19
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Przed innym γ lub κ albo χ, γ wymawia się jak <i>ng</i>.",
+   "s": 19
+  },
+  {
+   "t": "przyp",
+   "x": "² Na początku wyrazu ρ pisze się <g>ῥ</g>, <i>rh</i>.",
+   "s": 19
+  },
+  {
+   "t": "przyp",
+   "x": "³ <g>ς</g> pisze się na końcu wyrazu, gdzie indziej <g>σ</g>.",
+   "s": 19
+  },
+  {
+   "t": "p",
+   "x": "<b>2.</b> Uczniowi radzi się dobrze nauczyć małych liter w związku z pierwszą lekcją, a wielkie litery zostawić do przyswojenia później, w miarę ich występowania. Należy zauważyć, że zdania zaczyna się małymi literami, nie wielkimi. Zanim zacznie się ćwiczyć kształt liter, trzeba zasięgnąć wskazówek nauczyciela, ponieważ nie da się dokładnie skopiować drukowanej postaci liter, a złych nawyków pisarskich należy za wszelką cenę unikać. Na przykład <g>β</g> i <g>ρ</g> należy kreślić bez odrywania pióra, zaczynając od dołu. W tych sprawach pomoc nauczyciela jest niezbędna.",
+   "s": 20
+  },
+  {
+   "t": "p",
+   "x": "<b>3.</b> Samogłoski greckie są następujące:",
+   "s": 20
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Krótkie",
+    "Długie"
+   ],
+   "w": [
+    [
+     "<g>α</g>",
+     "<g>α</g>"
+    ],
+    [
+     "<g>ε</g>",
+     "<g>η</g>"
+    ],
+    [
+     "<g>ο</g>",
+     "<g>ω</g>"
+    ],
+    [
+     "<g>ι</g>",
+     "<g>ι</g>"
+    ],
+    [
+     "<g>υ</g>",
+     "<g>υ</g>"
+    ]
+   ],
+   "opis": "Samogłoski krótkie i długie (s. 10).",
+   "s": 20
+  },
+  {
+   "t": "p",
+   "x": "Należy zauważyć, że <g>α</g>, <g>ι</g> i <g>υ</g> mogą być albo długie, albo krótkie. Długie <g>α</g> i <g>υ</g> wymawia się bardzo podobnie do odpowiednich krótkich liter, z tą różnicą, że dźwięk jest przeciągany; krótkie <g>ι</g> wymawia się jak <i>i</i> w <i>pit</i>, a długie <g>ι</g> jak <i>ee</i> w <i>feet</i>.",
+   "s": 20
+  },
+  {
+   "t": "p",
+   "x": "<g>ε</g> jest zawsze krótkie, a <g>η</g> jest jego długim odpowiednikiem; <g>ο</g> jest zawsze krótkie, a <g>ω</g> jest jego długim odpowiednikiem. Ta wyraźna różnica w wyglądzie między długim i krótkim <i>e</i> i <i>o</i> bardzo ułatwia sprawę ilości (<i>quantity</i>) w greckim w porównaniu z łaciną.",
+   "s": 20
+  },
+  {
+   "t": "p",
+   "x": "<g>ι</g> i <g>υ</g> nazywają się samogłoskami <i>zamkniętymi</i> (<i>close</i>), a pozostałe — <i>otwartymi</i> (<i>open</i>).",
+   "s": 20
+  },
+  {
+   "t": "p",
+   "x": "<b>4.</b> Dyftong jest połączeniem dwóch samogłosek w jednej sylabie. Druga litera dyftongu jest zawsze samogłoską zamkniętą. Pierwsza litera jest zawsze samogłoską otwartą, z wyjątkiem <g>υι</g>. Zwykłe dyftongi są następujące:",
+   "s": 20
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Dyftong",
+    "Wymowa"
+   ],
+   "w": [
+    [
+     "<g>αι</g>",
+     "jak <i>ai</i> w ang. <i>aisle</i>"
+    ],
+    [
+     "<g>ει</g>",
+     "jak <i>a</i> w ang. <i>fate</i> (tak więc <g>ει</g> i <g>η</g> wymawia się jednakowo)"
+    ],
+    [
+     "<g>οι</g>",
+     "jak <i>oi</i> w ang. <i>oil</i>"
+    ],
+    [
+     "<g>αυ</g>",
+     "jak <i>ow</i> w ang. <i>cow</i>"
+    ],
+    [
+     "<g>ευ</g>",
+     "jak <i>eu</i> w ang. <i>feud</i>"
+    ],
+    [
+     "<g>ου</g>",
+     "jak <i>oo</i> w ang. <i>food</i>"
+    ],
+    [
+     "<g>υι</g>",
+     "jak <i>ee</i> w ang. <i>queen</i>"
+    ]
+   ],
+   "opis": "Dyftongi (s. 10–11).",
+   "s": 21
+  },
+  {
+   "t": "p",
+   "x": "Dyftongi <g>ηυ</g> i <g>ωυ</g> (wymawiane przez ścisłe zbliżenie dźwięków obu liter) są rzadkie. Gdy <g>ι</g> łączy się z długim <g>α</g>, <g>η</g> lub <g>ω</g> w jeden dźwięk, <g>ι</g> pisze się pod drugą literą zamiast po niej i nazywa się <i>iota subscriptum</i> (jota podpisana). Tak więc <g>ᾳ</g>, <g>ῃ</g>, <g>ῳ</g>. Ta jota podpisana nie ma żadnego wpływu na wymowę; <g>ᾳ</g> wymawia się jak długie <g>α</g>, <g>ῃ</g> jak <g>η</g>, <g>ῳ</g> jak <g>ω</g>.",
+   "s": 21
+  },
+  {
+   "t": "p",
+   "x": "<b>5.</b> Samogłoska lub dyftong na początku wyrazu ma zawsze <i>przydech</i> (<i>breathing</i>). Przydech stoi nad samogłoską, a w dyftongu nad drugą z dwóch samogłosek składowych.",
+   "s": 21
+  },
+  {
+   "t": "p",
+   "x": "<i>Przydech mocny</i> (<g>῾</g>) oznacza, że przed początkową samogłoską lub dyftongiem wymawia się dźwięk <i>h</i>; <i>przydech słaby</i> (<g>᾿</g>) oznacza, że takiego dźwięku <i>h</i> się nie wymawia. Tak więc <g>ἐν</g> wymawia się <i>en</i>, a <g>ἑν</g> wymawia się <i>hen</i>; <g>οὐ</g> wymawia się <i>oo</i>, a <g>οὑ</g> wymawia się <i>hoo</i>.",
+   "s": 21
+  },
+  {
+   "t": "p",
+   "x": "<b>6.</b> Są trzy akcenty: akut (<g>´</g>), cyrkumfleks (<g>῀</g>) i gravis (<g>`</g>). Te akcenty, podobnie jak przydechy, stoją nad samogłoską, a w dyftongu nad drugą z dwóch samogłosek składowych. Gdy przydech i akcent stoją nad tą samą samogłoską, przydech",
+   "s": 21
+  },
+  {
+   "t": "p",
+   "x": "stoi pierwszy, z wyjątkiem cyrkumfleksu, który stoi nad przydechem. Tak: <g>οἴκου</g>, <g>οἶκος</g>. Użycie akcentów będzie badane w lekcji II. Tu wypada tylko zauważyć, że nacisk w wymowie kładzie się na sylabę, która ma którykolwiek z akcentów.",
+   "s": 22
+  },
+  {
+   "t": "p",
+   "x": "<b>7. Interpunkcja.</b> Są cztery znaki interpunkcyjne: przecinek (,) i kropka (.), oba pisane na linii i odpowiadające przecinkowi i kropce w angielskim; dwukropek, czyli kropka nad linią (<g>·</g>), który zastępuje angielski dwukropek i średnik; oraz znak zapytania (<g>;</g>), który wygląda jak angielski średnik.",
+   "s": 22
+  },
+  {
+   "t": "p",
+   "x": "<b>8. Ćwiczenie.</b> Po nauczeniu się pisania małych liter alfabetu i podawania nazw liter po kolei uczeń powinien ćwiczyć wymawianie greckich wyrazów i zdań znalezionych gdziekolwiek w książce. Przez cały okres nauki należy poświęcać wielką troskę wymowie, a greckie zdania należy zawsze czytać głośno, zarówno przy przygotowywaniu lekcji, jak i w pracy na zajęciach. W ten sposób język będzie się uczyć nie tylko okiem, ale i uchem, i utrwali się w pamięci o wiele mocniej. Uczeń powinien starać się czytać greckie zdania z wyrazistością, myśląc o znaczeniu w trakcie czytania.",
+   "s": 22
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się litera <g>α</g>?",
+   "opcje": [
+    "Alfa",
+    "Pi",
+    "Tau"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się litera <g>β</g>?",
+   "opcje": [
+    "Beta",
+    "Pi",
+    "Sigma"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się litera <g>γ</g>?",
+   "opcje": [
+    "Gamma",
+    "Ypsilon",
+    "Theta"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się litera <g>δ</g>?",
+   "opcje": [
+    "Delta",
+    "Eta",
+    "Sigma"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się litera <g>ε</g>?",
+   "opcje": [
+    "Epsilon",
+    "Rho",
+    "Chi"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się litera <g>ζ</g>?",
+   "opcje": [
+    "Dzeta",
+    "Fi",
+    "Eta"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się litera <g>η</g>?",
+   "opcje": [
+    "Eta",
+    "Delta",
+    "Pi"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się litera <g>θ</g>?",
+   "opcje": [
+    "Theta",
+    "Lambda",
+    "Epsilon"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się litera <g>ι</g>?",
+   "opcje": [
+    "Jota",
+    "Gamma",
+    "Tau"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się litera <g>κ</g>?",
+   "opcje": [
+    "Kappa",
+    "Omega",
+    "Chi"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się litera <g>λ</g>?",
+   "opcje": [
+    "Lambda",
+    "Beta",
+    "Fi"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się litera <g>μ</g>?",
+   "opcje": [
+    "Mi",
+    "Ksi",
+    "Pi"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj małe litery do ich nazw.",
+   "pary": [
+    [
+     "<g>β</g>",
+     "Beta"
+    ],
+    [
+     "<g>δ</g>",
+     "Delta"
+    ],
+    [
+     "<g>λ</g>",
+     "Lambda"
+    ],
+    [
+     "<g>ξ</g>",
+     "Ksi"
+    ],
+    [
+     "<g>ψ</g>",
+     "Psi"
+    ],
+    [
+     "<g>ω</g>",
+     "Omega"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj dyftongi do wymowy.",
+   "pary": [
+    [
+     "<g>αι</g>",
+     "jak <i>ai</i> w <i>aisle</i>"
+    ],
+    [
+     "<g>οι</g>",
+     "jak <i>oi</i> w <i>oil</i>"
+    ],
+    [
+     "<g>αυ</g>",
+     "jak <i>ow</i> w <i>cow</i>"
+    ],
+    [
+     "<g>ου</g>",
+     "jak <i>oo</i> w <i>food</i>"
+    ],
+    [
+     "<g>υι</g>",
+     "jak <i>ee</i> w <i>queen</i>"
+    ]
+   ]
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Która samogłoska jest zawsze krótka?",
+   "opcje": [
+    "<g>ε</g> (jej długie odpowiedniki to <g>η</g>)",
+    "<g>α</g>",
+    "<g>ι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które samogłoski mogą być zarówno krótkie, jak i długie?",
+   "opcje": [
+    "<g>α</g>, <g>ι</g>, <g>υ</g>",
+    "<g>ε</g>, <g>ο</g>",
+    "<g>η</g>, <g>ω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które samogłoski nazywają się zamkniętymi?",
+   "opcje": [
+    "<g>ι</g> i <g>υ</g>",
+    "<g>α</g> i <g>ε</g>",
+    "<g>ο</g> i <g>ω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak się wymawia <g>ἑν</g> w porównaniu z <g>ἐν</g>?",
+   "opcje": [
+    "<i>hen</i> (mocny przydech: dźwięk <i>h</i>) — <i>en</i> (słaby)",
+    "jednakowo",
+    "<i>en</i> — <i>hen</i>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak w zdaniu greckim zaznacza się pytanie?",
+   "opcje": [
+    "znakiem <g>;</g>, który wygląda jak angielski średnik",
+    "znakiem ?",
+    "kropką nad linią"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak w tej książce wymawia się <g>ει</g> w porównaniu z <g>η</g>?",
+   "opcje": [
+    "jednakowo",
+    "inaczej",
+    "wcale się nie wymawia"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza iota subscriptum (np. <g>ῳ</g>)?",
+   "opcje": [
+    "nie wpływa na wymowę",
+    "zmienia wymowę na <i>oi</i>",
+    "oznacza przydech"
+   ],
+   "ok": 0
+  }
+ ],
+ "karty": [
+  [
+   "<g>α</g>",
+   "Alfa — a jak w ang. <i>father</i>"
+  ],
+  [
+   "<g>β</g>",
+   "Beta — b"
+  ],
+  [
+   "<g>γ</g>",
+   "Gamma — g jak w ang. <i>got</i> (przypis 1)"
+  ],
+  [
+   "<g>δ</g>",
+   "Delta — d"
+  ],
+  [
+   "<g>ε</g>",
+   "Epsilon — e jak w ang. <i>get</i>"
+  ],
+  [
+   "<g>ζ</g>",
+   "Dzeta — dz"
+  ],
+  [
+   "<g>η</g>",
+   "Eta — a jak w ang. <i>late</i>"
+  ],
+  [
+   "<g>θ</g>",
+   "Theta — th"
+  ],
+  [
+   "<g>ι</g>",
+   "Jota — i jak w ang. <i>pit</i>, ee jak w ang. <i>feet</i>"
+  ],
+  [
+   "<g>κ</g>",
+   "Kappa — k"
+  ],
+  [
+   "<g>λ</g>",
+   "Lambda — l"
+  ],
+  [
+   "<g>μ</g>",
+   "Mi — m"
+  ],
+  [
+   "<g>ν</g>",
+   "Ni — n"
+  ],
+  [
+   "<g>ξ</g>",
+   "Ksi — x"
+  ],
+  [
+   "<g>ο</g>",
+   "Omikron — o jak w ang. <i>obey</i>"
+  ],
+  [
+   "<g>π</g>",
+   "Pi — p"
+  ],
+  [
+   "<g>ρ</g>",
+   "Rho — r (przypis 2)"
+  ],
+  [
+   "<g>σ (ς)</g>",
+   "Sigma — s (przypis 3)"
+  ],
+  [
+   "<g>τ</g>",
+   "Tau — t"
+  ],
+  [
+   "<g>υ</g>",
+   "Ypsilon — franc. <i>u</i> lub niem. <i>ü</i>"
+  ],
+  [
+   "<g>φ</g>",
+   "Fi — ph"
+  ],
+  [
+   "<g>χ</g>",
+   "Chi — niem. <i>ch</i> w <i>Ach</i>"
+  ],
+  [
+   "<g>ψ</g>",
+   "Psi — ps"
+  ],
+  [
+   "<g>ω</g>",
+   "Omega — o jak w ang. <i>note</i>"
+  ]
+ ]
+}

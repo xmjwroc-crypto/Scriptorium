@@ -1,0 +1,760 @@
+{
+ "id": "E01",
+ "par": "Lekcja XVII",
+ "tytul": "Deklinacja trzecia",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XVII, s. 97–101",
+ "strony": [
+  107,
+  108,
+  109,
+  110,
+  111
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "210. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἅγιος, α, ον, przym.</g>",
+     "święty; οἱ ἅγιοι — święci"
+    ],
+    [
+     "<g>αἷμα, αἵματος, τό</g>",
+     "krew"
+    ],
+    [
+     "<g>αἰών, αἰῶνος, ὁ</g>",
+     "wiek, era; εἰς τὸν αἰῶνα — na wieki; εἰς τοὺς αἰῶνας τῶν αἰώνων — na wieki wieków"
+    ],
+    [
+     "<g>ἄρχων, ἄρχοντος, ὁ</g>",
+     "władca"
+    ],
+    [
+     "<g>γράμμα, γράμματος, τό</g>",
+     "litera"
+    ],
+    [
+     "<g>ἐλπίς, ἐλπίδος, ἡ</g>",
+     "nadzieja"
+    ],
+    [
+     "<g>θέλημα, θελήματος, τό</g>",
+     "wola"
+    ],
+    [
+     "<g>νύξ, νυκτός, ἡ</g>",
+     "noc"
+    ],
+    [
+     "<g>ὄνομα, ὀνόματος, τό</g>",
+     "imię"
+    ],
+    [
+     "<g>πνεῦμα, πνεύματος, τό</g>",
+     "duch; Duch"
+    ],
+    [
+     "<g>ῥῆμα, ῥήματος, τό</g>",
+     "słowo"
+    ],
+    [
+     "<g>σάρξ, σαρκός, ἡ</g>",
+     "ciało, mięso"
+    ],
+    [
+     "<g>σῶμα, σώματος, τό</g>",
+     "ciało"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XVII (s. 97).",
+   "s": 107
+  },
+  {
+   "t": "p",
+   "x": "<b>211.</b> Deklinacje rzeczowników (1) <g>ἐλπίς, ἐλπίδος, ἡ</g>, „nadzieja”, (2) <g>νύξ, νυκτός, ἡ</g>, „noc” i (3) <g>ἄρχων, ἄρχοντος, ὁ</g>, „władca”, są następujące:",
+   "s": 107
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "ἐλπίς (temat ἐλπιδ-)",
+    "νύξ (temat νυκτ-)",
+    "ἄρχων (temat ἀρχοντ-)"
+   ],
+   "w": [
+    [
+     "lp N.",
+     "<g>ἐλπίς</g>",
+     "<g>νύξ</g>",
+     "<g>ἄρχων</g>"
+    ],
+    [
+     "G.",
+     "<g>ἐλπίδος</g>",
+     "<g>νυκτός</g>",
+     "<g>ἄρχοντος</g>"
+    ],
+    [
+     "D.",
+     "<g>ἐλπίδι</g>",
+     "<g>νυκτί</g>",
+     "<g>ἄρχοντι</g>"
+    ],
+    [
+     "A.",
+     "<g>ἐλπίδα</g>",
+     "<g>νύκτα</g>",
+     "<g>ἄρχοντα</g>"
+    ],
+    [
+     "V.",
+     "<g>ἐλπί</g>",
+     "<g>νύξ</g>",
+     "<g>ἄρχων</g>"
+    ],
+    [
+     "lm N.V.",
+     "<g>ἐλπίδες</g>",
+     "<g>νύκτες</g>",
+     "<g>ἄρχοντες</g>"
+    ],
+    [
+     "G.",
+     "<g>ἐλπίδων</g>",
+     "<g>νυκτῶν</g>",
+     "<g>ἀρχόντων</g>"
+    ],
+    [
+     "D.",
+     "<g>ἐλπίσι(ν)</g>",
+     "<g>νυξί(ν)</g>",
+     "<g>ἄρχουσι(ν)</g>"
+    ],
+    [
+     "A.",
+     "<g>ἐλπίδας</g>",
+     "<g>νύκτας</g>",
+     "<g>ἄρχοντας</g>"
+    ]
+   ],
+   "opis": "Deklinacja trzecia: trzy wzory (s. 97).",
+   "s": 107
+  },
+  {
+   "t": "p",
+   "x": "<b>212.</b> Końcówki przypadków w deklinacji trzeciej są następujące:",
+   "s": 108
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>-ς</g> lub brak",
+     "<g>-ες</g> (N.V.)"
+    ],
+    [
+     "G.",
+     "<g>-ος</g>",
+     "<g>-ων</g>"
+    ],
+    [
+     "D.",
+     "<g>-ι</g>",
+     "<g>-σι</g>"
+    ],
+    [
+     "A.",
+     "<g>-α</g>",
+     "<g>-ας</g>"
+    ],
+    [
+     "V.",
+     "jak mianownik lub brak",
+     "jak N."
+    ]
+   ],
+   "opis": "Końcówki deklinacji trzeciej (s. 98).",
+   "s": 108
+  },
+  {
+   "t": "p",
+   "x": "<b>213.</b> Końcówki te dodaje się do tematu, a temat można odkryć nie z mianownika, jak to jest możliwe w deklinacji pierwszej i drugiej, lecz tylko przez odrzucenie <g>-ος</g> z dopełniacza liczby pojedynczej. Dopełniacz liczby pojedynczej musi więc być znany, zanim będzie można odmienić jakikolwiek rzeczownik deklinacji trzeciej.",
+   "s": 108
+  },
+  {
+   "t": "p",
+   "x": "<b>214.</b> Zauważymy, że zarówno w końcówce biernika liczby pojedynczej, jak i w końcówce biernika liczby mnogiej <g>α</g> jest krótkie. Celownik liczby mnogiej <g>-σι(ν)</g> może mieć ruchome <g>ν</g> (zob. §44).",
+   "s": 108
+  },
+  {
+   "t": "p",
+   "x": "<b>215.</b> Mianownik tworzy się na różne sposoby, których prawdopodobnie najwygodniej nie próbować klasyfikować.",
+   "s": 108
+  },
+  {
+   "t": "p",
+   "x": "<b>216.</b> Wołacz również tworzy się różnie w różnych rzeczownikach. Bardzo często jest taki jak mianownik.",
+   "s": 108
+  },
+  {
+   "t": "p",
+   "x": "<b>217.</b> W celowniku liczby mnogiej zestaw spółgłosek powstały z <g>-σι</g> końcówki przypadka po ostatniej spółgłosce tematu powoduje różne zmiany, które są na ogół takie same jak te przedstawione w §156. Ale tam, gdzie dwie spółgłoski, jak <g>ντ</g>, wypadają przed następującym <g>σ</g>, poprzedzająca samogłoska ulega wydłużeniu, przy czym <g>ο</g> wydłuża się nie na <g>ω</g>, lecz na <g>ου</g>. Tak jest w <g>ἄρχουσι(ν)</g>, celowniku liczby mnogiej od <g>ἄρχων</g>.",
+   "s": 108
+  },
+  {
+   "t": "p",
+   "x": "<b>218.</b> Rodzaj rzeczowników deklinacji trzeciej, poza przypadkiem pewnych szczególnych klas, jak rzeczowniki na <g>-μα</g>, <g>-ματος</g>, nie daje się łatwo sprowadzić do reguł i trzeba go zapamiętywać dla każdego rzeczownika osobno.",
+   "s": 109
+  },
+  {
+   "t": "p",
+   "x": "<b>219.</b> Jeśli więc uczeń zostanie zapytany, jakie jest słowo na „ciało (mięso)”, jest zupełnie niewystarczające, by powiedział, że to <g>σάρξ</g>. Musi raczej powiedzieć, że to <g>σάρξ, σαρκός</g>, rodzaju żeńskiego. Bez dopełniacza liczby pojedynczej nie można by określić tematu, a dopóki temat nie jest znany, oczywiście nie można rzeczownika odmienić. A bez znajomości rodzaju nie dałoby się użyć wyrazu poprawnie. Nie można by na przykład powiedzieć, czy poprawne byłoby <g>ὁ σάρξ</g>, czy <g>ἡ σάρξ</g>, czy <g>τὸ σάρξ</g>.",
+   "s": 109
+  },
+  {
+   "t": "p",
+   "x": "<b>220.</b> Te dwie trudności, połączone z trudnością celownika liczby mnogiej, sprawiają, że deklinacja trzecia jest trudniejsza niż pierwsza i druga. Poza tym deklinacja jest łatwa, gdy końcówki przypadków zostaną dokładnie opanowane i wyraźnie odróżnione od końcówek dwóch pozostałych deklinacji.",
+   "s": 109
+  },
+  {
+   "t": "nagl",
+   "x": "221. Jednozgłoskowe rzeczowniki deklinacji trzeciej"
+  },
+  {
+   "t": "p",
+   "x": "Jednozgłoskowe rzeczowniki deklinacji trzeciej mają akcent na ultimie w dopełniaczu i celowniku obu liczb. W dopełniaczu liczby mnogiej jest to cyrkumfleks.",
+   "s": 109
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>σάρξ, σαρκός, σαρκῶν</g>.",
+   "s": 109
+  },
+  {
+   "t": "p",
+   "x": "Reguła ta jest wyjątkiem od reguły akcentu rzeczowników. Zgodnie z regułą akcentu rzeczowników akcent pozostawałby na tej samej sylabie co w mianowniku liczby pojedynczej, o ile pozwalają na to ogólne reguły akcentowania.",
+   "s": 109
+  },
+  {
+   "t": "nagl",
+   "x": "222. Rzeczowniki na -μα"
+  },
+  {
+   "t": "p",
+   "x": "Ważna klasa rzeczowników na <g>-μα</g>, o temacie kończącym się na <g>-ματ</g>, odmienia się jak <g>ὄνομα</g>. Rzeczowniki te są wszystkie rodzaju nijakiego. Deklinacja <g>ὄνομα, ὀνόματος, τό</g>, „imię”, jest następująca:",
+   "s": 110
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "N.A.V.",
+     "<g>ὄνομα</g>",
+     "<g>ὀνόματα</g>"
+    ],
+    [
+     "G.",
+     "<g>ὀνόματος</g>",
+     "<g>ὀνομάτων</g>"
+    ],
+    [
+     "D.",
+     "<g>ὀνόματι</g>",
+     "<g>ὀνόμασι(ν)</g>"
+    ]
+   ],
+   "opis": "Deklinacja rzeczownika ὄνομα (s. 100).",
+   "s": 110
+  },
+  {
+   "t": "p",
+   "x": "Ponieważ <g>ὄνομα</g> jest rzeczownikiem nijakim, ma biernik i wołacz obu liczb takie jak mianownik, a mianownik, biernik i wołacz liczby mnogiej kończą się na <g>α</g>. (Zob. §42.)",
+   "s": 110
+  },
+  {
+   "t": "p",
+   "x": "<b>223.</b> Deklinacje innych rzeczowników deklinacji trzeciej znajdą się w §§559–566 i można do nich sięgać w miarę potrzeby.",
+   "s": 110
+  },
+  {
+   "t": "nagl",
+   "x": "224. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 110
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>ἐλπίδα οὐκ ἔχουσιν οὐδὲ τὸ πνεῦμα τὸ ἅγιον.</g>",
+    "2. <g>διὰ τὴν ἐλπίδα τὴν καλὴν ἤνεγκαν ταῦτα οἱ μαθηταὶ τοῦ κυρίου.</g>",
+    "3. <g>ταῦτά ἐστιν τὰ ῥήματα τοῦ ἁγίου πνεύματος.</g>",
+    "4. <g>ἐγράφη τὰ ὀνόματα ὑμῶν ὑπὸ τοῦ θεοῦ ἐν τῷ βιβλίῳ τῆς ζωῆς.</g>",
+    "5. <g>τῷ λόγῳ τοῦ κυρίου ἔσωσεν ἡμᾶς ὁ θεός.</g>",
+    "6. <g>οἱ ἄρχοντες οἱ πονηροὶ οὐκ ἐπίστευσαν εἰς τὸ ὄνομα τοῦ κυρίου.</g>",
+    "7. <g>ταῦτα εἶπον ἐκεῖνοι τοῖς ἄρχουσιν τούτου τοῦ αἰῶνος.</g>",
+    "8. <g>ὄψεσθε ὑμεῖς τὸ πρόσωπον τοῦ κυρίου εἰς τὸν αἰῶνα, ἀλλ' οὐκ ὄψονται αὐτὸ οἱ πονηροί, ὅτι οὐκ ἐπίστευσαν εἰς τὸ ὄνομα αὐτοῦ.</g>",
+    "9. <g>οὐκέτι κατὰ σάρκα γινώσκομεν τὸν κύριον.</g>",
+    "10. <g>ἐν τῇ σαρκὶ ὑμῶν εἴδετε τὸν θάνατον, ἀλλὰ διὰ τοῦ ἁγίου πνεύματος ἔχετε ἐλπίδα καλήν.</g>",
+    "11. <g>τὸ μὲν γράμμα ἀποκτείνει, ἐν τῷ δὲ πνεύματι ἔχετε ζωήν.</g>",
+    "12. <g>βλέπομεν τὸ πρόσωπον τοῦ κυρίου καὶ ἐν νυκτὶ¹ καὶ ἐν ἡμέρᾳ.</g>",
+    "13. <g>ἐδίδαξαν οἱ μαθηταὶ καὶ τοὺς ἄρχοντας καὶ τοὺς δούλους.</g>",
+    "14. <g>ἐν ἐκείνῃ τῇ νυκτὶ εἴδετε τὸν ἄρχοντα τὸν πονηρόν.</g>",
+    "15. <g>μετὰ τῶν ἀρχόντων ἤμην ἐν ἐκείνῳ τῷ οἴκῳ.</g>",
+    "16. <g>μετὰ δὲ ἐκείνην τὴν νύκτα ἦλθεν οὗτος ἐν τῷ πνεύματι εἰς τὴν ἔρημον.</g>",
+    "17. <g>ταῦτά ἐστιν ῥήματα ἐλπίδος καὶ ζωῆς.</g>",
+    "18. <g>ἤγαγεν αὐτὸν τὸ ἅγιον πνεῦμα εἰς τὸ ἱερόν.</g>",
+    "19. <g>ταῦτα τὰ ῥήματα ἐκηρύχθη ἐν ἐκείνῃ τῇ νυκτὶ τοῖς δούλοις τοῦ ἄρχοντος.</g>",
+    "20. <g>ἠγέρθησαν τὰ σώματα τῶν ἁγίων.</g>"
+   ],
+   "s": 110
+  },
+  {
+   "t": "przyp",
+   "x": "¹ W wyrażeniach takich jak <g>ἐν νυκτί</g> i <g>ἐν ἡμέρᾳ</g> rodzajnik jest często pomijany.",
+   "s": 111
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 111
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. By the will of God we believed on the name of the Lord.",
+    "2. The rulers did not receive this hope from the apostle, because they did not believe in the Lord.",
+    "3. We shall know the will of God for ever.",
+    "4. In this age we have death, but in that age hope and life.",
+    "5. In our flesh we remain in this age, but through the Spirit of God we have a good hope.",
+    "7. By the will of God we were saved from our sins through the blood of the Lord.",
+    "8. In those days ye saw the rulers.",
+    "9. This age is evil, but in it we have hope.",
+    "10. These words we wrote to the rulers.",
+    "11. We came to the good ruler and to the apostle of the Lord.",
+    "12. In our bodies we shall see death, but we shall be raised up according to the word of God.",
+    "13. Ye were persecuted by the ruler, but the blood of the Lord saves you from sin.",
+    "14. We wrote those good words to the evil ruler.",
+    "15. This night became to them an hour of death, but they believed on the name of the Lord.",
+    "16. The evil spirits were cast out by the word of the Lord."
+   ],
+   "s": 111
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jak można ustalić temat rzeczownika deklinacji trzeciej?",
+   "opcje": [
+    "odrzucając -ος z dopełniacza lp",
+    "z mianownika lp",
+    "z wołacza"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co jest konieczne, by odmienić rzeczownik deklinacji trzeciej?",
+   "opcje": [
+    "znajomość dopełniacza lp",
+    "znajomość biernika lm",
+    "nic szczególnego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest końcówka dopełniacza lp w deklinacji trzeciej?",
+   "opcje": [
+    "<g>-ος</g>",
+    "<g>-ου</g>",
+    "<g>-ης</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest końcówka celownika lm w deklinacji trzeciej?",
+   "opcje": [
+    "<g>-σι(ν)</g>",
+    "<g>-οις</g>",
+    "<g>-αις</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest końcówka biernika lp?",
+   "opcje": [
+    "<g>-α</g>",
+    "<g>-ν</g>",
+    "<g>-ον</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest końcówka mianownika lm?",
+   "opcje": [
+    "<g>-ες</g>",
+    "<g>-οι</g>",
+    "<g>-αι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co z końcówką biernika lp i lm w deklinacji III?",
+   "opcje": [
+    "α jest krótkie",
+    "α jest długie",
+    "α wypada"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest dopełniacz lp od <g>ἐλπίς</g>?",
+   "opcje": [
+    "<g>ἐλπίδος</g>",
+    "<g>ἐλπίος</g>",
+    "<g>ἐλπίτος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest dopełniacz lp od <g>νύξ</g>?",
+   "opcje": [
+    "<g>νυκτός</g>",
+    "<g>νυξός</g>",
+    "<g>νύκτος</g>"
+   ],
+   "ok": 0,
+   "wyj": "Rzeczownik jednozgłoskowy: akcent na ultimie."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest celownik lm od <g>ἄρχων</g>?",
+   "opcje": [
+    "<g>ἄρχουσι(ν)</g>",
+    "<g>ἄρχωσι(ν)</g>",
+    "<g>ἄρχοντσι(ν)</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest celownik lm od <g>ἐλπίς</g>?",
+   "opcje": [
+    "<g>ἐλπίσι(ν)</g>",
+    "<g>ἐλπίδσι(ν)</g>",
+    "<g>ἐλπίδοις</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest celownik lm od <g>νύξ</g>?",
+   "opcje": [
+    "<g>νυξί(ν)</g>",
+    "<g>νυκτσί(ν)</g>",
+    "<g>νύκτοις</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest dopełniacz lm od <g>σάρξ</g>?",
+   "opcje": [
+    "<g>σαρκῶν</g>",
+    "<g>σάρκων</g>",
+    "<g>σαρκός</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest rodzaj rzeczowników na -μα, -ματος?",
+   "opcje": [
+    "nijaki",
+    "żeński",
+    "męski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest mianownik lm od <g>ὄνομα</g>?",
+   "opcje": [
+    "<g>ὀνόματα</g>",
+    "<g>ὀνόμαται</g>",
+    "<g>ὄνομα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest dopełniacz lp od <g>πνεῦμα</g>?",
+   "opcje": [
+    "<g>πνεύματος</g>",
+    "<g>πνεῦμος</g>",
+    "<g>πνεύμου</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>εἰς τὸν αἰῶνα</g>?",
+   "opcje": [
+    "na wieki",
+    "do wieku",
+    "w tym wieku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>σάρξ</g>?",
+   "opcje": [
+    "ciało, mięso",
+    "duch",
+    "krew"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>γράμμα</g>?",
+   "opcje": [
+    "litera",
+    "słowo",
+    "imię"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ῥῆμα</g>?",
+   "opcje": [
+    "słowo",
+    "wola",
+    "nadzieja"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakiego rodzaju jest <g>ἐλπίς</g>?",
+   "opcje": [
+    "żeńskiego",
+    "męskiego",
+    "nijakiego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakiego rodzaju jest <g>ἄρχων</g>?",
+   "opcje": [
+    "męskiego",
+    "żeńskiego",
+    "nijakiego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.1) Zapisz po grecku: „By the will of God we believed on the name of the Lord.”",
+   "odp": [
+    "τῷ θελήματι τοῦ θεοῦ ἐπιστεύσαμεν εἰς τὸ ὄνομα τοῦ κυρίου"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.3) Zapisz po grecku: „We shall know the will of God for ever.”",
+   "odp": [
+    "γνωσόμεθα τὸ θέλημα τοῦ θεοῦ εἰς τὸν αἰῶνα"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.8) Zapisz po grecku: „In those days ye saw the rulers.”",
+   "odp": [
+    "ἐν ἐκείναις ταῖς ἡμέραις εἴδετε τοὺς ἄρχοντας"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „rulers” (mianownik lm).",
+   "odp": [
+    "ἄρχοντες"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „of the night” (dopełniacz lp).",
+   "odp": [
+    "τῆς νυκτός"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj rzeczowniki do dopełniacza lp.",
+   "pary": [
+    [
+     "<g>ἐλπίς</g>",
+     "<g>ἐλπίδος</g>"
+    ],
+    [
+     "<g>νύξ</g>",
+     "<g>νυκτός</g>"
+    ],
+    [
+     "<g>ἄρχων</g>",
+     "<g>ἄρχοντος</g>"
+    ],
+    [
+     "<g>σάρξ</g>",
+     "<g>σαρκός</g>"
+    ],
+    [
+     "<g>ὄνομα</g>",
+     "<g>ὀνόματος</g>"
+    ],
+    [
+     "<g>πνεῦμα</g>",
+     "<g>πνεύματος</g>"
+    ],
+    [
+     "<g>αἷμα</g>",
+     "<g>αἵματος</g>"
+    ],
+    [
+     "<g>αἰών</g>",
+     "<g>αἰῶνος</g>"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj słownictwo.",
+   "pary": [
+    [
+     "<g>θέλημα</g>",
+     "wola"
+    ],
+    [
+     "<g>ἐλπίς</g>",
+     "nadzieja"
+    ],
+    [
+     "<g>νύξ</g>",
+     "noc"
+    ],
+    [
+     "<g>ὄνομα</g>",
+     "imię"
+    ],
+    [
+     "<g>σῶμα</g>",
+     "ciało"
+    ],
+    [
+     "<g>αἷμα</g>",
+     "krew"
+    ],
+    [
+     "<g>ἄρχων</g>",
+     "władca"
+    ],
+    [
+     "<g>ἅγιος</g>",
+     "święty"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἅγιος, α, ον, przym.</g>",
+   "święty; οἱ ἅγιοι — święci"
+  ],
+  [
+   "<g>αἷμα, αἵματος, τό</g>",
+   "krew"
+  ],
+  [
+   "<g>αἰών, αἰῶνος, ὁ</g>",
+   "wiek, era; εἰς τὸν αἰῶνα — na wieki; εἰς τοὺς αἰῶνας τῶν αἰώνων — na wieki wieków"
+  ],
+  [
+   "<g>ἄρχων, ἄρχοντος, ὁ</g>",
+   "władca"
+  ],
+  [
+   "<g>γράμμα, γράμματος, τό</g>",
+   "litera"
+  ],
+  [
+   "<g>ἐλπίς, ἐλπίδος, ἡ</g>",
+   "nadzieja"
+  ],
+  [
+   "<g>θέλημα, θελήματος, τό</g>",
+   "wola"
+  ],
+  [
+   "<g>νύξ, νυκτός, ἡ</g>",
+   "noc"
+  ],
+  [
+   "<g>ὄνομα, ὀνόματος, τό</g>",
+   "imię"
+  ],
+  [
+   "<g>πνεῦμα, πνεύματος, τό</g>",
+   "duch; Duch"
+  ],
+  [
+   "<g>ῥῆμα, ῥήματος, τό</g>",
+   "słowo"
+  ],
+  [
+   "<g>σάρξ, σαρκός, ἡ</g>",
+   "ciało, mięso"
+  ],
+  [
+   "<g>σῶμα, σώματος, τό</g>",
+   "ciało"
+  ]
+ ]
+}

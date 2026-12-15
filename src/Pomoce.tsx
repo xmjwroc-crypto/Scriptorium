@@ -13,6 +13,7 @@ const ITEMS: Item[] = [
   { id: "kafarnaum", group: "Modele 3D", title: "Dom z Kafarnaum", sub: "Galilejski dom z płaskim dachem; animacja uzdrowienia paralityka (Mk 2,1–12)", src: "/pomoce/kafarnaum/index.html" },
   { id: "arcykaplan", group: "Modele 3D", title: "Strój arcykapłana", sub: "Szaty z Wj 28: ubieranie warstwa po warstwie, pektorał z 12 kamieniami, Jom Kipur", src: "/pomoce/arcykaplan/index.html" },
   { id: "kurs-heb", group: "Kursy", title: "Hebrajski biblijny", sub: "Kurs na podstawie A. B. Davidsona, An Introductory Hebrew Grammar (tłumaczenie, ćwiczenia, quizy)", src: "" },
+  { id: "kurs-gr", group: "Kursy", title: "Grecki Nowego Testamentu", sub: "Kurs na podstawie J. G. Machena, New Testament Greek for Beginners (tłumaczenie, ćwiczenia, quizy)", src: "" },
   { id: "miary", group: "Tabele", title: "Miary, wagi i monety", sub: "Tabele z odpowiednikami współczesnymi i przelicznik (np. „2 talenty”)", src: "" },
 ];
 
@@ -86,7 +87,7 @@ export default function Pomoce({ onClose }: { onClose: () => void }) {
               )}
             </div>
             {isKurs ? (
-              <Kurs id="hebrajski" />
+              <Kurs key={item.id} id={item.id === "kurs-gr" ? "grecki" : "hebrajski"} />
             ) : isTable ? (
               <div className="pomoce-scroll"><Miary /></div>
             ) : isModel ? (

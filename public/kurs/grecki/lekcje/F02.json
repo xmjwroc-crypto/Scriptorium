@@ -1,0 +1,905 @@
+{
+ "id": "F02",
+ "par": "Lekcja XXII",
+ "tytul": "Bezokolicznik czasu teraźniejszego i aorystu. Bezokolicznik z rodzajnikiem. Mowa zależna. Imiona własne",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XXII, s. 136–142",
+ "strony": [
+  146,
+  147,
+  148,
+  149,
+  150,
+  151,
+  152
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "292. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>δεῖ, czasownik bezosobowy, tylko w 3. os.</g>",
+     "trzeba (z biernikiem i bezokolicznikiem)"
+    ],
+    [
+     "<g>ἔξεστι(ν), czasownik bezosobowy, tylko w 3. os.</g>",
+     "wolno (z celownikiem osoby, której „wolno”)"
+    ],
+    [
+     "<g>θέλω</g>",
+     "chcę"
+    ],
+    [
+     "<g>Ἰησοῦς, Ἰησοῦ, ὁ</g>",
+     "Jezus"
+    ],
+    [
+     "<g>Ἰουδαῖος, ὁ</g>",
+     "Żyd"
+    ],
+    [
+     "<g>κελεύω</g>",
+     "nakazuję"
+    ],
+    [
+     "<g>κώμη, ἡ</g>",
+     "wieś"
+    ],
+    [
+     "<g>μέλλω</g>",
+     "mam zamiar (coś zrobić), zamierzam"
+    ],
+    [
+     "<g>ὀφείλω</g>",
+     "jestem winien, powinienem"
+    ],
+    [
+     "<g>πάσχω</g>",
+     "cierpię"
+    ],
+    [
+     "<g>πρό, przyim. z dopełniaczem</g>",
+     "przed"
+    ],
+    [
+     "<g>σωτηρία, ἡ</g>",
+     "zbawienie"
+    ],
+    [
+     "<g>Φαρισαῖος, ὁ</g>",
+     "faryzeusz"
+    ],
+    [
+     "<g>Χριστός, ὁ</g>",
+     "Chrystus; ὁ Χριστός — Chrystus, czyli Mesjasz"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XXII (s. 136).",
+   "s": 146
+  },
+  {
+   "t": "p",
+   "x": "<b>293.</b> Bezokoliczniki czasu teraźniejszego i aorystu od <g>λύω</g> są następujące:",
+   "s": 146
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Strona",
+    "Czas teraźniejszy",
+    "Aoryst"
+   ],
+   "w": [
+    [
+     "czynna",
+     "<g>λύειν</g> — rozwiązywać",
+     "<g>λῦσαι</g> — rozwiązać"
+    ],
+    [
+     "medialna",
+     "<g>λύεσθαι</g> — rozwiązywać dla siebie",
+     "<g>λύσασθαι</g> — rozwiązać dla siebie"
+    ],
+    [
+     "bierna",
+     "<g>λύεσθαι</g> — być rozwiązywanym",
+     "<g>λυθῆναι</g> — zostać rozwiązanym"
+    ]
+   ],
+   "opis": "Bezokoliczniki od λύω (s. 136).",
+   "s": 146
+  },
+  {
+   "t": "p",
+   "x": "<b>294.</b> Zauważymy, że bezokoliczniki czasu teraźniejszego tworzy się od tematu czasu teraźniejszego, bezokoliczniki aorystu czynny i medialny od tematu aorystu (ze znakiem <g>-σα</g>), a bezokolicznik aorystu bierny od tematu aorystu biernego (z <g>-θε</g> wydłużonym na <g>-θη</g>).",
+   "s": 146
+  },
+  {
+   "t": "p",
+   "x": "<b>295.</b> Bezokolicznik aorystu pierwszego czynny ma akcent na paenultimie, nawet gdy jest to wyjątek od reguły akcentu czasownika. Tak więc <g>πιστεῦσαι</g>, „wierzyć”, a nie <g>πίστευσαι</g>.",
+   "s": 147
+  },
+  {
+   "t": "p",
+   "x": "<b>296.</b> Bezokolicznik aorystu drugiego czynny od <g>λείπω</g> to <g>λιπεῖν</g>, a bezokolicznik aorystu drugiego medialny to <g>λιπέσθαι</g>. Są one podobne do bezokoliczników czasu teraźniejszego pod względem końcówek, z wyjątkiem nieregularnego akcentu. Tworzy się je oczywiście od tematu aorystu drugiego.",
+   "s": 147
+  },
+  {
+   "t": "p",
+   "x": "<b>297.</b> Bezokolicznik czasu teraźniejszego od <g>εἰμί</g> to <g>εἶναι</g>.",
+   "s": 147
+  },
+  {
+   "t": "p",
+   "x": "<b>298.</b> Bezokolicznik jest rzeczownikiem odczasownikowym. W wielu wypadkach użycie bezokolicznika greckiego jest tak podobne do użycia bezokolicznika w angielskim (i polskim), że nie wymaga komentarza. Tak więc <g>θέλω ἀκούειν τὸν λόγον</g> znaczy „chcę słuchać słowa”. Tu przekład jest dosłownym przekładem greki.",
+   "s": 147
+  },
+  {
+   "t": "p",
+   "x": "<b>299.</b> Zazwyczaj nie ma w bezokoliczniku różnicy czasu między czasami, lecz różnica jest taka sama jak ta, która obowiązuje w trybie łączącym. Bezokolicznik czasu teraźniejszego odnosi się do czynności w jej trwaniu lub jako powtarzanej; bezokolicznik aorystu odnosi się do niej bez takiego szczególnego ujęcia. Zazwyczaj nie da się oddać tej różnicy w przekładzie.",
+   "s": 147
+  },
+  {
+   "t": "p",
+   "x": "<b>300.</b> Przeczeniem bezokolicznika jest <g>μή</g>.",
+   "s": 147
+  },
+  {
+   "t": "nagl",
+   "x": "Bezokolicznik z rodzajnikiem"
+  },
+  {
+   "t": "p",
+   "x": "<b>301.</b> Bezokolicznik grecki, będąc rzeczownikiem odczasownikowym, może mieć rodzajnik, jak każdy inny rzeczownik. Traktuje się go jak rzeczownik rodzaju nijakiego, ma więc rodzajnik nijaki.",
+   "s": 147
+  },
+  {
+   "t": "p",
+   "x": "<b>302.</b> Bezokolicznik z rodzajnikiem może stać w większości konstrukcji, w których może stać każdy inny rzeczownik. Tak więc <g>καλόν ἐστι τὸ ἀποθανεῖν ὑπὲρ τῶν ἀδελφῶν</g> znaczy „czyn umierania za braci jest dobry” albo, mniej dosłownie, „dobrze jest umrzeć za braci”. Tu <g>τὸ ἀποθανεῖν</g> jest rzeczownikiem w mianowniku, będąc podmiotem czasownika <g>ἐστιν</g>.",
+   "s": 148
+  },
+  {
+   "t": "p",
+   "x": "<b>303.</b> Szczególne znaczenie ma użycie bezokolicznika z rodzajnikiem po przyimkach.",
+   "s": 148
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>μετὰ τὸ λῦσαι</g>, „po akcie rozwiązania”; <g>ἐν τῷ λύειν</g>, „w trakcie rozwiązywania”; <g>διὰ τὸ λυθῆναι</g>, „z powodu faktu bycia rozwiązanym”; <g>μετὰ τὸ λυθῆναι</g>, „po fakcie bycia rozwiązanym”; <g>πρὸ τοῦ λῦσαι</g>, „przed aktem rozwiązania”; <g>εἰς τὸ λῦσαι</g>, „ku aktowi rozwiązania”. Ten ostatni przyimek, <g>εἰς</g>, bardzo często używa się z bezokolicznikiem z rodzajnikiem do wyrażenia celu. Jeśli jeden czyn jest dokonywany tak, by dojść <i>do</i> innego czynu, jest dokonywany w celu tego innego czynu. Tak więc <g>εἰς τὸ λῦσαι</g> znaczy „aby rozwiązać”.",
+   "s": 148
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Konstrukcja",
+    "Znaczenie"
+   ],
+   "w": [
+    [
+     "<g>μετὰ τὸ λῦσαι</g>",
+     "po rozwiązaniu"
+    ],
+    [
+     "<g>ἐν τῷ λύειν</g>",
+     "w trakcie rozwiązywania"
+    ],
+    [
+     "<g>διὰ τὸ λυθῆναι</g>",
+     "z powodu bycia rozwiązanym"
+    ],
+    [
+     "<g>μετὰ τὸ λυθῆναι</g>",
+     "po zostaniu rozwiązanym"
+    ],
+    [
+     "<g>πρὸ τοῦ λῦσαι</g>",
+     "przed rozwiązaniem"
+    ],
+    [
+     "<g>εἰς τὸ λῦσαι</g>",
+     "aby rozwiązać (cel)"
+    ]
+   ],
+   "opis": "Bezokolicznik z rodzajnikiem po przyimkach (tabela dodana przez redakcję).",
+   "s": 148
+  },
+  {
+   "t": "p",
+   "x": "<b>304.</b> Dotąd bezokolicznik był rozpatrywany jako rzeczownik. Ale jest także częścią czasownika, i jako część czasownika może mieć nie tylko, jak imiesłów, określenia przysłówkowe i dopełnienie bliższe, lecz także, w przeciwieństwie do imiesłowu, podmiot. Podmiot bezokolicznika stoi w <i>bierniku</i>.",
+   "s": 148
+  },
+  {
+   "t": "p",
+   "x": "Przykłady:",
+   "s": 148
+  },
+  {
+   "t": "p",
+   "x": "(1) <g>ἐν τῷ λέγειν αὐτοὺς ταῦτα</g>, „w (lub podczas) okoliczności, że mówili to” = „gdy mówili to”. Tu <g>αὐτούς</g> jest podmiotem bezokolicznika <g>λέγειν</g>, a <g>ταῦτα</g> — jego dopełnieniem bliższym.",
+   "s": 148
+  },
+  {
+   "t": "p",
+   "x": "(2) <g>μετὰ τὸ ἀπολυθῆναι τὸν ὄχλον ἀπῆλθεν ὁ κύριος</g>, „po okoliczności, że tłum został odprawiony, Pan odszedł”, albo „gdy tłum został odprawiony, Pan odszedł”. Tę samą myśl można by wyrazić przez <g>ἀπολυθέντος τοῦ ὄχλου ἀπῆλθεν ὁ κύριος</g>.",
+   "s": 148
+  },
+  {
+   "t": "p",
+   "x": "(3) <g>διὰ δὲ τὸ λέγεσθαι τοῦτο ὑπὸ τῶν ὄχλων ἀπῆλθεν ὁ ἀπόστολος</g>, „a z powodu okoliczności, że to było mówione przez tłumy, apostoł odszedł”, albo „ponieważ to było mówione przez tłumy, apostoł odszedł”.",
+   "s": 149
+  },
+  {
+   "t": "p",
+   "x": "(4) <g>ταῦτα δὲ εἶπον ὑμῖν εἰς τὸ μὴ γενέσθαι ὑμᾶς δούλους τῆς ἁμαρτίας</g>, „a to powiedziałem wam z tendencją ku skutkowi, że nie staniecie się niewolnikami grzechu”, albo „a to powiedziałem wam, abyście nie stali się niewolnikami grzechu”.",
+   "s": 149
+  },
+  {
+   "t": "p",
+   "x": "<b>305.</b> Zauważymy, że bezokolicznik z rodzajnikiem i przyimkami zwykle trzeba tłumaczyć na angielski (i polski) zdaniem wprowadzonym przez spójnik. Nie należy jednak sądzić, że szczegóły takiego przekładu mają coś wspólnego ze szczegółami oryginału greckiego. To raczej całkowita myśl wyrażona przez wyrażenie greckie jest przeniesiona do zupełnie innego idiomu.",
+   "s": 149
+  },
+  {
+   "t": "nagl",
+   "x": "Mowa zależna"
+  },
+  {
+   "t": "p",
+   "x": "<b>306.</b> Mowę zależną wyraża się czasem przez biernik z bezokolicznikiem.",
+   "s": 149
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>ἔλεγον οἱ ἄνθρωποι αὐτὸν εἶναι τὸν προφήτην</g>, „ludzie mówili, że on jest prorokiem”.",
+   "s": 149
+  },
+  {
+   "t": "p",
+   "x": "<b>307.</b> Ale zwykle mowę zależną wyraża się przez <g>ὅτι</g> z trybem oznajmującym. Użycie jest dokładnie takie jak w angielskim, z wyjątkiem następującej ważnej różnicy:",
+   "s": 149
+  },
+  {
+   "t": "p",
+   "x": "<b>308.</b> W mowie zależnej w grece, częściowo wbrew użyciu angielskiemu, zachowuje się ten sam tryb i czas, które stały za mową zależną w mowie niezależnej.",
+   "s": 149
+  },
+  {
+   "t": "p",
+   "x": "Przykłady:",
+   "s": 150
+  },
+  {
+   "t": "p",
+   "x": "(1) <g>λέγει ὅτι βλέπει τὸν ἀπόστολον</g>, „mówi, że widzi apostoła”. Mowa niezależna stojąca za zależną to „widzę apostoła”, bo takie są rzeczywiste słowa mówiącego; takie byłyby słowa w cytacie, gdyby użyto cudzysłowu. W tym zdaniu nie ma różnicy między użyciem greckim a angielskim.",
+   "s": 150
+  },
+  {
+   "t": "p",
+   "x": "(2) <g>εἶπεν ὅτι βλέπει τὸν ἀπόστολον</g>, „powiedział, że widzi (dosł. widział) apostoła”. Tu <g>βλέπει</g> jest w czasie teraźniejszym, bo mowa niezależna stojąca za zależną to „widzę apostoła” — takie były rzeczywiste słowa mówiącego. Czas mowy niezależnej, „widzę”, zachowuje się w mowie zależnej (choć oczywiście zmienia się osoba). Angielski natomiast zmienia czas w mowie zależnej, gdy czasownik główny jest w czasie przeszłym. Tak więc, choć w (1) możliwy był całkowicie dosłowny przekład, w (2) jest to niemożliwe.",
+   "s": 150
+  },
+  {
+   "t": "p",
+   "x": "(3) <g>εἶπεν ὁ μαθητὴς ὅτι εἶδεν τὸν ἀπόστολον</g>, „uczeń powiedział, że widział apostoła (dosł.: że był widział)”. Mowa niezależna brzmiała „widziałem apostoła” albo „ujrzałem apostoła”. Angielski cofa czas w mowie zależnej o krok dalej (<i>had seen</i> zamiast <i>saw</i> lub <i>has seen</i>); greka zachowuje ten sam czas.",
+   "s": 150
+  },
+  {
+   "t": "p",
+   "x": "(4) <g>εἶπεν ὅτι ὄψεται τὸν ἀπόστολον</g>, „powiedział, że zobaczy apostoła”. Mowa niezależna brzmiała „zobaczę”. Angielski zmienia <i>shall</i> na <i>would</i> (lub <i>should</i> w pierwszej osobie); greka zachowuje ten sam czas.",
+   "s": 150
+  },
+  {
+   "t": "nagl",
+   "x": "Imiona własne"
+  },
+  {
+   "t": "p",
+   "x": "<b>309.</b> Imiona własne (pisane wielką literą) często mają rodzajnik. Oczywiście w przekładzie na angielski (i polski) rodzajnik trzeba pominąć.",
+   "s": 150
+  },
+  {
+   "t": "p",
+   "x": "<b>310.</b> Deklinacja <g>Ἰησοῦς, ὁ</g>, „Jezus”, jest następująca:",
+   "s": 151
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Forma"
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>Ἰησοῦς</g>"
+    ],
+    [
+     "G.",
+     "<g>Ἰησοῦ</g>"
+    ],
+    [
+     "D.",
+     "<g>Ἰησοῦ</g>"
+    ],
+    [
+     "A.",
+     "<g>Ἰησοῦν</g>"
+    ],
+    [
+     "V.",
+     "<g>Ἰησοῦ</g>"
+    ]
+   ],
+   "opis": "Deklinacja Ἰησοῦς (s. 141).",
+   "s": 151
+  },
+  {
+   "t": "p",
+   "x": "<b>311.</b> Pewne rzeczowniki, odnoszące się do osób lub rzeczy, które zamiast być tylko jedną z klasy, są zupełnie wyjątkowe, traktuje się jak imiona własne, przy czym rodzajnik jest wstawiany lub pomijany. Tak więc <g>θεός</g> lub <g>ὁ θεός</g>, „Bóg”; <g>πνεῦμα</g> lub <g>τὸ πνεῦμα</g>, „Duch”; <g>κόσμος</g> lub <g>ὁ κόσμος</g>, „świat”; <g>νόμος</g> lub <g>ὁ νόμος</g>, „Prawo”.",
+   "s": 151
+  },
+  {
+   "t": "nagl",
+   "x": "312. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 151
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>οὐκ ἔξεστίν σοι ἔχειν αὐτήν.</g>",
+    "2. <g>κελεύσας δὲ τοὺς ὄχλους ἀπολυθῆναι ἐξῆλθεν εἰς τὴν ἔρημον.</g>",
+    "3. <g>οὐκ ἔστιν καλὸν λαβεῖν τὸν ἄρτον τῶν τέκνων καὶ ἐκβαλεῖν αὐτόν.</g>",
+    "4. <g>ἤρξατο δὲ ὁ Ἰησοῦς λέγειν τοῖς Ἰουδαίοις ὅτι δεῖ αὐτὸν ἀπελθεῖν.</g>",
+    "5. <g>μέλλει γὰρ ὁ υἱὸς τοῦ ἀνθρώπου ἔρχεσθαι ἐν δόξῃ μετὰ τῶν ἀγγέλων αὐτοῦ.</g>",
+    "6. <g>εἰ θέλει μετ' ἐμοῦ ἐλθεῖν, δεῖ αὐτὸν ἀποθανεῖν.</g>",
+    "7. <g>καλόν σοί ἐστιν εἰς ζωὴν εἰσελθεῖν.</g>",
+    "8. <g>ἐν δὲ τῷ λέγειν με τοῦτο ἔπεσε τὸ πνεῦμα τὸ ἅγιον ἐπ' αὐτούς.</g>",
+    "9. <g>μετὰ δὲ τὸ ἐγερθῆναι τὸν κύριον ἐδίωξαν οἱ Ἰουδαῖοι τοὺς μαθητὰς αὐτοῦ.</g>",
+    "10. <g>πρὸ δὲ τοῦ βληθῆναι εἰς φυλακὴν τὸν προφήτην ἐβάπτιζον οἱ μαθηταὶ τοῦ Ἰησοῦ τοὺς ἐρχομένους πρὸς αὐτούς.</g>",
+    "11. <g>διὰ δὲ τὸ εἶναι αὐτὸν ἐκεῖ συνῆλθον οἱ Ἰουδαῖοι.</g>",
+    "12. <g>θέλω γὰρ ἰδεῖν ὑμᾶς, ἵνα λάβητε δῶρον ἀγαθόν, εἰς τὸ γενέσθαι ὑμᾶς μαθητὰς πιστούς.</g>",
+    "13. <g>ἀπέθανεν ὑπὲρ αὐτῶν ὁ Ἰησοῦς εἰς τὸ σωθῆναι αὐτούς.</g>",
+    "14. <g>ἔπεμψεν ὁ θεὸς τὸν Ἰησοῦν, ἵνα ἀποθάνῃ ὑπὲρ ἡμῶν, εἰς τὸ δοξάζειν ἡμᾶς τὸν σώσαντα ἡμᾶς.</g>",
+    "15. <g>εἶπεν ὁ τυφλὸς ὅτι βλέπει τοὺς ἀνθρώπους.</g>",
+    "16. <g>εἶπεν ὁ Ἰησοῦς ὅτι ἐλεύσεται ἐν τῇ βασιλείᾳ αὐτοῦ.</g>",
+    "17. <g>ταῦτα ἔλεγεν ὁ ἀπόστολος ἔτι ὢν ἐν σαρκί, εἰς τὸ πιστεῦσαι εἰς τὸν Ἰησοῦν τοὺς ἀκούοντας.</g>",
+    "18. <g>κελεύσας ἡμᾶς ὁ Ἰησοῦς ἐλθεῖν εἰς τὴν κώμην εὐθὺς ἀπέλυσε τὸν ὄχλον.</g>",
+    "19. <g>σωθέντες ὑπὸ τοῦ Ἰησοῦ ὀφείλομεν καὶ πάσχειν διὰ τὸ ὄνομα αὐτοῦ.</g>",
+    "20. <g>ἐν τῷ πάσχειν ἡμᾶς ταῦτα ἔλεγον οἱ ἀδελφοὶ ὅτι βλέπουσι τὸν Ἰησοῦν.</g>"
+   ],
+   "s": 151
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 152
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. While Jesus was preaching the gospel to the people, the Pharisees were commanding the soldiers to bring Him.",
+    "2. After Jesus had commanded the crowds to go away, His disciples came to Him.",
+    "3. If we wish to see Jesus, let us go into this village.",
+    "4. They said that it was lawful for them to take these garments.",
+    "5. They saw that it was necessary for the Son of Man to suffer these things.",
+    "6. After Jesus had said these things to the Pharisees, the multitudes went away.",
+    "7. On account of our not being disciples of Jesus, the ruler will command us to go away.",
+    "8. After salvation had been proclaimed to the people, Jesus taught His disciples.",
+    "9. We ought when we suffer these things to pray to the One who has saved us.",
+    "10. We shall be saved in that hour, because we have believed on the name of Jesus.",
+    "11. Those who had come into that village saw that Jesus was in the house.",
+    "12. Let us not sin, for God will not receive into His kingdom those who sin and do not turn to Him.",
+    "13. While these men were praying to God, the soldiers were persecuting the Church.",
+    "14. And when they had entered into this village, they said that they wished to see Jesus.",
+    "15. This woman came to see the works of the Christ.",
+    "16. The men were brought to Jesus Christ in order that He might heal them."
+   ],
+   "s": 152
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest bezokolicznik czasu teraźniejszego czynny od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύειν</g>",
+    "<g>λῦσαι</g>",
+    "<g>λύεσθαι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest bezokolicznik aorystu czynny od <g>λύω</g>?",
+   "opcje": [
+    "<g>λῦσαι</g>",
+    "<g>λύσαι</g>",
+    "<g>λύειν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest bezokolicznik aorystu medialny od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύσασθαι</g>",
+    "<g>λύεσθαι</g>",
+    "<g>λυθῆναι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest bezokolicznik aorystu bierny od <g>λύω</g>?",
+   "opcje": [
+    "<g>λυθῆναι</g>",
+    "<g>λύσασθαι</g>",
+    "<g>λύεσθαι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest bezokolicznik czasu teraźniejszego medialny i bierny od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύεσθαι</g>",
+    "<g>λύσασθαι</g>",
+    "<g>λύειν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak się akcentuje bezokolicznik aorystu 1 czynny?",
+   "opcje": [
+    "na paenultimie",
+    "na ultimie",
+    "na antepenultimie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest bezokolicznik aorystu 2 czynny od <g>λείπω</g>?",
+   "opcje": [
+    "<g>λιπεῖν</g>",
+    "<g>λείπειν</g>",
+    "<g>λεῖψαι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest bezokolicznik aorystu 2 medialny od <g>λείπω</g>?",
+   "opcje": [
+    "<g>λιπέσθαι</g>",
+    "<g>λιπεῖν</g>",
+    "<g>λείψασθαι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest bezokolicznik czasu teraźniejszego od <g>εἰμί</g>?",
+   "opcje": [
+    "<g>εἶναι</g>",
+    "<g>ἦναι</g>",
+    "<g>εἴμεναι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy bezokolicznik ma rozróżnienie czasu (przeszły / teraźniejszy)?",
+   "opcje": [
+    "nie — rozróżnienie jak w łączącym (trwanie vs. proste)",
+    "tak",
+    "tylko aoryst jest przeszły"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest przeczenie bezokolicznika?",
+   "opcje": [
+    "<g>μή</g>",
+    "<g>οὐ</g>",
+    "<g>οὐδέ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakiego rodzaju jest rodzajnik bezokolicznika?",
+   "opcje": [
+    "nijakiego",
+    "męskiego",
+    "żeńskiego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W jakim przypadku stoi podmiot bezokolicznika?",
+   "opcje": [
+    "w bierniku",
+    "w mianowniku",
+    "w dopełniaczu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>μετὰ τὸ λῦσαι</g>?",
+   "opcje": [
+    "po rozwiązaniu",
+    "przed rozwiązaniem",
+    "aby rozwiązać"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>πρὸ τοῦ λῦσαι</g>?",
+   "opcje": [
+    "przed rozwiązaniem",
+    "po rozwiązaniu",
+    "z powodu rozwiązania"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐν τῷ λύειν</g>?",
+   "opcje": [
+    "w trakcie rozwiązywania",
+    "po rozwiązaniu",
+    "aby rozwiązać"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>διὰ τὸ λυθῆναι</g>?",
+   "opcje": [
+    "z powodu bycia rozwiązanym",
+    "po rozwiązaniu",
+    "przed rozwiązaniem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>εἰς τὸ λῦσαι</g>?",
+   "opcje": [
+    "aby rozwiązać (cel)",
+    "po rozwiązaniu",
+    "w trakcie rozwiązywania"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐν τῷ λέγειν αὐτοὺς ταῦτα</g>?",
+   "opcje": [
+    "gdy mówili to",
+    "po tym, jak powiedzieli",
+    "aby mówili"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak najczęściej wyraża się mowę zależną?",
+   "opcje": [
+    "<g>ὅτι</g> z trybem oznajmującym",
+    "<g>ἵνα</g> z łączącym",
+    "tylko bezokolicznikiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak greka traktuje czas w mowie zależnej?",
+   "opcje": [
+    "zachowuje czas i tryb mowy niezależnej",
+    "cofa czas o krok",
+    "zawsze używa aorystu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>εἶπεν ὅτι βλέπει τὸν ἀπόστολον</g>?",
+   "opcje": [
+    "powiedział, że widzi apostoła",
+    "powiedział, że zobaczył apostoła",
+    "powiedział, by zobaczyć apostoła"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>εἶπεν ὅτι ὄψεται τὸν ἀπόστολον</g>?",
+   "opcje": [
+    "powiedział, że zobaczy apostoła",
+    "powiedział, że widział apostoła",
+    "powiedział, że widzi apostoła"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy imiona własne w grece mogą mieć rodzajnik?",
+   "opcje": [
+    "często tak",
+    "nigdy",
+    "tylko męskie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest biernik od <g>Ἰησοῦς</g>?",
+   "opcje": [
+    "<g>Ἰησοῦν</g>",
+    "<g>Ἰησοῦ</g>",
+    "<g>Ἰησοῦς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest dopełniacz od <g>Ἰησοῦς</g>?",
+   "opcje": [
+    "<g>Ἰησοῦ</g>",
+    "<g>Ἰησοῦν</g>",
+    "<g>Ἰησοῦς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>δεῖ</g>?",
+   "opcje": [
+    "trzeba",
+    "wolno",
+    "chcę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἔξεστιν</g>?",
+   "opcje": [
+    "wolno",
+    "trzeba",
+    "mam zamiar"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>μέλλω</g>?",
+   "opcje": [
+    "mam zamiar, zamierzam",
+    "jestem winien",
+    "cierpię"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὀφείλω</g>?",
+   "opcje": [
+    "jestem winien, powinienem",
+    "cierpię",
+    "nakazuję"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>κελεύω</g>?",
+   "opcje": [
+    "nakazuję",
+    "chcę",
+    "cierpię"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.15) Zapisz po grecku: „This woman came to see the works of the Christ.”",
+   "odp": [
+    "αὕτη ἡ γυνὴ ἦλθεν ἰδεῖν τὰ ἔργα τοῦ Χριστοῦ",
+    "αὕτη ἡ γυνὴ ἦλθεν ἰδεῖν τὰ ἔργα τοῦ χριστοῦ",
+    "αὕτη ἡ γυνὴ ἦλθεν εἰς τὸ ἰδεῖν τὰ ἔργα τοῦ Χριστοῦ"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „to believe” (bezokolicznik aorystu czynny od πιστεύω).",
+   "odp": [
+    "πιστεῦσαι"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „to be” (bezokolicznik).",
+   "odp": [
+    "εἶναι"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „after the Lord had been raised” (μετὰ + bezokolicznik).",
+   "odp": [
+    "μετὰ τὸ ἐγερθῆναι τὸν κύριον"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj bezokoliczniki od λύω.",
+   "pary": [
+    [
+     "<g>λύειν</g>",
+     "czas ter. czynny"
+    ],
+    [
+     "<g>λύεσθαι</g>",
+     "czas ter. medialny / bierny"
+    ],
+    [
+     "<g>λῦσαι</g>",
+     "aoryst czynny"
+    ],
+    [
+     "<g>λύσασθαι</g>",
+     "aoryst medialny"
+    ],
+    [
+     "<g>λυθῆναι</g>",
+     "aoryst bierny"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj konstrukcje z bezokolicznikiem.",
+   "pary": [
+    [
+     "<g>μετὰ τὸ λῦσαι</g>",
+     "po rozwiązaniu"
+    ],
+    [
+     "<g>ἐν τῷ λύειν</g>",
+     "w trakcie rozwiązywania"
+    ],
+    [
+     "<g>διὰ τὸ λυθῆναι</g>",
+     "z powodu bycia rozwiązanym"
+    ],
+    [
+     "<g>πρὸ τοῦ λῦσαι</g>",
+     "przed rozwiązaniem"
+    ],
+    [
+     "<g>εἰς τὸ λῦσαι</g>",
+     "aby rozwiązać"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj słownictwo.",
+   "pary": [
+    [
+     "<g>δεῖ</g>",
+     "trzeba"
+    ],
+    [
+     "<g>ἔξεστιν</g>",
+     "wolno"
+    ],
+    [
+     "<g>θέλω</g>",
+     "chcę"
+    ],
+    [
+     "<g>κώμη</g>",
+     "wieś"
+    ],
+    [
+     "<g>πάσχω</g>",
+     "cierpię"
+    ],
+    [
+     "<g>σωτηρία</g>",
+     "zbawienie"
+    ],
+    [
+     "<g>Φαρισαῖος</g>",
+     "faryzeusz"
+    ],
+    [
+     "<g>Ἰουδαῖος</g>",
+     "Żyd"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>δεῖ, czasownik bezosobowy, tylko w 3. os.</g>",
+   "trzeba (z biernikiem i bezokolicznikiem)"
+  ],
+  [
+   "<g>ἔξεστι(ν), czasownik bezosobowy, tylko w 3. os.</g>",
+   "wolno (z celownikiem osoby, której „wolno”)"
+  ],
+  [
+   "<g>θέλω</g>",
+   "chcę"
+  ],
+  [
+   "<g>Ἰησοῦς, Ἰησοῦ, ὁ</g>",
+   "Jezus"
+  ],
+  [
+   "<g>Ἰουδαῖος, ὁ</g>",
+   "Żyd"
+  ],
+  [
+   "<g>κελεύω</g>",
+   "nakazuję"
+  ],
+  [
+   "<g>κώμη, ἡ</g>",
+   "wieś"
+  ],
+  [
+   "<g>μέλλω</g>",
+   "mam zamiar (coś zrobić), zamierzam"
+  ],
+  [
+   "<g>ὀφείλω</g>",
+   "jestem winien, powinienem"
+  ],
+  [
+   "<g>πάσχω</g>",
+   "cierpię"
+  ],
+  [
+   "<g>πρό, przyim. z dopełniaczem</g>",
+   "przed"
+  ],
+  [
+   "<g>σωτηρία, ἡ</g>",
+   "zbawienie"
+  ],
+  [
+   "<g>Φαρισαῖος, ὁ</g>",
+   "faryzeusz"
+  ],
+  [
+   "<g>Χριστός, ὁ</g>",
+   "Chrystus; ὁ Χριστός — Chrystus, czyli Mesjasz"
+  ]
+ ]
+}

@@ -1,0 +1,744 @@
+{
+ "id": "D02",
+ "par": "Lekcja XIV",
+ "tytul": "Aoryst pierwszy czynny i medialny oznajmujący. Konstrukcje z πιστεύω",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XIV, s. 81–86",
+ "strony": [
+  91,
+  92,
+  93,
+  94,
+  95,
+  96
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "166. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἀπολύω, ἀπολύσω, ἀπέλυσα</g>",
+     "uwalniam"
+    ],
+    [
+     "<g>ἐκήρυξα, aor. od κηρύσσω</g>",
+     "głosiłem, ogłosiłem"
+    ],
+    [
+     "<g>ἐπιστρέφω, ἐπιστρέψω, ἐπέστρεψα</g>",
+     "zwracam się, wracam"
+    ],
+    [
+     "<g>ἑτοιμάζω, ἑτοιμάσω, ἡτοίμασα</g>",
+     "przygotowuję"
+    ],
+    [
+     "<g>ἤδη, przysł.</g>",
+     "już"
+    ],
+    [
+     "<g>θαυμάζω, θαυμάσω, ἐθαύμασα</g>",
+     "dziwię się, podziwiam"
+    ],
+    [
+     "<g>θεραπεύω, θεραπεύσω, ἐθεράπευσα</g>",
+     "uzdrawiam"
+    ],
+    [
+     "<g>πείθω, πείσω, ἔπεισα</g>",
+     "przekonuję"
+    ],
+    [
+     "<g>πιστεύω, πιστεύσω, ἐπίστευσα</g>",
+     "wierzę"
+    ],
+    [
+     "<g>ὑποστρέφω, ὑποστρέψω, ὑπέστρεψα</g>",
+     "wracam"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XIV (s. 81). Podano trzy pierwsze formy: czas teraźniejszy, futurum, aoryst.",
+   "s": 91
+  },
+  {
+   "t": "p",
+   "x": "<b>167.</b> <i>Aoryst pierwszy</i> nie jest innym czasem niż <i>aoryst drugi</i>, który będzie omówiony w następnej lekcji; aoryst pierwszy i aoryst drugi to po prostu dwa różne sposoby tworzenia tego samego czasu czasownika. Tak więc angielskie <i>I loved</i> nie jest innym czasem niż <i>I threw</i>, lecz czasownik <i>love</i> i czasownik <i>throw</i> tworzą „preteritum” (prosty czas przeszły) na dwa różne sposoby.",
+   "s": 91
+  },
+  {
+   "t": "p",
+   "x": "<b>168.</b> Aoryst jest podobny do imperfectum tym, że odnosi się do czasu przeszłego. Ale imperfectum odnosi się do czynności trwającej w czasie przeszłym, podczas gdy aoryst jest prostym czasem przeszłym. Tak więc imperfectum <g>ἔλυον</g> znaczy „rozwiązywałem”, a aoryst <g>ἔλυσα</g> znaczy „rozwiązałem”. Pamiętamy, że w czasie teraźniejszym nie dokonuje się w greckim tego rozróżnienia między prostym stwierdzeniem czynności a stwierdzeniem czynności trwającej (lub powtarzanej) (<g>λύω</g> znaczy więc „rozwiązuję” albo „rozwiązuję właśnie”). Ale w czasie przeszłym rozróżnienie to jest dokonywane bardzo starannie; język grecki nie wykazuje żadnej tendencji do mylenia aorystu z imperfectum.",
+   "s": 91
+  },
+  {
+   "t": "p",
+   "x": "<b>169.</b> Należy jednak zauważyć, że aoryst jest często tłumaczony na angielski przez perfectum. <g>ἔλυσα</g> może więc znaczyć „rozwiązałem” tak samo jak „rozwiązałem (jak to się stało)”. Greckie perfectum, które będzie omówione w Lekcji XXIX, choć rzeczywiście często tłumaczy się je angielskim „have loosed”, ma zakres bardzo różny od tego angielskiego czasu. Tam, gdzie angielskie <i>I have loosed</i> stwierdza jedynie, że czynność miała miejsce w czasie przeszłym, bez implikacji co do jej obecnych skutków, tłumaczy się je greckim aorystem.",
+   "s": 92
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>ἠκούσατε τὴν φωνήν μου</g>, „usłyszeliście mój głos” (w angielskim: <i>ye have heard my voice</i>). To zdanie stwierdza jedynie, że czynność miała miejsce w jakimś nieokreślonym czasie w przeszłości. Ale gdyby dodano <i>wtedy</i> i w ten sposób wyraźnie zaznaczono odstęp między przeszłą czynnością a teraźniejszością, w której dokonuje się stwierdzenie, angielski miałby zwykły czas przeszły. Tak więc <g>τότε ἠκούσατε τὴν φωνήν μου</g> przetłumaczyłoby się „wtedy usłyszeliście mój głos”.",
+   "s": 92
+  },
+  {
+   "t": "p",
+   "x": "<b>170.</b> Kontekst zwykle dość jasno rozstrzyga, czy aoryst grecki należy tłumaczyć na angielski prostym czasem przeszłym (np. <i>I loosed</i>), czy perfectum (np. <i>I have loosed</i>). Pierwszy przekład należy przyjąć w ćwiczeniach, chyba że jest zupełnie pewne, iż chodzi o drugi. Pierwsza rzecz, którą uczeń musi zrozumieć, to że aoryst jest prostym czasem przeszłym.",
+   "s": 92
+  },
+  {
+   "t": "p",
+   "x": "<b>171.</b> Aoryst pierwszy czynny oznajmujący od <g>λύω</g> jest następujący:",
+   "s": 92
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>ἔλυσα</g> — rozwiązałem",
+     "<g>ἐλύσαμεν</g> — rozwiązaliśmy"
+    ],
+    [
+     "2.",
+     "<g>ἔλυσας</g> — rozwiązałeś",
+     "<g>ἐλύσατε</g> — rozwiązaliście"
+    ],
+    [
+     "3.",
+     "<g>ἔλυσε(ν)</g> — rozwiązał",
+     "<g>ἔλυσαν</g> — rozwiązali"
+    ]
+   ],
+   "opis": "Paradygmat: aoryst pierwszy czynny od λύω (s. 82).",
+   "s": 92
+  },
+  {
+   "t": "p",
+   "x": "<b>172.</b> Aoryst, będąc czasem wtórnym (jak imperfectum), ma augment. Augment jest taki sam dla aorystu jak dla imperfectum (zob. §§124–126).",
+   "s": 93
+  },
+  {
+   "t": "p",
+   "x": "<b>173.</b> Aoryst, podobnie jak imperfectum, ma końcówki wtórne. Pamiętamy (zob. §127), że w stronie czynnej są one następujące:",
+   "s": 93
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>-ν</g>",
+     "<g>-μεν</g>"
+    ],
+    [
+     "2.",
+     "<g>-ς</g>",
+     "<g>-τε</g>"
+    ],
+    [
+     "3.",
+     "brak",
+     "<g>-ν</g> (lub <g>-σαν</g>)"
+    ]
+   ],
+   "opis": "Końcówki wtórne czynne (s. 83).",
+   "s": 93
+  },
+  {
+   "t": "p",
+   "x": "<b>174.</b> Należy zauważyć, że w aorystach pierwszych <g>ν</g> w pierwszej osobie liczby pojedynczej wypada.",
+   "s": 93
+  },
+  {
+   "t": "p",
+   "x": "<b>175.</b> Przed tymi końcówkami osobowymi stoi w aoryście nie samogłoska zmienna, lecz przyrostek czasu <g>σα</g>, dodawany do tematu czasownika. Tak więc tam, gdzie futurum ma <g>σο</g>/<g>ε</g>, aoryst pierwszy ma <g>σα</g>.",
+   "s": 93
+  },
+  {
+   "t": "p",
+   "x": "<b>176.</b> W trzeciej osobie liczby pojedynczej to <g>σα</g> zmienia się na <g>σε</g>. <g>ἔλυσε(ν)</g> może mieć ruchome <g>ν</g>, jak <g>ἔλυε(ν)</g> w imperfectum.",
+   "s": 93
+  },
+  {
+   "t": "p",
+   "x": "<b>177.</b> Formę <g>ἐλύσαμεν</g> — dla przykładu — można podzielić następująco: <g>ἐ/λύ/σα/μεν</g>. <g>ἐ</g> jest augmentem, <g>λυ</g> jest tematem czasownika, <g>σα</g> jest znakiem aorystu pierwszego, a <g>μεν</g> jest wtórną końcówką osobową pierwszej osoby liczby mnogiej strony czynnej.",
+   "s": 93
+  },
+  {
+   "t": "p",
+   "x": "<b>178.</b> Aoryst pierwszy medialny oznajmujący od <g>λύω</g> jest następujący:",
+   "s": 93
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>ἐλυσάμην</g> — rozwiązałem dla siebie",
+     "<g>ἐλυσάμεθα</g> — rozwiązaliśmy dla siebie"
+    ],
+    [
+     "2.",
+     "<g>ἐλύσω</g> — rozwiązałeś dla siebie",
+     "<g>ἐλύσασθε</g> — rozwiązaliście dla siebie"
+    ],
+    [
+     "3.",
+     "<g>ἐλύσατο</g> — rozwiązał dla siebie",
+     "<g>ἐλύσαντο</g> — rozwiązali dla siebie"
+    ]
+   ],
+   "opis": "Paradygmat: aoryst pierwszy medialny od λύω (s. 83).",
+   "s": 93
+  },
+  {
+   "t": "p",
+   "x": "<b>179.</b> Podobnie jak w futurum, tak i w aoryście strona bierna jest całkowicie odrębna formą od medialnej. <g>ἐλυσάμην</g> znaczy więc „rozwiązałem dla siebie”, ale nie znaczy „zostałem rozwiązany”.",
+   "s": 94
+  },
+  {
+   "t": "p",
+   "x": "<b>180.</b> Podobnie jak aoryst czynny, aoryst medialny ma wtórne końcówki osobowe. Pamiętamy (zob. §139), że w medium te wtórne końcówki osobowe są następujące:",
+   "s": 94
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>-μην</g>",
+     "<g>-μεθα</g>"
+    ],
+    [
+     "2.",
+     "<g>-σο</g>",
+     "<g>-σθε</g>"
+    ],
+    [
+     "3.",
+     "<g>-το</g>",
+     "<g>-ντο</g>"
+    ]
+   ],
+   "opis": "Końcówki wtórne medialne (s. 84).",
+   "s": 94
+  },
+  {
+   "t": "p",
+   "x": "<b>181.</b> Poprzedza je, jak w stronie czynnej, przyrostek czasu <g>σα</g>. Żadne zmiany nie zachodzą poza drugą osobą liczby pojedynczej, gdzie <g>ἐλύσω</g> jest formą skróconą pierwotnego <g>ἐλύσασο</g>.",
+   "s": 94
+  },
+  {
+   "t": "p",
+   "x": "<b>182.</b> Forma <g>ἐλυσάμεθα</g> — aby ją wziąć jako przykład — składa się następująco: <g>ἐ/λυ/σά/μεθα</g>. <g>ἐ</g> jest augmentem, <g>λυ</g> jest tematem czasownika, <g>σα</g> jest przyrostkiem czasu, a <g>μεθα</g> jest wtórną końcówką osobową pierwszej osoby liczby mnogiej medium.",
+   "s": 94
+  },
+  {
+   "t": "p",
+   "x": "<b>183.</b> Zmiany spowodowane przez połączenie <g>σα</g> przyrostka aorystu pierwszego z tematami różnych czasowników są takie, jak zmiany spowodowane przez <g>σο</g>/<g>ε</g> futurum. Tak jak w przypadku futurum, nie można jednak z pewnością przewidzieć, jaki będzie aoryst danego czasownika greckiego. Każdy czasownik trzeba sprawdzić w słowniku osobno. W tym celu uczeń powinien korzystać ze słowniczka ogólnego na końcu książki w sposób opisany w §§161–163. Tylko że w przypadku aorystu czynnego i medialnego interesuje nas trzecia z części głównych, a nie druga.",
+   "s": 94
+  },
+  {
+   "t": "nagl",
+   "x": "184. Konstrukcje z πιστεύω"
+  },
+  {
+   "t": "p",
+   "x": "Czasownik <g>πιστεύω</g> bierze celownik. Tak więc <g>πιστεύω τῷ ἀνθρώπῳ</g> znaczy „wierzę człowiekowi”.",
+   "s": 95
+  },
+  {
+   "t": "p",
+   "x": "Czasownik <g>πιστεύω</g> z następującym po nim <g>εἰς</g> z biernikiem należy tłumaczyć przez „wierzę w” lub „wierzę na”. Tak więc <g>πιστεύω εἰς τὸν κύριον</g> znaczy „wierzę w Pana” albo „wierzę Panu (całą ufnością)”. Nie należy jednak sądzić, że przyimek <g>εἰς</g> z biernikiem znaczy tu naprawdę „w”, jak <g>ἐν</g> z celownikiem. Raczej należy powiedzieć, że język grecki patrzy na czynność wierzenia po prostu inaczej niż angielski; grecki myśli o złożeniu swojej wiary <i>w</i> kogoś.",
+   "s": 95
+  },
+  {
+   "t": "nagl",
+   "x": "185. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 95
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>ἀπέλυσεν ὁ κύριος τὸν δοῦλον αὐτοῦ, ὁ δὲ δοῦλος οὐκ ἀπέλυσε τὸν ἄλλον.</g>",
+    "2. <g>ἤδη ἐπέστρεψαν οὗτοι πρὸς τὸν κύριον, ἐκεῖνοι δὲ ἐπιστρέφουσιν ἐν ταῖς ἡμέραις ταῖς κακαῖς.</g>",
+    "3. <g>ἐπιστεύσαμεν εἰς τὸν κύριον καὶ σώσει ἡμᾶς.</g>",
+    "4. <g>καὶ ἐπίστευσας εἰς αὐτὸν καὶ πιστεύσεις.</g>",
+    "5. <g>ὑπέστρεψας πρὸς τὸν κύριον καὶ ἐδέξατό σε εἰς τὴν ἐκκλησίαν αὐτοῦ.</g>",
+    "6. <g>ἐν ἐκείναις ταῖς ἡμέραις ἐπορεύεσθε ἐν ταῖς ὁδοῖς ταῖς κακαῖς.</g>",
+    "7. <g>ἐπεστρέψατε πρὸς τὸν κύριον καὶ ἐθεράπευσεν ὑμᾶς.</g>",
+    "8. <g>ἐκεῖνοι πονηροί, ἀλλ' ἡμεῖς ἐπείσαμεν αὐτούς.</g>",
+    "9. <g>ἡτοίμασα ὑμῖν τόπον ἐν τῷ οὐρανῷ.</g>",
+    "10. <g>ἐδεξάμην σε εἰς τὸν οἶκόν μου, ἀλλ' οὗτοι οἱ πονηροὶ οὐκ ἐδέξαντο.</g>",
+    "11. <g>ἀνέβλεψαν οἱ τυφλοί.</g>",
+    "12. <g>ἔσωσα ὑμᾶς ἐγώ, ὑμεῖς δὲ ἐμὲ οὐκ ἐδέξασθε εἰς τοὺς οἴκους ὑμῶν.</g>",
+    "14. <g>πονηροὶ ἦσαν αὐτοί, πονηροὺς δὲ ἔπεμψαν εἰς τὴν ἐκκλησίαν.</g>",
+    "15. <g>ἐδίδαξάς με ἐν τῷ ἱερῷ.</g>",
+    "16. <g>τότε ἠκούσαμεν ταύτας τὰς ἐντολάς, ἄλλας δὲ ἀκούσομεν ἐν τῇ ἐκκλησίᾳ.</g>",
+    "17. <g>ἐν ἐκείνῃ τῇ ὥρᾳ ἐξελεύσονται ἐκ τοῦ κόσμου, τότε δὲ ἐδέξαντο ἡμᾶς.</g>",
+    "18. <g>ἤκουσαν αὐτοῦ καὶ ἐθαύμασαν.</g>",
+    "19. <g>ἐδέξω σὺ τὸ εὐαγγέλιον, οὗτοι δὲ οὐ δέξονται αὐτό.</g>",
+    "20. <g>οὐδὲ ἠκούσαμεν τὸν κύριον οὐδὲ ἐπιστεύσαμεν εἰς αὐτόν.</g>"
+   ],
+   "s": 95
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 96
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. We did not receive the gospel, because we did not hear the voice of the apostle.",
+    "2. In those days we were not believing in the Lord, but this disciple persuaded us.",
+    "3. The sinner turned unto the Lord, and already is being taught by Him.",
+    "4. The servants have prepared houses for you.",
+    "5. This blind man believed in the Lord.",
+    "6. The children wondered, and the disciples believed.",
+    "7. Thou didst not pray to the Lord, and on account of this He did not heal thee.",
+    "8. Those evil men pursued these women into the desert.",
+    "9. I have preached the gospel to them.",
+    "10. Ye persecuted me, but I did not persecute you.",
+    "11. These blind men glorified the Lord, because he had healed¹ them.",
+    "12. Through His disciples He proclaimed His gospel to the world.",
+    "13. The promises are good, and we received them.",
+    "14. Ye have received the same promises and believed on the same Lord.",
+    "15. He has not preached the gospel nor does he preach it now.",
+    "16. That woman has neither glorified the Lord nor received the children."
+   ],
+   "s": 96
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Angielskie plusquamperfectum często należy tłumaczyć greckim aorystem.",
+   "s": 96
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Czy aoryst pierwszy i drugi to różne czasy?",
+   "opcje": [
+    "nie — to dwa sposoby tworzenia tego samego czasu",
+    "tak",
+    "tak, drugi jest przeszły"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym różni się aoryst od imperfectum?",
+   "opcje": [
+    "aoryst to prosty czas przeszły, imperfectum — czynność trwająca",
+    "aoryst oznacza przyszłość",
+    "niczym"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἔλυσα</g>?",
+   "opcje": [
+    "rozwiązałem",
+    "rozwiązywałem",
+    "rozwiążę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy aoryst ma augment?",
+   "opcje": [
+    "tak, jak imperfectum",
+    "nie",
+    "tylko w stronie biernej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie końcówki ma aoryst?",
+   "opcje": [
+    "wtórne",
+    "pierwotne",
+    "żadne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co jest przyrostkiem aorystu pierwszego?",
+   "opcje": [
+    "<g>σα</g>",
+    "<g>σο/ε</g>",
+    "<g>θη</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 1. os. lp aorystu czynnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>ἔλυσα</g>",
+    "<g>ἔλυσαν</g>",
+    "<g>ἔλυον</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lp aorystu czynnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>ἔλυσε(ν)</g>",
+    "<g>ἔλυσαν</g>",
+    "<g>ἔλυσας</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lm aorystu czynnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>ἔλυσαν</g>",
+    "<g>ἔλυσε</g>",
+    "<g>ἔλυον</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 2. os. lm aorystu czynnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>ἐλύσατε</g>",
+    "<g>ἐλύετε</g>",
+    "<g>ἐλύσασθε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 1. os. lp aorystu medialnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>ἐλυσάμην</g>",
+    "<g>ἔλυσα</g>",
+    "<g>ἐλύσω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 2. os. lp aorystu medialnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>ἐλύσω</g>",
+    "<g>ἐλύσατο</g>",
+    "<g>ἐλύσασθε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lm aorystu medialnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>ἐλύσαντο</g>",
+    "<g>ἐλύσατο</g>",
+    "<g>ἔλυσαν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐλυσάμην</g>?",
+   "opcje": [
+    "rozwiązałem dla siebie",
+    "zostałem rozwiązany",
+    "rozwiązywałem dla siebie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Którą z części głównych trzeba znać dla aorystu czynnego i medialnego?",
+   "opcje": [
+    "trzecią",
+    "drugą",
+    "pierwszą"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki przypadek bierze <g>πιστεύω</g> (wierzę komuś)?",
+   "opcje": [
+    "celownik",
+    "biernik",
+    "dopełniacz"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>πιστεύω εἰς τὸν κύριον</g>?",
+   "opcje": [
+    "wierzę w Pana",
+    "wierzę Panu (tylko jego słowom)",
+    "idę do Pana"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi aoryst od <g>πιστεύω</g> (1. os. lp)?",
+   "opcje": [
+    "<g>ἐπίστευσα</g>",
+    "<g>ἔπιστευσα</g>",
+    "<g>πεπίστευκα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi aoryst od <g>θεραπεύω</g> (1. os. lp)?",
+   "opcje": [
+    "<g>ἐθεράπευσα</g>",
+    "<g>ἔθεραπευσα</g>",
+    "<g>θεράπευσα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi aoryst od <g>ἑτοιμάζω</g> (1. os. lp)?",
+   "opcje": [
+    "<g>ἡτοίμασα</g>",
+    "<g>ἑτοίμασα</g>",
+    "<g>ἐτοίμασα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi aoryst od <g>πείθω</g> (1. os. lp)?",
+   "opcje": [
+    "<g>ἔπεισα</g>",
+    "<g>ἔπειθα</g>",
+    "<g>πέπεισα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.5) Zapisz po grecku: „This blind man believed in the Lord.”",
+   "odp": [
+    "οὗτος ὁ τυφλὸς ἐπίστευσεν εἰς τὸν κύριον",
+    "οὗτος ὁ τυφλὸς ἐπίστευσε εἰς τὸν κύριον"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.6) Zapisz po grecku: „The children wondered.”",
+   "odp": [
+    "τὰ τέκνα ἐθαύμασεν",
+    "τὰ τέκνα ἐθαύμασαν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.9) Zapisz po grecku: „I have preached the gospel to them.”",
+   "odp": [
+    "ἐκήρυξα αὐτοῖς τὸ εὐαγγέλιον",
+    "ἐκήρυξα τὸ εὐαγγέλιον αὐτοῖς"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „we loosed”.",
+   "odp": [
+    "ἐλύσαμεν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „thou didst loose for thyself”.",
+   "odp": [
+    "ἐλύσω"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy aorystu czynnego od λύω.",
+   "pary": [
+    [
+     "<g>ἔλυσα</g>",
+     "1. lp"
+    ],
+    [
+     "<g>ἔλυσας</g>",
+     "2. lp"
+    ],
+    [
+     "<g>ἔλυσε</g>",
+     "3. lp"
+    ],
+    [
+     "<g>ἐλύσαμεν</g>",
+     "1. lm"
+    ],
+    [
+     "<g>ἐλύσατε</g>",
+     "2. lm"
+    ],
+    [
+     "<g>ἔλυσαν</g>",
+     "3. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy aorystu medialnego od λύω.",
+   "pary": [
+    [
+     "<g>ἐλυσάμην</g>",
+     "1. lp"
+    ],
+    [
+     "<g>ἐλύσω</g>",
+     "2. lp"
+    ],
+    [
+     "<g>ἐλύσατο</g>",
+     "3. lp"
+    ],
+    [
+     "<g>ἐλυσάμεθα</g>",
+     "1. lm"
+    ],
+    [
+     "<g>ἐλύσασθε</g>",
+     "2. lm"
+    ],
+    [
+     "<g>ἐλύσαντο</g>",
+     "3. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj słownictwo.",
+   "pary": [
+    [
+     "<g>ἀπολύω</g>",
+     "uwalniam"
+    ],
+    [
+     "<g>ἐπιστρέφω</g>",
+     "wracam"
+    ],
+    [
+     "<g>ἑτοιμάζω</g>",
+     "przygotowuję"
+    ],
+    [
+     "<g>ἤδη</g>",
+     "już"
+    ],
+    [
+     "<g>θαυμάζω</g>",
+     "dziwię się"
+    ],
+    [
+     "<g>θεραπεύω</g>",
+     "uzdrawiam"
+    ],
+    [
+     "<g>πείθω</g>",
+     "przekonuję"
+    ],
+    [
+     "<g>πιστεύω</g>",
+     "wierzę"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἀπολύω, ἀπολύσω, ἀπέλυσα</g>",
+   "uwalniam"
+  ],
+  [
+   "<g>ἐκήρυξα, aor. od κηρύσσω</g>",
+   "głosiłem, ogłosiłem"
+  ],
+  [
+   "<g>ἐπιστρέφω, ἐπιστρέψω, ἐπέστρεψα</g>",
+   "zwracam się, wracam"
+  ],
+  [
+   "<g>ἑτοιμάζω, ἑτοιμάσω, ἡτοίμασα</g>",
+   "przygotowuję"
+  ],
+  [
+   "<g>ἤδη, przysł.</g>",
+   "już"
+  ],
+  [
+   "<g>θαυμάζω, θαυμάσω, ἐθαύμασα</g>",
+   "dziwię się, podziwiam"
+  ],
+  [
+   "<g>θεραπεύω, θεραπεύσω, ἐθεράπευσα</g>",
+   "uzdrawiam"
+  ],
+  [
+   "<g>πείθω, πείσω, ἔπεισα</g>",
+   "przekonuję"
+  ],
+  [
+   "<g>πιστεύω, πιστεύσω, ἐπίστευσα</g>",
+   "wierzę"
+  ],
+  [
+   "<g>ὑποστρέφω, ὑποστρέψω, ὑπέστρεψα</g>",
+   "wracam"
+  ]
+ ]
+}

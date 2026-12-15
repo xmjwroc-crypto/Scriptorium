@@ -1,0 +1,743 @@
+{
+ "id": "A03",
+ "par": "Lekcja II",
+ "tytul": "Akcent",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson II, s. 13–19",
+ "strony": [
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "p",
+   "x": "<b>9.</b> Akcenty greckie wskazywały w czasach starożytnych nie nacisk (to, co my nazywamy akcentem), lecz wysokość tonu muzycznego. Ponieważ jednak nie sposób odtworzyć pierwotnej wymowy, najlepsze, co możemy zrobić, to kłaść nacisk głosu na sylabę, na której stoi akcent, i zrezygnować z jakiegokolwiek rozróżnienia w wymowie między akutem, cyrkumfleksem i gravisem. Przyjąwszy tę metodę wymowy, należy jej się ściśle trzymać; bo jeśli nie trzyma się jednej metody, języka nigdy nie da się utrwalić w pamięci. Ważne jest też, aby nauczyć się poprawnie pisać akcenty, ponieważ akcenty służą do odróżniania różnych form od siebie i są więc wielką pomocą, a nie przeszkodą w nauce języka.",
+   "s": 23
+  },
+  {
+   "t": "nagl",
+   "x": "10. Wstępne definicje"
+  },
+  {
+   "t": "p",
+   "x": "Ostatnia sylaba wyrazu nazywa się <i>ultima</i>; poprzednia — <i>penult</i> (przedostatnia); a jeszcze wcześniejsza — <i>antepenult</i> (trzecia od końca).",
+   "s": 23
+  },
+  {
+   "t": "p",
+   "x": "Tak więc w wyrazie <g>λαμβάνομεν</g> ultimą jest <g>-μεν</g>, penultą <g>-νο-</g>, a antepenultą <g>-βα-</g>.",
+   "s": 23
+  },
+  {
+   "t": "p",
+   "x": "Sylaby zawierające samogłoskę długą lub dyftong są długie. Ale końcowe <g>αι</g> i <g>οι</g> (to znaczy <g>αι</g> i <g>οι</g> stojące na samym końcu wyrazu) uważa się, jeśli chodzi o akcent, za krótkie.",
+   "s": 23
+  },
+  {
+   "t": "p",
+   "x": "Tak więc ostatnia sylaba wyrazu <g>ἀνθρώπους</g> jest długa, ponieważ zawiera dyftong <g>ου</g>; ostatnia sylaba wyrazu <g>ἄνθρωποι</g> jest krótka, ponieważ <g>οι</g> jest tu końcowym <g>οι</g>; ostatnia sylaba wyrazu <g>ἀνθρώποις</g> jest długa, ponieważ tu za <g>οι</g> stoi jeszcze litera, więc nie będąc końcowym <g>οι</g>, jest długie jak każdy inny dyftong.",
+   "s": 23
+  },
+  {
+   "t": "p",
+   "x": "Należy pamiętać, że <g>ε</g> i <g>ο</g> są zawsze krótkie, a <g>η</g> i <g>ω</g> zawsze długie. Ilość (długość lub krótkość) <g>α</g>, <g>ι</g> i <g>υ</g> trzeba poznawać przez obserwację w poszczególnych przypadkach.",
+   "s": 23
+  },
+  {
+   "t": "nagl",
+   "x": "11. Ogólne reguły akcentu"
+  },
+  {
+   "t": "p",
+   "x": "<b>1.</b> Akut (<g>´</g>) może stać tylko na jednej z trzech ostatnich sylab wyrazu; cyrkumfleks (<g>῀</g>) tylko na jednej z dwóch ostatnich; a gravis (<g>`</g>) tylko na ostatniej.",
+   "s": 24
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: ta reguła byłaby naruszona przez <g>ἄποστολος</g>, bo tu akcent stałby na czwartej sylabie od końca. Byłaby też naruszona przez <g>πιστεῦομεν</g>, bo tu cyrkumfleks stałby na trzeciej sylabie od końca.",
+   "s": 24
+  },
+  {
+   "t": "p",
+   "x": "<b>2.</b> Cyrkumfleks nie może stać na sylabie krótkiej.",
+   "s": 24
+  },
+  {
+   "t": "p",
+   "x": "<b>3.</b> Jeśli ultima jest długa,",
+   "s": 24
+  },
+  {
+   "t": "lista",
+   "x": [
+    "(a) antepenult nie może być akcentowana,",
+    "(b) penult, jeśli w ogóle jest akcentowana, musi mieć akut."
+   ],
+   "s": 24
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: reguła 3a byłaby naruszona przez <g>ἀπόστολῳ</g> lub <g>ἀπόστολου</g>, ponieważ w tych przypadkach ultima jest długa; ale nie jest naruszona przez <g>ἀπόστολε</g> ani <g>ἀπόστολοι</g>, ponieważ tu ultima jest krótka. Reguła 3b byłaby naruszona przez <g>δοῦλου</g> lub <g>δούλων</g>, ale nie jest naruszona przez <g>δοῦλος</g> ani <g>δοῦλοι</g>.",
+   "s": 24
+  },
+  {
+   "t": "p",
+   "x": "<b>4.</b> Jeśli ultima jest krótka, długa penult, jeśli w ogóle jest akcentowana, musi mieć cyrkumfleks.",
+   "s": 24
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: ta reguła byłaby naruszona przez <g>δούλε</g> lub <g>δούλοι</g>; ale nie jest naruszona przez <g>δούλου</g>, ponieważ tu ultima nie jest krótka, ani przez <g>υἱός</g>, ponieważ tu, choć długa penult stoi przed krótką ultimą, penult nie jest wcale akcentowana. Reguła nie mówi, że długa penult przed krótką ultimą musi mieć cyrkumfleks, lecz tylko, że jeśli jest w ogóle akcentowana, musi mieć cyrkumfleks, a nie inny rodzaj akcentu.",
+   "s": 24
+  },
+  {
+   "t": "p",
+   "x": "<b>5.</b> Długa ultima może mieć albo akut, albo cyrkumfleks.",
+   "s": 24
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>ἀδελφοῦ</g> i <g>ἀδελφού</g> oba zgadzają się z ogólnymi regułami akcentu. Aby powiedzieć, które jest właściwe, potrzebna jest dalsza obserwacja, oparta na innych względach.",
+   "s": 25
+  },
+  {
+   "t": "p",
+   "x": "<b>6.</b> Akut na ostatniej sylabie wyrazu zamienia się w gravis, gdy po nim następują w zdaniu inne wyrazy bez znaku interpunkcyjnego pośrodku.",
+   "s": 25
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>ἀδελφός</g> jest poprawne, gdy <g>ἀδελφός</g> stoi samo; ale <g>ἀδελφός ἀποστόλου</g> narusza regułę — powinno być <g>ἀδελφὸς ἀποστόλου</g>.",
+   "s": 25
+  },
+  {
+   "t": "p",
+   "x": "<b>12.</b> Trzeba zauważyć, że te ogólne reguły akcentu nie mówią, jaki ma być akcent poszczególnego wyrazu; mówią tylko, jaki być nie może. Innymi słowy, wyznaczają tylko pewne granice, w których musi mieścić się akcentowanie wyrazów greckich. Jaki akcent faktycznie jest, w tych granicach, można częściowo ustalić z pomocą następujących reguł szczególnych, ale w bardzo wielu przypadkach trzeba go poznać przez obserwację poszczególnych wyrazów. Tak więc gdyby trzeba było zaakcentować formę <g>λυομενου</g>, ogólne reguły dopuszczałyby <g>λυομενού</g> lub <g>λυομενοῦ</g> lub <g>λυομένου</g>; każdy inny sposób akcentowania naruszałby reguły ogólne. Ale który z trzech możliwych sposobów faktycznie należy wybrać, jest sprawą dalszej obserwacji. Albo gdyby trzeba było zaakcentować formę <g>προσωπον</g>, ogólne reguły dopuściłyby <g>πρόσωπον</g>, <g>προσῶπον</g> lub <g>προσωπόν</g>.",
+   "s": 25
+  },
+  {
+   "t": "p",
+   "x": "Są dwie reguły szczególne, które pomagają ustalić akcent wielu wyrazów dokładniej, niż ustalają go reguły ogólne. Są one następujące:",
+   "s": 25
+  },
+  {
+   "t": "nagl",
+   "x": "13. Reguła akcentu czasownika"
+  },
+  {
+   "t": "p",
+   "x": "<b>Czasowniki mają akcent rekurencyjny (cofający się).</b>",
+   "s": 25
+  },
+  {
+   "t": "p",
+   "x": "Wyjaśnienie: reguła oznacza, że w czasownikach akcent cofa się tak daleko, jak pozwalają ogólne reguły akcentu. Ta reguła określa jednoznacznie akcent każdej formy czasownika; nie trzeba wiedzieć, od jakiego czasownika forma pochodzi, ani mieć żadnej innej informacji. Wiedząc, że jest to forma czasownika, wystarczy spojrzeć na ultimę. Jeśli ultima jest krótka, akut należy postawić na antepenulcie (zakładając, że wyraz ma co najmniej trzy sylaby); jeśli ultima jest długa, akut należy postawić na penulcie.",
+   "s": 25
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: przypuśćmy, że ma być zaakcentowana forma czasownikowa <g>ἐγινωσκου</g>. Zgodnie z regułą akcentu czasownika akcent usiłuje cofnąć się tak daleko, jak pozwalają ogólne reguły akcentu. Ale <g>ἔγινωσκου</g> naruszałoby regułę 1; a ponieważ ultima jest długa, <g>ἐγίνωσκου</g> naruszałoby regułę 3a. Zatem musi być akcentowana penult. Ale <g>ἐγινῶσκου</g> naruszałoby regułę 3b. Dlatego poprawne jest <g>ἐγινώσκου</g>. Z drugiej strony, jeśli ma być zaakcentowana forma czasownikowa <g>ἐγινωσκε</g>, choć <g>ἔγινωσκε</g> jest zabronione przez regułę 1, <g>ἐγίνωσκε</g> jest dozwolone; a ponieważ czasowniki mają akcent cofający się, to akcentowanie, <g>ἐγίνωσκε</g>, jest poprawne, a <g>ἐγινῶσκε</g> lub <g>ἐγινωσκέ</g> byłoby błędne. Jeśli czasownik ma tylko dwie sylaby, często wchodzi w grę reguła 4. Tak więc, jeśli ma być zaakcentowana forma czasownikowa <g>σωζε</g>, reguła cofającego się akcentu czasownika każe zaakcentować pierwszą z dwóch sylab. Ale reguła 4 każe, aby akcent stał nie <g>σώζε</g>, lecz <g>σῶζε</g>.",
+   "s": 26
+  },
+  {
+   "t": "nagl",
+   "x": "14. Reguła akcentu rzeczownika"
+  },
+  {
+   "t": "p",
+   "x": "<b>W rzeczownikach akcent pozostaje na tej samej sylabie co w mianowniku liczby pojedynczej, o ile pozwalają na to ogólne reguły akcentu.</b>",
+   "s": 26
+  },
+  {
+   "t": "p",
+   "x": "Wyjaśnienie: ta reguła różni się od reguły akcentu czasownika tym, że sama nie ustala akcentu form rzeczownika. Akcent w mianowniku liczby pojedynczej (formie podawanej w słowniczkach) trzeba poznać przez obserwację dla każdego rzeczownika osobno, tak jak trzeba poznać pisownię wyrazu. Tyle jest po prostu częścią uczenia się słowniczków. Ale gdy akcent w mianowniku liczby pojedynczej jest już podany, akcent w pozostałych formach rzeczownika jest ustalony przez regułę.",
+   "s": 26
+  },
+  {
+   "t": "p",
+   "x": "Przykłady:",
+   "s": 27
+  },
+  {
+   "t": "p",
+   "x": "(1) Jeśli jest rzeczownik <g>λογος</g>, ani ogólne reguły akcentu z §11, ani reguła akcentu rzeczownika nie rozstrzygną, czy akcent jest <g>λόγος</g>, czy <g>λογός</g>. Ale gdy już ustalono, że akcent jest <g>λόγος</g>, można ustalić akcent w pozostałych formach rzeczownika. Pozostałe formy, bez akcentu, to <g>λογου</g>, <g>λογῳ</g>, <g>λογον</g>, <g>λογε</g>, <g>λογοι</g>, <g>λογων</g>, <g>λογοις</g>, <g>λογους</g>. W każdej z nich akut stanie na penulcie; ponieważ (a) reguła akcentu rzeczownika każe, aby akcent tam pozostał, jeśli pozwalają na to ogólne reguły akcentu, (b) ogólne reguły akcentu nigdy nie zabraniają stawiania akcentu na penulcie, i (c) reguła 2 każe, aby na sylabie krótkiej mógł stać tylko akut.",
+   "s": 27
+  },
+  {
+   "t": "p",
+   "x": "(2) W przypadku rzeczownika <g>οἶκος</g>, którego różne formy są podobne do <g>λόγος</g> wyżej, (a) i (b) z rozważań wymienionych wyżej w odniesieniu do <g>λόγος</g> nadal zachodzą. Ale (c) nie zachodzi, ponieważ tu penult nie jest krótka, lecz długa. W tym przypadku reguły 3b i 4 rozstrzygną, kiedy akcent jest akutem, a kiedy cyrkumfleksem; gdy ultima jest długa, akcent (na penulcie) będzie akutem, a gdy ultima jest krótka, akcent (na penulcie) będzie cyrkumfleksem. Tak więc <g>οἶκος</g>, <g>οἴκου</g>, <g>οἴκῳ</g>, <g>οἶκον</g>, <g>οἶκε</g>, <g>οἶκοι</g>, <g>οἴκων</g>, <g>οἴκοις</g>, <g>οἴκους</g>.",
+   "s": 27
+  },
+  {
+   "t": "p",
+   "x": "(3) W przypadku rzeczownika <g>ἄνθρωπος</g> akcent usiłuje w każdej innej formie cofnąć się do antepenulty, zgodnie z regułą akcentu rzeczownika, ponieważ w mianowniku liczby pojedynczej akcentowana jest antepenult. Ale gdy ultima jest długa, akcent nie może cofnąć się do antepenulty, bo naruszałoby to regułę 3a. Najbliższą antepenulcie sylabą, do której może dotrzeć w tych przypadkach, jest penult. Reguła akcentu rzeczownika każe, aby ta najbliższa sylaba była tą, na której akcent musi stanąć. Ale ponieważ w tych przypadkach ultima jest długa, reguła 3b każe, aby akcent (na penulcie) był akutem, a nie cyrkumfleksem. Tak więc <g>ἄνθρωπος</g>, <g>ἀνθρώπου</g>, <g>ἀνθρώπῳ</g>, <g>ἄνθρωπον</g>, <g>ἄνθρωπε</g>, <g>ἄνθρωποι</g>, <g>ἀνθρώπων</g>, <g>ἀνθρώποις</g>, <g>ἀνθρώπους</g>.",
+   "s": 27
+  },
+  {
+   "t": "p",
+   "x": "(4) W przypadku rzeczownika <g>ὁδός</g> akcent będzie w każdej formie stał na ultimie, ponieważ ogólne reguły akcentu nigdy nie przeszkadzają, aby akcent stał na ultimie. Jeśli ultima jest krótka, akcent musi oczywiście być akutem. Ale jeśli ultima jest długa, akcent, o ile chodzi o reguły ogólne, może być albo akutem, albo cyrkumfleksem. W tych przypadkach dotychczas podane reguły nie rozstrzygną więc, którego akcentu użyć. Tak więc <g>ὁδός</g>, <g>ὁδόν</g>, <g>ὁδέ</g>, <g>ὁδοί</g>. Ale czy poprawne jest <g>ὁδοῦ</g>, <g>ὁδῷ</g>, <g>ὁδῶν</g>, <g>ὁδοῖς</g>, <g>ὁδούς</g>, czy <g>ὁδού</g>, <g>ὁδῴ</g>, <g>ὁδών</g>, <g>ὁδοίς</g>, <g>ὁδούς</g>, trzeba zostawić do późniejszego rozstrzygnięcia. Rozstrzygnięcie to jest częścią uczenia się odmiany tej szczególnej klasy rzeczowników.",
+   "s": 28
+  },
+  {
+   "t": "nagl",
+   "x": "15. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "(We wszystkich ćwiczeniach pisemnych przydechy i akcenty należy stawiać natychmiast po napisaniu każdego wyrazu, tak jak kropkuje się „i” i przekreśla „t” w angielskim. Równie błędne jest czekanie z dodaniem przydechów i akcentów do końca całego paradygmatu lub całego zdania, jak byłoby czekanie w angielskim z przekreślaniem „t” do końca.)",
+   "s": 28
+  },
+  {
+   "t": "p",
+   "x": "<b>I. Napisz następujące formy czasownikowe z akcentem, a potem wymów je:</b>",
+   "s": 28
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>ἐλυομεν</g>, <g>ἐλυομην</g>, <g>ἐλυσω</g>.",
+    "2. <g>ἐλυου</g>, <g>ἐλυε</g>, <g>ἐλυσαμην</g>.",
+    "3. <g>διδασκε</g>, <g>διδασκονται</g>, <g>διδασκομεθα</g> (końcowe <g>α</g> jest krótkie).",
+    "4. <g>λυε</g> (<g>υ</g> tutaj, jak we wszystkich tych formach zaczynających się od <g>λυ</g>, jest długie), <g>λυου</g>, <g>λυουσι</g> (końcowe <g>ι</g> jest krótkie).",
+    "5. <g>λυσαι</g>, <g>λυσω</g>, <g>λυετε</g>."
+   ],
+   "s": 28
+  },
+  {
+   "t": "p",
+   "x": "<b>II. Zaakcentuj następujące formy rzeczowników, których mianownik liczby pojedynczej brzmi (1) <g>ἀπόστολος</g>, (2) <g>κώμη</g>, (3) <g>πλοῖον</g>:</b>",
+   "s": 29
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>ἀποστολοις</g>, <g>ἀποστολους</g>, <g>ἀποστολου</g>, <g>ἀποστολοι</g>, <g>ἀποστολῳ</g>.",
+    "2. <g>κωμαις</g>, <g>κωμαι</g>, <g>κωμας</g> (<g>α</g> długie), <g>κωμη</g>.",
+    "3. <g>πλοια</g> (końcowe <g>α</g> krótkie), <g>πλοιων</g>, <g>πλοιοις</g>, <g>πλοιου</g>, <g>πλοιῳ</g>, <g>πλοιον</g>."
+   ],
+   "s": 29
+  },
+  {
+   "t": "p",
+   "x": "<b>III. Czy następujące wyrazy są poprawnie zaakcentowane, o ile chodzi o ogólne reguły akcentu? Jeśli nie, powiedz w każdym przypadku, jaka reguła (lub reguły) została naruszona. Potem zaakcentuj każdy z wyrazów na wszystkie sposoby, jakie dopuszczają ogólne reguły akcentu.</b>",
+   "s": 29
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>ἔδιδομεν</g>, <g>ὥραι</g>, <g>πρόφηταις</g>.",
+    "2. <g>δόξῃ</g>, <g>ἐρῆμου</g>, <g>οὖρανον</g>.",
+    "3. <g>ἔρημος</g>, <g>βουλαί</g>, <g>λὺε</g>."
+   ],
+   "s": 29
+  },
+  {
+   "t": "przyp",
+   "x": "[Uwaga: uczeń powinien stosować zasady akcentu przy nauce wszystkich następnych lekcji, obserwując, jak stosuje się reguły, i nigdy nie pomijając akcentowania żadnego wyrazu w paradygmatach lub ćwiczeniach, dopóki nie zostanie ono gruntownie zrozumiane. W ten sposób poprawne akcentowanie wkrótce stanie się drugą naturą, a poszczególnych logicznych kroków, którymi do niego dochodzi, nie trzeba będzie już świadomie formułować.]",
+   "s": 29
+  },
+  {
+   "t": "red",
+   "x": "Pytania w części „Ćwiczenia” poniżej, odnoszące się do ćwiczeń I–III, zostały dodane przez redakcję — nie pochodzą z podręcznika. Poprawne odpowiedzi wynikają z reguł podanych w tej lekcji."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Co według Machena oznaczały akcenty greckie w czasach starożytnych?",
+   "opcje": [
+    "wysokość tonu muzycznego",
+    "nacisk (akcent dynamiczny)",
+    "długość samogłoski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak w tej książce wymawia się akcenty?",
+   "opcje": [
+    "kładzie się nacisk głosu na sylabę z akcentem, bez rozróżniania akutu, cyrkumfleksu i gravisu",
+    "rozróżnia się wszystkie trzy akcenty",
+    "akcentów się nie wymawia"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się trzecia sylaba od końca?",
+   "opcje": [
+    "antepenult",
+    "penult",
+    "ultima"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy końcowe <g>αι</g> i <g>οι</g> są długie czy krótkie dla celów akcentu?",
+   "opcje": [
+    "krótkie",
+    "długie",
+    "zależy od wyrazu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy ostatnia sylaba <g>ἀνθρώποις</g> jest długa czy krótka?",
+   "opcje": [
+    "długa (tu <g>οι</g> nie jest końcowe)",
+    "krótka",
+    "nie ma sylaby"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy ostatnia sylaba <g>ἄνθρωποι</g> jest długa czy krótka?",
+   "opcje": [
+    "krótka (końcowe <g>οι</g>)",
+    "długa",
+    "zależy od przydechu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Na których sylabach wyrazu może stać akut?",
+   "opcje": [
+    "na jednej z trzech ostatnich",
+    "tylko na ostatniej",
+    "tylko na przedostatniej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Na których sylabach może stać cyrkumfleks?",
+   "opcje": [
+    "na jednej z dwóch ostatnich (i tylko na długiej)",
+    "na jednej z trzech ostatnich",
+    "tylko na ostatniej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Gdzie może stać gravis?",
+   "opcje": [
+    "tylko na ostatniej sylabie",
+    "na dwóch ostatnich",
+    "na trzech ostatnich"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jeśli ultima jest długa, co wolno z antepenultą?",
+   "opcje": [
+    "nie może być akcentowana",
+    "może mieć akut",
+    "może mieć cyrkumfleks"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jeśli ultima jest długa i penult jest akcentowana, jaki ma akcent?",
+   "opcje": [
+    "akut",
+    "cyrkumfleks",
+    "gravis"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jeśli ultima jest krótka i długa penult jest akcentowana, jaki ma akcent?",
+   "opcje": [
+    "cyrkumfleks",
+    "akut",
+    "gravis"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z akutem na ostatniej sylabie, gdy po wyrazie następują w zdaniu inne wyrazy (bez interpunkcji)?",
+   "opcje": [
+    "zamienia się w gravis",
+    "zostaje bez zmian",
+    "zamienia się w cyrkumfleks"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które z poniższych jest poprawnym zapisem?",
+   "opcje": [
+    "<g>ἀδελφὸς ἀποστόλου</g>",
+    "<g>ἀδελφός ἀποστόλου</g>",
+    "<g>ἀδελφῶς ἀποστόλου</g>"
+   ],
+   "ok": 0,
+   "wyj": "Akut na ostatniej sylabie zamienia się w gravis przed następnym wyrazem (reguła 6)."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co mówi reguła akcentu czasownika?",
+   "opcje": [
+    "czasowniki mają akcent cofający się (recesywny): tak daleko od końca, jak pozwalają reguły ogólne",
+    "akcent czasownika zawsze stoi na ultimie",
+    "akcent czasownika zawsze stoi na penulcie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki akcent ma czasownik <g>σωζε</g> według reguły akcentu czasownika i reguły 4?",
+   "opcje": [
+    "<g>σῶζε</g>",
+    "<g>σώζε</g>",
+    "<g>σωζέ</g>"
+   ],
+   "ok": 0,
+   "wyj": "Pierwsza sylaba jest długa, a ultima krótka, więc cyrkumfleks (reguła 4)."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co mówi reguła akcentu rzeczownika?",
+   "opcje": [
+    "akcent pozostaje na tej samej sylabie co w mianowniku liczby pojedynczej, o ile pozwalają na to reguły ogólne",
+    "akcent zawsze stoi na ultimie",
+    "akcent zawsze się cofa"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego wszystkie formy <g>λόγος</g> (poza mianownikiem) mają akut na penulcie?",
+   "opcje": [
+    "bo penult jest krótka, a na sylabie krótkiej może stać tylko akut",
+    "bo ultima jest zawsze długa",
+    "bo to czasownik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak zaakcentować <g>οἶκον</g> (biernik)?",
+   "opcje": [
+    "<g>οἶκον</g>",
+    "<g>οἴκον</g>",
+    "<g>οικόν</g>"
+   ],
+   "ok": 0,
+   "wyj": "Ultima jest krótka, a penult długa, więc cyrkumfleks (reguła 4)."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak zaakcentować <g>οἴκου</g> (dopełniacz)?",
+   "opcje": [
+    "<g>οἴκου</g>",
+    "<g>οἶκου</g>",
+    "<g>οικού</g>"
+   ],
+   "ok": 0,
+   "wyj": "Ultima jest długa, więc na penulcie akut (reguła 3b)."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego dopełniacz <g>ἀνθρώπου</g> ma akcent na penulcie, a nie na antepenulcie jak <g>ἄνθρωπος</g>?",
+   "opcje": [
+    "bo ultima <g>-ου</g> jest długa, więc antepenult nie może być akcentowana (reguła 3a)",
+    "bo to czasownik",
+    "bo ma iotę podpisaną"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. III.1) Czy <g>ἔδιδομεν</g> jest poprawnie zaakcentowane według reguł ogólnych?",
+   "opcje": [
+    "tak",
+    "nie — narusza regułę 1",
+    "nie — narusza regułę 3a"
+   ],
+   "ok": 0,
+   "wyj": "Akut na antepenulcie przy krótkiej ultimie jest dozwolony."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. III.1) Czy <g>ὥραι</g> jest poprawnie zaakcentowane?",
+   "opcje": [
+    "nie — narusza regułę 4 (akut na długiej penulcie przed krótką ultimą)",
+    "tak",
+    "nie — narusza regułę 1"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. III.1) Czy <g>πρόφηταις</g> jest poprawnie zaakcentowane?",
+   "opcje": [
+    "nie — narusza regułę 3a (ultima długa, a akcentowana antepenult)",
+    "tak",
+    "nie — narusza regułę 2"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. III.2) Czy <g>δόξῃ</g> jest poprawnie zaakcentowane?",
+   "opcje": [
+    "tak",
+    "nie — narusza regułę 3b",
+    "nie — narusza regułę 1"
+   ],
+   "ok": 0,
+   "wyj": "Ultima jest długa, a penult ma akut (3b spełniona)."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. III.2) Czy <g>ἐρῆμου</g> jest poprawnie zaakcentowane?",
+   "opcje": [
+    "nie — narusza regułę 3b (cyrkumfleks na penulcie przy długiej ultimie)",
+    "tak",
+    "nie — narusza regułę 2"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. III.2) Czy <g>οὖρανον</g> jest poprawnie zaakcentowane?",
+   "opcje": [
+    "nie — narusza regułę 1 (cyrkumfleks na trzeciej sylabie od końca)",
+    "tak",
+    "nie — narusza regułę 3b"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. III.3) Czy <g>ἔρημος</g> jest poprawnie zaakcentowane?",
+   "opcje": [
+    "tak",
+    "nie — narusza regułę 1",
+    "nie — narusza regułę 3a"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. III.3) Czy <g>βουλαί</g> jest poprawnie zaakcentowane (samo, bez dalszych wyrazów)?",
+   "opcje": [
+    "tak (akut na ultimie jest dozwolony)",
+    "nie — narusza regułę 1",
+    "nie — narusza regułę 2"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. III.3) Czy <g>λὺε</g> jest poprawnie zaakcentowane?",
+   "opcje": [
+    "nie — narusza regułę 1 (gravis może stać tylko na ostatniej sylabie)",
+    "tak",
+    "nie — narusza regułę 4"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. I.1) Jak poprawnie zaakcentować czasownik <g>ἐλυομεν</g>?",
+   "opcje": [
+    "<g>ἐλύομεν</g>",
+    "<g>ἔλυομεν</g>",
+    "<g>ἐλυομέν</g>"
+   ],
+   "ok": 0,
+   "wyj": "Czterosylabowa forma z krótką ultimą: akcent cofa się do antepenulty (reguła 1 zabrania czwartej sylaby od końca)."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. I.1) <g>ἐλυομην</g>:",
+   "opcje": [
+    "<g>ἐλυόμην</g>",
+    "<g>ἐλύομην</g>",
+    "<g>ἔλυομην</g>"
+   ],
+   "ok": 0,
+   "wyj": "Ultima <g>-μην</g> jest długa, więc akut stoi na penulcie."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. I.2) <g>ἐλυε</g>:",
+   "opcje": [
+    "<g>ἔλυε</g>",
+    "<g>ἐλῦε</g>",
+    "<g>ἐλυέ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. I.2) <g>ἐλυσαμην</g>:",
+   "opcje": [
+    "<g>ἐλυσάμην</g>",
+    "<g>ἐλύσαμην</g>",
+    "<g>ἐλυσαμῆν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. I.3) <g>διδασκε</g>:",
+   "opcje": [
+    "<g>δίδασκε</g>",
+    "<g>διδάσκε</g>",
+    "<g>διδασκέ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. I.3) <g>διδασκονται</g> (końcowe <g>αι</g> jest krótkie):",
+   "opcje": [
+    "<g>διδάσκονται</g>",
+    "<g>διδασκόνται</g>",
+    "<g>διδασκονταί</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. I.4) <g>λυε</g> (z długim <g>υ</g>):",
+   "opcje": [
+    "<g>λῦε</g>",
+    "<g>λύε</g>",
+    "<g>λυέ</g>"
+   ],
+   "ok": 0,
+   "wyj": "Reguła 4: długa penult, krótka ultima → cyrkumfleks."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. I.4) <g>λυου</g>:",
+   "opcje": [
+    "<g>λύου</g>",
+    "<g>λῦου</g>",
+    "<g>λυού</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. I.4) <g>λυουσι</g>:",
+   "opcje": [
+    "<g>λύουσι</g>",
+    "<g>λυούσι</g>",
+    "<g>λυουσί</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. I.5) <g>λυσαι</g>:",
+   "opcje": [
+    "<g>λῦσαι</g>",
+    "<g>λύσαι</g>",
+    "<g>λυσαί</g>"
+   ],
+   "ok": 0,
+   "wyj": "Końcowe <g>αι</g> jest krótkie, więc penult długa → cyrkumfleks."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. I.5) <g>λυσω</g>:",
+   "opcje": [
+    "<g>λύσω</g>",
+    "<g>λῦσω</g>",
+    "<g>λυσώ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. I.5) <g>λυετε</g>:",
+   "opcje": [
+    "<g>λύετε</g>",
+    "<g>λυέτε</g>",
+    "<g>λυετέ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. II.1) <g>ἀποστολοις</g> (rzeczownik <g>ἀπόστολος</g>):",
+   "opcje": [
+    "<g>ἀποστόλοις</g>",
+    "<g>ἀπόστολοις</g>",
+    "<g>ἀποστολοῖς</g>"
+   ],
+   "ok": 0,
+   "wyj": "Ultima <g>-οις</g> jest długa, więc akcent nie może stać na antepenulcie; cofa się tylko na penultę, jako akut."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. II.1) <g>ἀποστολοι</g>:",
+   "opcje": [
+    "<g>ἀπόστολοι</g>",
+    "<g>ἀποστόλοι</g>",
+    "<g>ἀποστολοί</g>"
+   ],
+   "ok": 0,
+   "wyj": "Końcowe <g>οι</g> jest krótkie, więc akcent może wrócić na antepenultę."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. II.2) <g>κωμαις</g> (rzeczownik <g>κώμη</g>):",
+   "opcje": [
+    "<g>κώμαις</g>",
+    "<g>κῶμαις</g>",
+    "<g>κωμαῖς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. II.2) <g>κωμαι</g>:",
+   "opcje": [
+    "<g>κῶμαι</g>",
+    "<g>κώμαι</g>",
+    "<g>κωμαί</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. II.3) <g>πλοια</g> (końcowe <g>α</g> krótkie; rzeczownik <g>πλοῖον</g>):",
+   "opcje": [
+    "<g>πλοῖα</g>",
+    "<g>πλοία</g>",
+    "<g>πλοιά</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "(Ćw. II.3) <g>πλοιοις</g>:",
+   "opcje": [
+    "<g>πλοίοις</g>",
+    "<g>πλοῖοις</g>",
+    "<g>πλοιοῖς</g>"
+   ],
+   "ok": 0
+  }
+ ]
+}

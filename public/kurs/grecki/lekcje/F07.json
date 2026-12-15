@@ -1,0 +1,1081 @@
+{
+ "id": "F07",
+ "par": "Lekcja XXVII",
+ "tytul": "Zaimki pytajne, nieokreślone i względne. Pytania deliberatywne. Zdania względne warunkowe",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XXVII, s. 170–176",
+ "strony": [
+  180,
+  181,
+  182,
+  183,
+  184,
+  185,
+  186
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "384. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>αἰτέω</g>",
+     "proszę, żądam"
+    ],
+    [
+     "<g>εἰ</g>",
+     "czy (w pytaniach zależnych); zwykłe znaczenie „jeśli” zostało podane wcześniej"
+    ],
+    [
+     "<g>ἐπερωτάω</g>",
+     "zadaję pytanie, wypytuję"
+    ],
+    [
+     "<g>ἐρωτάω</g>",
+     "pytam, zadaję pytanie, wypytuję, proszę (pierwotnie ἐρωτάω znaczyło „pytać” w sensie „wypytywać”, a αἰτέω „prosić” w sensie „żądać”; ale w grece Nowego Testamentu ἐρωτάω bywa często używane także w tym drugim sensie)"
+    ],
+    [
+     "<g>καρπός, ὁ</g>",
+     "owoc"
+    ],
+    [
+     "<g>κρίσις, ἡ</g>",
+     "sąd"
+    ],
+    [
+     "<g>ὅπου, przysł.</g>",
+     "gdzie (względne)"
+    ],
+    [
+     "<g>ὅς, ἥ, ὅ, zaimek względny</g>",
+     "który, która, które; kto"
+    ],
+    [
+     "<g>ὅταν = ὅτε ἄν</g>",
+     "ilekroć, kiedy (z trybem łączącym)"
+    ],
+    [
+     "<g>ὅτε, przysł.</g>",
+     "kiedy (względne)"
+    ],
+    [
+     "<g>οὖν, spójnik</g>",
+     "więc, zatem, przeto (postpozytywny, jak δέ i γάρ; zob. §91)"
+    ],
+    [
+     "<g>πίνω, πίομαι (bardzo nieregularne futurum), ἔπιον</g>",
+     "piję"
+    ],
+    [
+     "<g>ποῦ, przysł.</g>",
+     "gdzie? (pytajne)"
+    ],
+    [
+     "<g>πῶς, przysł.</g>",
+     "jak? (pytajne)"
+    ],
+    [
+     "<g>τίς, τί, zaimek pytajny</g>",
+     "kto? który? co?"
+    ],
+    [
+     "<g>τις, τι, zaimek nieokreślony</g>",
+     "ktoś, coś, pewien, pewna rzecz"
+    ],
+    [
+     "<g>φάγομαι, fut. (bardzo nieregularne), ἔφαγον, aor. 2. od ἐσθίω</g>",
+     "jem"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XXVII (s. 170).",
+   "s": 180
+  },
+  {
+   "t": "nagl",
+   "x": "Zaimki pytajne i nieokreślone"
+  },
+  {
+   "t": "p",
+   "x": "<b>385.</b> Deklinacja zaimka pytajnego <g>τίς, τί</g>, „kto? który? co?”, jest następująca:",
+   "s": 181
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "lp m. ż.",
+    "lp n.",
+    "lm m. ż.",
+    "lm n."
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>τίς</g>",
+     "<g>τί</g>",
+     "<g>τίνες</g>",
+     "<g>τίνα</g>"
+    ],
+    [
+     "G.",
+     "<g>τίνος</g>",
+     "<g>τίνος</g>",
+     "<g>τίνων</g>",
+     "<g>τίνων</g>"
+    ],
+    [
+     "D.",
+     "<g>τίνι</g>",
+     "<g>τίνι</g>",
+     "<g>τίσι(ν)</g>",
+     "<g>τίσι(ν)</g>"
+    ],
+    [
+     "A.",
+     "<g>τίνα</g>",
+     "<g>τί</g>",
+     "<g>τίνας</g>",
+     "<g>τίνα</g>"
+    ]
+   ],
+   "opis": "Deklinacja zaimka pytajnego τίς (s. 171).",
+   "s": 181
+  },
+  {
+   "t": "p",
+   "x": "<b>386.</b> Deklinacja jest według trzeciej deklinacji we wszystkich trzech rodzajach, przy czym rodzaj męski i żeński są jednakowe, a nijaki różni się od męskiego i żeńskiego tylko w mianowniku i bierniku.",
+   "s": 181
+  },
+  {
+   "t": "p",
+   "x": "<b>387.</b> Akcent ostry w zaimku pytajnym nigdy nie zmienia się w ciężki.",
+   "s": 181
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>τί λέγει;</g> „co mówi?”",
+   "s": 181
+  },
+  {
+   "t": "p",
+   "x": "<b>388.</b> Deklinacja zaimka nieokreślonego <g>τις, τι</g>, „ktoś, coś, pewien, pewna rzecz”, jest następująca:",
+   "s": 181
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "lp m. ż.",
+    "lp n.",
+    "lm m. ż.",
+    "lm n."
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>τις</g>",
+     "<g>τι</g>",
+     "<g>τινές</g>",
+     "<g>τινά</g>"
+    ],
+    [
+     "G.",
+     "<g>τινός</g>",
+     "<g>τινός</g>",
+     "<g>τινῶν</g>",
+     "<g>τινῶν</g>"
+    ],
+    [
+     "D.",
+     "<g>τινί</g>",
+     "<g>τινί</g>",
+     "<g>τισί(ν)</g>",
+     "<g>τισί(ν)</g>"
+    ],
+    [
+     "A.",
+     "<g>τινά</g>",
+     "<g>τι</g>",
+     "<g>τινάς</g>",
+     "<g>τινά</g>"
+    ]
+   ],
+   "opis": "Deklinacja zaimka nieokreślonego τις (s. 171).",
+   "s": 181
+  },
+  {
+   "t": "p",
+   "x": "<b>389.</b> Zaimek nieokreślony odmienia się jak pytajny, z tą różnicą, że wszystkie formy zaimka nieokreślonego są enklityczne i otrzymują akcent tylko wtedy, gdy tak przepisują reguły z §92.",
+   "s": 181
+  },
+  {
+   "t": "p",
+   "x": "<b>390.</b> Zarówno zaimek pytajny, jak i nieokreślony mogą być używane z rzeczownikiem albo samodzielnie.",
+   "s": 182
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>τίνα καρπὸν ἔχετε;</g> „jaki owoc macie?” (2) <g>τί λέγεις;</g> „co mówisz?” (3) <g>ἄνθρωπός τις</g>, „pewien człowiek”; (4) <g>εἶπέν τις</g>, „pewien człowiek powiedział”.",
+   "s": 182
+  },
+  {
+   "t": "p",
+   "x": "<b>391.</b> Biernik liczby pojedynczej rodzaju nijakiego, <g>τί</g>, zaimka pytajnego bywa często używany przysłówkowo w znaczeniu „dlaczego”.",
+   "s": 182
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>τί ποιεῖτε ταῦτα;</g> „dlaczego to robicie?”",
+   "s": 182
+  },
+  {
+   "t": "nagl",
+   "x": "Pytania zależne"
+  },
+  {
+   "t": "p",
+   "x": "<b>392.</b> Pytania zależne, podobnie jak zwykła postać mowy zależnej (zob. §308), zachowują ten sam tryb i czas, jakie występowałyby w mowie niezależnej, która leży u podstaw zależnej.",
+   "s": 182
+  },
+  {
+   "t": "p",
+   "x": "<b>393.</b> W pytaniach zależnych używa się zwykle tych samych wyrazów pytajnych co w pytaniach niezależnych.",
+   "s": 182
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>ἠρώτησεν αὐτὸν τίς ἐστιν</g>, „zapytał go, kim jest”. Pytaniem niezależnym leżącym u podstaw zależnego było <g>τίς εἶ;</g> „kim jesteś?” (2) <g>εἶπεν αὐτοῖς ποῦ μένει</g>, „powiedział im, gdzie mieszka”. Pytaniem niezależnym, na które odpowiadał, było <g>ποῦ μένεις;</g> „gdzie mieszkasz?”",
+   "s": 182
+  },
+  {
+   "t": "nagl",
+   "x": "394. Pytania deliberatywne"
+  },
+  {
+   "t": "p",
+   "x": "W pytaniach deliberatywnych używa się trybu łączącego. Pytanie deliberatywne to pytanie, które oczekuje odpowiedzi w trybie rozkazującym.",
+   "s": 182
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>ποιήσωμεν τοῦτο ἢ μὴ ποιήσωμεν;</g> „czy mamy to uczynić, czy nie uczynić?” Oczekiwana odpowiedź jest w trybie rozkazującym: „uczyńcie to” lub „nie czyńcie tego”. (2) <g>τί ποιήσωμεν;</g> „co mamy czynić?” Naturalną odpowiedzią jest „czyńcie to” lub „czyńcie tamto” i tym podobne.",
+   "s": 182
+  },
+  {
+   "t": "nagl",
+   "x": "Zaimek względny"
+  },
+  {
+   "t": "p",
+   "x": "<b>395.</b> Deklinacja zaimka względnego <g>ὅς, ἥ, ὅ</g>, „który, która, które”, jest następująca:",
+   "s": 183
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "lp m.",
+    "lp ż.",
+    "lp n.",
+    "lm m.",
+    "lm ż.",
+    "lm n."
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>ὅς</g>",
+     "<g>ἥ</g>",
+     "<g>ὅ</g>",
+     "<g>οἵ</g>",
+     "<g>αἵ</g>",
+     "<g>ἅ</g>"
+    ],
+    [
+     "G.",
+     "<g>οὗ</g>",
+     "<g>ἧς</g>",
+     "<g>οὗ</g>",
+     "<g>ὧν</g>",
+     "<g>ὧν</g>",
+     "<g>ὧν</g>"
+    ],
+    [
+     "D.",
+     "<g>ᾧ</g>",
+     "<g>ᾗ</g>",
+     "<g>ᾧ</g>",
+     "<g>οἷς</g>",
+     "<g>αἷς</g>",
+     "<g>οἷς</g>"
+    ],
+    [
+     "A.",
+     "<g>ὅν</g>",
+     "<g>ἥν</g>",
+     "<g>ὅ</g>",
+     "<g>οὕς</g>",
+     "<g>ἅς</g>",
+     "<g>ἅ</g>"
+    ]
+   ],
+   "opis": "Deklinacja zaimka względnego ὅς (s. 173).",
+   "s": 183
+  },
+  {
+   "t": "p",
+   "x": "<b>396.</b> Zauważymy, że z wyjątkiem <g>ὅ</g> zamiast <g>ὅν</g> w mianowniku i bierniku liczby pojedynczej rodzaju nijakiego (porównaj <g>αὐτός</g> i <g>ἐκεῖνος</g>) deklinacja zaimka względnego jest jak deklinacja zwykłego przymiotnika drugiej i pierwszej deklinacji. Mianownik liczby pojedynczej rodzaju żeńskiego oraz mianownik liczby mnogiej rodzaju męskiego i żeńskiego są jak odpowiednie formy rodzajnika, z tą różnicą, że rodzajnik jest w tych formach proklityczny.",
+   "s": 183
+  },
+  {
+   "t": "p",
+   "x": "<b>397.</b> Podobnie jak inne zaimki, zaimek względny zgadza się ze swym poprzednikiem w rodzaju i liczbie, ale ma własny przypadek we własnym zdaniu.",
+   "s": 183
+  },
+  {
+   "t": "p",
+   "x": "Przykład: (1) <g>ὁ ἀπόστολος ὃν εἶδες ἀπῆλθεν</g>, „apostoł, którego widziałeś, odszedł”; (2) <g>ἀληθῆ ἦν πάντα ἃ εἶπεν ὁ Ἰησοῦς</g>, „wszystko, co powiedział Jezus, było prawdą”; (3) <g>ὁ μαθητὴς ὃν ἠγάπησεν ὁ Ἰησοῦς ἦν ἐν τῷ οἴκῳ</g>, „uczeń, którego umiłował Jezus, był w domu”.",
+   "s": 183
+  },
+  {
+   "t": "p",
+   "x": "<b>398.</b> Ale tam, gdzie poprzednik zaimka względnego stoi w dopełniaczu lub celowniku, a sam zaimek względny stałby naturalnie w bierniku jako dopełnienie czasownika zdania względnego, jest on regularnie <i>przyciągany</i> do przypadku swego poprzednika.",
+   "s": 183
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>πάντων δὲ θαυμαζόντων ἐπὶ πᾶσιν οἷς ἐποίει εἶπεν πρὸς τοὺς μαθητὰς αὐτοῦ…</g>, „a gdy wszyscy się dziwili wszystkiemu, co czynił, powiedział do swoich uczniów…”. Tu <g>οἷς</g> stałoby w bierniku, gdyby zachowało przypadek, jaki miałoby we własnym zdaniu. Ale jest przyciągnięte do przypadku <g>πᾶσιν</g>.",
+   "s": 184
+  },
+  {
+   "t": "p",
+   "x": "<b>399.</b> Poprzednik zaimka względnego bywa często pomijany. Tak <g>ὅς</g> może znaczyć „ten, który”; <g>ἥ</g> — „ta, która”; <g>ὅ</g> — „to, co”; <g>οἵ</g> — „ci, którzy”; <g>αἵ</g> — „te, które”; <g>ἅ</g> — „rzeczy, które”.",
+   "s": 184
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>οὐκ ἔξεστίν μοι ὃ θέλω ποιῆσαι</g>, „nie wolno mi uczynić tego, co chcę”. (2) <g>ὃς γὰρ οὐκ ἔστιν καθ' ὑμῶν ὑπὲρ ὑμῶν ἐστιν</g>, „kto bowiem nie jest przeciwko wam, jest za wami”. W takim wypadku wyraża się w istocie tę samą myśl co przez rodzajnik z imiesłowem — <g>ὃς οὐκ ἔστιν</g> jest prawie jak <g>ὁ μὴ ὤν</g>. Ale w wielu wypadkach można użyć tylko rodzajnika z imiesłowem. Na przykład „w tym, który ma” trudno wyrazić inaczej niż przez <g>ἐν τῷ ἔχοντι</g>. (3) <g>ἔχω ὃ θέλω</g>, „mam to, czego chcę”. Tu angielskie <i>what</i> jest skrótem „rzecz, którą” lub „to, co” i dlatego prawidłowo oddaje się je przez <g>ὅ</g>. Porównaj <g>λέγω αὐτῷ τί ἔχω</g>, „mówię mu, co mam”. Tu angielskie <i>what</i> jest wyrazem pytajnym w pytaniu zależnym i dlatego prawidłowo oddaje się je przez <g>τί</g>.",
+   "s": 184
+  },
+  {
+   "t": "nagl",
+   "x": "Zdania względne warunkowe"
+  },
+  {
+   "t": "p",
+   "x": "<b>400.</b> Nieokreślone zdania względne, które w angielskim oznacza się przyrostkiem <i>-ever</i> dodanym do wyrazu względnego (np. <i>whoever</i>, <i>whichever</i>, <i>whatever</i>, <i>wherever</i>, <i>whenever</i>), mają w greckim zwykle tryb łączący z partykułą <g>ἄν</g> lub <g>ἐάν</g>. Jest to jedno z najczęstszych użyć trybu łączącego.",
+   "s": 184
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>ὃς γὰρ ἐὰν θέλῃ τὴν ψυχὴν αὐτοῦ σῶσαι οὐ σώσει αὐτήν</g>, „bo ktokolwiek chce zachować swe życie, nie zachowa go”; (2) <g>ὃς ἂν πιστεύσῃ σωθήσεται</g>, „ktokolwiek uwierzy [lub: uwierzy], będzie zbawiony”; (3) <g>εἰς ἣν δ' ἂν πόλιν εἰσέλθητε ὄψεσθε ἐν αὐτῇ μαθητάς</g>, „a do jakiegokolwiek miasta wejdziecie [lub: wejdziecie], zobaczycie w nim uczniów”; (4) <g>ὅπου ἐὰν ᾖ ὁ διδάσκαλος ἐκεῖ ἔσονται καὶ οἱ διδασκόμενοι ὑπ' αὐτοῦ</g>, „gdziekolwiek będzie nauczyciel, tam będą też ci, którzy są przez niego nauczani”.",
+   "s": 184
+  },
+  {
+   "t": "p",
+   "x": "<b>401.</b> Zauważymy, że czasownik w polskim tłumaczeniu tych zdań względnych warunkowych może być albo w czasie przyszłym, albo teraźniejszym. Często nie ma to wielkiego znaczenia. W takich zdaniach czas teraźniejszy odnosi się często do przyszłości.",
+   "s": 185
+  },
+  {
+   "t": "nagl",
+   "x": "402. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 185
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>ὃς ἐὰν μὴ δέξηται ὑμᾶς τούτον οὐ δέξεται ὁ βασιλεύς.</g>",
+    "2. <g>ἃ ἐὰν ποιήσωμεν ὑμῖν, ποιήσετε καὶ ὑμεῖς ἡμῖν.</g>",
+    "3. <g>ἐρωτήσαντός τινος αὐτοὺς τί φάγῃ ἀπεκρίθησαν αὐτῷ λέγοντες ὅτι δεῖ αὐτὸν φαγεῖν τὸν ἄρτον τὸν ἐν τῷ οἴκῳ.</g>",
+    "4. <g>τίνος ἔσται ταῦτα πάντα ἐν τῇ ἐσχάτῃ ἡμέρᾳ;</g> ¹",
+    "5. <g>ὅταν ἔλθῃ ὁ υἱὸς τοῦ ἀνθρώπου τίνες ἔσονται οἱ πιστεύοντες;</g>",
+    "6. <g>ὃς ἂν λύσῃ μίαν τῶν ἐντολῶν ποιεῖ ὃ οὐκ ἔξεστιν ποιεῖν.</g>",
+    "7. <g>ἃ εἶπεν ὑμῖν ὁ προφήτης ἔτι ὢν μεθ' ὑμῶν ταῦτα ἐροῦσι καὶ οἱ εὐαγγελισάμενοι ἡμᾶς.</g>",
+    "8. <g>ἐάν τις ἀπὸ νεκρῶν πορευθῇ πρὸς αὐτούς, μετανοήσουσιν.</g>",
+    "9. <g>ὃς ἐὰν μὴ ἀκούσῃ τῶν προφητῶν οὐδὲ μετανοήσει ἐάν τινα ἴδῃ τῶν νεκρῶν.</g>",
+    "10. <g>οἳ ἂν εἴπωσιν ἃ οὐκ ἔστιν ἀληθῆ οὐ λήμψονται καρπόν τινα τοῦ ἔργου αὐτῶν.</g>",
+    "11. <g>ἔλεγεν ὅτι ἐάν τις ἐγερθῇ ἐκ νεκρῶν μετανοήσουσιν.</g>",
+    "12. <g>ἠρώτησαν τὸν προφήτην οἱ ἐν τῇ Γαλιλαίᾳ εἰ οἱ νεκροὶ ἀκούσουσι τῆς φωνῆς τοῦ κυρίου.</g>",
+    "13. <g>εἶπεν οὖν αὐτοῖς ὅτι ἐν τῇ κρίσει ἀκούσουσιν πάντες τοῦ κυρίου.</g>",
+    "14. <g>ἐλθόντες οἱ Φαρισαῖοι εἴς τινα κώμην ἐπηρώτησαν τοὺς ἐν αὐτῇ λέγοντες Ποῦ εἰσιν οἱ τοῦ προφήτου· ἃ γὰρ λέγουσι περὶ αὐτῶν οἱ ἐν τῇ Γαλιλαίᾳ οὐκ ἔστιν ἀληθῆ.</g>",
+    "15. <g>ἔλεγε δὲ ὁ ἐπερωτηθείς Τί ἐπερωτᾷς με; οὐ γὰρ θέλω ἀποκρίνεσθαί σοι οὐδέν.</g> ²",
+    "16. <g>ἔλεγεν οὖν τῶν μαθητῶν τις τῷ ἀποστόλῳ Τί ποιήσει οὗτος; ὁ δὲ ἀπόστολος εὐθὺς ἀπεκρίθη αὐτῷ λέγων Ποιήσει ὁ θεὸς ἃ θέλει καὶ πάντα ἃ θέλει ἐστὶν ἀγαθά.</g>",
+    "17. <g>ἃ ἔβλεπε τὸν κύριον ποιοῦντα ταῦτα ἤθελε καὶ αὐτὸς ποιεῖν.</g>"
+   ],
+   "s": 185
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Rzeczownik lub zaimek w dopełniaczu może stać w orzeczniku z czasownikiem „być”. Tak <g>ἡ βασιλεία ἐστὶ τοῦ θεοῦ</g> lub <g>θεοῦ ἐστιν ἡ βασιλεία</g> znaczy „królestwo jest Boże” lub „królestwo należy do Boga”.",
+   "s": 185
+  },
+  {
+   "t": "przyp",
+   "x": "² Język grecki często używa podwójnego przeczenia tam, gdzie w angielskim (i polskim nie jest to błędem) — np. <g>οὐ λέγω οὐδέν</g> znaczy „nic nie mówię”.",
+   "s": 186
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 186
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. We did what those who were in the same city asked.",
+    "2. The priests whom we saw while they were still there asked us who those disciples were.",
+    "3. Whoever does not do what I say shall not receive from me what he asks.",
+    "4. A certain scribe went into the city in order that he might take the books which the prophets had written.",
+    "5. Into whatever nation we go, let us seek the disciples who are in it.",
+    "6. What shall we say concerning all these things?",
+    "7. They asked us what they should say concerning those in the city.",
+    "8. A certain man having come to Jesus said that he wished to be healed.",
+    "9. Whoever shall ask anything shall receive what he asks.",
+    "10. They asked Jesus what the will of God was.",
+    "11. Whoever kills his brother will come into the judgment.",
+    "12. Why then do you eat what it is not lawful to eat?",
+    "13. Whoever is not taught by the Lord will not know Him.",
+    "14. When the chief priests had seen what Jesus was doing they sent a certain messenger to the Pharisees.",
+    "15. Where shall we abide? For the night is coming and no one has said to us what we shall do."
+   ],
+   "s": 186
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>τίς</g> (z akcentem ostrym)?",
+   "opcje": [
+    "kto? co?",
+    "ktoś",
+    "który (względny)"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>τις</g> (enklityczne)?",
+   "opcje": [
+    "ktoś, pewien",
+    "kto?",
+    "który"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lp zaimka pytajnego:",
+   "opcje": [
+    "<g>τίνος</g>",
+    "<g>τινός</g>",
+    "<g>τίνων</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Celownik lp zaimka pytajnego:",
+   "opcje": [
+    "<g>τίνι</g>",
+    "<g>τίσι</g>",
+    "<g>τίνος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Biernik lp rodzaju nijakiego zaimka pytajnego:",
+   "opcje": [
+    "<g>τί</g>",
+    "<g>τίνα</g>",
+    "<g>τίν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Mianownik lm rodzaju męskiego zaimka pytajnego:",
+   "opcje": [
+    "<g>τίνες</g>",
+    "<g>τίνα</g>",
+    "<g>τίνας</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Celownik lm zaimka pytajnego:",
+   "opcje": [
+    "<g>τίσι(ν)</g>",
+    "<g>τίνων</g>",
+    "<g>τίνι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Biernik lm rodzaju męskiego zaimka pytajnego:",
+   "opcje": [
+    "<g>τίνας</g>",
+    "<g>τίνες</g>",
+    "<g>τίνα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy akcent ostry w <g>τίς</g> zmienia się w ciężki?",
+   "opcje": [
+    "nie, nigdy",
+    "tak, przed innym wyrazem",
+    "tylko w liczbie mnogiej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym różni się zaimek nieokreślony od pytajnego?",
+   "opcje": [
+    "jest enklityczny",
+    "ma inne końcówki",
+    "nie ma liczby mnogiej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>τί ποιεῖτε ταῦτα;</g>?",
+   "opcje": [
+    "dlaczego to robicie?",
+    "co robicie?",
+    "kto to robi?"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἄνθρωπός τις</g>?",
+   "opcje": [
+    "pewien człowiek",
+    "jaki człowiek?",
+    "każdy człowiek"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>τίνα καρπὸν ἔχετε;</g>?",
+   "opcje": [
+    "jaki owoc macie?",
+    "kto ma owoc?",
+    "macie owoc"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak w pytaniach zależnych dobiera się tryb i czas?",
+   "opcje": [
+    "jak w mowie niezależnej",
+    "zawsze tryb łączący",
+    "zawsze czas przeszły"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἠρώτησεν αὐτὸν τίς ἐστιν</g>?",
+   "opcje": [
+    "zapytał go, kim jest",
+    "powiedział mu, kim jest",
+    "kto go zapytał"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakiego trybu używa się w pytaniach deliberatywnych?",
+   "opcje": [
+    "łączącego",
+    "oznajmującego",
+    "bezokolicznika"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>τί ποιήσωμεν;</g>?",
+   "opcje": [
+    "co mamy czynić?",
+    "co czynimy?",
+    "co uczyniliśmy?"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Mianownik lp rodzaju męskiego zaimka względnego:",
+   "opcje": [
+    "<g>ὅς</g>",
+    "<g>ὁ</g>",
+    "<g>οὗ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Mianownik lp rodzaju nijakiego zaimka względnego:",
+   "opcje": [
+    "<g>ὅ</g>",
+    "<g>ὅν</g>",
+    "<g>ᾧ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Mianownik lp rodzaju żeńskiego zaimka względnego:",
+   "opcje": [
+    "<g>ἥ</g>",
+    "<g>ἧς</g>",
+    "<g>ᾗ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lp rodzaju męskiego zaimka względnego:",
+   "opcje": [
+    "<g>οὗ</g>",
+    "<g>ὧν</g>",
+    "<g>ᾧ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lp rodzaju żeńskiego zaimka względnego:",
+   "opcje": [
+    "<g>ἧς</g>",
+    "<g>οὗ</g>",
+    "<g>ὧν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Celownik lp rodzaju męskiego zaimka względnego:",
+   "opcje": [
+    "<g>ᾧ</g>",
+    "<g>οὗ</g>",
+    "<g>οἷς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Celownik lm rodzaju męskiego zaimka względnego:",
+   "opcje": [
+    "<g>οἷς</g>",
+    "<g>αἷς</g>",
+    "<g>ᾧ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Biernik lm rodzaju męskiego zaimka względnego:",
+   "opcje": [
+    "<g>οὕς</g>",
+    "<g>ἅς</g>",
+    "<g>ἅ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lm zaimka względnego:",
+   "opcje": [
+    "<g>ὧν</g>",
+    "<g>οὗ</g>",
+    "<g>οἷς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Mianownik lm rodzaju męskiego zaimka względnego:",
+   "opcje": [
+    "<g>οἵ</g>",
+    "<g>αἵ</g>",
+    "<g>ἅ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Mianownik lm rodzaju nijakiego zaimka względnego:",
+   "opcje": [
+    "<g>ἅ</g>",
+    "<g>οἵ</g>",
+    "<g>ὅ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W czym zaimek względny zgadza się z poprzednikiem?",
+   "opcje": [
+    "w rodzaju i liczbie",
+    "w przypadku",
+    "w osobie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki przypadek ma zaimek względny?",
+   "opcje": [
+    "własny, ze swego zdania",
+    "zawsze mianownik",
+    "zawsze przypadek poprzednika"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Na czym polega przyciąganie zaimka względnego?",
+   "opcje": [
+    "przyjmuje przypadek poprzednika (gen. lub dat.)",
+    "zmienia rodzaj",
+    "traci liczbę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὃ θέλω</g> (bez poprzednika)?",
+   "opcje": [
+    "to, co chcę",
+    "ten, który chce",
+    "chcę go"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὃς οὐκ ἔστιν καθ' ὑμῶν</g>?",
+   "opcje": [
+    "kto nie jest przeciwko wam",
+    "kto jest za wami",
+    "kogo nie ma z wami"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki tryb mają nieokreślone zdania względne (-ever)?",
+   "opcje": [
+    "łączący z ἄν lub ἐάν",
+    "oznajmujący",
+    "rozkazujący"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὃς ἂν πιστεύσῃ σωθήσεται</g>?",
+   "opcje": [
+    "ktokolwiek uwierzy, będzie zbawiony",
+    "kto wierzył, został zbawiony",
+    "kto nie wierzy, nie będzie zbawiony"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὅταν</g>?",
+   "opcje": [
+    "ilekroć, kiedy (z trybem łączącym)",
+    "dlatego",
+    "gdzie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ποῦ</g>?",
+   "opcje": [
+    "gdzie? (pytajne)",
+    "jak? (pytajne)",
+    "kiedy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>πῶς</g>?",
+   "opcje": [
+    "jak? (pytajne)",
+    "gdzie? (pytajne)",
+    "dlaczego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>οὖν</g>?",
+   "opcje": [
+    "więc, zatem",
+    "ponieważ",
+    "ale"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>κρίσις</g>?",
+   "opcje": [
+    "sąd",
+    "owoc",
+    "dzień"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>καρπός</g>?",
+   "opcje": [
+    "owoc",
+    "sąd",
+    "pole"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>πίνω</g>?",
+   "opcje": [
+    "piję",
+    "jem",
+    "pytam"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἔφαγον</g>?",
+   "opcje": [
+    "zjadłem",
+    "wypiłem",
+    "zapytałem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym różni się pierwotnie <g>αἰτέω</g> od <g>ἐρωτάω</g>?",
+   "opcje": [
+    "αἰτέω — prosić, żądać; ἐρωτάω — wypytywać",
+    "odwrotnie",
+    "nie różnią się nigdy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „co?” (zaimek pytajny rodzaju nijakiego).",
+   "odp": [
+    "τί"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „który” (zaimek względny, mianownik lp rodzaju męskiego).",
+   "odp": [
+    "ὅς"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „gdzie?” (pytajne).",
+   "odp": [
+    "ποῦ"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „jak?” (pytajne).",
+   "odp": [
+    "πῶς"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy zaimka względnego.",
+   "pary": [
+    [
+     "<g>ὅς</g>",
+     "mian. lp m."
+    ],
+    [
+     "<g>ἥ</g>",
+     "mian. lp ż."
+    ],
+    [
+     "<g>ὅ</g>",
+     "mian. lp n."
+    ],
+    [
+     "<g>οἵ</g>",
+     "mian. lm m."
+    ],
+    [
+     "<g>αἵ</g>",
+     "mian. lm ż."
+    ],
+    [
+     "<g>ἅ</g>",
+     "mian. lm n."
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj wyrazy.",
+   "pary": [
+    [
+     "<g>ποῦ</g>",
+     "gdzie?"
+    ],
+    [
+     "<g>πῶς</g>",
+     "jak?"
+    ],
+    [
+     "<g>ὅταν</g>",
+     "ilekroć, kiedy"
+    ],
+    [
+     "<g>ὅπου</g>",
+     "gdzie (względne)"
+    ],
+    [
+     "<g>ὅτε</g>",
+     "kiedy (względne)"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy zaimka pytajnego.",
+   "pary": [
+    [
+     "<g>τίνος</g>",
+     "dopełniacz lp"
+    ],
+    [
+     "<g>τίνι</g>",
+     "celownik lp"
+    ],
+    [
+     "<g>τίνες</g>",
+     "mian. lm m. ż."
+    ],
+    [
+     "<g>τίσι(ν)</g>",
+     "celownik lm"
+    ],
+    [
+     "<g>τίνα</g>",
+     "mian. lm n."
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>αἰτέω</g>",
+   "proszę, żądam"
+  ],
+  [
+   "<g>εἰ</g>",
+   "czy (w pytaniach zależnych); zwykłe znaczenie „jeśli” zostało podane wcześniej"
+  ],
+  [
+   "<g>ἐπερωτάω</g>",
+   "zadaję pytanie, wypytuję"
+  ],
+  [
+   "<g>ἐρωτάω</g>",
+   "pytam, zadaję pytanie, wypytuję, proszę (pierwotnie ἐρωτάω znaczyło „pytać” w sensie „wypytywać”, a αἰτέω „prosić” w sensie „żądać”; ale w grece Nowego Testamentu ἐρωτάω bywa często używane także w tym drugim sensie)"
+  ],
+  [
+   "<g>καρπός, ὁ</g>",
+   "owoc"
+  ],
+  [
+   "<g>κρίσις, ἡ</g>",
+   "sąd"
+  ],
+  [
+   "<g>ὅπου, przysł.</g>",
+   "gdzie (względne)"
+  ],
+  [
+   "<g>ὅς, ἥ, ὅ, zaimek względny</g>",
+   "który, która, które; kto"
+  ],
+  [
+   "<g>ὅταν = ὅτε ἄν</g>",
+   "ilekroć, kiedy (z trybem łączącym)"
+  ],
+  [
+   "<g>ὅτε, przysł.</g>",
+   "kiedy (względne)"
+  ],
+  [
+   "<g>οὖν, spójnik</g>",
+   "więc, zatem, przeto (postpozytywny, jak δέ i γάρ; zob. §91)"
+  ],
+  [
+   "<g>πίνω, πίομαι (bardzo nieregularne futurum), ἔπιον</g>",
+   "piję"
+  ],
+  [
+   "<g>ποῦ, przysł.</g>",
+   "gdzie? (pytajne)"
+  ],
+  [
+   "<g>πῶς, przysł.</g>",
+   "jak? (pytajne)"
+  ],
+  [
+   "<g>τίς, τί, zaimek pytajny</g>",
+   "kto? który? co?"
+  ],
+  [
+   "<g>τις, τι, zaimek nieokreślony</g>",
+   "ktoś, coś, pewien, pewna rzecz"
+  ],
+  [
+   "<g>φάγομαι, fut. (bardzo nieregularne), ἔφαγον, aor. 2. od ἐσθίω</g>",
+   "jem"
+  ]
+ ]
+}

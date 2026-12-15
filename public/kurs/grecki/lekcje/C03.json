@@ -1,0 +1,792 @@
+{
+ "id": "C03",
+ "par": "Lekcja X",
+ "tytul": "Czas teraźniejszy medialny i bierny. ὑπό z dopełniaczem. Celownik narzędzia. Czasowniki deponentne i złożone",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson X, s. 57–63",
+ "strony": [
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "108. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἀλλά, spój.</g>",
+     "lecz (mocniej przeciwstawne niż δέ)"
+    ],
+    [
+     "<g>ἀκούω</g>",
+     "słyszę (z gen., także z acc.)"
+    ],
+    [
+     "<g>ἁμαρτωλός, ὁ</g>",
+     "grzesznik"
+    ],
+    [
+     "<g>ἀποκρίνομαι, dep.</g>",
+     "odpowiadam (z dat.)"
+    ],
+    [
+     "<g>ἄρχω</g>",
+     "rządzę (z gen.); med. zaczynam"
+    ],
+    [
+     "<g>γίνομαι, dep.</g>",
+     "staję się (z orzecznikiem w mian.)"
+    ],
+    [
+     "<g>διέρχομαι, dep.</g>",
+     "przechodzę przez"
+    ],
+    [
+     "<g>εἰσέρχομαι, dep.</g>",
+     "wchodzę"
+    ],
+    [
+     "<g>ἔρχομαι, dep.</g>",
+     "przychodzę, idę"
+    ],
+    [
+     "<g>ὅτι, spój.</g>",
+     "że, ponieważ"
+    ],
+    [
+     "<g>οὐ (οὐκ, οὐχ)</g>",
+     "nie"
+    ],
+    [
+     "<g>πορεύομαι, dep.</g>",
+     "idę"
+    ],
+    [
+     "<g>σώζω</g>",
+     "zbawiam"
+    ],
+    [
+     "<g>ὑπό, z gen.</g>",
+     "przez (sprawca); z acc.: pod"
+    ]
+   ],
+   "opis": "Słownictwo lekcji X (s. 57). Przy οὐ: przed samogłoską οὐκ, przed przydechem mocnym οὐχ; proklityk.",
+   "s": 67
+  },
+  {
+   "t": "p",
+   "x": "<b>109.</b> W greckim są trzy strony (genera verbi): <i>czynna</i>, <i>medialna</i> (środkowa) i <i>bierna</i>.",
+   "s": 67
+  },
+  {
+   "t": "p",
+   "x": "Strony czynna i bierna są używane tak jak w polskim. Strona <i>medialna</i> przedstawia podmiot jako działający w jakiś sposób, który go dotyczy, albo jako działający na coś, co do niego należy.",
+   "s": 67
+  },
+  {
+   "t": "p",
+   "x": "(1) Rzadko strona medialna ma znaczenie, jakie ma w polskim czasownik z zaimkiem zwrotnym w bierniku. Tak więc <g>λούω</g> znaczy „myję”, a <g>λούομαι</g> „myję się”.",
+   "s": 67
+  },
+  {
+   "t": "p",
+   "x": "Ale zwykle znaczenie medium jest znacznie subtelniejsze. Czasem więc niemożliwe jest oddanie w przekładzie jakiejkolwiek różnicy między czynnym a medialnym. W przypadku niektórych czasowników, przeciwnie, różnica znaczenia jest tak wielka, że w przekładzie trzeba użyć jednego czasownika dla czynnego, a całkiem innego dla medialnego. Na przykład <g>ἄρχω</g> znaczy „rządzę”, a <g>ἄρχομαι</g> (medium) znaczy „zaczynam”.",
+   "s": 68
+  },
+  {
+   "t": "p",
+   "x": "(2) Medium od <g>λύω</g> nie występuje w Nowym Testamencie. Bardzo ważne jest jednak, aby się go nauczyć, ponieważ pozwoli to uczniowi rozpoznawać medium innych czasowników. Przekłady podane w paradygmatach medium od <g>λύω</g> służą do wskazania, w przybliżeniu, zasadniczego znaczenia strony medialnej, a nie rzeczywistego znaczenia strony medialnej tego szczególnego czasownika.",
+   "s": 68
+  },
+  {
+   "t": "p",
+   "x": "(3) W czasie teraźniejszym strona medialna i bierna mają dokładnie tę samą formę, choć w niektórych innych czasach są całkiem odrębne. W ćwiczeniach tej lekcji formy, które mogłyby być medialne albo bierne, należy uważać za bierne.",
+   "s": 68
+  },
+  {
+   "t": "p",
+   "x": "<b>110.</b> Czas teraźniejszy medialny oznajmujący od <g>λύω</g> jest następujący:",
+   "s": 68
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>λύομαι</g> — rozwiązuję (lub rozwiązuję właśnie) dla siebie",
+     "<g>λυόμεθα</g> — rozwiązujemy dla siebie"
+    ],
+    [
+     "2.",
+     "<g>λύῃ</g> — rozwiązujesz dla siebie",
+     "<g>λύεσθε</g> — rozwiązujecie dla siebie"
+    ],
+    [
+     "3.",
+     "<g>λύεται</g> — rozwiązuje dla siebie",
+     "<g>λύονται</g> — rozwiązują dla siebie"
+    ]
+   ],
+   "opis": "Paradygmat: czas teraźniejszy medialny od λύω (s. 58).",
+   "s": 68
+  },
+  {
+   "t": "p",
+   "x": "<b>111.</b> Końcówki osobowe w mediach i stronie biernej tzw. czasów <i>pierwotnych</i> to <g>-μαι</g>, <g>-σαι</g>, <g>-ται</g>, <g>-μεθα</g>, <g>-σθε</g>, <g>-νται</g>. Między tematem a końcówkami osobowymi stoi w czasie teraźniejszym <i>samogłoska zmienna</i> <g>ο</g>/<g>ε</g> (<g>ο</g> przed <g>μ</g> i <g>ν</g>, <g>ε</g> przed innymi literami). Druga osoba liczby pojedynczej, <g>λύῃ</g>, jest formą skróconą zamiast <g>λύεσαι</g>.¹",
+   "s": 69
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Alternatywną formą od <g>λύῃ</g> jest <g>λύει</g>. Ale pierwsza wydaje się w Nowym Testamencie preferowana.",
+   "s": 69
+  },
+  {
+   "t": "p",
+   "x": "<b>112.</b> Czas teraźniejszy bierny oznajmujący od <g>λύω</g> jest następujący:",
+   "s": 69
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>λύομαι</g> — jestem rozwiązywany",
+     "<g>λυόμεθα</g> — jesteśmy rozwiązywani"
+    ],
+    [
+     "2.",
+     "<g>λύῃ</g> — jesteś rozwiązywany",
+     "<g>λύεσθε</g> — jesteście rozwiązywani"
+    ],
+    [
+     "3.",
+     "<g>λύεται</g> — jest rozwiązywany",
+     "<g>λύονται</g> — są rozwiązywani"
+    ]
+   ],
+   "opis": "Paradygmat: czas teraźniejszy bierny od λύω (s. 59).",
+   "s": 69
+  },
+  {
+   "t": "p",
+   "x": "<b>113.</b> Czas teraźniejszy czynny oznajmujący, <g>λύω</g>, można, jak pamiętamy, tłumaczyć „rozwiązuję” albo „rozwiązuję właśnie”. Stroną bierną od „rozwiązuję” jest „jestem rozwiązywany”, a od „rozwiązuję właśnie” — „jestem właśnie rozwiązywany”. Obie te formy mogłyby więc być podane jako przekład <g>λύομαι</g> (bierne). Ale „jestem rozwiązany” jest tak niejednoznaczne, że uczniowi radzi się, przynajmniej w pierwszych lekcjach, przyjąć przekład alternatywny. „Jestem rozwiązany” może znaczyć „jestem teraz w stanie rozwiązania”, a wtedy wskazuje obecny stan będący wynikiem przeszłej czynności i byłoby tłumaczone w greckim nie czasem teraźniejszym, lecz perfectum.",
+   "s": 69
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>σώζομαι</g> znaczy „jestem zbawiany”. Przedstawia czynność jako zachodzącą w czasie teraźniejszym. Mogłoby też znaczyć „jestem zbawiony” w zdaniu takim jak „codziennie jestem zbawiany z jakiejś nowej biedy”. Tu „jestem zbawiany” jest czasem teraźniejszym, bo wskazuje czynność zwyczajową. Ale w większości przypadków „jestem zbawiony” znaczy „jestem w stanie zbawienia będącym wynikiem czynności, która miała miejsce w przeszłości”. W tych przypadkach polskie zdanie „jestem zbawiony” byłoby tłumaczone w greckim czasem dokonanym (perfectum), a nie teraźniejszym. Widać więc, że przekład „jestem rozwiązany” dla <g>λύομαι</g>, choć nie jest błędny (bo <g>λύομαι</g> może czasem być tak tłumaczone), byłby mylący.",
+   "s": 70
+  },
+  {
+   "t": "nagl",
+   "x": "114. ὑπό z dopełniaczem"
+  },
+  {
+   "t": "p",
+   "x": "Przyimek <g>ὑπό</g> z dopełniaczem wyraża <i>sprawcę</i>, przez którego wykonywana jest czynność. To użycie występuje głównie ze stroną bierną.",
+   "s": 70
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>ὁ ἀπόστολος λύει τὸν δοῦλον</g> znaczy „apostoł rozwiązuje sługę”. Jeśli tę samą myśl wyrazi się stroną bierną, dopełnienie czasownika czynnego staje się podmiotem biernego, a podmiot czynnego staje się <g>ὑπό</g> z dopełniaczem. Tak więc <g>ὁ δοῦλος λύεται ὑπὸ τοῦ ἀποστόλου</g> znaczy „sługa jest rozwiązywany przez apostoła”.",
+   "s": 70
+  },
+  {
+   "t": "nagl",
+   "x": "115. Celownik narzędzia"
+  },
+  {
+   "t": "p",
+   "x": "Sam celownik, bez przyimka, wyraża czasem <i>środek</i> albo <i>narzędzie</i>.",
+   "s": 70
+  },
+  {
+   "t": "p",
+   "x": "Przykłady:",
+   "s": 70
+  },
+  {
+   "t": "p",
+   "x": "(1) <g>ἐγείρονται τῷ λόγῳ τοῦ κυρίου</g>, „są podnoszeni (za pomocą) słowa Pana”. Porównaj <g>ἐγείρονται ὑπὸ τοῦ κυρίου</g>, „są podnoszeni przez Pana”. Porównanie to pozwoli odróżnić <g>ὑπό</g> z dopełniaczem (wyrażające czynnego sprawcę osobowego) od celownika wyrażającego środek.",
+   "s": 70
+  },
+  {
+   "t": "p",
+   "x": "(2) <g>ἄγομεν τοὺς δούλους μετὰ τῶν υἱῶν αὐτῶν λόγοις καλοῖς</g>, „prowadzimy sługi z ich synami dobrymi słowami”. Ten przykład pozwoli odróżnić celownik wyrażający środek od <g>μετά</g> z dopełniaczem wyrażającego towarzyszenie. Obie te idee, choć logicznie zupełnie odrębne, bywają często wyrażane tym samym przyimkiem „z” w polskim. <g>μετά</g> z dopełniaczem znaczy „z” w sensie „w towarzystwie”; celownik znaczy „z” w sensie „za pomocą”.",
+   "s": 71
+  },
+  {
+   "t": "nagl",
+   "x": "116. Czasowniki deponentne"
+  },
+  {
+   "t": "p",
+   "x": "Wiele czasowników nie ma form czynnych, lecz tylko formy medialne lub bierne o znaczeniu czynnym. Takie czasowniki nazywa się <i>deponentnymi</i>.",
+   "s": 71
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>πορεύομαι</g> ma formę bierną, jak <g>λύομαι</g>, ale znaczenie czynne, jak <g>λύω</g>. Znaczy po prostu „idę” albo „jestem w drodze”.",
+   "s": 71
+  },
+  {
+   "t": "nagl",
+   "x": "117. Czasowniki złożone"
+  },
+  {
+   "t": "p",
+   "x": "Przyimki są często poprzedzane do czasowników (jako przedrostki). Znaczenie czasownika zostaje zmienione przez przyimek w sposób, który często łatwo zrozumieć ze zwykłego znaczenia przyimka. Czasem jednak sprawa nie jest tak prosta; czasem znaczenia czasownika złożonego nie da się łatwo wyprowadzić z odrębnych znaczeń jego dwóch składników.",
+   "s": 71
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>ἐκ</g> znaczy „z”, a <g>πορεύομαι</g> znaczy „idę”. Stąd <g>ἐκπορεύομαι</g> znaczy „wychodzę”. Ale znaczenia <g>ἀποκρίνομαι</g>, „odpowiadam”, nie da się łatwo wyprowadzić ze znaczeń jego części składowych.",
+   "s": 71
+  },
+  {
+   "t": "nagl",
+   "x": "118. Położenie οὐ"
+  },
+  {
+   "t": "p",
+   "x": "Przeczenie <g>οὐ</g> stoi przed wyrazem, który neguje. A ponieważ w ogromnej większości przypadków przeczenie w zdaniu neguje czasownik, zwykłym miejscem <g>οὐ</g> jest bezpośrednio przed czasownikiem.",
+   "s": 71
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>οὐ λύω</g>, „nie rozwiązuję” albo „nie rozwiązuję właśnie”; <g>οὐ λύομαι</g>, „nie jestem rozwiązywany”.",
+   "s": 72
+  },
+  {
+   "t": "nagl",
+   "x": "119. Różne przypadki przy czasownikach"
+  },
+  {
+   "t": "p",
+   "x": "Wiele czasowników bierze dopełniacz, a wiele celownik, aby dopełnić swego znaczenia, tam gdzie odpowiadające im czasowniki polskie biorą dopełnienie bliższe.",
+   "s": 72
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>ἀκούω τῆς φωνῆς</g>, „słyszę głos” (ale <g>ἀκούω</g> może też brać biernik); <g>ἀποκρίνομαι τῷ ἀποστόλῳ</g>, „odpowiadam apostołowi”.",
+   "s": 72
+  },
+  {
+   "t": "nagl",
+   "x": "120. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 72
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>λύονται οὗτοι οἱ δοῦλοι ὑπὸ τοῦ κυρίου.</g>",
+    "2. <g>τῷ λόγῳ τοῦ κυρίου ἀγόμεθα εἰς τὴν ἐκκλησίαν τοῦ θεοῦ.</g>",
+    "3. <g>οὐκ ἀκούετε τῆς φωνῆς τοῦ προφήτου, ἀλλ' ἐξέρχεσθε ἐκ τοῦ οἴκου αὐτοῦ.</g>",
+    "4. <g>τῷ λόγῳ αὐτοῦ τοῦ κυρίου γίνεσθε μαθηταὶ αὐτοῦ.</g>",
+    "5. <g>ἐκεῖνοι οἱ ἀγαθοὶ διδάσκαλοι οὐκ εἰσέρχονται εἰς τοὺς οἴκους τῶν ἁμαρτωλῶν.</g>",
+    "6. <g>οὐ βαπτίζονται οἱ ἁμαρτωλοὶ ὑπὸ τῶν ἀποστόλων, ἀλλ' ἐξέρχονται ἐκ τούτων τῶν οἴκων πρὸς ἄλλους διδασκάλους.</g>",
+    "7. <g>λέγετε ἐκείνοις τοῖς ἁμαρτωλοῖς ὅτι σῴζεσθε ὑπὸ τοῦ θεοῦ ἀπὸ τῶν ἁμαρτιῶν ὑμῶν.</g>",
+    "8. <g>ἄρχει αὐτὸς ὁ θεὸς τῆς βασιλείας αὐτοῦ.</g>",
+    "9. <g>εἰρήνην ἔχει ἡ ἐκκλησία, ὅτι σῴζεται ὑπὸ τοῦ κυρίου αὐτῆς.</g>",
+    "10. <g>οὐκ ἀποκρινόμεθα τῷ ἀποστόλῳ ὅτι οὐ γινώσκομεν αὐτόν.</g>",
+    "11. <g>οὐχ ὑπὸ τῶν μαθητῶν σῴζῃ ἀπὸ τῶν ἁμαρτιῶν σου, ἀλλ' ὑπ' αὐτοῦ τοῦ θεοῦ.</g>",
+    "12. <g>οὐ πορεύῃ ἐν τῇ ὁδῷ τῇ κακῇ, ἀλλὰ σῴζῃ ἀπὸ τῶν ἁμαρτιῶν σου καὶ οἱ ἀδελφοί σου ἀκούουσι τῆς φωνῆς τοῦ κυρίου.</g>",
+    "13. <g>μετὰ τῶν ἀδελφῶν αὐτοῦ ἄγεται εἰς τὴν βασιλείαν τοῦ θεοῦ τῇ φωνῇ τῶν ἀποστόλων.</g>",
+    "14. <g>οὐ γίνῃ μαθητὴς τοῦ κυρίου, ὅτι οὐκ εἰσέρχῃ εἰς τὴν ἐκκλησίαν αὐτοῦ.</g>"
+   ],
+   "s": 72
+  },
+  {
+   "t": "przyp",
+   "x": "[Przypis oryginału: końcowa samogłoska <g>ἀλλά</g> jest często eliminowana przed wyrazem zaczynającym się od samogłoski; elizję oznacza się apostrofem.]",
+   "s": 72
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 73
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. These churches are being saved by God from death.",
+    "2. I am being saved by Him and am being taught by His word.",
+    "3. We are becoming disciples of the good apostle, but ye are not hearing his voice.",
+    "4. I am a sinner, but am being taught by the apostles of the Lord.",
+    "5. I am an evil servant, but thou art becoming a teacher of this church.",
+    "6. The evil men say to those churches that our brethren do not see the face of the Lord.",
+    "7. The world is being destroyed by the word of our God.",
+    "8. We know the Lord because we receive good gifts from Him and are being taught by Him in parables.",
+    "9. Thou art writing these things to thy brethren and art being saved from thy sin.",
+    "10. He is teaching others and is himself being taught by this apostle.",
+    "11. That disciple is not answering this prophet, because he does not know his words.",
+    "12. Thou art saying to this church that thou art a bad servant.",
+    "13. You are abiding in that temple, because you are not servants of the Lord.",
+    "14. We do not see the faces of our Lord's disciples, because we are not in their houses.",
+    "15. In our Lord's house are joy and peace.",
+    "16. God rules this world by His word.",
+    "17. These sinners are not entering into the Lord's house, but are going out into the desert.",
+    "18. These words are being written by God to his faithful churches."
+   ],
+   "s": 73
+  },
+  {
+   "t": "przyp",
+   "x": "[Przypis oryginału do II.14: wyrażenie należy przekształcić na postać „uczniowie naszego Pana”, zanim się je przetłumaczy na grecki; podobnej transpozycji trzeba dokonać w innych podobnych wyrażeniach.]",
+   "s": 73
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Ile jest stron czasownika w greckim?",
+   "opcje": [
+    "trzy: czynna, medialna, bierna",
+    "dwie",
+    "cztery"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co przedstawia strona medialna?",
+   "opcje": [
+    "podmiot działający w sposób, który go dotyczy",
+    "podmiot jako doznającego działania",
+    "rozkaz"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>λούομαι</g> (jeśli <g>λούω</g> znaczy „myję”)?",
+   "opcje": [
+    "myję się",
+    "jestem myty przez kogoś",
+    "myję innych"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἄρχω</g> i <g>ἄρχομαι</g>?",
+   "opcje": [
+    "rządzę (z gen.) / zaczynam",
+    "zaczynam / rządzę",
+    "idę / przychodzę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy w czasie teraźniejszym strona medialna i bierna mają tę samą formę?",
+   "opcje": [
+    "tak",
+    "nie",
+    "tylko w liczbie mnogiej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie są końcówki osobowe medium i biernej w czasach pierwotnych?",
+   "opcje": [
+    "<g>-μαι, -σαι, -ται, -μεθα, -σθε, -νται</g>",
+    "<g>-ω, -εις, -ει, -ομεν, -ετε, -ουσι</g>",
+    "<g>-μην, -σο, -το, -μεθα, -σθε, -ντο</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 2. osoba lp czasu teraźniejszego medialnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύῃ</g>",
+    "<g>λύεται</g>",
+    "<g>λύεσθε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 1. osoba lm czasu teraźniejszego medialnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λυόμεθα</g>",
+    "<g>λύομαι</g>",
+    "<g>λύονται</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. osoba lm czasu teraźniejszego biernego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύονται</g>",
+    "<g>λύεται</g>",
+    "<g>λύουσι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. osoba lp czasu teraźniejszego biernego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύεται</g>",
+    "<g>λύονται</g>",
+    "<g>λύῃ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego <g>λυόμεθα</g> ma akcent na antepenulcie?",
+   "opcje": [
+    "ultima jest krótka (końcowe <g>α</g>), a czasowniki mają akcent cofający się",
+    "bo to rzeczownik",
+    "bo ultima jest długa"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak najlepiej tłumaczyć <g>σώζομαι</g> w początkowych lekcjach?",
+   "opcje": [
+    "jestem zbawiany",
+    "jestem zbawiony (stan)",
+    "zbawię"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co wyraża <g>ὑπό</g> z dopełniaczem?",
+   "opcje": [
+    "sprawcę (przez kogo)",
+    "miejsce",
+    "czas"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὑπό</g> z biernikiem?",
+   "opcje": [
+    "pod",
+    "przez (sprawca)",
+    "po"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὁ δοῦλος λύεται ὑπὸ τοῦ ἀποστόλου</g>?",
+   "opcje": [
+    "sługa jest rozwiązywany przez apostoła",
+    "apostoł jest rozwiązywany przez sługę",
+    "sługa rozwiązuje apostoła"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co wyraża sam celownik bez przyimka w <g>τῷ λόγῳ τοῦ κυρίου</g>?",
+   "opcje": [
+    "środek, narzędzie",
+    "miejsce",
+    "sprawcę osobowego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co to jest czasownik deponentny?",
+   "opcje": [
+    "forma medialna lub bierna o znaczeniu czynnym",
+    "czasownik bez końcówek",
+    "czasownik nieodmienny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który z czasowników jest deponentny?",
+   "opcje": [
+    "<g>πορεύομαι</g>",
+    "<g>λύω</g>",
+    "<g>βλέπω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐκπορεύομαι</g>?",
+   "opcje": [
+    "wychodzę",
+    "wchodzę",
+    "zbawiam"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Gdzie stoi <g>οὐ</g> w zdaniu?",
+   "opcje": [
+    "przed wyrazem, który neguje (zwykle przed czasownikiem)",
+    "na końcu zdania",
+    "po czasowniku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak wygląda <g>οὐ</g> przed samogłoską?",
+   "opcje": [
+    "<g>οὐκ</g>",
+    "<g>οὐχ</g>",
+    "<g>οὐ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak wygląda <g>οὐ</g> przed przydechem mocnym?",
+   "opcje": [
+    "<g>οὐχ</g>",
+    "<g>οὐκ</g>",
+    "<g>οὐ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki przypadek bierze <g>ἀποκρίνομαι</g>?",
+   "opcje": [
+    "celownik",
+    "biernik",
+    "dopełniacz"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki przypadek bierze <g>ἄρχω</g> (rządzę)?",
+   "opcje": [
+    "dopełniacz",
+    "celownik",
+    "biernik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W jakim przypadku stoi orzecznik przy <g>γίνομαι</g>?",
+   "opcje": [
+    "w mianowniku",
+    "w bierniku",
+    "w celowniku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.7) Zapisz po grecku: „The world is being destroyed by the word of our God.”",
+   "odp": [
+    "ὁ κόσμος λύεται ὑπὸ τοῦ λόγου τοῦ θεοῦ ἡμῶν",
+    "ὁ κόσμος λύεται τῷ λόγῳ τοῦ θεοῦ ἡμῶν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.16) Zapisz po grecku: „God rules this world by His word.”",
+   "odp": [
+    "ὁ θεὸς ἄρχει τούτου τοῦ κόσμου τῷ λόγῳ αὐτοῦ"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „I am not being loosed.”",
+   "odp": [
+    "οὐ λύομαι"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „we are being taught”.",
+   "odp": [
+    "διδασκόμεθα"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „thou art being saved”.",
+   "odp": [
+    "σῴζῃ",
+    "σώζῃ"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy czasu teraźniejszego medialnego/biernego od λύω.",
+   "pary": [
+    [
+     "<g>λύομαι</g>",
+     "1. lp"
+    ],
+    [
+     "<g>λύῃ</g>",
+     "2. lp"
+    ],
+    [
+     "<g>λύεται</g>",
+     "3. lp"
+    ],
+    [
+     "<g>λυόμεθα</g>",
+     "1. lm"
+    ],
+    [
+     "<g>λύεσθε</g>",
+     "2. lm"
+    ],
+    [
+     "<g>λύονται</g>",
+     "3. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj słownictwo.",
+   "pary": [
+    [
+     "<g>ἀκούω</g>",
+     "słyszę"
+    ],
+    [
+     "<g>ἁμαρτωλός</g>",
+     "grzesznik"
+    ],
+    [
+     "<g>ἀποκρίνομαι</g>",
+     "odpowiadam"
+    ],
+    [
+     "<g>γίνομαι</g>",
+     "staję się"
+    ],
+    [
+     "<g>εἰσέρχομαι</g>",
+     "wchodzę"
+    ],
+    [
+     "<g>ἔρχομαι</g>",
+     "przychodzę, idę"
+    ],
+    [
+     "<g>πορεύομαι</g>",
+     "idę"
+    ],
+    [
+     "<g>σώζω</g>",
+     "zbawiam"
+    ],
+    [
+     "<g>ὅτι</g>",
+     "że, ponieważ"
+    ],
+    [
+     "<g>ἀλλά</g>",
+     "lecz"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἀλλά, spój.</g>",
+   "lecz (mocniej przeciwstawne niż δέ)"
+  ],
+  [
+   "<g>ἀκούω</g>",
+   "słyszę (z gen., także z acc.)"
+  ],
+  [
+   "<g>ἁμαρτωλός, ὁ</g>",
+   "grzesznik"
+  ],
+  [
+   "<g>ἀποκρίνομαι, dep.</g>",
+   "odpowiadam (z dat.)"
+  ],
+  [
+   "<g>ἄρχω</g>",
+   "rządzę (z gen.); med. zaczynam"
+  ],
+  [
+   "<g>γίνομαι, dep.</g>",
+   "staję się (z orzecznikiem w mian.)"
+  ],
+  [
+   "<g>διέρχομαι, dep.</g>",
+   "przechodzę przez"
+  ],
+  [
+   "<g>εἰσέρχομαι, dep.</g>",
+   "wchodzę"
+  ],
+  [
+   "<g>ἔρχομαι, dep.</g>",
+   "przychodzę, idę"
+  ],
+  [
+   "<g>ὅτι, spój.</g>",
+   "że, ponieważ"
+  ],
+  [
+   "<g>οὐ (οὐκ, οὐχ)</g>",
+   "nie"
+  ],
+  [
+   "<g>πορεύομαι, dep.</g>",
+   "idę"
+  ],
+  [
+   "<g>σώζω</g>",
+   "zbawiam"
+  ],
+  [
+   "<g>ὑπό, z gen.</g>",
+   "przez (sprawca); z acc.: pod"
+  ]
+ ]
+}

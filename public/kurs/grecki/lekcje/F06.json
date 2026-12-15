@@ -1,0 +1,1048 @@
+{
+ "id": "F06",
+ "par": "Lekcja XXVI",
+ "tytul": "Deklinacja πᾶς, πολύς, μέγας i liczebniki. Przydawkowe i rzeczownikowe użycie wyrażeń przyimkowych i dopełniacza. Biernik rozciągłości w przestrzeni i czasie",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XXVI, s. 163–169",
+ "strony": [
+  173,
+  174,
+  175,
+  176,
+  177,
+  178,
+  179
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "364. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>δύο</g>",
+     "dwa"
+    ],
+    [
+     "<g>εἷς, μία, ἕν</g>",
+     "jeden"
+    ],
+    [
+     "<g>ἕξ, nieodm.</g>",
+     "sześć"
+    ],
+    [
+     "<g>ἔτος, ἔτους, τό</g>",
+     "rok"
+    ],
+    [
+     "<g>ἤ, spójnik</g>",
+     "albo, lub"
+    ],
+    [
+     "<g>ἤθελον, imperfectum od θέλω (z pozornie nieregularnym augmentem; istniała też forma ἐθέλω)</g>",
+     "chciałem"
+    ],
+    [
+     "<g>Ἰάκωβος, ὁ</g>",
+     "Jakub"
+    ],
+    [
+     "<g>καθαρός, ά, όν, przym.</g>",
+     "czysty"
+    ],
+    [
+     "<g>μέγας, μεγάλη, μέγα, przym.</g>",
+     "wielki"
+    ],
+    [
+     "<g>μηδείς, μηδεμία, μηδέν</g>",
+     "nikt, nic (w trybach innych niż oznajmujący)"
+    ],
+    [
+     "<g>ὀλίγος, η, ον, przym.</g>",
+     "nieliczny, mało"
+    ],
+    [
+     "<g>οὐδείς, οὐδεμία, οὐδέν</g>",
+     "nikt, nic (z trybem oznajmującym)"
+    ],
+    [
+     "<g>πᾶς, πᾶσα, πᾶν, przym.</g>",
+     "cały, każdy"
+    ],
+    [
+     "<g>πεντακισχίλιοι, αι, α</g>",
+     "pięć tysięcy"
+    ],
+    [
+     "<g>πέντε, nieodm.</g>",
+     "pięć"
+    ],
+    [
+     "<g>πλῆθος, πλήθους, τό</g>",
+     "tłum, mnóstwo"
+    ],
+    [
+     "<g>πολύς, πολλή, πολύ, przym.</g>",
+     "wiele, liczny"
+    ],
+    [
+     "<g>πούς, ποδός, ὁ</g>",
+     "stopa"
+    ],
+    [
+     "<g>στάδιον, τό (lm τὰ στάδια, ale też r. m. οἱ στάδιοι)</g>",
+     "stadion, stadium (miara długości)"
+    ],
+    [
+     "<g>τέσσαρες, α</g>",
+     "cztery"
+    ],
+    [
+     "<g>τρεῖς, τρία</g>",
+     "trzy"
+    ],
+    [
+     "<g>ὡς, przysł.</g>",
+     "jak; przy liczebnikach: około"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XXVI (s. 163).",
+   "s": 173
+  },
+  {
+   "t": "p",
+   "x": "<b>365.</b> Deklinacja <g>πᾶς, πᾶσα, πᾶν</g>, przym., „cały, każdy”, jest następująca:",
+   "s": 173
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "lp m.",
+    "lp ż.",
+    "lp n.",
+    "lm m.",
+    "lm ż.",
+    "lm n."
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>πᾶς</g>",
+     "<g>πᾶσα</g>",
+     "<g>πᾶν</g>",
+     "<g>πάντες</g>",
+     "<g>πᾶσαι</g>",
+     "<g>πάντα</g>"
+    ],
+    [
+     "G.",
+     "<g>παντός</g>",
+     "<g>πάσης</g>",
+     "<g>παντός</g>",
+     "<g>πάντων</g>",
+     "<g>πασῶν</g>",
+     "<g>πάντων</g>"
+    ],
+    [
+     "D.",
+     "<g>παντί</g>",
+     "<g>πάσῃ</g>",
+     "<g>παντί</g>",
+     "<g>πᾶσι(ν)</g>",
+     "<g>πάσαις</g>",
+     "<g>πᾶσι(ν)</g>"
+    ],
+    [
+     "A.",
+     "<g>πάντα</g>",
+     "<g>πᾶσαν</g>",
+     "<g>πᾶν</g>",
+     "<g>πάντας</g>",
+     "<g>πάσας</g>",
+     "<g>πάντα</g>"
+    ]
+   ],
+   "opis": "Deklinacja πᾶς (s. 164).",
+   "s": 174
+  },
+  {
+   "t": "p",
+   "x": "<b>366.</b> Temat rodzaju męskiego i nijakiego to <g>παντ-</g>, a wyraz odmienia się niemal jak imiesłów aorystu pierwszego czynny od <g>λύω</g>. Ale akcent jest w rodzaju męskim i nijakim nieco nieregularny, ponieważ w liczbie pojedynczej stosuje się reguła dla wyrazów jednosylabowych trzeciej deklinacji (zob. §221), a w mnogiej nie.",
+   "s": 174
+  },
+  {
+   "t": "nagl",
+   "x": "Użycie πᾶς"
+  },
+  {
+   "t": "p",
+   "x": "<b>367.</b> <g>πᾶς</g> może stać w pozycji orzecznikowej z rzeczownikiem, który ma rodzajnik. To użycie tak dokładnie odpowiada angielskiemu, że wymaga niewielkiego objaśnienia.",
+   "s": 174
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>πᾶσα ἡ πόλις</g>, „całe miasto”.",
+   "s": 174
+  },
+  {
+   "t": "p",
+   "x": "<b>368.</b> Ale <g>πᾶς</g> może też stać w pozycji przydawkowej.",
+   "s": 174
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>ἡ πᾶσα πόλις</g>, „miasto jako całość”; <g>οἱ πάντες μαθηταί</g>, „cała grupa uczniów, wszyscy uczniowie”.",
+   "s": 174
+  },
+  {
+   "t": "p",
+   "x": "<b>369.</b> Z rzeczownikiem w liczbie pojedynczej <g>πᾶς</g> często znaczy „każdy”.",
+   "s": 174
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>πᾶν ὄρος</g>, „każda góra”.",
+   "s": 174
+  },
+  {
+   "t": "p",
+   "x": "<g>πᾶς</g> jest często używane z rodzajnikiem i imiesłowem.",
+   "s": 174
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>πᾶς ὁ πιστεύων</g>, „każdy, kto wierzy”; <g>πάντες οἱ πιστεύοντες</g>, „wszyscy, którzy wierzą”; <g>πάντα τὰ ὄντα ἐκεῖ</g>, „wszystko, co tam jest”.",
+   "s": 174
+  },
+  {
+   "t": "nagl",
+   "x": "370. Deklinacja πολύς i μέγας"
+  },
+  {
+   "t": "p",
+   "x": "Naucz się deklinacji <g>πολύς, πολλή, πολύ</g>, „dużo, wielu, wielki”, oraz <g>μέγας, μεγάλη, μέγα</g>, „wielki”, w §§574, 575 oryginału. Zauważymy, że z wyjątkiem krótkich form w mianowniku, wołaczu i bierniku liczby pojedynczej rodzaju męskiego i nijakiego te dwa przymiotniki odmieniają się jak zwykłe przymiotniki drugiej i pierwszej deklinacji.",
+   "s": 174
+  },
+  {
+   "t": "nagl",
+   "x": "Liczebniki"
+  },
+  {
+   "t": "p",
+   "x": "<b>371.</b> Deklinacja <g>εἷς, μία, ἕν</g>, „jeden”, jest następująca:",
+   "s": 175
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "m.",
+    "ż.",
+    "n."
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>εἷς</g>",
+     "<g>μία</g>",
+     "<g>ἕν</g>"
+    ],
+    [
+     "G.",
+     "<g>ἑνός</g>",
+     "<g>μιᾶς</g>",
+     "<g>ἑνός</g>"
+    ],
+    [
+     "D.",
+     "<g>ἑνί</g>",
+     "<g>μιᾷ</g>",
+     "<g>ἑνί</g>"
+    ],
+    [
+     "A.",
+     "<g>ἕνα</g>",
+     "<g>μίαν</g>",
+     "<g>ἕν</g>"
+    ]
+   ],
+   "opis": "Deklinacja εἷς (s. 165). Należy zwrócić uwagę na drobne nieregularności.",
+   "s": 175
+  },
+  {
+   "t": "p",
+   "x": "<b>372.</b> Deklinacja <g>οὐδείς, οὐδεμία, οὐδέν</g>, „nikt”, i <g>μηδείς, μηδεμία, μηδέν</g>, „nikt”, jest jak deklinacja <g>εἷς</g>.",
+   "s": 175
+  },
+  {
+   "t": "p",
+   "x": "<b>373.</b> <g>δύο</g>, „dwa”, jest nieodmienne (jednakowe dla wszystkich przypadków i rodzajów), z wyjątkiem tego, że ma formę celownika <g>δυσί(ν)</g>.",
+   "s": 175
+  },
+  {
+   "t": "p",
+   "x": "<b>374.</b> Deklinację <g>τρεῖς, τρία</g>, „trzy”, i <g>τέσσαρες, τέσσαρα</g>, „cztery”, można znaleźć w §588.",
+   "s": 175
+  },
+  {
+   "t": "p",
+   "x": "<b>375.</b> Pozostałe liczebniki główne aż do <g>διακόσιοι</g>, „dwieście”, są nieodmienne.",
+   "s": 175
+  },
+  {
+   "t": "nagl",
+   "x": "Przydawkowe i rzeczownikowe użycie wyrażeń przyimkowych i dopełniacza"
+  },
+  {
+   "t": "p",
+   "x": "<b>376.</b> Wyrażenia przyimkowe są często traktowane jak przymiotniki przydawkowe i stawiane po rodzajniku.",
+   "s": 175
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>οἱ ἐν ἐκείνῃ τῇ πόλει μαθηταί</g> lub <g>οἱ μαθηταὶ οἱ ἐν ἐκείνῃ τῇ πόλει</g>, „uczniowie-w-tym-mieście”, albo (swobodnie) „uczniowie, którzy są [lub, jeśli czasownik główny jest w czasie przeszłym, byli] w tym mieście”. Tu wyrażenie przyimkowe zajmuje dokładnie miejsce przymiotnika przydawkowego. Pamiętamy, że <g>οἱ ἀγαθοὶ μαθηταί</g> lub <g>οἱ μαθηταὶ οἱ ἀγαθοί</g> znaczy „dobrzy uczniowie” (zob. §70). Jeśli w tych dwóch wyrażeniach greckich zamiast przymiotnika przydawkowego <g>ἀγαθοί</g> podstawimy <g>ἐν τῇ πόλει</g>, otrzymamy omawiany idiom.",
+   "s": 175
+  },
+  {
+   "t": "p",
+   "x": "<b>377.</b> Podobnie jak inne przymiotniki przydawkowe, te wyrażenia przyimkowe mogą być użyte rzeczownikowo.",
+   "s": 176
+  },
+  {
+   "t": "p",
+   "x": "Przykład: Jak <g>οἱ ἀγαθοί</g> znaczy „dobrzy ludzie”, tak <g>οἱ ἐν τῇ πόλει</g> znaczy „ci-w-mieście”, czyli „ludzie, którzy są (lub byli) w mieście”.",
+   "s": 176
+  },
+  {
+   "t": "p",
+   "x": "<b>378.</b> Rzeczownik w dopełniaczu może być użyty w ten sam sposób.",
+   "s": 176
+  },
+  {
+   "t": "p",
+   "x": "Przykład: Jak <g>οἱ ἀγαθοί</g> znaczy „dobrzy ludzie”, tak <g>οἱ τοῦ Ἰησοῦ</g> znaczy „ci-Jezusowi”, „należący-do-Jezusa”, czyli „ci, ludzie, którzy należą do Jezusa”.",
+   "s": 176
+  },
+  {
+   "t": "p",
+   "x": "<b>379.</b> Dopełniacz w tym użyciu może wskazywać różne relacje. Czasem wskazuje synostwo. Tak <g>ὁ τοῦ Ζεβεδαίου</g> może znaczyć „syn Zebedeusza”. Rozstrzygnąć musi kontekst. Z pewnością wynika z greki tylko tyle, że wspomniana osoba jest w jakiś sposób związana z Zebedeuszem. Dosłowne znaczenie wyrażenia to „ten-należący-do-Zebedeusza”.",
+   "s": 176
+  },
+  {
+   "t": "p",
+   "x": "<b>380.</b> Zauważmy, że „uczniowie, którzy są w mieście”, można wyrazić przez <g>οἱ μαθηταὶ οἱ ὄντες ἐν τῇ πόλει</g>. Ale <g>ὄντες</g> nie jest potrzebne. Tak też „ci, którzy są w mieście”, można by oddać przez <g>οἱ ὄντες ἐν τῇ πόλει</g>, ale i tu <g>ὄντες</g> nie jest potrzebne. Wyrażenie przyimkowe może być użyte jako przymiotnik przydawkowy równie dobrze jak imiesłów (ze swymi określeniami).",
+   "s": 176
+  },
+  {
+   "t": "p",
+   "x": "<b>381.</b> Wszystkie trzy omówione właśnie idiomy (<g>οἱ ἐν τῇ πόλει μαθηταί</g>, <g>οἱ ἐν τῇ πόλει</g> i <g>οἱ τοῦ Ἰησοῦ</g>) są ważne. Powinno być teraz coraz bardziej oczywiste, jak wielka część składni greckiej zależy od odróżnienia pozycji przydawkowej od orzecznikowej. Zob. §§68–74.",
+   "s": 177
+  },
+  {
+   "t": "nagl",
+   "x": "382. Biernik określający rozciągłość w przestrzeni i czasie"
+  },
+  {
+   "t": "p",
+   "x": "Biernik wyraża rozciągłość w przestrzeni lub w czasie, odpowiadając na pytanie „jak daleko?” lub „jak długo?”.",
+   "s": 177
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>ἐπορεύθην μετ' αὐτοῦ στάδιον ἕν</g>, „szedłem z nim jeden stadion”; <g>ἔμεινα μίαν ἡμέραν</g>, „pozostałem jeden dzień”.",
+   "s": 177
+  },
+  {
+   "t": "nagl",
+   "x": "383. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 177
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>μείνας σὺν αὐτῷ ἔτη τρία ἦλθεν εἰς ἐκείνην τὴν πόλιν.</g>",
+    "2. <g>ἰδὼν δὲ τοὺς ἐν τῇ μεγάλῃ πόλει ἔγραψε καὶ τοῖς ἐν τῇ μικρᾷ.</g> ¹",
+    "3. <g>πορευθέντες δὲ οἱ τοῦ Ἰακώβου σταδίους ὡς πέντε εἶδον τὸν Ἰησοῦν καὶ πάντας τοὺς μετ' αὐτοῦ μαθητάς.</g>",
+    "4. <g>ἀκούσαντες δὲ ταῦτα πάντα οἱ ἐν τῇ συναγωγῇ εἶπον ὅτι θέλουσιν ἰδεῖν τὸν ταῦτα ποιοῦντα.</g>",
+    "5. <g>ἐθαύμασεν πᾶν τὸ πλῆθος ἐν τῷ βλέπειν αὐτοὺς τὰ ποιούμενα ὑπὸ τοῦ Ἰησοῦ.</g>",
+    "6. <g>οὐκ ἔμεινε μίαν ἡμέραν ὁ μετὰ δύο ἔτη ἰδὼν τὸν ἀπόστολον τὸν εὐαγγελισάμενον αὐτόν.</g>",
+    "7. <g>τῶν ἀρχιερέων ὄντων ἐν ἐκείνῃ τῇ μεγάλῃ πόλει ἔμεινεν ὁ Ἰησοῦς ἐν τῇ κώμῃ ἡμέρας ὡς πέντε ἢ ἕξ.</g>",
+    "8. <g>δεῖ τοὺς ἐν ταῖς πόλεσιν ἐξελθεῖν εἰς τὰ ὄρη.</g>",
+    "9. <g>θεραπευθέντος ὑπὸ τοῦ Ἰησοῦ τοῦ ὑπὸ τῶν τεσσάρων προσενεχθέντος αὐτῷ ἐδόξασαν πάντες οἱ ἐν τῇ οἰκίᾳ τὸν ποιήσαντα τὰ μεγάλα ταῦτα.</g>",
+    "10. <g>πρὸ δὲ τοῦ ἐλθεῖν τοὺς ἐκ τῶν πόλεων ἦν ὁ Ἰησοῦς μετὰ τῶν μαθητῶν αὐτοῦ ἐν τῇ ἐρήμῳ.</g>",
+    "11. <g>ἐποιήθη μὲν δι' αὐτοῦ ὁ κόσμος καὶ πάντα τὰ ἐν αὐτῷ, αὐτὸς δὲ ἐγένετο δι' ἡμᾶς ὡς δοῦλος.</g>",
+    "12. <g>τοῦτο ἐποίησεν ἵνα σώσῃ πάντας τοὺς πιστεύοντας εἰς αὐτόν.</g>",
+    "13. <g>πᾶς ὁ ἀγαπῶν τὸν θεὸν ἀγαπᾷ καὶ τοὺς ἀδελφούς.</g>",
+    "14. <g>συνήχθησαν πάντες οἱ ἐν τῇ πόλει ἵνα ἀκούσωσι τὰ λεγόμενα ὑπὸ τῶν ἀποστόλων.</g>",
+    "15. <g>ταῦτα ἔλεγον οἱ ἐν τῷ οἴκῳ πᾶσι τοῖς ἀρχιερεῦσι καὶ γραμματεῦσι διὰ τὸ γινώσκειν αὐτοὺς πάντα τὰ περὶ τοῦ Ἰησοῦ.</g>",
+    "16. <g>ταῦτα ἐποίει ὁ βασιλεὺς τῶν Ἰουδαίων, ἤθελε γὰρ ἀποκτεῖναι τὰ ἐν τῇ κώμῃ παιδία.</g>",
+    "17. <g>οὐδεὶς γινώσκει πάντα τὰ ἐν τῷ κόσμῳ εἰ μή ὁ ποιήσας τὰ πάντα.</g> ²",
+    "18. <g>σωθήσεται οὐδεὶς ἐὰν μὴ διὰ πίστεως· ἐτήρησε γὰρ οὐδεὶς πάντας τὰς ἐντολὰς τοῦ θεοῦ.</g>",
+    "19. <g>προσευχώμεθα ὑπὲρ τῶν διωκόντων ἡμᾶς, ἵνα γενώμεθα υἱοὶ τοῦ πατρὸς ἡμῶν τοῦ ἐν οὐρανοῖς.</g>",
+    "20. <g>μακάριοι οἱ καθαροί, αὐτοὶ γὰρ τὸν θεὸν ὄψονται.</g>"
+   ],
+   "s": 177
+  },
+  {
+   "t": "p",
+   "x": "¹ Jaki rzeczownik należy w sposób naturalny dopowiedzieć przy <g>τῇ μικρᾷ</g>?",
+   "s": 177
+  },
+  {
+   "t": "p",
+   "x": "² <g>εἰ μή</g> i <g>ἐὰν μή</g> często należy tłumaczyć „z wyjątkiem”.",
+   "s": 178
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 178
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. The chief priests saw that all the things which were being spoken by Jesus were true.",
+    "2. In that place there were about five thousand men with many women and many children.",
+    "3. Many are those that go down into the evil way, but few are those who walk in the ways of life.",
+    "4. If ye become disciples of me I will show you all things.",
+    "5. By the grace of God all we have become disciples of Jesus.",
+    "6. Through faith we have become children of our Father who is in heaven, for Jesus has saved us. ³",
+    "7. Let us do all the things that are in the law, according to the things that are being said to us by the prophets.",
+    "8. In that great city we saw three disciples of the Lord praying to their Father in heaven.",
+    "9. When Jesus had called one of the three men who were in the boat, he spake to him all the things concerning the Kingdom of God.",
+    "10. We were in the same city one year, but Jesus sent us into all the villages which are in Galilee.",
+    "11. When Jesus had done all these great things, the Pharisees said that a demon was in Him.",
+    "12. When Jesus had spoken all these things to the multitudes who were in the cities and villages, He sent the disciples in order that they might preach in the other cities also.",
+    "13. All the churches shall see the One who saved them through His grace and sent to them the apostles.",
+    "14. Many kings and priests shall say that all the things which have been spoken by Jesus are true.",
+    "15. We saw no one in that great city except one disciple and a few children.",
+    "16. Those who belonged to Jesus died on account of their faith."
+   ],
+   "s": 178
+  },
+  {
+   "t": "przyp",
+   "x": "³ Do czego odnosi się „in heaven”? Jeśli ma się odnosić do słowa „Father”, trzeba je postawić w pozycji przydawkowej. Znaczenie jest wtedy: „nasz w-niebie-Ojciec, nasz Ojciec, który jest w niebie”.",
+   "s": 178
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest mianownik lp rodzaju żeńskiego od <g>πᾶς</g>?",
+   "opcje": [
+    "<g>πᾶσα</g>",
+    "<g>πᾶσαι</g>",
+    "<g>πᾶν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lp rodzaju męskiego od <g>πᾶς</g>:",
+   "opcje": [
+    "<g>παντός</g>",
+    "<g>πάσης</g>",
+    "<g>πάντων</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lp rodzaju żeńskiego od <g>πᾶς</g>:",
+   "opcje": [
+    "<g>πάσης</g>",
+    "<g>παντός</g>",
+    "<g>πασῶν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Celownik lp rodzaju żeńskiego od <g>πᾶς</g>:",
+   "opcje": [
+    "<g>πάσῃ</g>",
+    "<g>παντί</g>",
+    "<g>πάσαις</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Biernik lp rodzaju żeńskiego od <g>πᾶς</g>:",
+   "opcje": [
+    "<g>πᾶσαν</g>",
+    "<g>πάντα</g>",
+    "<g>πᾶν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Mianownik lm rodzaju męskiego od <g>πᾶς</g>:",
+   "opcje": [
+    "<g>πάντες</g>",
+    "<g>πᾶσαι</g>",
+    "<g>πάντα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Mianownik lm rodzaju nijakiego od <g>πᾶς</g>:",
+   "opcje": [
+    "<g>πάντα</g>",
+    "<g>πάντες</g>",
+    "<g>πᾶσα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lm rodzaju żeńskiego od <g>πᾶς</g>:",
+   "opcje": [
+    "<g>πασῶν</g>",
+    "<g>πάντων</g>",
+    "<g>πάσης</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Celownik lm rodzaju męskiego od <g>πᾶς</g>:",
+   "opcje": [
+    "<g>πᾶσι(ν)</g>",
+    "<g>πάσαις</g>",
+    "<g>πάντας</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Celownik lm rodzaju żeńskiego od <g>πᾶς</g>:",
+   "opcje": [
+    "<g>πάσαις</g>",
+    "<g>πᾶσι(ν)</g>",
+    "<g>πάσῃ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Biernik lm rodzaju męskiego od <g>πᾶς</g>:",
+   "opcje": [
+    "<g>πάντας</g>",
+    "<g>πάσας</g>",
+    "<g>πάντα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Temat rodzaju męskiego i nijakiego <g>πᾶς</g>:",
+   "opcje": [
+    "<g>παντ-</g>",
+    "<g>πας-</g>",
+    "<g>πασ-</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>πᾶσα ἡ πόλις</g>?",
+   "opcje": [
+    "całe miasto",
+    "miasto jako całość",
+    "każde miasto"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἡ πᾶσα πόλις</g>?",
+   "opcje": [
+    "miasto jako całość",
+    "każde miasto",
+    "wszystkie miasta"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>πᾶν ὄρος</g>?",
+   "opcje": [
+    "każda góra",
+    "wszystkie góry",
+    "cała góra"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>πᾶς ὁ πιστεύων</g>?",
+   "opcje": [
+    "każdy, kto wierzy",
+    "wszyscy uczniowie",
+    "wiara wszystkich"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>πάντα τὰ ὄντα ἐκεῖ</g>?",
+   "opcje": [
+    "wszystko, co tam jest",
+    "wszyscy, którzy tam byli",
+    "każdy ze świadków"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest mianownik lp rodzaju żeńskiego od <g>εἷς</g>?",
+   "opcje": [
+    "<g>μία</g>",
+    "<g>ἕν</g>",
+    "<g>ἑνός</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lp rodzaju męskiego od <g>εἷς</g>:",
+   "opcje": [
+    "<g>ἑνός</g>",
+    "<g>μιᾶς</g>",
+    "<g>ἑνί</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lp rodzaju żeńskiego od <g>εἷς</g>:",
+   "opcje": [
+    "<g>μιᾶς</g>",
+    "<g>ἑνός</g>",
+    "<g>μιᾷ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Celownik lp rodzaju żeńskiego od <g>εἷς</g>:",
+   "opcje": [
+    "<g>μιᾷ</g>",
+    "<g>ἑνί</g>",
+    "<g>μιᾶς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Biernik lp rodzaju męskiego od <g>εἷς</g>:",
+   "opcje": [
+    "<g>ἕνα</g>",
+    "<g>ἕν</g>",
+    "<g>μίαν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Biernik lp rodzaju żeńskiego od <g>εἷς</g>:",
+   "opcje": [
+    "<g>μίαν</g>",
+    "<g>ἕνα</g>",
+    "<g>μιᾶν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak odmienia się <g>οὐδείς</g>?",
+   "opcje": [
+    "jak εἷς",
+    "jak πᾶς",
+    "jest nieodmienne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Kiedy używa się <g>μηδείς</g> zamiast <g>οὐδείς</g>?",
+   "opcje": [
+    "w trybach innych niż oznajmujący",
+    "tylko w liczbie mnogiej",
+    "tylko w bierniku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy <g>δύο</g> jest odmienne?",
+   "opcje": [
+    "prawie nie — ma tylko celownik δυσί(ν)",
+    "tak, jak εἷς",
+    "tak, jak πᾶς"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy liczebniki główne do 200 (poza 1–4) są odmienne?",
+   "opcje": [
+    "nie",
+    "tak",
+    "tylko w celowniku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>οἱ ἐν τῇ πόλει</g>?",
+   "opcje": [
+    "ci, którzy są w mieście",
+    "miasta",
+    "uczniowie miasta"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>οἱ τοῦ Ἰησοῦ</g>?",
+   "opcje": [
+    "ci, którzy należą do Jezusa",
+    "Jezusowy dom",
+    "uczniowie Jakuba"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co może znaczyć <g>ὁ τοῦ Ζεβεδαίου</g>?",
+   "opcje": [
+    "syn Zebedeusza (zależnie od kontekstu)",
+    "dom Zebedeusza",
+    "miasto Zebedeusza"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy w <g>οἱ ἐν τῇ πόλει</g> potrzebne jest <g>ὄντες</g>?",
+   "opcje": [
+    "nie",
+    "tak, zawsze",
+    "tylko w liczbie mnogiej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Na jakie pytanie odpowiada biernik określający rozciągłość?",
+   "opcje": [
+    "jak daleko? jak długo?",
+    "kto?",
+    "komu?"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἔμεινα μίαν ἡμέραν</g>?",
+   "opcje": [
+    "pozostałem jeden dzień",
+    "pozostałem w jednym dniu",
+    "mieszkam przez dzień"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>πλῆθος</g>?",
+   "opcje": [
+    "tłum, mnóstwo",
+    "rok",
+    "stopa"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἔτος</g>?",
+   "opcje": [
+    "rok",
+    "stopa",
+    "tłum"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>πούς</g>?",
+   "opcje": [
+    "stopa",
+    "rok",
+    "góra"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>καθαρός</g>?",
+   "opcje": [
+    "czysty",
+    "wielki",
+    "nieliczny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὀλίγος</g>?",
+   "opcje": [
+    "nieliczny",
+    "wielu",
+    "cały"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὡς</g> przy liczebnikach?",
+   "opcje": [
+    "około",
+    "dokładnie",
+    "więcej niż"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἤ</g>?",
+   "opcje": [
+    "albo, lub",
+    "jeśli",
+    "ponieważ"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „trzy lata” (biernik, jak w ćw. I.1).",
+   "odp": [
+    "ἔτη τρία"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „pięć”.",
+   "odp": [
+    "πέντε"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „sześć”.",
+   "odp": [
+    "ἕξ"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „cały” (mianownik lp, rodzaj męski).",
+   "odp": [
+    "πᾶς"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj liczebniki.",
+   "pary": [
+    [
+     "<g>δύο</g>",
+     "dwa"
+    ],
+    [
+     "<g>τρεῖς</g>",
+     "trzy"
+    ],
+    [
+     "<g>τέσσαρες</g>",
+     "cztery"
+    ],
+    [
+     "<g>πέντε</g>",
+     "pięć"
+    ],
+    [
+     "<g>ἕξ</g>",
+     "sześć"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy od εἷς.",
+   "pary": [
+    [
+     "<g>ἑνός</g>",
+     "dopełniacz m."
+    ],
+    [
+     "<g>μιᾶς</g>",
+     "dopełniacz ż."
+    ],
+    [
+     "<g>ἑνί</g>",
+     "celownik m."
+    ],
+    [
+     "<g>μιᾷ</g>",
+     "celownik ż."
+    ],
+    [
+     "<g>ἕνα</g>",
+     "biernik m."
+    ],
+    [
+     "<g>μίαν</g>",
+     "biernik ż."
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy od πᾶς.",
+   "pary": [
+    [
+     "<g>πᾶσα</g>",
+     "mianownik lp ż."
+    ],
+    [
+     "<g>πάντες</g>",
+     "mianownik lm m."
+    ],
+    [
+     "<g>πάντα</g>",
+     "mianownik lm n."
+    ],
+    [
+     "<g>πᾶσι(ν)</g>",
+     "celownik lm m."
+    ],
+    [
+     "<g>παντός</g>",
+     "dopełniacz lp m."
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>δύο</g>",
+   "dwa"
+  ],
+  [
+   "<g>εἷς, μία, ἕν</g>",
+   "jeden"
+  ],
+  [
+   "<g>ἕξ, nieodm.</g>",
+   "sześć"
+  ],
+  [
+   "<g>ἔτος, ἔτους, τό</g>",
+   "rok"
+  ],
+  [
+   "<g>ἤ, spójnik</g>",
+   "albo, lub"
+  ],
+  [
+   "<g>ἤθελον, imperfectum od θέλω (z pozornie nieregularnym augmentem; istniała też forma ἐθέλω)</g>",
+   "chciałem"
+  ],
+  [
+   "<g>Ἰάκωβος, ὁ</g>",
+   "Jakub"
+  ],
+  [
+   "<g>καθαρός, ά, όν, przym.</g>",
+   "czysty"
+  ],
+  [
+   "<g>μέγας, μεγάλη, μέγα, przym.</g>",
+   "wielki"
+  ],
+  [
+   "<g>μηδείς, μηδεμία, μηδέν</g>",
+   "nikt, nic (w trybach innych niż oznajmujący)"
+  ],
+  [
+   "<g>ὀλίγος, η, ον, przym.</g>",
+   "nieliczny, mało"
+  ],
+  [
+   "<g>οὐδείς, οὐδεμία, οὐδέν</g>",
+   "nikt, nic (z trybem oznajmującym)"
+  ],
+  [
+   "<g>πᾶς, πᾶσα, πᾶν, przym.</g>",
+   "cały, każdy"
+  ],
+  [
+   "<g>πεντακισχίλιοι, αι, α</g>",
+   "pięć tysięcy"
+  ],
+  [
+   "<g>πέντε, nieodm.</g>",
+   "pięć"
+  ],
+  [
+   "<g>πλῆθος, πλήθους, τό</g>",
+   "tłum, mnóstwo"
+  ],
+  [
+   "<g>πολύς, πολλή, πολύ, przym.</g>",
+   "wiele, liczny"
+  ],
+  [
+   "<g>πούς, ποδός, ὁ</g>",
+   "stopa"
+  ],
+  [
+   "<g>στάδιον, τό (lm τὰ στάδια, ale też r. m. οἱ στάδιοι)</g>",
+   "stadion, stadium (miara długości)"
+  ],
+  [
+   "<g>τέσσαρες, α</g>",
+   "cztery"
+  ],
+  [
+   "<g>τρεῖς, τρία</g>",
+   "trzy"
+  ],
+  [
+   "<g>ὡς, przysł.</g>",
+   "jak; przy liczebnikach: około"
+  ]
+ ]
+}

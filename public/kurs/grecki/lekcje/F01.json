@@ -1,0 +1,962 @@
+{
+ "id": "F01",
+ "par": "Lekcja XXI",
+ "tytul": "Tryb łączący",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XXI, s. 128–135",
+ "strony": [
+  138,
+  139,
+  140,
+  141,
+  142,
+  143,
+  144,
+  145
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "268. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἁμαρτάνω</g>",
+     "grzeszę"
+    ],
+    [
+     "<g>δικαιοσύνη, ἡ</g>",
+     "sprawiedliwość"
+    ],
+    [
+     "<g>ἐάν</g>",
+     "partykuła warunkowa, z trybem łączącym: jeśli"
+    ],
+    [
+     "<g>εἰ</g>",
+     "z trybem oznajmującym: jeśli"
+    ],
+    [
+     "<g>εὐαγγελίζομαι, dep. z formami medialnymi</g>",
+     "głoszę ewangelię; głoszę ewangelię komuś (biernik rzeczy głoszonej i biernik lub celownik osoby)"
+    ],
+    [
+     "<g>ἵνα, spój., z trybem łączącym</g>",
+     "aby"
+    ],
+    [
+     "<g>λαός, ὁ</g>",
+     "lud"
+    ],
+    [
+     "<g>λοιπός, ή, όν, przym.</g>",
+     "pozostały; οἱ λοιποί — reszta (= pozostali ludzie)"
+    ],
+    [
+     "<g>μακάριος, α, ον, przym.</g>",
+     "błogosławiony"
+    ],
+    [
+     "<g>μαρτυρία, ἡ</g>",
+     "świadectwo, zeznanie"
+    ],
+    [
+     "<g>μηδέ</g>",
+     "i nie, ani (z trybami innymi niż oznajmujący); μηδὲ … μηδέ — ani … ani"
+    ],
+    [
+     "<g>μηκέτι</g>",
+     "już nie (z trybami innymi niż oznajmujący)"
+    ],
+    [
+     "<g>ὄχλος, ὁ</g>",
+     "tłum"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XXI (s. 128).",
+   "s": 138
+  },
+  {
+   "t": "p",
+   "x": "<b>269.</b> Tryb łączący występuje tylko w czasie teraźniejszym i w aoryście (z wyjątkiem bardzo rzadkich użyć perfectum). Ma we wszystkich formach końcówki osobowe <i>pierwotne</i>, nawet w aoryście (który, jak pamiętamy, jest czasem wtórnym). Przed końcówkami osobowymi stoi wszędzie długa samogłoska zmienna <g>ω</g>/<g>η</g> zamiast krótkiej samogłoski zmiennej <g>ο</g>/<g>ε</g>, która występuje w czasie teraźniejszym oznajmującym.",
+   "s": 138
+  },
+  {
+   "t": "p",
+   "x": "<b>270.</b> Czas teraźniejszy łączący czynny od <g>λύω</g> jest następujący:",
+   "s": 138
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>λύω</g>",
+     "<g>λύωμεν</g>"
+    ],
+    [
+     "2.",
+     "<g>λύῃς</g>",
+     "<g>λύητε</g>"
+    ],
+    [
+     "3.",
+     "<g>λύῃ</g>",
+     "<g>λύωσι(ν)</g>"
+    ]
+   ],
+   "opis": "Tryb łączący, czas teraźniejszy czynny od λύω (s. 128).",
+   "s": 138
+  },
+  {
+   "t": "p",
+   "x": "<b>271.</b> Czas teraźniejszy łączący medialny i bierny od <g>λύω</g> jest następujący:",
+   "s": 139
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>λύωμαι</g>",
+     "<g>λυώμεθα</g>"
+    ],
+    [
+     "2.",
+     "<g>λύῃ</g>",
+     "<g>λύησθε</g>"
+    ],
+    [
+     "3.",
+     "<g>λύηται</g>",
+     "<g>λύωνται</g>"
+    ]
+   ],
+   "opis": "Tryb łączący, czas teraźniejszy medialny i bierny od λύω (s. 129).",
+   "s": 139
+  },
+  {
+   "t": "p",
+   "x": "<b>272.</b> Zauważymy, że te formy czasu teraźniejszego łączącego są takie jak formy czasu teraźniejszego oznajmującego, z tą różnicą, że bezpośrednio po temacie stoi długa samogłoska, podczas gdy w oznajmującym jest krótka — <g>ω</g> łączącego zamiast <g>ο</g> oznajmującego, a <g>η</g> łączącego zamiast <g>ε</g> oznajmującego. Jedyne wyjątki to (1) w czasie teraźniejszym czynnym, trzecia osoba liczby mnogiej, gdzie <g>ω</g> w łączącym stoi zamiast <g>ου</g> w oznajmującym, oraz (2) w czasie teraźniejszym medialnym i biernym, druga osoba liczby pojedynczej, gdzie oznajmujący ma już <g>η</g> (w <g>λύῃ</g>).",
+   "s": 139
+  },
+  {
+   "t": "p",
+   "x": "<b>273.</b> <g>-ωσι(ν)</g> trzeciej osoby liczby mnogiej strony czynnej może mieć ruchome <g>ν</g>.",
+   "s": 139
+  },
+  {
+   "t": "p",
+   "x": "<b>274.</b> Aoryst łączący czynny jest następujący:",
+   "s": 139
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>λύσω</g>",
+     "<g>λύσωμεν</g>"
+    ],
+    [
+     "2.",
+     "<g>λύσῃς</g>",
+     "<g>λύσητε</g>"
+    ],
+    [
+     "3.",
+     "<g>λύσῃ</g>",
+     "<g>λύσωσι(ν)</g>"
+    ]
+   ],
+   "opis": "Tryb łączący, aoryst czynny od λύω (s. 129).",
+   "s": 139
+  },
+  {
+   "t": "p",
+   "x": "<b>275.</b> Aoryst łączący medialny jest następujący:",
+   "s": 139
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>λύσωμαι</g>",
+     "<g>λυσώμεθα</g>"
+    ],
+    [
+     "2.",
+     "<g>λύσῃ</g>",
+     "<g>λύσησθε</g>"
+    ],
+    [
+     "3.",
+     "<g>λύσηται</g>",
+     "<g>λύσωνται</g>"
+    ]
+   ],
+   "opis": "Tryb łączący, aoryst medialny od λύω (s. 129).",
+   "s": 139
+  },
+  {
+   "t": "p",
+   "x": "<b>276.</b> Zauważymy, że końcówki (z samogłoską zmienną) są dokładnie takie same w łączącym aorystu czynnym i medialnym, jak w łączącym czasu teraźniejszego czynnym i medialnym. Ale te końcówki (z samogłoską zmienną) dodaje się w aoryście do tematu aorystu, podczas gdy w czasie teraźniejszym dodaje się je do tematu czasu teraźniejszego. <g>σ</g> robi całą różnicę.",
+   "s": 139
+  },
+  {
+   "t": "p",
+   "x": "<b>277.</b> W aoryście łączącym nie ma oczywiście augmentu (zob. §245).",
+   "s": 140
+  },
+  {
+   "t": "p",
+   "x": "<b>278.</b> Aoryst drugi łączący czynny i medialny odmienia się dokładnie jak aoryst pierwszy łączący. Oczywiście tworzy się go jednak od tematu aorystu drugiego.",
+   "s": 140
+  },
+  {
+   "t": "p",
+   "x": "<b>279.</b> Aoryst bierny łączący jest następujący:",
+   "s": 140
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>λυθῶ</g>",
+     "<g>λυθῶμεν</g>"
+    ],
+    [
+     "2.",
+     "<g>λυθῇς</g>",
+     "<g>λυθῆτε</g>"
+    ],
+    [
+     "3.",
+     "<g>λυθῇ</g>",
+     "<g>λυθῶσι(ν)</g>"
+    ]
+   ],
+   "opis": "Tryb łączący, aoryst bierny od λύω (s. 130).",
+   "s": 140
+  },
+  {
+   "t": "p",
+   "x": "<b>280.</b> Aoryst bierny łączący, podobnie jak aoryst bierny oznajmujący, ma końcówki osobowe czynne. Końcówki (z samogłoską zmienną) są dokładnie takie jak w czasie teraźniejszym łączącym czynnym. Ale zdaje się, że reguła akcentu czasownika jest naruszona — akcent nie wydaje się recesywny. Ta pozorna nieregularność wynika stąd, że zaszła <i>kontrakcja</i>: <g>-θε</g> tematu aorystu biernego zostało ściągnięte z następującymi samogłoskami zgodnie z regułami, które będą podane w §316. Na razie jednak osobliwość akcentu można po prostu zapamiętać, nie zajmując się jej przyczyną.",
+   "s": 140
+  },
+  {
+   "t": "p",
+   "x": "<b>281.</b> Zanim będzie można utworzyć aoryst łączący od części głównych podanych w słownictwie, trzeba odrzucić augment w sposób wyjaśniony w §§251, 252.",
+   "s": 140
+  },
+  {
+   "t": "nagl",
+   "x": "282. Czas teraźniejszy łączący od εἰμί"
+  },
+  {
+   "t": "p",
+   "x": "Naucz się czasu teraźniejszego łączącego od <g>εἰμί</g> z §602.",
+   "s": 141
+  },
+  {
+   "t": "nagl",
+   "x": "283. Czasy w trybie łączącym"
+  },
+  {
+   "t": "p",
+   "x": "W trybie łączącym nie ma absolutnie żadnego rozróżnienia czasu między czasami; aoryst nie odnosi się do czasu przeszłego, a czas teraźniejszy łączący niekoniecznie odnosi się do teraźniejszości. Różnica między czasem teraźniejszym a aorystem dotyczy tylko sposobu, w jaki czynność jest ujmowana. Aoryst łączący odnosi się do czynności, nie mówiąc nic o jej trwaniu czy powtarzaniu, podczas gdy czas teraźniejszy łączący odnosi się do niej jako trwającej lub powtarzanej. Tak więc <g>ἵνα λύσω</g> znaczy po prostu „abym rozwiązał”, podczas gdy <g>ἵνα λύω</g> znaczy „abym rozwiązywał” albo coś w tym rodzaju. Zwykle jednak zupełnie niemożliwe jest oddanie różnicy w przekładzie. Czas teraźniejszy i aoryst łączący trzeba będzie zwykle tłumaczyć dokładnie tak samo. W ćwiczeniach uczeń powinien używać aorystu, chyba że widzi jakiś powód użycia czasu teraźniejszego, bo aoryst przedstawia czynność w sposób prostszy, bez dodatkowej myśli o jej trwaniu.",
+   "s": 141
+  },
+  {
+   "t": "nagl",
+   "x": "284. Przeczenie trybu łączącego"
+  },
+  {
+   "t": "p",
+   "x": "Przeczeniem trybu łączącego jest <g>μή</g>, zgodnie z regułą podaną w §256.",
+   "s": 141
+  },
+  {
+   "t": "nagl",
+   "x": "285. Łączący zachęcający (hortatywny)"
+  },
+  {
+   "t": "p",
+   "x": "Pierwszej osoby liczby mnogiej trybu łączącego używa się w zachętach.",
+   "s": 141
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>πιστεύσωμεν εἰς τὸν κύριον</g>, „wierzmy w Pana”.",
+   "s": 141
+  },
+  {
+   "t": "nagl",
+   "x": "286. Tryb łączący w zdaniach celowych"
+  },
+  {
+   "t": "p",
+   "x": "Cel wyraża się przez <g>ἵνα</g> z trybem łączącym.",
+   "s": 142
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>ἐρχόμεθα ἵνα ἴδωμεν αὐτόν</g>, „przychodzimy, aby Go zobaczyć”. (2) <g>ἤλθομεν ἵνα ἴδωμεν αὐτόν</g>, „przyszliśmy, aby Go zobaczyć”.",
+   "s": 142
+  },
+  {
+   "t": "p",
+   "x": "<b>287.</b> <g>ἵνα</g>, „aby”, z trybem łączącym trzeba wyraźnie odróżniać od <g>ὅτι</g>, „że”, z trybem oznajmującym. To drugie wprowadza mowę zależną.",
+   "s": 142
+  },
+  {
+   "t": "p",
+   "x": "Przykład: Porównajmy <g>λέγουσιν ὅτι γινώσκουσι τὸν κύριον</g>, „mówią, że znają Pana”, z <g>τοῦτο λέγουσιν ἵνα ἀκούωσιν οἱ μαθηταί</g>, „mówią to, aby uczniowie słyszeli”.",
+   "s": 142
+  },
+  {
+   "t": "nagl",
+   "x": "Tryb łączący w warunkach przyszłych"
+  },
+  {
+   "t": "p",
+   "x": "<b>288.</b> Warunki przyszłe wyraża się przez <g>ἐάν</g> z trybem łączącym; inne warunki — przez <g>εἰ</g> z trybem oznajmującym.¹",
+   "s": 142
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Ta prosta reguła nie obejmuje wszystkich faktów. Na przykład nie uwzględnia warunków „teraźniejszych ogólnych”, które wyraża się, jak warunki przyszłe, przez <g>ἐάν</g> z trybem łączącym. Ale warunki teraźniejsze ogólne są blisko spokrewnione z warunkami przyszłymi. W zdaniu „jeśli ktoś źle czyni, cierpi”, które jest warunkiem teraźniejszym ogólnym, rozważana możliwość czynienia zła sięga w przyszłość; chodzi o to, że w każdej chwili, gdy człowiek czyni lub będzie czynił zło, będzie za to cierpiał. Być może zbędne jest więc kłopotanie początkującego tą dodatkową kategorią. Na ogół prosta reguła podana w tekście dobrze wystarczy dla greki Nowego Testamentu. Wyjątki można zauważać w miarę ich występowania. Warunki sprzeczne z faktami będą omówione w §551.",
+   "s": 142
+  },
+  {
+   "t": "p",
+   "x": "Przykłady:",
+   "s": 142
+  },
+  {
+   "t": "p",
+   "x": "(1) <g>ἐὰν εἰσέλθωμεν εἰς τὴν οἰκίαν ὀψόμεθα τὸν κύριον</g>, „jeśli wejdziemy do domu, zobaczymy Pana”. Tu <g>ἐὰν εἰσέλθωμεν</g> wyraźnie odnosi się do przyszłości. Porównajmy <g>εἰ μαθηταὶ ἐσμὲν τοῦ κυρίου σωθησόμεθα</g>, „jeśli jesteśmy uczniami Pana, będziemy zbawieni”. Tu znaczenie jest takie: jeśli jest teraz faktem, że jesteśmy uczniami Pana, będziemy zbawieni. Stąd <g>εἰ … ἐσμέν</g> odnosi się do teraźniejszości.",
+   "s": 142
+  },
+  {
+   "t": "p",
+   "x": "(2) <g>ἐὰν διδάσκητε τοὺς ἀδελφοὺς πιστοὶ ἐστὲ διδάσκαλοι</g>, „jeśli nauczacie braci, jesteście wiernymi nauczycielami”. Tu znaczenie jest takie: jeśli kiedykolwiek będziecie zajęci nauczaniem braci, jesteście wiernymi nauczycielami. <g>ἐὰν διδάσκητε</g> odnosi się tu do nieokreślonej przyszłości. Porównajmy <g>εἰ διδάσκετε τοὺς ἀδελφοὺς πιστοὶ ἐστὲ διδάσκαλοι</g>, „jeśli nauczacie braci, jesteście wiernymi nauczycielami”. Tu znaczenie jest takie: jeśli praca, którą teraz wykonujecie, polega na nauczaniu braci, jesteście wiernymi nauczycielami. Należy zauważyć, że aby odróżnić <g>εἰ</g> z trybem oznajmującym od <g>ἐάν</g> z trybem łączącym, często warto wybrać opisowy czas teraźniejszy angielski (<i>if you are teaching</i>) do tłumaczenia czasu teraźniejszego oznajmującego po <g>εἰ</g>. Tak więc <i>if you are teaching</i> jest warunkiem teraźniejszym, podczas gdy <i>if you teach</i> jest zwykle warunkiem przyszłym.",
+   "s": 143
+  },
+  {
+   "t": "p",
+   "x": "<b>289.</b> Powyższe przykłady pokazują, że różnica między dwoma rodzajami omawianych tu warunków dotyczy tylko <i>protasis</i> (zdania z „jeśli”). Rozmaite tryby i czasy mogą stać w <i>apodosis</i> (wniosku) po obu rodzajach protasis. Łączący zachęcający może na przykład stać po prostym warunku teraźniejszym. Na przykład <g>εἰ μαθηταὶ ἐσμὲν τοῦ κυρίου διδάσκωμεν τοὺς ἀδελφούς</g>, „jeśli jesteśmy uczniami Pana [tzn. jeśli to jest teraz faktem], nauczajmy braci”.",
+   "s": 143
+  },
+  {
+   "t": "p",
+   "x": "<b>290.</b> Należy też zauważyć, że nie zawsze można poznać po samej formie zdania angielskiego, czy warunek jest teraźniejszy, czy przyszły. W nowoczesnym angielskim potocznym często używamy czasu teraźniejszego oznajmującego do wyrażenia warunku przyszłego. Na przykład w zdaniu <i>if it rains to-morrow, we shall not go to the picnic</i> („jeśli jutro będzie padać, nie pójdziemy na piknik”) wyraźnie chodzi o przyszłość i byłoby to w grece <g>ἐάν</g> z trybem łączącym. Należy więc zwracać uwagę na znaczenie zdania angielskiego, a nie na samą formę, przy ustalaniu, jaka ma być greka.",
+   "s": 143
+  },
+  {
+   "t": "nagl",
+   "x": "291. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 144
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>ἐὰν εὐαγγελισώμεθα ὑμᾶς, λήμψεσθε σωτηρίαν καὶ ἐλπίδα.</g>",
+    "2. <g>ἐὰν μὴ δέξησθε τὴν μαρτυρίαν ἡμῶν, οὐ σωθήσεσθε.</g>",
+    "3. <g>ἐὰν μὴ ἴδῃ οὗτος τὸν κύριον, οὐ πιστεύσει εἰς αὐτόν.</g>",
+    "4. <g>εἰ κηρύσσεται ἡμῖν ὅτι ἀγαθός ἐστιν ὁ κύριος, ἀγαθοὶ ὦμεν καὶ ἡμεῖς, ἵνα διδάσκωμεν τοὺς λοιπούς.</g>",
+    "5. <g>εὐηγγελισάμην αὐτοὺς ἵνα σωθῶσιν καὶ ἔχωσιν ζωήν.</g>",
+    "6. <g>μηκέτι ἁμαρτάνωμεν, ἵνα γενώμεθα μαθηταὶ πιστοί.</g>",
+    "7. <g>μακάριοί εἰσιν οἱ ὄχλοι, ἐὰν ἀκούσωσιν τὰ ῥήματά μου.</g>",
+    "8. <g>ἐὰν εἰσέλθωσιν εἰς ἐκείνην τὴν οἰκίαν οἱ πιστεύοντες εἰς τὸν κύριον, εὐαγγελισόμεθα αὐτοὺς ἐκεῖ.</g>",
+    "9. <g>ἐκηρύξαμεν τούτῳ τῷ λαῷ τὰ ῥήματα τῆς ζωῆς, ἵνα δέξωνται τὴν ἀλήθειαν καὶ σωθῶσιν.</g>",
+    "10. <g>προσέλθωμεν τῷ ἰδόντι τὸν κύριον, ἵνα διδάξῃ ἡμᾶς περὶ αὐτοῦ.</g>",
+    "11. <g>ταῦτα εἰπόντων αὐτῶν ἐν τῷ ἱερῷ οἱ ἀκούσαντες ἐδέξαντο τὰ λεγόμενα, ἵνα κηρύξωσιν αὐτὰ καὶ τοῖς λοιποῖς.</g>",
+    "12. <g>πιστεύσωμεν εἰς τὸν ἀποθανόντα ὑπὲρ ἡμῶν, ἵνα γράψῃ τὰ ὀνόματα ἡμῶν εἰς τὸ βιβλίον τῆς ζωῆς.</g>",
+    "13. <g>ἐλεύσομαι πρὸς τὸν σώσαντά με, ἵνα μὴ λύω τὰς ἐντολὰς αὐτοῦ μηδὲ πορεύωμαι ἐν ταῖς ὁδοῖς τοῦ θανάτου.</g>",
+    "14. <g>ταῦτα εἶπον ἐν τῷ ἱερῷ, ἵνα οἱ ἀκούσαντες σωθῶσιν ἀπὸ τῶν ἁμαρτιῶν αὐτῶν καὶ ἔχωσιν τὴν δικαιοσύνην τοῦ θεοῦ.</g>",
+    "15. <g>εἰ εἴδετε ταῦτα ἐν ταῖς ἡμέραις ταῖς κακαῖς, ὄψεσθε τὰ αὐτὰ καὶ νῦν καὶ εἰς τὸν αἰῶνα.</g>",
+    "16. <g>ἐὰν μὴ διδαχθῇς ὑπὸ τοῦ κυρίου, οὐ γνώσῃ αὐτὸν εἰς τὸν αἰῶνα.</g>",
+    "17. <g>ὁ λύων τὰς ἐντολὰς τοῦ θεοῦ οὐκ ἔχει ἐλπίδα, ἐὰν μὴ ἐπιστρέψῃ πρὸς τὸν κύριον.</g>",
+    "18. <g>ταῦτα παρέλαβεν ἀπὸ τοῦ ἀποθανόντος ὑπὲρ αὐτοῦ, ἵνα παραλαβόντες αὐτὰ οἱ λοιποὶ σωθῶσιν καὶ αὐτοί.</g>",
+    "19. <g>συνελθόντες εἰς τὴν οἰκίαν δεξώμεθα τὴν μαρτυρίαν τοῦ εὐαγγελισαμένου ἡμᾶς.</g>",
+    "20. <g>διωξάντων τῶν στρατιωτῶν τοὺς ἁγίους ἵνα μὴ πιστεύσωσιν εἰς τὸν σώσαντα αὐτούς, συνῆλθον οὗτοι εἰς τὴν συναγωγήν.</g>"
+   ],
+   "s": 144
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 145
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. Let us receive the witness of these men, in order that we may be saved.",
+    "2. If we do not turn to the Lord, we shall not know Him.",
+    "3. If the Lord prepares a place for us, we shall enter into heaven.",
+    "4. If we received this commandment from the Lord, let us preach the gospel to the multitudes.",
+    "5. If these men are disciples of the Lord, they will not persecute the saints.",
+    "6. If these rulers persecute those who believed on the Lord, they will not come to the Lord in order that they may be saved.",
+    "7. If he sees the woman who received the saints, he will take the little children from her.",
+    "8. When the disciples had said these things to the saints, they were taught by the Lord in order that they might sin no longer.",
+    "9. If the Son of Man came in order that He might save sinners, let us receive His witness.",
+    "10. If we know the Lord, let us not persecute His saints nor cast them out of the synagogue.",
+    "11. If the crowds who have heard the Lord see Him in that synagogue, they will come to Him in order that He may say to them words of hope.",
+    "13. Unless¹ He says these things to the multitudes, they will not be saved.",
+    "14. If thou seest in that night the one who saved thee, the ruler will persecute thee, in order that thou mayest not preach the gospel to the others.",
+    "15. The Lord came to us, in order that we might preach the gospel to you.",
+    "16. The faithful servants came, in order that they might bring to us those garments."
+   ],
+   "s": 145
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Angielskie słowo <i>unless</i> jest innym sposobem powiedzenia „jeśli nie”. Należy je więc tłumaczyć przez <g>εἰ μή</g> z trybem oznajmującym albo przez <g>ἐὰν μή</g> z trybem łączącym. Które jest tu poprawne?",
+   "s": 145
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "W jakich czasach występuje tryb łączący?",
+   "opcje": [
+    "w teraźniejszym i aorystu",
+    "w teraźniejszym, przeszłym i przyszłym",
+    "tylko w aoryście"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie końcówki osobowe ma tryb łączący?",
+   "opcje": [
+    "pierwotne (także w aoryście)",
+    "wtórne",
+    "bez końcówek"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka samogłoska zmienna występuje w trybie łączącym?",
+   "opcje": [
+    "długa ω/η",
+    "krótka ο/ε",
+    "α"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy aoryst łączący ma augment?",
+   "opcje": [
+    "nie",
+    "tak",
+    "tylko w medium"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy aoryst łączący odnosi się do czasu przeszłego?",
+   "opcje": [
+    "nie — w łączącym nie ma różnicy czasowej",
+    "tak",
+    "tylko w 3. os."
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza różnica czas teraźniejszy / aoryst w trybie łączącym?",
+   "opcje": [
+    "sposób ujęcia czynności (trwanie vs. proste)",
+    "czas wykonywania",
+    "stronę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 1. os. lp czasu teraźniejszego łączącego czynnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύω</g>",
+    "<g>λύσω</g>",
+    "<g>λύομεν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 2. os. lp czasu teraźniejszego łączącego czynnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύῃς</g>",
+    "<g>λύεις</g>",
+    "<g>λύσῃς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lm czasu teraźniejszego łączącego czynnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύωσι(ν)</g>",
+    "<g>λύουσι(ν)</g>",
+    "<g>λύσουσι(ν)</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 1. os. lm czasu teraźniejszego łączącego czynnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύωμεν</g>",
+    "<g>λύομεν</g>",
+    "<g>λύσωμεν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lp czasu teraźniejszego łączącego medialnego/biernego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύηται</g>",
+    "<g>λύεται</g>",
+    "<g>λύσηται</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 1. os. lp aorystu łączącego czynnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύσω</g>",
+    "<g>λύω</g>",
+    "<g>ἔλυσα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lp aorystu łączącego czynnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύσῃ</g>",
+    "<g>λύσει</g>",
+    "<g>λύσεται</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lm aorystu łączącego czynnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύσωσι(ν)</g>",
+    "<g>λύσουσι(ν)</g>",
+    "<g>ἔλυσαν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 1. os. lp aorystu łączącego medialnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύσωμαι</g>",
+    "<g>λύσομαι</g>",
+    "<g>ἐλυσάμην</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lp aorystu łączącego medialnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύσηται</g>",
+    "<g>λύσεται</g>",
+    "<g>λύσῃ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 1. os. lp aorystu łączącego biernego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λυθῶ</g>",
+    "<g>ἐλύθην</g>",
+    "<g>λυθήσομαι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lp aorystu łączącego biernego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λυθῇ</g>",
+    "<g>λυθεῖ</g>",
+    "<g>λύθη</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 1. os. lm aorystu łączącego biernego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λυθῶμεν</g>",
+    "<g>λύθωμεν</g>",
+    "<g>ἐλύθημεν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego akcent w aoryście biernym łączącym nie jest recesywny?",
+   "opcje": [
+    "z powodu kontrakcji (-θε- z samogłoską)",
+    "jest błędem",
+    "z powodu augmentu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie przeczenie ma tryb łączący?",
+   "opcje": [
+    "<g>μή</g>",
+    "<g>οὐ</g>",
+    "<g>οὐδέ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest łączący hortatywny?",
+   "opcje": [
+    "1. os. lm — zachęta (np. „wierzmy”)",
+    "3. os. lp — rozkaz",
+    "2. os. — pytanie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>πιστεύσωμεν εἰς τὸν κύριον</g>?",
+   "opcje": [
+    "wierzmy w Pana",
+    "wierzymy w Pana",
+    "uwierzyliśmy w Pana"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak wyraża się cel?",
+   "opcje": [
+    "<g>ἵνα</g> z trybem łączącym",
+    "<g>ὅτι</g> z trybem oznajmującym",
+    "<g>ἐάν</g> z oznajmującym"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὅτι</g> z trybem oznajmującym?",
+   "opcje": [
+    "że (mowa zależna)",
+    "aby",
+    "jeśli"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak wyraża się warunek przyszły?",
+   "opcje": [
+    "<g>ἐάν</g> z trybem łączącym",
+    "<g>εἰ</g> z trybem łączącym",
+    "<g>ἵνα</g> z oznajmującym"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak wyraża się warunek teraźniejszy (prosty)?",
+   "opcje": [
+    "<g>εἰ</g> z trybem oznajmującym",
+    "<g>ἐάν</g> z oznajmującym",
+    "<g>ἵνα</g> z łączącym"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐὰν μή</g>?",
+   "opcje": [
+    "jeśli nie (łączący)",
+    "aby nie",
+    "ani"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>μηκέτι</g>?",
+   "opcje": [
+    "już nie (z trybami innymi niż oznajmujący)",
+    "jeszcze",
+    "nigdy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὄχλος</g>?",
+   "opcje": [
+    "tłum",
+    "lud",
+    "uczeń"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>μακάριος</g>?",
+   "opcje": [
+    "błogosławiony",
+    "święty",
+    "wierny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.1) Zapisz po grecku: „Let us receive the witness of these men, in order that we may be saved.”",
+   "odp": [
+    "δεξώμεθα τὴν μαρτυρίαν τούτων τῶν ἀνθρώπων, ἵνα σωθῶμεν",
+    "δεξώμεθα τὴν μαρτυρίαν τῶν ἀνθρώπων τούτων, ἵνα σωθῶμεν",
+    "δεξώμεθα τὴν μαρτυρίαν τούτων τῶν ἀνθρώπων ἵνα σωθῶμεν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.2) Zapisz po grecku: „If we do not turn to the Lord, we shall not know Him.”",
+   "odp": [
+    "ἐὰν μὴ ἐπιστρέψωμεν πρὸς τὸν κύριον, οὐ γνωσόμεθα αὐτόν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „that I may loose” (aoryst, z ἵνα).",
+   "odp": [
+    "ἵνα λύσω"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „let us believe” (aoryst łączący 1. os. lm od πιστεύω).",
+   "odp": [
+    "πιστεύσωμεν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „that they may be saved” (z ἵνα).",
+   "odp": [
+    "ἵνα σωθῶσιν",
+    "ἵνα σωθῶσι"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy łączącego aorystu czynnego od λύω.",
+   "pary": [
+    [
+     "<g>λύσω</g>",
+     "1. lp"
+    ],
+    [
+     "<g>λύσῃς</g>",
+     "2. lp"
+    ],
+    [
+     "<g>λύσῃ</g>",
+     "3. lp"
+    ],
+    [
+     "<g>λύσωμεν</g>",
+     "1. lm"
+    ],
+    [
+     "<g>λύσητε</g>",
+     "2. lm"
+    ],
+    [
+     "<g>λύσωσι</g>",
+     "3. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy łączącego aorystu biernego od λύω.",
+   "pary": [
+    [
+     "<g>λυθῶ</g>",
+     "1. lp"
+    ],
+    [
+     "<g>λυθῇς</g>",
+     "2. lp"
+    ],
+    [
+     "<g>λυθῇ</g>",
+     "3. lp"
+    ],
+    [
+     "<g>λυθῶμεν</g>",
+     "1. lm"
+    ],
+    [
+     "<g>λυθῆτε</g>",
+     "2. lm"
+    ],
+    [
+     "<g>λυθῶσι</g>",
+     "3. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj słownictwo.",
+   "pary": [
+    [
+     "<g>ἁμαρτάνω</g>",
+     "grzeszę"
+    ],
+    [
+     "<g>δικαιοσύνη</g>",
+     "sprawiedliwość"
+    ],
+    [
+     "<g>ἵνα</g>",
+     "aby"
+    ],
+    [
+     "<g>λαός</g>",
+     "lud"
+    ],
+    [
+     "<g>λοιπός</g>",
+     "pozostały"
+    ],
+    [
+     "<g>μαρτυρία</g>",
+     "świadectwo"
+    ],
+    [
+     "<g>ὄχλος</g>",
+     "tłum"
+    ],
+    [
+     "<g>μακάριος</g>",
+     "błogosławiony"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἁμαρτάνω</g>",
+   "grzeszę"
+  ],
+  [
+   "<g>δικαιοσύνη, ἡ</g>",
+   "sprawiedliwość"
+  ],
+  [
+   "<g>ἐάν</g>",
+   "partykuła warunkowa, z trybem łączącym: jeśli"
+  ],
+  [
+   "<g>εἰ</g>",
+   "z trybem oznajmującym: jeśli"
+  ],
+  [
+   "<g>εὐαγγελίζομαι, dep. z formami medialnymi</g>",
+   "głoszę ewangelię; głoszę ewangelię komuś (biernik rzeczy głoszonej i biernik lub celownik osoby)"
+  ],
+  [
+   "<g>ἵνα, spój., z trybem łączącym</g>",
+   "aby"
+  ],
+  [
+   "<g>λαός, ὁ</g>",
+   "lud"
+  ],
+  [
+   "<g>λοιπός, ή, όν, przym.</g>",
+   "pozostały; οἱ λοιποί — reszta (= pozostali ludzie)"
+  ],
+  [
+   "<g>μακάριος, α, ον, przym.</g>",
+   "błogosławiony"
+  ],
+  [
+   "<g>μαρτυρία, ἡ</g>",
+   "świadectwo, zeznanie"
+  ],
+  [
+   "<g>μηδέ</g>",
+   "i nie, ani (z trybami innymi niż oznajmujący); μηδὲ … μηδέ — ani … ani"
+  ],
+  [
+   "<g>μηκέτι</g>",
+   "już nie (z trybami innymi niż oznajmujący)"
+  ],
+  [
+   "<g>ὄχλος, ὁ</g>",
+   "tłum"
+  ]
+ ]
+}

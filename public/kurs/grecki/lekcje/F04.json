@@ -1,0 +1,1061 @@
+{
+ "id": "F04",
+ "par": "Lekcja XXIV",
+ "tytul": "Futurum i aoryst pierwszy czynne i medialne czasowników płynnych. Futurum od εἰμί. Zaimki zwrotne",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XXIV, s. 150–156",
+ "strony": [
+  160,
+  161,
+  162,
+  163,
+  164,
+  165,
+  166
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "325. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἀλλήλων, zaimek wzajemny</g>",
+     "siebie nawzajem, jeden drugiego"
+    ],
+    [
+     "<g>ἀποθανοῦμαι, dep. fut. od ἀποθνῄσκω</g>",
+     "umrę"
+    ],
+    [
+     "<g>ἀποκτενῶ, ἀπέκτεινα, fut. i aor. od ἀποκτείνω</g>",
+     "zabiję"
+    ],
+    [
+     "<g>ἀποστελῶ, ἀπέστειλα, fut. i aor. od ἀποστέλλω</g>",
+     "poślę"
+    ],
+    [
+     "<g>ἀρῶ, ἦρα, fut. i aor. od αἴρω</g>",
+     "podniosę, zabiorę"
+    ],
+    [
+     "<g>βαλῶ, fut. od βάλλω</g>",
+     "rzucę, wyrzucę"
+    ],
+    [
+     "<g>ἑαυτοῦ, zaimek zwrotny</g>",
+     "siebie (3. os.)"
+    ],
+    [
+     "<g>ἐγερῶ, ἤγειρα, fut. i aor. od ἐγείρω</g>",
+     "wskrzeszę, podniosę"
+    ],
+    [
+     "<g>ἐμαυτοῦ, zaimek zwrotny</g>",
+     "siebie (1. os.)"
+    ],
+    [
+     "<g>ἐπί, przyim. z dop.</g>",
+     "nad, na, w czasie"
+    ],
+    [
+     "<g>ἐπί, przyim. z cel.</g>",
+     "na, na podstawie, przy"
+    ],
+    [
+     "<g>ἐπί, przyim. z bierniki</g>",
+     "na, ku, przeciw"
+    ],
+    [
+     "<g>ἔσομαι, fut. od εἰμί</g>",
+     "będę"
+    ],
+    [
+     "<g>μενῶ, ἔμεινα, fut. i aor. od μένω</g>",
+     "pozostanę"
+    ],
+    [
+     "<g>μετανοέω</g>",
+     "upamiętuję się, nawracam się"
+    ],
+    [
+     "<g>σεαυτοῦ, zaimek zwrotny</g>",
+     "siebie (2. os.)"
+    ],
+    [
+     "<g>σπείρω, σπερῶ, ἔσπειρα, —, —, ἐσπάρην</g>",
+     "sieję"
+    ],
+    [
+     "<g>φοβέομαι, dep. z formami biernymi</g>",
+     "boję się, obawiam się"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XXIV (s. 150). Przyimek ἐπί jest wyjątkowo częsty, ale dość trudny; jego rozmaitych użyć trzeba uczyć się przez obserwację w czytaniu.",
+   "s": 160
+  },
+  {
+   "t": "p",
+   "x": "<b>326.</b> Czasowniki płynne to czasowniki, których temat kończy się na <g>λ</g>, <g>μ</g>, <g>ν</g> lub <g>ρ</g>; te spółgłoski nazywa się <i>płynnymi</i>.",
+   "s": 160
+  },
+  {
+   "t": "nagl",
+   "x": "327. Futurum czasowników płynnych"
+  },
+  {
+   "t": "p",
+   "x": "Futurum czynne i medialne czasowników płynnych tworzy się nie przez dodanie <g>-σο/ε</g>, jak w innych czasownikach, lecz przez dodanie <g>-εο/ε</g> do tematu czasownika. <g>ε</g> kontrahuje się z następującą samogłoską zmienną zgodnie z regułami kontrakcji podanymi w poprzedniej lekcji. Tak więc futurum czynne i medialne czasowników płynnych odmienia się dokładnie jak czas teraźniejszy czasowników na <g>-εω</g>.",
+   "s": 161
+  },
+  {
+   "t": "p",
+   "x": "<b>328.</b> Futurum czynne oznajmujące od <g>κρίνω</g>, „sądzę”, jest następujące:",
+   "s": 161
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>κρινῶ</g>",
+     "<g>κρινοῦμεν</g>"
+    ],
+    [
+     "2.",
+     "<g>κρινεῖς</g>",
+     "<g>κρινεῖτε</g>"
+    ],
+    [
+     "3.",
+     "<g>κρινεῖ</g>",
+     "<g>κρινοῦσι(ν)</g>"
+    ]
+   ],
+   "opis": "Futurum czynne od κρίνω (s. 151).",
+   "s": 161
+  },
+  {
+   "t": "p",
+   "x": "<b>329.</b> Zauważymy, że jedyną różnicą wyglądu futurum czynnego oznajmującego w trzech osobach liczby pojedynczej i w trzeciej osobie liczby mnogiej od czasu teraźniejszego czynnego oznajmującego od <g>κρίνω</g> jest akcent.",
+   "s": 161
+  },
+  {
+   "t": "p",
+   "x": "<b>330.</b> Futurum medialne oznajmujące od <g>κρίνω</g> jest następujące:",
+   "s": 161
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>κρινοῦμαι</g>",
+     "<g>κρινούμεθα</g>"
+    ],
+    [
+     "2.",
+     "<g>κρινῇ</g>",
+     "<g>κρινεῖσθε</g>"
+    ],
+    [
+     "3.",
+     "<g>κρινεῖται</g>",
+     "<g>κρινοῦνται</g>"
+    ]
+   ],
+   "opis": "Futurum medialne od κρίνω (s. 151).",
+   "s": 161
+  },
+  {
+   "t": "p",
+   "x": "<b>331.</b> Pamiętamy (zob. §157), że temat czasownika jest często ukryty w systemie czasu teraźniejszego. Tak więc futurum czasownika płynnego często różni się od czasu teraźniejszego czymś więcej niż dodaniem <g>ε</g>.",
+   "s": 161
+  },
+  {
+   "t": "p",
+   "x": "Przykład: Futurum od <g>βάλλω</g> to <g>βαλῶ</g>, przy czym <g>βαλ-</g>, a nie <g>βαλλ-</g>, jest tematem czasownika. Nawet <g>κρινῶ</g> naprawdę różni się od czasu teraźniejszego <g>κρίνω</g> tym, że <g>ι</g> jest w futurum krótkie, a w czasie teraźniejszym długie. Ale nawet ta różnica nie zachodzi w wypadku <g>μένω</g>.",
+   "s": 162
+  },
+  {
+   "t": "p",
+   "x": "<b>332.</b> Niektóre czasowniki mają tematy płynne w futurum, ale nie w innych czasach.",
+   "s": 162
+  },
+  {
+   "t": "p",
+   "x": "Przykład: Futurum od <g>λέγω</g> to <g>ἐρῶ</g>.",
+   "s": 162
+  },
+  {
+   "t": "nagl",
+   "x": "Aoryst pierwszy czasowników płynnych"
+  },
+  {
+   "t": "p",
+   "x": "<b>333.</b> Aoryst pierwszy czynny i medialny czasowników płynnych tworzy się nie przez dodanie <g>-σα</g> do tematu czasownika, lecz przez dodanie samego <g>-α</g> i dokonanie zmian wewnątrz wyrazu, przy czym temat czasownika zwykle ulega wydłużeniu (<g>ε</g> wydłuża się nie na <g>η</g>, lecz na <g>ει</g>). Koniugacja, we wszystkich trybach, jest jak koniugacja innych aorystów pierwszych.",
+   "s": 162
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) Aoryst pierwszy czynny od <g>μένω</g>, „pozostaję”, to <g>ἔμεινα</g> (ozn.), <g>μείνω</g> (łącz.), <g>μεῖναι</g> (bezok.) i <g>μείνας</g> (imiesł.). (2) Aoryst pierwszy czynny od <g>ἀποστέλλω</g>, „posyłam”, to <g>ἀπέστειλα</g> (ozn.), <g>ἀποστείλω</g> (łącz.), <g>ἀποστεῖλαι</g> (bezok.) i <g>ἀποστείλας</g> (imiesł.).",
+   "s": 162
+  },
+  {
+   "t": "p",
+   "x": "<b>334.</b> Oczywiście czasowniki płynne mogą mieć aoryst drugi lub aoryst nieregularny. Tak aoryst od <g>βάλλω</g> to aoryst drugi <g>ἔβαλον</g>. Niektóre czasowniki mogą ponadto mieć temat czasu teraźniejszego kończący się na spółgłoskę płynną, a mimo to nie być czasownikami płynnymi. Tak <g>λαμβάνω</g> nie jest czasownikiem płynnym, bo tematem czasownika jest <g>λαβ-</g>. Przypominamy uczniowi znowu, że nie zawsze można przewidzieć, jakie będą poszczególne systemy czasowe czasownika greckiego. Trzeba zaglądać do słownika.",
+   "s": 162
+  },
+  {
+   "t": "nagl",
+   "x": "335. Futurum oznajmujące od εἰμί"
+  },
+  {
+   "t": "p",
+   "x": "Futurum oznajmujące od <g>εἰμί</g>, „jestem”, jest następujące:",
+   "s": 162
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>ἔσομαι</g>",
+     "<g>ἐσόμεθα</g>"
+    ],
+    [
+     "2.",
+     "<g>ἔσῃ</g>",
+     "<g>ἔσεσθε</g>"
+    ],
+    [
+     "3.",
+     "<g>ἔσται</g>",
+     "<g>ἔσονται</g>"
+    ]
+   ],
+   "opis": "Futurum od εἰμί (s. 152).",
+   "s": 162
+  },
+  {
+   "t": "p",
+   "x": "Zauważymy, że koniugacja jest taka sama jak futurum medialne od <g>λύω</g>, z tą różnicą, że w trzeciej osobie liczby pojedynczej pominięto samogłoskę zmienną: <g>ἔσται</g> zamiast <g>ἔσεται</g>.",
+   "s": 163
+  },
+  {
+   "t": "nagl",
+   "x": "336. Przygotowawcze użycie angielskiego „there”"
+  },
+  {
+   "t": "p",
+   "x": "Słowo <i>there</i> bywa w zdaniu angielskim stawiane przed czasownikiem bez żadnej szczególnej siły, poza wskazaniem, że podmiot ma następować po czasowniku. Tego „przygotowawczego” <i>there</i> greka w ogóle nie tłumaczy.",
+   "s": 163
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>χαρὰ ἔσται ἐν οὐρανῷ</g>, „będzie radość w niebie” (<i>there shall be joy in heaven</i>). (2) <g>ἦσαν μαθηταὶ ἐν τῷ οἴκῳ</g>, „byli uczniowie w domu” (<i>there were disciples in the house</i>).",
+   "s": 163
+  },
+  {
+   "t": "nagl",
+   "x": "Deklinacja zaimków zwrotnych"
+  },
+  {
+   "t": "p",
+   "x": "<b>337.</b> Deklinacja <g>ἐμαυτοῦ, ῆς</g>, „siebie” (1. os.), zaimka zwrotnego pierwszej osoby, jest następująca:",
+   "s": 163
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "lp rodzaj męski",
+    "lp rodzaj żeński",
+    "lm rodzaj męski",
+    "lm rodzaj żeński"
+   ],
+   "w": [
+    [
+     "G.",
+     "<g>ἐμαυτοῦ</g>",
+     "<g>ἐμαυτῆς</g>",
+     "<g>ἑαυτῶν</g>",
+     "<g>ἑαυτῶν</g>"
+    ],
+    [
+     "D.",
+     "<g>ἐμαυτῷ</g>",
+     "<g>ἐμαυτῇ</g>",
+     "<g>ἑαυτοῖς</g>",
+     "<g>ἑαυταῖς</g>"
+    ],
+    [
+     "A.",
+     "<g>ἐμαυτόν</g>",
+     "<g>ἐμαυτήν</g>",
+     "<g>ἑαυτούς</g>",
+     "<g>ἑαυτάς</g>"
+    ]
+   ],
+   "opis": "Deklinacja ἐμαυτοῦ (s. 153).",
+   "s": 163
+  },
+  {
+   "t": "p",
+   "x": "<b>338.</b> Deklinacja <g>σεαυτοῦ, ῆς</g>, „siebie” (2. os.), zaimka zwrotnego drugiej osoby, jest następująca:",
+   "s": 163
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "lp rodzaj męski",
+    "lp rodzaj żeński",
+    "lm rodzaj męski",
+    "lm rodzaj żeński"
+   ],
+   "w": [
+    [
+     "G.",
+     "<g>σεαυτοῦ</g>",
+     "<g>σεαυτῆς</g>",
+     "<g>ἑαυτῶν</g>",
+     "<g>ἑαυτῶν</g>"
+    ],
+    [
+     "D.",
+     "<g>σεαυτῷ</g>",
+     "<g>σεαυτῇ</g>",
+     "<g>ἑαυτοῖς</g>",
+     "<g>ἑαυταῖς</g>"
+    ],
+    [
+     "A.",
+     "<g>σεαυτόν</g>",
+     "<g>σεαυτήν</g>",
+     "<g>ἑαυτούς</g>",
+     "<g>ἑαυτάς</g>"
+    ]
+   ],
+   "opis": "Deklinacja σεαυτοῦ (s. 153).",
+   "s": 163
+  },
+  {
+   "t": "p",
+   "x": "<b>339.</b> Deklinacja <g>ἑαυτοῦ, ῆς, οῦ</g>, „siebie” (3. os.), zaimka zwrotnego trzeciej osoby, jest następująca:",
+   "s": 164
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "lp m.",
+    "lp ż.",
+    "lp n.",
+    "lm m.",
+    "lm ż.",
+    "lm n."
+   ],
+   "w": [
+    [
+     "G.",
+     "<g>ἑαυτοῦ</g>",
+     "<g>ἑαυτῆς</g>",
+     "<g>ἑαυτοῦ</g>",
+     "<g>ἑαυτῶν</g>",
+     "<g>ἑαυτῶν</g>",
+     "<g>ἑαυτῶν</g>"
+    ],
+    [
+     "D.",
+     "<g>ἑαυτῷ</g>",
+     "<g>ἑαυτῇ</g>",
+     "<g>ἑαυτῷ</g>",
+     "<g>ἑαυτοῖς</g>",
+     "<g>ἑαυταῖς</g>",
+     "<g>ἑαυτοῖς</g>"
+    ],
+    [
+     "A.",
+     "<g>ἑαυτόν</g>",
+     "<g>ἑαυτήν</g>",
+     "<g>ἑαυτό</g>",
+     "<g>ἑαυτούς</g>",
+     "<g>ἑαυτάς</g>",
+     "<g>ἑαυτά</g>"
+    ]
+   ],
+   "opis": "Deklinacja ἑαυτοῦ (s. 154).",
+   "s": 164
+  },
+  {
+   "t": "p",
+   "x": "<b>340.</b> Zauważymy, że deklinacja zaimków zwrotnych jest jak deklinacja <g>αὐτός</g>, z tą różnicą, że nie ma mianownika, a w zaimkach zwrotnych pierwszej i drugiej osoby nie ma rodzaju nijakiego.",
+   "s": 164
+  },
+  {
+   "t": "p",
+   "x": "<b>341.</b> W liczbie mnogiej <g>ἑαυτῶν</g>, które pierwotnie należało tylko do zaimka <g>ἑαυτοῦ</g> trzeciej osoby, służy dla wszystkich trzech osób.",
+   "s": 164
+  },
+  {
+   "t": "nagl",
+   "x": "342. Użycie zaimków zwrotnych"
+  },
+  {
+   "t": "p",
+   "x": "Zaimki zwrotne to zaimki, które odnoszą się z powrotem do podmiotu zdania.",
+   "s": 164
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>οὐ λαλῶ περὶ ἐμαυτοῦ</g>, „nie mówię o sobie samym”; (2) <g>οὐ δοξάζεις σεαυτόν</g>, „nie wielbisz samego siebie”; (3) <g>οὐκ ἔχει ζωὴν ἐν ἑαυτῷ</g>, „nie ma życia w sobie”; (4) <g>δοξάζετε ἑαυτούς</g>, „wielbicie samych siebie”.",
+   "s": 164
+  },
+  {
+   "t": "nagl",
+   "x": "343. Zaimek wzajemny"
+  },
+  {
+   "t": "p",
+   "x": "Zaimkiem wzajemnym jest <g>ἀλλήλων</g>, „jeden drugiego”, „siebie nawzajem”. Występuje w Nowym Testamencie tylko w formach <g>ἀλλήλων</g>, „jeden drugiego”, <g>ἀλλήλοις</g>, „jeden drugiemu” lub „dla siebie nawzajem”, oraz <g>ἀλλήλους</g>, „jeden drugiego” (<g>βλέπουσιν ἀλλήλους</g>, „widzą się nawzajem”).",
+   "s": 164
+  },
+  {
+   "t": "nagl",
+   "x": "344. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 165
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>οὐ γὰρ ἑαυτοὺς κηρύσσομεν ἀλλὰ Χριστὸν Ἰησοῦν κύριον, ἑαυτοὺς δὲ δούλους ὑμῶν διὰ Ἰησοῦν.</g>",
+    "2. <g>ὁ ἐγείρας τὸν κύριον Ἰησοῦν ἐγερεῖ καὶ ἡμᾶς σὺν Ἰησοῦ.</g>",
+    "3. <g>εἶπεν ὁ μαθητὴς ὅτι ἀποθανεῖται ὑπὲρ τοῦ Ἰησοῦ.</g>",
+    "4. <g>οὐκ ἐγεροῦμεν αὐτοὶ ἑαυτούς, ὁ δὲ Ἰησοῦς ἐγερεῖ ἡμᾶς ἐν τῇ ἐσχάτῃ ἡμέρᾳ.</g>",
+    "5. <g>εὐθὺς ἦρεν ὁ πονηρὸς τὸ παρὰ τὴν ὁδὸν σπαρέν.</g>",
+    "6. <g>ἐὰν ἀγαπᾶτε ἀλλήλους, ἔσεσθε μαθηταὶ τοῦ ἀποθανόντος ὑπὲρ ὑμῶν.</g>",
+    "7. <g>ἐὰν πιστεύσητε εἰς τὸν Ἰησοῦν, μετ' αὐτοῦ μενεῖτε εἰς τὸν αἰῶνα.</g>",
+    "8. <g>ὁ ἀγαπῶν τὸν υἱὸν ἀγαπᾷ καὶ τὸν ἀποστείλαντα αὐτόν.</g>",
+    "9. <g>χαρὰ ἔσται ἐπὶ τῷ ἁμαρτωλῷ τῷ ἐπὶ τῷ ῥήματι τοῦ Ἰησοῦ μετανοήσαντι.</g>",
+    "10. <g>οἱ ἀποκτείναντες τὸν Ἰησοῦν καὶ διώξαντες τοὺς μαθητὰς αὐτοῦ ἐκβαλοῦσι καὶ ἡμᾶς.</g>",
+    "11. <g>ἐπιστρέψαντες οὗτοι ἐπὶ τὸν θεὸν ἔμειναν ἐν τῇ ἐκκλησίᾳ αὐτοῦ.</g>",
+    "12. <g>ἐγείραντος τοῦ θεοῦ τοὺς νεκροὺς ἐσόμεθα σὺν τῷ κυρίῳ εἰς τοὺς αἰῶνας τῶν αἰώνων.</g>",
+    "13. <g>οὐκ εἰς ἐμαυτὸν ἐπίστευσα, ἀλλ' εἰς τὸν κύριον.</g>",
+    "14. <g>ἔξεστιν ἡμῖν λαβεῖν δῶρα ἀπ' ἀλλήλων, ἀλλ' οὐκ ἀποκτεῖναι οὐδὲ διῶξαι ἀλλήλους.</g>",
+    "15. <g>οὗτος μέν ἐστιν ὁ ἄρχων ὁ ἀποκτείνας τοὺς προφήτας, ἐκεῖνος δέ ἐστιν ὁ ἁμαρτωλὸς ὁ μετανοήσας ἐπὶ τῷ ῥήματι τοῦ Ἰησοῦ.</g>",
+    "16. <g>ἐὰν δὲ τοῦτο εἴπωμεν κατ' αὐτοῦ, φοβούμεθα τοὺς ὄχλους, λέγουσι γὰρ εἶναι αὐτὸν προφήτην.</g>",
+    "17. <g>ἀποστελεῖ πρὸς αὐτοὺς διδασκάλους καὶ προφήτας, ἵνα μετανοήσωσιν καὶ φοβῶνται τὸν θεόν.</g>",
+    "18. <g>μακάριοί εἰσιν οὐχ οἱ ἑαυτοὺς δοξάζοντες ἀλλ' οἱ δοξάζοντες τὸν ἀποστείλαντα τὸν υἱὸν αὐτοῦ εἰς τὸν κόσμον.</g>",
+    "19. <g>ἐρχομένου πρὸς αὐτοὺς τοῦ Ἰησοῦ περιπατοῦντος ἐπὶ τῆς θαλάσσης ἐφοβοῦντο οἱ ἰδόντες αὐτὸν μαθηταί.</g>",
+    "20. <g>ταῦτα ἐροῦμεν τοῖς ἀποσταλεῖσι πρὸς ἡμᾶς προφήταις.</g>"
+   ],
+   "s": 165
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 165
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. When Jesus has taken away our sins we shall be holy for ever.",
+    "2. Let us not begin to say¹ in ourselves that we do not know Him.",
+    "3. We shall not fear the ruler who killed the prophets, for God will send His angels to us.",
+    "4. When the soldiers had killed Jesus our Lord, we were afraid and went away from Him.",
+    "5. He said that it was not necessary for us to see each other.",
+    "6. If ye persecute and kill those who are being sent to you, ye shall no longer be the people of God.",
+    "7. The multitudes went away, but those who remained said that He had the words of life.",
+    "8. When Jesus had spoken these things and had sent His disciples into the villages of Galilee, the Pharisees were afraid of the people.",
+    "9. Having killed Jesus they will cast out of their synagogues those who have believed on Him.",
+    "10. The apostle himself did not save himself, but God was the One who saved him.",
+    "11. When the Lord had spoken this parable, those rulers said that they would kill those who had been sent by Him.",
+    "12. Unless Jesus himself sends us we shall not be disciples of Him.",
+    "13. Unless ye repent ye will remain in sin forever.",
+    "14. He who said this word to the One who sent the apostles will say the same word also to those who have been sent by Him.",
+    "15. Those good disciples, having loved those who were following Jesus, will love also those who follow His apostles.",
+    "16. Those who saw Him as He was walking in Galilee will behold Him in heaven for ever."
+   ],
+   "s": 166
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Z <g>ἄρχομαι</g>, „zaczynam”, należy użyć bezokolicznika czasu teraźniejszego, a nie bezokolicznika aorystu.",
+   "s": 165
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Które spółgłoski nazywamy płynnymi?",
+   "opcje": [
+    "λ, μ, ν, ρ",
+    "π, β, φ",
+    "κ, γ, χ"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak tworzy się futurum czasowników płynnych?",
+   "opcje": [
+    "dodając -εο/ε (kontrahuje się) do tematu",
+    "dodając -σο/ε",
+    "dodając -θη"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak odmienia się futurum czasowników płynnych?",
+   "opcje": [
+    "jak czas teraźniejszy czasowników na -εω",
+    "jak futurum od λύω",
+    "jak aoryst"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 1. os. lp futurum od <g>κρίνω</g>?",
+   "opcje": [
+    "<g>κρινῶ</g>",
+    "<g>κρίνσω</g>",
+    "<g>κρινήσω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 2. os. lp futurum czynnego od <g>κρίνω</g>?",
+   "opcje": [
+    "<g>κρινεῖς</g>",
+    "<g>κρίνεις</g>",
+    "<g>κρινοῖς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lm futurum czynnego od <g>κρίνω</g>?",
+   "opcje": [
+    "<g>κρινοῦσι(ν)</g>",
+    "<g>κρίνουσι(ν)</g>",
+    "<g>κρινῶσι(ν)</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 1. os. lm futurum czynnego od <g>κρίνω</g>?",
+   "opcje": [
+    "<g>κρινοῦμεν</g>",
+    "<g>κρίνομεν</g>",
+    "<g>κρινῶμεν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 2. os. lp futurum medialnego od <g>κρίνω</g>?",
+   "opcje": [
+    "<g>κρινῇ</g>",
+    "<g>κρινεῖ</g>",
+    "<g>κρινεῖται</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lp futurum medialnego od <g>κρίνω</g>?",
+   "opcje": [
+    "<g>κρινεῖται</g>",
+    "<g>κρινεῖ</g>",
+    "<g>κρινῆται</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym wygląd futurum od κρίνω różni się od czasu teraźniejszego?",
+   "opcje": [
+    "głównie akcentem",
+    "przyrostkiem σ",
+    "augmentem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest futurum od <g>βάλλω</g>?",
+   "opcje": [
+    "<g>βαλῶ</g>",
+    "<g>βάλλσω</g>",
+    "<g>βαλλῶ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest futurum od <g>λέγω</g>?",
+   "opcje": [
+    "<g>ἐρῶ</g>",
+    "<g>λέξω</g>",
+    "<g>λεγῶ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest futurum od <g>ἀποκτείνω</g>?",
+   "opcje": [
+    "<g>ἀποκτενῶ</g>",
+    "<g>ἀποκτείνσω</g>",
+    "<g>ἀποκτεινῶ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak tworzy się aoryst pierwszy czasowników płynnych?",
+   "opcje": [
+    "przez samo -α (bez σ), z wydłużeniem tematu",
+    "przez -σα",
+    "przez -θη"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest aoryst od <g>μένω</g> (1. os. lp)?",
+   "opcje": [
+    "<g>ἔμεινα</g>",
+    "<g>ἔμενσα</g>",
+    "<g>ἔμενα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest aoryst od <g>ἀποστέλλω</g> (1. os. lp)?",
+   "opcje": [
+    "<g>ἀπέστειλα</g>",
+    "<g>ἀπέστελσα</g>",
+    "<g>ἀπέστελλα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest aoryst od <g>ἐγείρω</g> (1. os. lp)?",
+   "opcje": [
+    "<g>ἤγειρα</g>",
+    "<g>ἔγειρα</g>",
+    "<g>ἤγερσα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy <g>λαμβάνω</g> jest czasownikiem płynnym?",
+   "opcje": [
+    "nie — temat to λαβ-",
+    "tak",
+    "tylko w aoryście"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest futurum od <g>εἰμί</g> (1. os. lp)?",
+   "opcje": [
+    "<g>ἔσομαι</g>",
+    "<g>ἔσω</g>",
+    "<g>ἔσομεν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lp futurum od <g>εἰμί</g>?",
+   "opcje": [
+    "<g>ἔσται</g>",
+    "<g>ἔσεται</g>",
+    "<g>ἔσονται</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 2. os. lp futurum od <g>εἰμί</g>?",
+   "opcje": [
+    "<g>ἔσῃ</g>",
+    "<g>ἔσει</g>",
+    "<g>ἔσται</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lm futurum od <g>εἰμί</g>?",
+   "opcje": [
+    "<g>ἔσονται</g>",
+    "<g>ἔσται</g>",
+    "<g>ἔσεσθε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy greka tłumaczy angielskie przygotowawcze „there”?",
+   "opcje": [
+    "nie",
+    "tak",
+    "tylko z εἰμί w przeszłości"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki zaimek zwrotny ma 1. os.?",
+   "opcje": [
+    "<g>ἐμαυτοῦ</g>",
+    "<g>σεαυτοῦ</g>",
+    "<g>ἑαυτοῦ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki zaimek zwrotny ma 2. os.?",
+   "opcje": [
+    "<g>σεαυτοῦ</g>",
+    "<g>ἐμαυτοῦ</g>",
+    "<g>ἑαυτοῦ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki zaimek zwrotny ma 3. os.?",
+   "opcje": [
+    "<g>ἑαυτοῦ</g>",
+    "<g>ἐμαυτοῦ</g>",
+    "<g>σεαυτοῦ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy zaimki zwrotne mają mianownik?",
+   "opcje": [
+    "nie",
+    "tak",
+    "tylko w lm"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy zaimki zwrotne 1. i 2. os. mają rodzaj nijaki?",
+   "opcje": [
+    "nie",
+    "tak",
+    "tylko w lm"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka forma zaimka zwrotnego służy w liczbie mnogiej wszystkim trzem osobom?",
+   "opcje": [
+    "<g>ἑαυτῶν</g>",
+    "<g>ἀλλήλων</g>",
+    "<g>ἡμῶν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>οὐ δοξάζεις σεαυτόν</g>?",
+   "opcje": [
+    "nie wielbisz samego siebie",
+    "nie wielbię siebie",
+    "nie wielbi go"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀλλήλους</g>?",
+   "opcje": [
+    "jeden drugiego, siebie nawzajem",
+    "samych siebie",
+    "sobie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>φοβέομαι</g>?",
+   "opcje": [
+    "boję się",
+    "sieję",
+    "zabijam"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀποκτενῶ</g>?",
+   "opcje": [
+    "zabiję",
+    "poślę",
+    "wskrzeszę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀποστελῶ</g>?",
+   "opcje": [
+    "poślę",
+    "zabiję",
+    "pozostanę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>μετανοέω</g>?",
+   "opcje": [
+    "upamiętuję się",
+    "boję się",
+    "sieję"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.13) Zapisz po grecku: „Unless ye repent ye will remain in sin forever.”",
+   "odp": [
+    "ἐὰν μὴ μετανοήσητε μενεῖτε ἐν τῇ ἁμαρτίᾳ εἰς τὸν αἰῶνα",
+    "ἐὰν μὴ μετανοήσητε, μενεῖτε ἐν τῇ ἁμαρτίᾳ εἰς τὸν αἰῶνα",
+    "ἐὰν μὴ μετανοήσητε μενεῖτε ἐν ἁμαρτίᾳ εἰς τὸν αἰῶνα",
+    "ἐὰν μὴ μετανοήσητε, μενεῖτε ἐν ἁμαρτίᾳ εἰς τὸν αἰῶνα"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „I shall be”.",
+   "odp": [
+    "ἔσομαι"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „we shall judge” (od κρίνω).",
+   "odp": [
+    "κρινοῦμεν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „thou wilt be”.",
+   "odp": [
+    "ἔσῃ"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy futurum czynnego od κρίνω.",
+   "pary": [
+    [
+     "<g>κρινῶ</g>",
+     "1. lp"
+    ],
+    [
+     "<g>κρινεῖς</g>",
+     "2. lp"
+    ],
+    [
+     "<g>κρινεῖ</g>",
+     "3. lp"
+    ],
+    [
+     "<g>κρινοῦμεν</g>",
+     "1. lm"
+    ],
+    [
+     "<g>κρινεῖτε</g>",
+     "2. lm"
+    ],
+    [
+     "<g>κρινοῦσι</g>",
+     "3. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy futurum od εἰμί.",
+   "pary": [
+    [
+     "<g>ἔσομαι</g>",
+     "1. lp"
+    ],
+    [
+     "<g>ἔσῃ</g>",
+     "2. lp"
+    ],
+    [
+     "<g>ἔσται</g>",
+     "3. lp"
+    ],
+    [
+     "<g>ἐσόμεθα</g>",
+     "1. lm"
+    ],
+    [
+     "<g>ἔσεσθε</g>",
+     "2. lm"
+    ],
+    [
+     "<g>ἔσονται</g>",
+     "3. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj czasowniki do futurum i aorystu.",
+   "pary": [
+    [
+     "<g>μένω</g>",
+     "<g>μενῶ / ἔμεινα</g>"
+    ],
+    [
+     "<g>ἀποστέλλω</g>",
+     "<g>ἀποστελῶ / ἀπέστειλα</g>"
+    ],
+    [
+     "<g>ἀποκτείνω</g>",
+     "<g>ἀποκτενῶ / ἀπέκτεινα</g>"
+    ],
+    [
+     "<g>ἐγείρω</g>",
+     "<g>ἐγερῶ / ἤγειρα</g>"
+    ],
+    [
+     "<g>αἴρω</g>",
+     "<g>ἀρῶ / ἦρα</g>"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἀλλήλων, zaimek wzajemny</g>",
+   "siebie nawzajem, jeden drugiego"
+  ],
+  [
+   "<g>ἀποθανοῦμαι, dep. fut. od ἀποθνῄσκω</g>",
+   "umrę"
+  ],
+  [
+   "<g>ἀποκτενῶ, ἀπέκτεινα, fut. i aor. od ἀποκτείνω</g>",
+   "zabiję"
+  ],
+  [
+   "<g>ἀποστελῶ, ἀπέστειλα, fut. i aor. od ἀποστέλλω</g>",
+   "poślę"
+  ],
+  [
+   "<g>ἀρῶ, ἦρα, fut. i aor. od αἴρω</g>",
+   "podniosę, zabiorę"
+  ],
+  [
+   "<g>βαλῶ, fut. od βάλλω</g>",
+   "rzucę, wyrzucę"
+  ],
+  [
+   "<g>ἑαυτοῦ, zaimek zwrotny</g>",
+   "siebie (3. os.)"
+  ],
+  [
+   "<g>ἐγερῶ, ἤγειρα, fut. i aor. od ἐγείρω</g>",
+   "wskrzeszę, podniosę"
+  ],
+  [
+   "<g>ἐμαυτοῦ, zaimek zwrotny</g>",
+   "siebie (1. os.)"
+  ],
+  [
+   "<g>ἐπί, przyim. z dop.</g>",
+   "nad, na, w czasie"
+  ],
+  [
+   "<g>ἐπί, przyim. z cel.</g>",
+   "na, na podstawie, przy"
+  ],
+  [
+   "<g>ἐπί, przyim. z bierniki</g>",
+   "na, ku, przeciw"
+  ],
+  [
+   "<g>ἔσομαι, fut. od εἰμί</g>",
+   "będę"
+  ],
+  [
+   "<g>μενῶ, ἔμεινα, fut. i aor. od μένω</g>",
+   "pozostanę"
+  ],
+  [
+   "<g>μετανοέω</g>",
+   "upamiętuję się, nawracam się"
+  ],
+  [
+   "<g>σεαυτοῦ, zaimek zwrotny</g>",
+   "siebie (2. os.)"
+  ],
+  [
+   "<g>σπείρω, σπερῶ, ἔσπειρα, —, —, ἐσπάρην</g>",
+   "sieję"
+  ],
+  [
+   "<g>φοβέομαι, dep. z formami biernymi</g>",
+   "boję się, obawiam się"
+  ]
+ ]
+}

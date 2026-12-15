@@ -1,0 +1,1178 @@
+{
+ "id": "G01",
+ "par": "Lekcja XXVIII",
+ "tytul": "Tryb rozkazujący",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XXVIII, s. 177–182",
+ "strony": [
+  187,
+  188,
+  189,
+  190,
+  191,
+  192
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "403. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἁγιάζω</g>",
+     "uświęcam, poświęcam"
+    ],
+    [
+     "<g>ἀγρός, ὁ</g>",
+     "pole"
+    ],
+    [
+     "<g>γῆ, ἡ (ma wszędzie akcent okalający, bo zaszła kontrakcja)</g>",
+     "ziemia, kraj"
+    ],
+    [
+     "<g>ἐγγύς, przysł.</g>",
+     "blisko"
+    ],
+    [
+     "<g>ἐλεέω</g>",
+     "okazuję miłosierdzie, lituję się"
+    ],
+    [
+     "<g>ὅσος, η, ον, przym. względny</g>",
+     "tak wielki jak, tyle ile, tylu ilu"
+    ],
+    [
+     "<g>ὅστις, ἥτις, ὅτι (lm οἵτινες), zaimek względny nieokreślony (prawie tylko w mianowniku; bywa używany niemal jak zwykłe ὅς)</g>",
+     "ktokolwiek, którykolwiek, cokolwiek"
+    ],
+    [
+     "<g>οὖς, ὠτός, τό</g>",
+     "ucho"
+    ],
+    [
+     "<g>ὀφθαλμός, ὁ</g>",
+     "oko"
+    ],
+    [
+     "<g>σκότος, σκότους, τό</g>",
+     "ciemność"
+    ],
+    [
+     "<g>ὕδωρ, ὕδατος, τό</g>",
+     "woda"
+    ],
+    [
+     "<g>φῶς, φωτός, τό</g>",
+     "światło"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XXVIII (s. 177).",
+   "s": 187
+  },
+  {
+   "t": "p",
+   "x": "<b>404.</b> Tryb rozkazujący występuje w Nowym Testamencie niemal wyłącznie w czasie teraźniejszym i aoryście.",
+   "s": 187
+  },
+  {
+   "t": "p",
+   "x": "<b>405.</b> Imperativus praesentis, czynny, medialny i bierny, tworzy się od tematu czasu teraźniejszego; imperativus aoristi, czynny i medialny, od tematu aorystu, a aoryst bierny od tematu aorystu biernego. Nie ma oczywiście augmentu. Zob. §245.",
+   "s": 187
+  },
+  {
+   "t": "p",
+   "x": "<b>406.</b> Tryb rozkazujący nie ma pierwszej osoby, lecz tylko drugą i trzecią.",
+   "s": 187
+  },
+  {
+   "t": "p",
+   "x": "<b>407.</b> Czas teraźniejszy czynny trybu rozkazującego od <g>λύω</g> jest następujący:",
+   "s": 188
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "2.",
+     "<g>λῦε</g>, rozwiązuj (ty)",
+     "<g>λύετε</g>, rozwiązujcie (wy)"
+    ],
+    [
+     "3.",
+     "<g>λυέτω</g>, niech rozwiązuje",
+     "<g>λυέτωσαν</g>, niech rozwiązują"
+    ]
+   ],
+   "opis": "Imperativus praesentis activi od λύω (s. 178).",
+   "s": 188
+  },
+  {
+   "t": "p",
+   "x": "<b>408.</b> Czas teraźniejszy medialny trybu rozkazującego od <g>λύω</g> jest następujący:",
+   "s": 188
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "2.",
+     "<g>λύου</g>, rozwiązuj dla siebie",
+     "<g>λύεσθε</g>, rozwiązujcie dla siebie"
+    ],
+    [
+     "3.",
+     "<g>λυέσθω</g>, niech rozwiązuje dla siebie",
+     "<g>λυέσθωσαν</g>, niech rozwiązują dla siebie"
+    ]
+   ],
+   "opis": "Imperativus praesentis medii od λύω (s. 178).",
+   "s": 188
+  },
+  {
+   "t": "p",
+   "x": "<b>409.</b> Czas teraźniejszy bierny trybu rozkazującego od <g>λύω</g> jest następujący:",
+   "s": 188
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "2.",
+     "<g>λύου</g>, bądź rozwiązywany",
+     "<g>λύεσθε</g>, bądźcie rozwiązywani"
+    ],
+    [
+     "3.",
+     "<g>λυέσθω</g>, niech będzie rozwiązywany",
+     "<g>λυέσθωσαν</g>, niech będą rozwiązywani"
+    ]
+   ],
+   "opis": "Imperativus praesentis passivi od λύω (s. 178).",
+   "s": 188
+  },
+  {
+   "t": "p",
+   "x": "<b>410.</b> Zauważymy, że czas teraźniejszy czynny oraz czas teraźniejszy medialny i bierny trybu rozkazującego mają samogłoskę zmienną <g>ο/ε</g>.",
+   "s": 188
+  },
+  {
+   "t": "p",
+   "x": "<b>411.</b> Aoryst czynny trybu rozkazującego od <g>λύω</g> jest następujący:",
+   "s": 188
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "2.",
+     "<g>λῦσον</g>, rozwiąż (ty)",
+     "<g>λύσατε</g>, rozwiążcie (wy)"
+    ],
+    [
+     "3.",
+     "<g>λυσάτω</g>, niech rozwiąże",
+     "<g>λυσάτωσαν</g>, niech rozwiążą"
+    ]
+   ],
+   "opis": "Imperativus aoristi activi od λύω (s. 178).",
+   "s": 188
+  },
+  {
+   "t": "p",
+   "x": "<b>412.</b> Aoryst medialny trybu rozkazującego od <g>λύω</g> jest następujący:",
+   "s": 188
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "2.",
+     "<g>λῦσαι</g>, rozwiąż dla siebie",
+     "<g>λύσασθε</g>, rozwiążcie dla siebie"
+    ],
+    [
+     "3.",
+     "<g>λυσάσθω</g>, niech rozwiąże dla siebie",
+     "<g>λυσάσθωσαν</g>, niech rozwiążą dla siebie"
+    ]
+   ],
+   "opis": "Imperativus aoristi medii od λύω (s. 178).",
+   "s": 188
+  },
+  {
+   "t": "p",
+   "x": "<b>413.</b> Zauważymy, że aoryst czynny i aoryst medialny trybu rozkazującego mają charakterystyczne <g>-σα</g> tematu aorystu. To <g>-σα</g> jest zamaskowane tylko w <g>λῦσον</g>, drugiej osobie liczby pojedynczej aorystu czynnego trybu rozkazującego.",
+   "s": 189
+  },
+  {
+   "t": "p",
+   "x": "<b>414.</b> Aoryst bierny trybu rozkazującego od <g>λύω</g> jest następujący:",
+   "s": 189
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "2.",
+     "<g>λύθητι</g>, bądź rozwiązany (ty)",
+     "<g>λύθητε</g>, bądźcie rozwiązani (wy)"
+    ],
+    [
+     "3.",
+     "<g>λυθήτω</g>, niech będzie rozwiązany",
+     "<g>λυθήτωσαν</g>, niech będą rozwiązani"
+    ]
+   ],
+   "opis": "Imperativus aoristi passivi od λύω (s. 179).",
+   "s": 189
+  },
+  {
+   "t": "p",
+   "x": "<b>415.</b> Zauważymy, że aoryst bierny trybu rozkazującego ma charakterystyczne <g>-θε</g> tematu aorystu biernego. To <g>-θε</g> wydłuża się w <g>-θη</g>.",
+   "s": 189
+  },
+  {
+   "t": "p",
+   "x": "<b>416.</b> Aoryst drugi czynny trybu rozkazującego od <g>λείπω</g>, „opuszczam”, jest następujący:",
+   "s": 189
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "2.",
+     "<g>λίπε</g>, opuść (ty)",
+     "<g>λίπετε</g>, opuśćcie (wy)"
+    ],
+    [
+     "3.",
+     "<g>λιπέτω</g>, niech opuści",
+     "<g>λιπέτωσαν</g>, niech opuszczą"
+    ]
+   ],
+   "opis": "Imperativus aoristi 2 activi od λείπω (s. 179).",
+   "s": 189
+  },
+  {
+   "t": "p",
+   "x": "<b>417.</b> Aoryst drugi medialny trybu rozkazującego od <g>λείπω</g> jest następujący:",
+   "s": 189
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "2.",
+     "<g>λιποῦ</g>",
+     "<g>λίπεσθε</g>"
+    ],
+    [
+     "3.",
+     "<g>λιπέσθω</g>",
+     "<g>λιπέσθωσαν</g>"
+    ]
+   ],
+   "opis": "Imperativus aoristi 2 medii od λείπω (s. 179).",
+   "s": 189
+  },
+  {
+   "t": "p",
+   "x": "<b>418.</b> Zauważymy, że aoryst drugi czynny i aoryst drugi medialny trybu rozkazującego tworzą się od tematu aorystu drugiego. Mają te same końcówki co czas teraźniejszy trybu rozkazującego.",
+   "s": 189
+  },
+  {
+   "t": "p",
+   "x": "<b>419.</b> Druga osoba liczby pojedynczej aorystu drugiego medialnego trybu rozkazującego (np. <g>λιποῦ</g>) ma zawsze nieregularny akcent zamiast stosowania się do reguły akcentu cofniętego.",
+   "s": 189
+  },
+  {
+   "t": "p",
+   "x": "Ponadto formy <g>εἰπέ</g>, <g>ἐλθέ</g>, od <g>λέγω</g> i <g>ἔρχομαι</g>, mają nieregularny akcent.",
+   "s": 189
+  },
+  {
+   "t": "nagl",
+   "x": "420. Czasy w trybie rozkazującym"
+  },
+  {
+   "t": "p",
+   "x": "W trybie rozkazującym nie ma różnicy czasowej między czasami. Aoryst rozkazujący odnosi się do czynności, nie mówiąc nic o jej trwaniu czy powtarzaniu, podczas gdy czas teraźniejszy rozkazujący odnosi się do niej jako trwającej lub powtarzanej. Tak <g>λῦσον</g> znaczy po prostu „rozwiąż”, a <g>λῦε</g> — „rozwiązuj nadal” lub coś podobnego. Zwykle nie można oddać tej różnicy w przekładzie. Porównaj §283.",
+   "s": 190
+  },
+  {
+   "t": "nagl",
+   "x": "421. Użycie trybu rozkazującego"
+  },
+  {
+   "t": "p",
+   "x": "Tryb rozkazujący służy do wydawania poleceń.",
+   "s": 190
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>ἀκούσατε τοὺς λόγους μου</g>, „słuchajcie moich słów”; <g>ὁ ἔχων ὦτα ἀκουέτω</g>, „kto ma uszy, niech słucha”. Zauważymy, że język angielski nie ma, ściśle mówiąc, trybu rozkazującego trzeciej osoby. Dlatego tłumacząc grecki tryb rozkazujący trzeciej osoby musimy użyć czasownika pomocniczego „niech” (<i>let</i>), tak by rzeczownik lub zaimek będący w grece podmiotem trybu rozkazującego stał się w angielskim dopełnieniem czasownika pomocniczego.",
+   "s": 190
+  },
+  {
+   "t": "nagl",
+   "x": "422. Zakaz"
+  },
+  {
+   "t": "p",
+   "x": "Zakaz (przeczenie polecenia) wyraża się czasem teraźniejszym trybu rozkazującego z <g>μή</g> albo aorystem trybu łączącego z <g>μή</g>.",
+   "s": 190
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>μὴ λῦε</g> lub <g>μὴ λύσῃς</g>, „nie rozwiązuj” (<g>μὴ λύῃς</g> lub <g>μὴ λῦσον</g> byłoby błędne); (2) <g>μὴ λυέτω</g> lub <g>μὴ λύσῃ</g>, „niech nie rozwiązuje”; (3) <g>μὴ λύετε</g> lub <g>μὴ λύσητε</g>, „nie rozwiązujcie”; (4) <g>μὴ λυέτωσαν</g> lub <g>μὴ λύσωσιν</g>, „niech nie rozwiązują”.",
+   "s": 190
+  },
+  {
+   "t": "nagl",
+   "x": "423. Czas teraźniejszy trybu rozkazującego od εἰμί"
+  },
+  {
+   "t": "p",
+   "x": "Czas teraźniejszy trybu rozkazującego od <g>εἰμί</g>, „jestem”, jest następujący:",
+   "s": 190
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "2.",
+     "<g>ἴσθι</g>, bądź (ty)",
+     "<g>ἔστε</g>, bądźcie (wy)"
+    ],
+    [
+     "3.",
+     "<g>ἔστω</g>, niech będzie",
+     "<g>ἔστωσαν</g>, niech będą"
+    ]
+   ],
+   "opis": "Imperativus od εἰμί (s. 180).",
+   "s": 190
+  },
+  {
+   "t": "nagl",
+   "x": "424. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 191
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>ἐὰν δὲ μὴ ἀκούσῃ, παράλαβε μετὰ σοῦ ἔτι ἕνα ἢ δύο.</g>",
+    "2. <g>ὃ ἐὰν ἴδητε τὸν Χριστὸν ποιοῦντα, τοῦτο ποιήσατε καὶ ὑμεῖς.</g>",
+    "3. <g>κύριε, ἐλέησον ἡμᾶς, οὐ γὰρ ἐποιήσαμεν ἃ ἐκέλευσας.</g>",
+    "4. <g>μὴ εἰσελθέτω εἰς τὴν πόλιν ὁ ἐν τῷ ὄρει.</g>",
+    "5. <g>οὕτως οὖν προσεύχεσθε ὑμεῖς Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς· Ἁγιασθήτω τὸ ὄνομά σου· ἐλθάτω¹ ἡ βασιλεία σου· γενηθήτω² τὸ θέλημά σου, ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς.</g>",
+    "6. <g>ἀπόλυσον οὖν, κύριε, τὰ πλήθη· ἤδη γὰρ ἔρχεται ἡ νύξ.</g>",
+    "7. <g>μηδεὶς ἐξελθέτω εἰς τὰ ὄρη, προσευξάσθωσαν δὲ πάντες τῷ πατρὶ αὐτῶν τῷ ἐν τοῖς οὐρανοῖς.</g>",
+    "8. <g>λαβὼν αὐτὸν ἄγε πρὸς ἡμᾶς.</g>",
+    "9. <g>μηδενὶ εἴπητε ὃ εἴδετε.</g>",
+    "10. <g>ἐγέρθητε³ καὶ μὴ φοβεῖσθε· ὁ γὰρ κύριος σώσει ὑμᾶς.</g>",
+    "11. <g>πάντα οὖν ὅσα ἐὰν εἴπωσιν ὑμῖν ποιήσατε καὶ τηρεῖτε, κατὰ δὲ τὰ ἔργα αὐτῶν μὴ ποιεῖτε· λέγουσιν γὰρ καὶ οὐ ποιοῦσιν.</g>",
+    "12. <g>ἔλεγεν αὐτῷ μαθητής τις Κύριε, κέλευσόν με ἐλθεῖν πρός σε ἐπὶ τὰ ὕδατα. ὁ δὲ Ἰησοῦς εἶπε Ἐλθέ.</g>",
+    "13. <g>ὅσα ἐὰν ἀκούσητε τοῖς ὠσὶν ὑμῶν καὶ ἴδητε τοῖς ὀφθαλμοῖς ὑμῶν εἴπετε καὶ τοῖς ἔθνεσιν.</g>",
+    "14. <g>ἃ ἐὰν ἀκούσητε ἐν τῷ σκότει κηρύξατε ἐν τῷ φωτί.</g>",
+    "15. <g>μακάριος ὅστις φάγεται ἄρτον ἐν τῇ βασιλείᾳ τοῦ θεοῦ.</g>",
+    "16. <g>ἐν ἐκείνῃ τῇ πόλει εἰσὶν ἱερεῖς πονηροί, οἵτινες οὐ ποιοῦσι τὸ θέλημα τοῦ θεοῦ.</g>",
+    "17. <g>ἐξελθόντες εἴπετε πᾶσι τοῖς ἔθνεσι τοῖς ἐπὶ πάσης τῆς γῆς ἃ ἐποίησεν ὁ θεὸς τοῖς ἀγαπῶσιν αὐτόν.</g>",
+    "18. <g>ὅταν κληθῇς ὑπό τινος, πορεύθητι.</g>",
+    "19. <g>ὅταν ἴδητε ταῦτα γινόμενα, γνώσεσθε ὅτι ἐγγύς ἐστιν ἡ κρίσις.</g>",
+    "20. <g>ἴδετε πάντες ὑμεῖς τὰς χεῖράς μου· οὐ γὰρ ἐποίησαν αὗται αἱ χεῖρες ὧν λέγουσιν ἐκεῖνοι οὐδέν.</g>"
+   ],
+   "s": 191
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Końcówka aorystu pierwszego jest tu przyłożona do tematu aorystu drugiego, jak to bardzo często w grece Nowego Testamentu. Zob. §186, przypis, i §521.",
+   "s": 191
+  },
+  {
+   "t": "przyp",
+   "x": "² Aoryst bierny od <g>γίνομαι</g> ma to samo znaczenie co aoryst medialny, bo czasownik jest zupełnie deponens. Znaczenie czasownika to tu „zdarzyć się, stać się”.",
+   "s": 191
+  },
+  {
+   "t": "przyp",
+   "x": "³ Strona bierna od <g>ἐγείρω</g> bywa często używana jako deponens w znaczeniu „powstaję, wstaję”.",
+   "s": 191
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 192
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. Speak ye to all the Gentiles the things which I have spoken to you.",
+    "2. Do not say in your heart that ye do not wish to do the things which the king commands.",
+    "3. Let no one fear those evil priests, for whoever does the will of God shall go out with joy.",
+    "4. Let Him who has saved us through His blood have mercy on us in these evil days.",
+    "5. Whosoever loves God shall come to the light, but he who does not love Him shall walk in the darkness.",
+    "6. As manysoever things as ye do, do in the light, in order that the name of God may be hallowed.",
+    "7. Let these men be baptized, for Christ has saved them through His word.",
+    "8. Pray to thy Father in heaven, for He will do whatsoever things thou askest.",
+    "9. Let not the king say this, for we are all faithful men.",
+    "10. Let us not do the things which the evil men said to us.",
+    "11. Have mercy on all men, for the Lord has had mercy on you.",
+    "12. As many things as are good, do; but as many things as are evil, do not even speak concerning these.",
+    "13. The disciples asked the apostle what they should eat, and the apostle said to them, “Go into the villages and eat the bread which is in them.”",
+    "14. Do not begin to say in yourselves that you do not know the truth.",
+    "15. Let those who are in the fields not return into their houses.",
+    "16. Lord, save me, for I have broken thy commandments."
+   ],
+   "s": 192
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jak jest rozkaz czasu teraźniejszego czynny, 2. os. lp, od <g>λύω</g>?",
+   "opcje": [
+    "<g>λῦε</g>",
+    "<g>λῦσον</g>",
+    "<g>λύου</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz czasu teraźniejszego czynny, 3. os. lp:",
+   "opcje": [
+    "<g>λυέτω</g>",
+    "<g>λυσάτω</g>",
+    "<g>λυθήτω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz czasu teraźniejszego czynny, 2. os. lm:",
+   "opcje": [
+    "<g>λύετε</g>",
+    "<g>λύσατε</g>",
+    "<g>λύθητε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz czasu teraźniejszego czynny, 3. os. lm:",
+   "opcje": [
+    "<g>λυέτωσαν</g>",
+    "<g>λυσάτωσαν</g>",
+    "<g>λυέσθωσαν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz czasu teraźniejszego medialny, 2. os. lp:",
+   "opcje": [
+    "<g>λύου</g>",
+    "<g>λῦσαι</g>",
+    "<g>λῦε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz czasu teraźniejszego medialny, 2. os. lm:",
+   "opcje": [
+    "<g>λύεσθε</g>",
+    "<g>λύσασθε</g>",
+    "<g>λύετε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz czasu teraźniejszego medialny, 3. os. lp:",
+   "opcje": [
+    "<g>λυέσθω</g>",
+    "<g>λυσάσθω</g>",
+    "<g>λυέτω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz czasu teraźniejszego medialny, 3. os. lm:",
+   "opcje": [
+    "<g>λυέσθωσαν</g>",
+    "<g>λυέτωσαν</g>",
+    "<g>λυσάσθωσαν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który rozkaz ma identyczną formę medialną i bierną w czasie teraźniejszym?",
+   "opcje": [
+    "czas teraźniejszy (λύου, λύεσθε…)",
+    "aoryst",
+    "żaden"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką samogłoskę zmienną mają rozkazy czasu teraźniejszego?",
+   "opcje": [
+    "ο/ε",
+    "α/η",
+    "ω/ι"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz aorystu czynny, 2. os. lp:",
+   "opcje": [
+    "<g>λῦσον</g>",
+    "<g>λῦε</g>",
+    "<g>λῦσαι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz aorystu czynny, 3. os. lp:",
+   "opcje": [
+    "<g>λυσάτω</g>",
+    "<g>λυέτω</g>",
+    "<g>λυθήτω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz aorystu czynny, 2. os. lm:",
+   "opcje": [
+    "<g>λύσατε</g>",
+    "<g>λύετε</g>",
+    "<g>λύθητε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz aorystu czynny, 3. os. lm:",
+   "opcje": [
+    "<g>λυσάτωσαν</g>",
+    "<g>λυέτωσαν</g>",
+    "<g>λυθήτωσαν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz aorystu medialny, 2. os. lp:",
+   "opcje": [
+    "<g>λῦσαι</g>",
+    "<g>λῦσον</g>",
+    "<g>λύου</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz aorystu medialny, 2. os. lm:",
+   "opcje": [
+    "<g>λύσασθε</g>",
+    "<g>λύσατε</g>",
+    "<g>λύεσθε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz aorystu medialny, 3. os. lp:",
+   "opcje": [
+    "<g>λυσάσθω</g>",
+    "<g>λυσάτω</g>",
+    "<g>λυέσθω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz aorystu bierny, 2. os. lp:",
+   "opcje": [
+    "<g>λύθητι</g>",
+    "<g>λῦσον</g>",
+    "<g>λύου</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz aorystu bierny, 2. os. lm:",
+   "opcje": [
+    "<g>λύθητε</g>",
+    "<g>λύσατε</g>",
+    "<g>λύετε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz aorystu bierny, 3. os. lp:",
+   "opcje": [
+    "<g>λυθήτω</g>",
+    "<g>λυσάτω</g>",
+    "<g>λυέτω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz aorystu bierny, 3. os. lm:",
+   "opcje": [
+    "<g>λυθήτωσαν</g>",
+    "<g>λυσάτωσαν</g>",
+    "<g>λυέτωσαν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Charakterystyka aorystu biernego rozkazu:",
+   "opcje": [
+    "-θη-",
+    "-σα-",
+    "-κα-"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W której formie -σα jest zamaskowane?",
+   "opcje": [
+    "<g>λῦσον</g>",
+    "<g>λύσατε</g>",
+    "<g>λῦσαι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz aorystu drugiego czynny od <g>λείπω</g>, 2. os. lp:",
+   "opcje": [
+    "<g>λίπε</g>",
+    "<g>λεῖπε</g>",
+    "<g>λῖπον</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz aorystu drugiego medialny od <g>λείπω</g>, 2. os. lp:",
+   "opcje": [
+    "<g>λιποῦ</g>",
+    "<g>λίπου</g>",
+    "<g>λίπε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz aorystu drugiego medialny, 2. os. lm:",
+   "opcje": [
+    "<g>λίπεσθε</g>",
+    "<g>λιποῦσθε</g>",
+    "<g>λίπετε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz aorystu drugiego ma końcówki jak:",
+   "opcje": [
+    "czas teraźniejszy rozkazu",
+    "aoryst pierwszy",
+    "aoryst bierny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Formy z nieregularnym akcentem:",
+   "opcje": [
+    "<g>εἰπέ, ἐλθέ</g>",
+    "<g>λῦε, λῦσον</g>",
+    "<g>ἴσθι, ἔστε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy tryb rozkazujący ma 1. osobę?",
+   "opcje": [
+    "nie, tylko 2. i 3.",
+    "tak",
+    "tylko w lm"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co wyraża rozkaz aorystu?",
+   "opcje": [
+    "czynność bez wskazania trwania",
+    "czynność trwającą",
+    "czynność przeszłą"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co wyraża rozkaz czasu teraźniejszego?",
+   "opcje": [
+    "czynność trwającą lub powtarzaną",
+    "czynność jednorazową",
+    "czynność przeszłą"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy w trybie rozkazującym jest augment?",
+   "opcje": [
+    "nie",
+    "tak",
+    "tylko w aoryście"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak wyraża się zakaz?",
+   "opcje": [
+    "μή + rozkaz czasu teraźniejszego lub aoryst łączący",
+    "οὐ + rozkaz",
+    "μή + aoryst rozkazu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co jest błędne jako zakaz?",
+   "opcje": [
+    "<g>μὴ λῦσον</g>",
+    "<g>μὴ λῦε</g>",
+    "<g>μὴ λύσῃς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz od <g>εἰμί</g>, 2. os. lp:",
+   "opcje": [
+    "<g>ἴσθι</g>",
+    "<g>ἔστω</g>",
+    "<g>ἔστε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz od <g>εἰμί</g>, 3. os. lp:",
+   "opcje": [
+    "<g>ἔστω</g>",
+    "<g>ἴσθι</g>",
+    "<g>ἔστωσαν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz od <g>εἰμί</g>, 2. os. lm:",
+   "opcje": [
+    "<g>ἔστε</g>",
+    "<g>ἴσθι</g>",
+    "<g>ἔστωσαν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz od <g>εἰμί</g>, 3. os. lm:",
+   "opcje": [
+    "<g>ἔστωσαν</g>",
+    "<g>ἔστε</g>",
+    "<g>ἔστω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὁ ἔχων ὦτα ἀκουέτω</g>?",
+   "opcje": [
+    "kto ma uszy, niech słucha",
+    "kto słucha, ma uszy",
+    "niech słyszą uszy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἁγιάζω</g>?",
+   "opcje": [
+    "uświęcam",
+    "siejem",
+    "zabijam"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀγρός</g>?",
+   "opcje": [
+    "pole",
+    "woda",
+    "światło"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>γῆ</g>?",
+   "opcje": [
+    "ziemia",
+    "niebo",
+    "woda"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego <g>γῆ</g> ma wszędzie okalający akcent?",
+   "opcje": [
+    "zaszła kontrakcja",
+    "jest krótkie",
+    "to wyjątek bez przyczyny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐλεέω</g>?",
+   "opcje": [
+    "okazuję miłosierdzie",
+    "uświęcam",
+    "jestem blisko"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐγγύς</g>?",
+   "opcje": [
+    "blisko",
+    "daleko",
+    "wewnątrz"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὕδωρ</g>?",
+   "opcje": [
+    "woda",
+    "światło",
+    "ciemność"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>φῶς</g>?",
+   "opcje": [
+    "światło",
+    "ciemność",
+    "ucho"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>σκότος</g>?",
+   "opcje": [
+    "ciemność",
+    "światło",
+    "oko"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>οὖς</g>?",
+   "opcje": [
+    "ucho",
+    "oko",
+    "ręka"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὀφθαλμός</g>?",
+   "opcje": [
+    "oko",
+    "ucho",
+    "noga"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὅστις</g>?",
+   "opcje": [
+    "ktokolwiek",
+    "który (zwykły)",
+    "kto? (pytajny)"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὅσος</g>?",
+   "opcje": [
+    "tak wielki jak, tylu ilu",
+    "jakikolwiek",
+    "żaden"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „rozwiąż!” (aoryst czynny, 2. os. lp).",
+   "odp": [
+    "λῦσον"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „niech będzie” (rozkaz od εἰμί, 3. os. lp).",
+   "odp": [
+    "ἔστω"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „bądź” (rozkaz od εἰμί, 2. os. lp).",
+   "odp": [
+    "ἴσθι"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „słuchajcie” (aoryst, 2. os. lm; ἀκούω).",
+   "odp": [
+    "ἀκούσατε"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj rozkazy czasu teraźniejszego czynne.",
+   "pary": [
+    [
+     "<g>λῦε</g>",
+     "2. lp"
+    ],
+    [
+     "<g>λυέτω</g>",
+     "3. lp"
+    ],
+    [
+     "<g>λύετε</g>",
+     "2. lm"
+    ],
+    [
+     "<g>λυέτωσαν</g>",
+     "3. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj rozkazy aorystu czynne.",
+   "pary": [
+    [
+     "<g>λῦσον</g>",
+     "2. lp"
+    ],
+    [
+     "<g>λυσάτω</g>",
+     "3. lp"
+    ],
+    [
+     "<g>λύσατε</g>",
+     "2. lm"
+    ],
+    [
+     "<g>λυσάτωσαν</g>",
+     "3. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj rozkazy aorystu bierne.",
+   "pary": [
+    [
+     "<g>λύθητι</g>",
+     "2. lp"
+    ],
+    [
+     "<g>λυθήτω</g>",
+     "3. lp"
+    ],
+    [
+     "<g>λύθητε</g>",
+     "2. lm"
+    ],
+    [
+     "<g>λυθήτωσαν</g>",
+     "3. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj rozkazy od εἰμί.",
+   "pary": [
+    [
+     "<g>ἴσθι</g>",
+     "2. lp"
+    ],
+    [
+     "<g>ἔστω</g>",
+     "3. lp"
+    ],
+    [
+     "<g>ἔστε</g>",
+     "2. lm"
+    ],
+    [
+     "<g>ἔστωσαν</g>",
+     "3. lm"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἁγιάζω</g>",
+   "uświęcam, poświęcam"
+  ],
+  [
+   "<g>ἀγρός, ὁ</g>",
+   "pole"
+  ],
+  [
+   "<g>γῆ, ἡ (ma wszędzie akcent okalający, bo zaszła kontrakcja)</g>",
+   "ziemia, kraj"
+  ],
+  [
+   "<g>ἐγγύς, przysł.</g>",
+   "blisko"
+  ],
+  [
+   "<g>ἐλεέω</g>",
+   "okazuję miłosierdzie, lituję się"
+  ],
+  [
+   "<g>ὅσος, η, ον, przym. względny</g>",
+   "tak wielki jak, tyle ile, tylu ilu"
+  ],
+  [
+   "<g>ὅστις, ἥτις, ὅτι (lm οἵτινες), zaimek względny nieokreślony (prawie tylko w mianowniku; bywa używany niemal jak zwykłe ὅς)</g>",
+   "ktokolwiek, którykolwiek, cokolwiek"
+  ],
+  [
+   "<g>οὖς, ὠτός, τό</g>",
+   "ucho"
+  ],
+  [
+   "<g>ὀφθαλμός, ὁ</g>",
+   "oko"
+  ],
+  [
+   "<g>σκότος, σκότους, τό</g>",
+   "ciemność"
+  ],
+  [
+   "<g>ὕδωρ, ὕδατος, τό</g>",
+   "woda"
+  ],
+  [
+   "<g>φῶς, φωτός, τό</g>",
+   "światło"
+  ]
+ ]
+}

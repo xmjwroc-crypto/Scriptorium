@@ -52,15 +52,16 @@ function shuffle<T>(a: T[]): T[] {
   return r;
 }
 
-const norm = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9ʼ'ʾʿ֐-׿]+/g, "");
+const norm = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/ς/g, "σ").replace(/[^a-z0-9ʼ'ʾʿ֐-׿Ͱ-Ͽ]+/g, "");
 
-/* Prosty, bezpieczny znacznik: <h>hebrajski</h> <i>kursywa</i> <b>pogrubienie</b> */
+/* Prosty, bezpieczny znacznik: <h>hebrajski</h> <g>grecki</g> <i>kursywa</i> <b>pogrubienie</b> */
 function Rich({ x }: { x: string }) {
-  const parts = x.split(/(<h>[\s\S]*?<\/h>|<i>[\s\S]*?<\/i>|<b>[\s\S]*?<\/b>)/);
+  const parts = x.split(/(<h>[\s\S]*?<\/h>|<g>[\s\S]*?<\/g>|<i>[\s\S]*?<\/i>|<b>[\s\S]*?<\/b>)/);
   return (
     <>
       {parts.map((p, i) => {
         if (p.startsWith("<h>")) return <span key={i} className="kurs-he" lang="he" dir="rtl">{p.slice(3, -4)}</span>;
+        if (p.startsWith("<g>")) return <span key={i} className="kurs-gr" lang="grc">{p.slice(3, -4)}</span>;
         if (p.startsWith("<i>")) return <i key={i}>{p.slice(3, -4)}</i>;
         if (p.startsWith("<b>")) return <b key={i}>{p.slice(3, -4)}</b>;
         return <span key={i}>{p}</span>;
@@ -189,7 +190,7 @@ function Cwiczenia({ l, onScore }: { l: Lekcja; onScore: (ok: number, z: number)
   return (
     <section className="kurs-cw">
       <h3>Ćwiczenia</h3>
-      <div className="kurs-red-note">Ćwiczenia poniżej zostały <b>dodane przez redakcję programu</b> — nie pochodzą z podręcznika Davidsona. Opierają się wyłącznie na materiale tej lekcji.</div>
+      <div className="kurs-red-note">Ćwiczenia poniżej zostały <b>dodane przez redakcję programu</b> — nie pochodzą z podręcznika. Opierają się wyłącznie na materiale tej lekcji.</div>
       {l.cwPodrecznik && <div className="kurs-cwp"><b>Ćwiczenie z podręcznika:</b> <Rich x={l.cwPodrecznik} /></div>}
       {l.karty && l.karty.length > 0 && (<><h4>Fiszki</h4><Fiszki karty={l.karty} /></>)}
       {z > 0 && <h4>Quiz</h4>}
@@ -314,7 +315,7 @@ export default function Kurs({ id }: { id: string }) {
               <p><b>Jak powstał ten kurs.</b> To polskie tłumaczenie podręcznika: {idx.zrodlo}. {idx.licencja}</p>
               <ul>
                 <li>Tekst lekcji to tłumaczenie z podręcznika; przy każdej lekcji podano paragraf i strony źródła.</li>
-                <li>Przycisk <b>„Skan strony”</b> pokazuje oryginalną stronę obok tłumaczenia. Hebrajskie tabele, paradygmaty i długie przypisy z listami odnośników zostawiono w skanie.</li>
+                <li>Przycisk <b>„Skan strony”</b> pokazuje oryginalną stronę obok tłumaczenia. Tabele, paradygmaty i długie przypisy z listami odnośników zostawiono w skanie.</li>
                 <li>Fragmenty <b>dodane przez redakcję</b> (uwagi, ćwiczenia, fiszki, quizy) mają osobne oznaczenie i nie pochodzą z podręcznika.</li>
                 <li>Gdy tekst budzi wątpliwość, rozstrzyga skan.</li>
               </ul>

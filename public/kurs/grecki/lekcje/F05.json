@@ -1,0 +1,997 @@
+{
+ "id": "F05",
+ "par": "Lekcja XXV",
+ "tytul": "Dalsze rzeczowniki trzeciej deklinacji. Przymiotniki trzeciej deklinacji na -ης, -ες",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XXV, s. 157–162",
+ "strony": [
+  167,
+  168,
+  169,
+  170,
+  171,
+  172
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "345. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἀληθής, ές, przym.</g>",
+     "prawdziwy"
+    ],
+    [
+     "<g>ἀνήρ, ἀνδρός, ὁ</g>",
+     "mąż, mężczyzna (ἀνήρ — mężczyzna w odróżnieniu od kobiet i dzieci; ἄνθρωπος — istota ludzka w odróżnieniu od innych istot)"
+    ],
+    [
+     "<g>ἀρχιερεύς, ἀρχιερέως, ὁ</g>",
+     "najwyższy kapłan"
+    ],
+    [
+     "<g>βασιλεύς, βασιλέως, ὁ</g>",
+     "król"
+    ],
+    [
+     "<g>γένος, γένους, τό</g>",
+     "ród, rodzaj"
+    ],
+    [
+     "<g>γραμματεύς, γραμματέως, ὁ</g>",
+     "uczony w Piśmie, pisarz"
+    ],
+    [
+     "<g>ἔθνος, ἔθνους, τό</g>",
+     "naród; lm τὰ ἔθνη — narody, poganie"
+    ],
+    [
+     "<g>ἱερεύς, ἱερέως, ὁ</g>",
+     "kapłan"
+    ],
+    [
+     "<g>μήτηρ, μητρός, ἡ</g>",
+     "matka"
+    ],
+    [
+     "<g>ὄρος, ὄρους, τό</g>",
+     "góra"
+    ],
+    [
+     "<g>πατήρ, πατρός, ὁ</g>",
+     "ojciec"
+    ],
+    [
+     "<g>πίστις, πίστεως, ἡ</g>",
+     "wiara"
+    ],
+    [
+     "<g>πλήρης, ες, przym.</g>",
+     "pełny"
+    ],
+    [
+     "<g>πόλις, πόλεως, ἡ</g>",
+     "miasto"
+    ],
+    [
+     "<g>χάρις, χάριτος, ἡ</g>",
+     "łaska"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XXV (s. 157).",
+   "s": 167
+  },
+  {
+   "t": "p",
+   "x": "<b>346.</b> Przed studiowaniem niniejszej lekcji uczeń powinien powtórzyć paradygmaty z lekcji XVII.",
+   "s": 167
+  },
+  {
+   "t": "p",
+   "x": "<b>347.</b> Deklinacja <g>χάρις, χάριτος, ἡ</g>, „łaska”, jest następująca:",
+   "s": 167
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "N. V.",
+     "<g>χάρις</g>",
+     "<g>χάριτες</g>"
+    ],
+    [
+     "G.",
+     "<g>χάριτος</g>",
+     "<g>χαρίτων</g>"
+    ],
+    [
+     "D.",
+     "<g>χάριτι</g>",
+     "<g>χάρισι(ν)</g>"
+    ],
+    [
+     "A.",
+     "<g>χάριν</g>",
+     "<g>χάριτας</g>"
+    ]
+   ],
+   "opis": "Deklinacja χάρις (s. 157).",
+   "s": 167
+  },
+  {
+   "t": "p",
+   "x": "<b>348.</b> Ten rzeczownik różni się od rzeczowników z §211 tym, że końcówką biernika liczby pojedynczej jest <g>-ν</g> zamiast <g>-α</g>. Końcowe <g>τ</g> tematu (<g>χαριτ-</g>) odpada przed <g>-ν</g>. Gdyby <g>χάρις</g> odmieniało się jak <g>ἐλπίς</g>, biernik liczby pojedynczej brzmiałby <g>χάριτα</g>.",
+   "s": 168
+  },
+  {
+   "t": "p",
+   "x": "<b>349.</b> Deklinacja <g>πόλις, πόλεως</g> (temat <g>πολι-</g>), <g>ἡ</g>, „miasto”, jest następująca:",
+   "s": 168
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>πόλις</g>",
+     "<g>πόλεις</g>"
+    ],
+    [
+     "G.",
+     "<g>πόλεως</g>",
+     "<g>πόλεων</g>"
+    ],
+    [
+     "D.",
+     "<g>πόλει</g>",
+     "<g>πόλεσι(ν)</g>"
+    ],
+    [
+     "A.",
+     "<g>πόλιν</g>",
+     "<g>πόλεις</g>"
+    ],
+    [
+     "V.",
+     "<g>πόλι</g>",
+     "<g>πόλεις</g>"
+    ]
+   ],
+   "opis": "Deklinacja πόλις (s. 158).",
+   "s": 168
+  },
+  {
+   "t": "p",
+   "x": "<b>350.</b> Końcowe <g>ι</g> tematu zmienia się w <g>ε</g> z wyjątkiem mianownika, biernika i wołacza liczby pojedynczej. <g>πόλει</g> w celowniku liczby pojedynczej jest ściągnięte z <g>πόλε-ι</g>, a <g>πόλεις</g> w mianowniku liczby mnogiej z <g>πόλε-ες</g>, zgodnie z regułami kontrakcji podanymi w lekcji XXIII. Biernik liczby mnogiej ma <g>-εις</g> zamiast <g>-εας</g> lub (jak wymagałyby reguły kontrakcji) <g>-ης</g>. Biernik liczby pojedynczej ma zamiast <g>-α</g> końcówkę <g>-ν</g>, która występuje w niektórych innych rzeczownikach trzeciej deklinacji, takich jak <g>χάρις</g>. Końcówką dopełniacza liczby pojedynczej jest <g>-ως</g> zamiast <g>-ος</g>. Akcent w dopełniaczu liczby pojedynczej i mnogiej tej klasy rzeczowników jest jedynym wyjątkiem od reguły, że jeśli ultima jest długa, antepenultima nie może być akcentowana (zob. §11).",
+   "s": 168
+  },
+  {
+   "t": "p",
+   "x": "<b>351.</b> Te rzeczowniki trzeciej deklinacji na <g>-ις</g> z dopełniaczem na <g>-εως</g>, których przykładem jest <g>πόλις</g>, tworzą bardzo ważną klasę rzeczowników w Nowym Testamencie. Rzeczowniki tej klasy odmieniają się jednakowo i wszystkie są rodzaju żeńskiego.",
+   "s": 168
+  },
+  {
+   "t": "p",
+   "x": "<b>352.</b> Deklinacja <g>γένος, γένους</g> (temat <g>γενεσ-</g>), <g>τό</g>, „ród”, jest następująca:",
+   "s": 169
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "N. A. V.",
+     "<g>γένος</g>",
+     "<g>γένη</g>"
+    ],
+    [
+     "G.",
+     "<g>γένους</g>",
+     "<g>γενῶν</g>"
+    ],
+    [
+     "D.",
+     "<g>γένει</g>",
+     "<g>γένεσι(ν)</g>"
+    ]
+   ],
+   "opis": "Deklinacja γένος (s. 159).",
+   "s": 169
+  },
+  {
+   "t": "p",
+   "x": "<b>353.</b> Końcowe <g>σ</g> tematu (<g>γενεσ-</g>) odpada z wyjątkiem mianownika liczby pojedynczej. Pozostałe wtedy na końcu tematu <g>ε</g> ściąga się z samogłoskami zwykłych końcówek trzeciej deklinacji zgodnie z regułami kontrakcji podanymi w lekcji XXIII.",
+   "s": 169
+  },
+  {
+   "t": "p",
+   "x": "<b>354.</b> Te rzeczowniki trzeciej deklinacji na <g>-ος, -ους</g> odmieniają się jednakowo i wszystkie są rodzaju nijakiego.",
+   "s": 169
+  },
+  {
+   "t": "p",
+   "x": "<b>355.</b> Deklinacja <g>βασιλεύς, βασιλέως</g> (temat <g>βασιλευ-</g>), <g>ὁ</g>, „król”, jest następująca:",
+   "s": 169
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>βασιλεύς</g>",
+     "<g>βασιλεῖς</g>"
+    ],
+    [
+     "G.",
+     "<g>βασιλέως</g>",
+     "<g>βασιλέων</g>"
+    ],
+    [
+     "D.",
+     "<g>βασιλεῖ</g>",
+     "<g>βασιλεῦσι(ν)</g>"
+    ],
+    [
+     "A.",
+     "<g>βασιλέα</g>",
+     "<g>βασιλεῖς</g>"
+    ],
+    [
+     "V.",
+     "<g>βασιλεῦ</g>",
+     "<g>βασιλεῖς</g>"
+    ]
+   ],
+   "opis": "Deklinacja βασιλεύς (s. 159).",
+   "s": 169
+  },
+  {
+   "t": "p",
+   "x": "<b>356.</b> Końcowe <g>υ</g> tematu odpada przed tymi końcówkami, które zaczynają się od samogłoski. Kontrakcja zachodzi w celowniku liczby pojedynczej i mianowniku liczby mnogiej. Dopełniacz liczby pojedynczej ma <g>-ως</g> zamiast <g>-ος</g> (porównaj <g>πόλις</g>). Ale biernik liczby pojedynczej ma końcówkę <g>-α</g>, nie <g>-ν</g>.",
+   "s": 169
+  },
+  {
+   "t": "p",
+   "x": "<b>357.</b> Te rzeczowniki na <g>-ευς, -εως</g> są rodzaju męskiego.",
+   "s": 169
+  },
+  {
+   "t": "p",
+   "x": "<b>358.</b> Zobacz deklinację <g>πατήρ</g> i <g>ἀνήρ</g> w §565.",
+   "s": 169
+  },
+  {
+   "t": "p",
+   "x": "<b>359.</b> Deklinacja innych rzeczowników trzeciej deklinacji nie sprawi trudności, gdy tylko znany jest dopełniacz liczby pojedynczej i rodzaj. Czasem kłopotliwy bywa tylko celownik liczby mnogiej, ale formy te można przynajmniej łatwo rozpoznać, gdy się pojawią.",
+   "s": 170
+  },
+  {
+   "t": "nagl",
+   "x": "Przymiotniki trzeciej deklinacji na -ης, -ες"
+  },
+  {
+   "t": "p",
+   "x": "<b>360.</b> Deklinacja <g>ἀληθής, ές</g> (temat <g>ἀληθεσ-</g>), „prawdziwy”, jest następująca:",
+   "s": 170
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "lp m. ż.",
+    "lp n.",
+    "lm m. ż.",
+    "lm n."
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>ἀληθής</g>",
+     "<g>ἀληθές</g>",
+     "<g>ἀληθεῖς</g>",
+     "<g>ἀληθῆ</g>"
+    ],
+    [
+     "G.",
+     "<g>ἀληθοῦς</g>",
+     "<g>ἀληθοῦς</g>",
+     "<g>ἀληθῶν</g>",
+     "<g>ἀληθῶν</g>"
+    ],
+    [
+     "D.",
+     "<g>ἀληθεῖ</g>",
+     "<g>ἀληθεῖ</g>",
+     "<g>ἀληθέσι(ν)</g>",
+     "<g>ἀληθέσι(ν)</g>"
+    ],
+    [
+     "A.",
+     "<g>ἀληθῆ</g>",
+     "<g>ἀληθές</g>",
+     "<g>ἀληθεῖς</g>",
+     "<g>ἀληθῆ</g>"
+    ],
+    [
+     "V.",
+     "<g>ἀληθές</g>",
+     "<g>ἀληθές</g>",
+     "<g>ἀληθεῖς</g>",
+     "<g>ἀληθῆ</g>"
+    ]
+   ],
+   "opis": "Deklinacja ἀληθής (s. 160). W liczbie mnogiej wołacz jest taki sam jak mianownik.",
+   "s": 170
+  },
+  {
+   "t": "p",
+   "x": "<b>361.</b> Końcowe <g>σ</g> tematu odpada w większości form, po czym zachodzi kontrakcja. Porównaj <g>πόλις</g>, <g>γένος</g> i <g>βασιλεύς</g>.",
+   "s": 170
+  },
+  {
+   "t": "p",
+   "x": "<b>362.</b> Jest to pierwszy dotąd poznany przymiotnik, który odmienia się według trzeciej deklinacji zarówno w rodzaju żeńskim, jak i w męskim i nijakim.",
+   "s": 170
+  },
+  {
+   "t": "nagl",
+   "x": "363. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 170
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>ἀληθῆ ἐστι τὰ λαλούμενα ὑπὸ τοῦ ἱερέως τούτου.</g>",
+    "2. <g>συνελθόντων τῶν ἀρχιερέων καὶ γραμματέων ἵνα ἀποκτείνωσι τὸν ἄνδρα τοῦτον, προσηύξαντο οἱ μαθηταὶ ἐν τῷ ἱερῷ.</g>",
+    "3. <g>ἀπεκρίθη ὁ βασιλεὺς ὁ ἀγαθὸς λέγων ὅτι οὐ θέλει ἀποκτεῖναι τοῦτον.</g>",
+    "4. <g>χάριτι δὲ ἐσώθησαν ἐκεῖνοι οἱ ἁμαρτωλοὶ καὶ ἠγέρθησαν ἐν δόξῃ.</g>",
+    "5. <g>τῇ γὰρ χάριτι σωζόμεθα διὰ πίστεως ἵνα δοξάζωμεν τὸν θεόν.</g>",
+    "6. <g>ἰδὼν τὸν πατέρα καὶ τὴν μητέρα αὐτοῦ ἐν τῇ πόλει ἔμεινεν σὺν αὐτοῖς.</g>",
+    "7. <g>εἰς τὰ ἔθνη ἀποστελεῖς τοὺς ἀποστόλους σου, ἵνα κηρύσσωσιν αὐτοῖς τὸ εὐαγγέλιον τῆς χάριτός σου.</g>",
+    "8. <g>ἀγαθὸς ἦν οὗτος ὁ ἀνὴρ καὶ πλήρης πνεύματος ἁγίου καὶ πίστεως.</g>",
+    "9. <g>ἰδόντες δὲ τὴν χάριν τοῦ θεοῦ παρεκάλεσαν τὰ ἔθνη μένειν ἐν τῇ χάριτι σὺν χαρᾷ καὶ ἐλπίδι.</g>",
+    "10. <g>καταβαινόντων δὲ αὐτῶν ἐκ τοῦ ὄρους ἐλάλει ταῦτα ὁ Ἰησοῦς.</g>",
+    "11. <g>ἀγαπήσωμεν τοὺς πατέρας καὶ τὰς μητέρας ἡμῶν, ἵνα τηρήσωμεν τὴν ἐντολὴν τοῦ θεοῦ.</g>",
+    "12. <g>τῶν ἀρχιερέων ἰδόντων τοὺς συνερχομένους εἰς τὸ ἀκούειν τοῦ ἀνδρὸς εἶπον πρὸς ἑαυτοὺς οἱ ἄρχοντες ὅτι δεῖ αὐτὸν ἀποθανεῖν.</g>",
+    "13. <g>οἱ βασιλεῖς οἱ πονηροὶ ἀπέκτειναν καὶ τοὺς ἄνδρας καὶ τὰ τέκνα.</g>",
+    "14. <g>ὁ δὲ θεὸς ἤγειρεν αὐτούς, ἵνα δοξάζωσιν αὐτὸν εἰς τὸν αἰῶνα.</g>",
+    "15. <g>ἐὰν μὴ χάριν ἔχωμεν καὶ πίστιν καὶ ἐλπίδα, οὐ μετανοήσουσι τὰ ἔθνη ἐπὶ τῷ λόγῳ ἡμῶν.</g>",
+    "16. <g>τοῖς ἀνδράσι τοῖς πεμφθεῖσιν ὑπὸ τοῦ βασιλέως προσηνέγκαμεν τὸν πατέρα καὶ τὴν μητέρα ἡμῶν.</g>",
+    "17. <g>ἐλθὼν πρὸς τὸν βασιλέα ταύτης τῆς χώρας παρεκάλεσας αὐτὸν μὴ ἀποκτεῖναι τὸν ἄνδρα τοῦτον.</g>",
+    "18. <g>εἰ ἀληθῆ ἐστι τὰ λεγόμενα ὑπὸ τῶν ἀκολουθησάντων τῷ ἀνδρὶ ἐν τῇ Γαλιλαίᾳ ἀποκτενοῦσιν αὐτὸν οἱ ἀρχιερεῖς.</g>",
+    "19. <g>διὰ πίστεως σώσει τοὺς πιστεύοντας εἰς τὸ ὄνομα αὐτοῦ.</g>",
+    "20. <g>ἐδέξαντο δὲ καὶ τὰ ἔθνη τὸ ῥῆμα τοῦ Ἰησοῦ τὸ ἀληθές.</g>"
+   ],
+   "s": 171
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 171
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. This is the race that killed those who believe on Jesus.",
+    "2. When the scribes had entered into that city, the disciples went away to the mountains.",
+    "3. We saw that the word which was being spoken by the man was true.",
+    "4. When the Lord had said this to the chief priests, the ruler marvelled.",
+    "5. The father of him who killed the men will kill also the children.",
+    "6. God will raise up from the dead those who have been saved by His grace.",
+    "7. Ye shall be saved by God through faith.",
+    "8. On account of the faith of the fathers and of the mothers the children will die in the evil city.",
+    "9. The city being itself full of sin has also a wicked king.",
+    "10. If we enter into those cities having our hearts full of grace and faith and hope, those who repent at our word will see the King in His glory.",
+    "11. Jesus said to the scribes who were following that He was going into the holy city.",
+    "12. If we love the brethren we shall bless also the One who sent them into the nations.",
+    "13. The king said to my father that the chief priests and Pharisees wished to kill those who were following Jesus.",
+    "14. While Jesus was speaking these things in that wicked city, the chief priests were gathering together the soldiers in order that they might kill Him.",
+    "15. Those who have not the grace of God in their hearts have neither life nor hope.",
+    "16. If ye go into those cities and villages, ye shall see the king who killed your fathers and your mothers."
+   ],
+   "s": 171
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest biernik lp od <g>χάρις</g>?",
+   "opcje": [
+    "<g>χάριν</g>",
+    "<g>χάριτα</g>",
+    "<g>χάρις</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego biernik to <g>χάριν</g>, a nie <g>χάριτα</g>?",
+   "opcje": [
+    "końcowe τ tematu odpada przed -ν",
+    "bo to rodzaj nijaki",
+    "bo to liczba mnoga"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lp od <g>χάρις</g>:",
+   "opcje": [
+    "<g>χάριτος</g>",
+    "<g>χάρεως</g>",
+    "<g>χάρους</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Celownik lm od <g>χάρις</g>:",
+   "opcje": [
+    "<g>χάρισι(ν)</g>",
+    "<g>χάριτες</g>",
+    "<g>χαρίτων</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lm od <g>χάρις</g>:",
+   "opcje": [
+    "<g>χαρίτων</g>",
+    "<g>χάριτος</g>",
+    "<g>χάρισι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lp od <g>πόλις</g>:",
+   "opcje": [
+    "<g>πόλεως</g>",
+    "<g>πόλιτος</g>",
+    "<g>πόλους</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Celownik lp od <g>πόλις</g>:",
+   "opcje": [
+    "<g>πόλει</g>",
+    "<g>πόλι</g>",
+    "<g>πόλεσι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Biernik lp od <g>πόλις</g>:",
+   "opcje": [
+    "<g>πόλιν</g>",
+    "<g>πόλεα</g>",
+    "<g>πόλεις</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Mianownik lm od <g>πόλις</g>:",
+   "opcje": [
+    "<g>πόλεις</g>",
+    "<g>πόλιες</g>",
+    "<g>πόλης</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lm od <g>πόλις</g>:",
+   "opcje": [
+    "<g>πόλεων</g>",
+    "<g>πόλιων</g>",
+    "<g>πόλων</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Wołacz lp od <g>πόλις</g>:",
+   "opcje": [
+    "<g>πόλι</g>",
+    "<g>πόλις</g>",
+    "<g>πόλε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakiego rodzaju są rzeczowniki jak <g>πόλις, πόλεως</g>?",
+   "opcje": [
+    "żeńskiego",
+    "męskiego",
+    "nijakiego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakiego rodzaju są rzeczowniki jak <g>γένος, γένους</g>?",
+   "opcje": [
+    "nijakiego",
+    "męskiego",
+    "żeńskiego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakiego rodzaju są rzeczowniki jak <g>βασιλεύς, βασιλέως</g>?",
+   "opcje": [
+    "męskiego",
+    "żeńskiego",
+    "nijakiego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Temat rzeczownika <g>γένος</g>:",
+   "opcje": [
+    "<g>γενεσ-</g>",
+    "<g>γενο-</g>",
+    "<g>γεν-</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lp od <g>γένος</g>:",
+   "opcje": [
+    "<g>γένους</g>",
+    "<g>γένεως</g>",
+    "<g>γένοςος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Mianownik lm od <g>γένος</g>:",
+   "opcje": [
+    "<g>γένη</g>",
+    "<g>γένεις</g>",
+    "<g>γένοι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lm od <g>γένος</g>:",
+   "opcje": [
+    "<g>γενῶν</g>",
+    "<g>γένων</g>",
+    "<g>γενέων</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Celownik lm od <g>γένος</g>:",
+   "opcje": [
+    "<g>γένεσι(ν)</g>",
+    "<g>γένοις</g>",
+    "<g>γένεσσι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lp od <g>βασιλεύς</g>:",
+   "opcje": [
+    "<g>βασιλέως</g>",
+    "<g>βασιλεῦς</g>",
+    "<g>βασιλέος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Biernik lp od <g>βασιλεύς</g>:",
+   "opcje": [
+    "<g>βασιλέα</g>",
+    "<g>βασιλέν</g>",
+    "<g>βασιλεῦ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Wołacz lp od <g>βασιλεύς</g>:",
+   "opcje": [
+    "<g>βασιλεῦ</g>",
+    "<g>βασιλεῖ</g>",
+    "<g>βασιλεύς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Mianownik lm od <g>βασιλεύς</g>:",
+   "opcje": [
+    "<g>βασιλεῖς</g>",
+    "<g>βασιλέες</g>",
+    "<g>βασιλεῦς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Celownik lm od <g>βασιλεύς</g>:",
+   "opcje": [
+    "<g>βασιλεῦσι(ν)</g>",
+    "<g>βασιλέσι(ν)</g>",
+    "<g>βασιλεῖς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Celownik lp od <g>βασιλεύς</g>:",
+   "opcje": [
+    "<g>βασιλεῖ</g>",
+    "<g>βασιλέι</g>",
+    "<g>βασιλεῦ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀνήρ</g>?",
+   "opcje": [
+    "mężczyzna, mąż",
+    "istota ludzka",
+    "król"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἔθνος</g>?",
+   "opcje": [
+    "naród",
+    "góra",
+    "ród"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>τὰ ἔθνη</g>?",
+   "opcje": [
+    "narody, poganie",
+    "góry",
+    "miasta"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὄρος</g>?",
+   "opcje": [
+    "góra",
+    "miasto",
+    "król"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>πατήρ</g>?",
+   "opcje": [
+    "ojciec",
+    "matka",
+    "król"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>γραμματεύς</g>?",
+   "opcje": [
+    "uczony w Piśmie",
+    "kapłan",
+    "król"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>πλήρης</g>?",
+   "opcje": [
+    "pełny",
+    "prawdziwy",
+    "dobry"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀληθής</g>?",
+   "opcje": [
+    "prawdziwy",
+    "pełny",
+    "święty"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lp (m. ż.) od <g>ἀληθής</g>:",
+   "opcje": [
+    "<g>ἀληθοῦς</g>",
+    "<g>ἀληθέος</g>",
+    "<g>ἀληθῆς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Mianownik lp n. od <g>ἀληθής</g>:",
+   "opcje": [
+    "<g>ἀληθές</g>",
+    "<g>ἀληθής</g>",
+    "<g>ἀληθῆ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Mianownik lm n. od <g>ἀληθής</g>:",
+   "opcje": [
+    "<g>ἀληθῆ</g>",
+    "<g>ἀληθεῖς</g>",
+    "<g>ἀληθές</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Mianownik lm m. ż. od <g>ἀληθής</g>:",
+   "opcje": [
+    "<g>ἀληθεῖς</g>",
+    "<g>ἀληθῆ</g>",
+    "<g>ἀληθές</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Celownik lp od <g>ἀληθής</g>:",
+   "opcje": [
+    "<g>ἀληθεῖ</g>",
+    "<g>ἀληθοῦς</g>",
+    "<g>ἀληθῆ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego przymiotnik <g>ἀληθής</g> jest szczególny?",
+   "opcje": [
+    "jako pierwszy odmienia się według III deklinacji we wszystkich rodzajach",
+    "jest nieodmienny",
+    "ma tylko liczbę mnogą"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „łaska” (mianownik lp).",
+   "odp": [
+    "χάρις"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „króla” (biernik lp).",
+   "odp": [
+    "βασιλέα"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „miasta” (dopełniacz lp).",
+   "odp": [
+    "πόλεως"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „narody” (mianownik lm).",
+   "odp": [
+    "ἔθνη"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj rzeczownik do rodzaju.",
+   "pary": [
+    [
+     "<g>πόλις</g>",
+     "żeński"
+    ],
+    [
+     "<g>γένος</g>",
+     "nijaki"
+    ],
+    [
+     "<g>βασιλεύς</g>",
+     "męski"
+    ],
+    [
+     "<g>χάρις</g>",
+     "żeński"
+    ],
+    [
+     "<g>ὄρος</g>",
+     "nijaki"
+    ],
+    [
+     "<g>ἀρχιερεύς</g>",
+     "męski"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy od πόλις.",
+   "pary": [
+    [
+     "<g>πόλεως</g>",
+     "dopełniacz lp"
+    ],
+    [
+     "<g>πόλει</g>",
+     "celownik lp"
+    ],
+    [
+     "<g>πόλιν</g>",
+     "biernik lp"
+    ],
+    [
+     "<g>πόλεις</g>",
+     "mianownik lm"
+    ],
+    [
+     "<g>πόλεων</g>",
+     "dopełniacz lm"
+    ],
+    [
+     "<g>πόλεσι(ν)</g>",
+     "celownik lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj wyrazy.",
+   "pary": [
+    [
+     "<g>ἱερεύς</g>",
+     "kapłan"
+    ],
+    [
+     "<g>μήτηρ</g>",
+     "matka"
+    ],
+    [
+     "<g>πίστις</g>",
+     "wiara"
+    ],
+    [
+     "<g>ἀρχιερεύς</g>",
+     "najwyższy kapłan"
+    ],
+    [
+     "<g>ἄνθρωπος</g>",
+     "istota ludzka"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἀληθής, ές, przym.</g>",
+   "prawdziwy"
+  ],
+  [
+   "<g>ἀνήρ, ἀνδρός, ὁ</g>",
+   "mąż, mężczyzna (ἀνήρ — mężczyzna w odróżnieniu od kobiet i dzieci; ἄνθρωπος — istota ludzka w odróżnieniu od innych istot)"
+  ],
+  [
+   "<g>ἀρχιερεύς, ἀρχιερέως, ὁ</g>",
+   "najwyższy kapłan"
+  ],
+  [
+   "<g>βασιλεύς, βασιλέως, ὁ</g>",
+   "król"
+  ],
+  [
+   "<g>γένος, γένους, τό</g>",
+   "ród, rodzaj"
+  ],
+  [
+   "<g>γραμματεύς, γραμματέως, ὁ</g>",
+   "uczony w Piśmie, pisarz"
+  ],
+  [
+   "<g>ἔθνος, ἔθνους, τό</g>",
+   "naród; lm τὰ ἔθνη — narody, poganie"
+  ],
+  [
+   "<g>ἱερεύς, ἱερέως, ὁ</g>",
+   "kapłan"
+  ],
+  [
+   "<g>μήτηρ, μητρός, ἡ</g>",
+   "matka"
+  ],
+  [
+   "<g>ὄρος, ὄρους, τό</g>",
+   "góra"
+  ],
+  [
+   "<g>πατήρ, πατρός, ὁ</g>",
+   "ojciec"
+  ],
+  [
+   "<g>πίστις, πίστεως, ἡ</g>",
+   "wiara"
+  ],
+  [
+   "<g>πλήρης, ες, przym.</g>",
+   "pełny"
+  ],
+  [
+   "<g>πόλις, πόλεως, ἡ</g>",
+   "miasto"
+  ],
+  [
+   "<g>χάρις, χάριτος, ἡ</g>",
+   "łaska"
+  ]
+ ]
+}

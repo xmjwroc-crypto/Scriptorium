@@ -1,0 +1,813 @@
+{
+ "id": "E04",
+ "par": "Lekcja XX",
+ "tytul": "Imiesłów aorystu bierny. Genetivus absolutus",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XX, s. 121–127",
+ "strony": [
+  131,
+  132,
+  133,
+  134,
+  135,
+  136,
+  137
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "258. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>γραφείς</g>",
+     "napisany; imiesłów aor. 2 bierny od γράφω (odmienia się jak imiesłów aor. 1 bierny)"
+    ],
+    [
+     "<g>ἐκεῖ, przysł.</g>",
+     "tam"
+    ],
+    [
+     "<g>εὐθέως lub εὐθύς, przysł.</g>",
+     "natychmiast"
+    ],
+    [
+     "<g>ἱμάτιον, τό</g>",
+     "szata"
+    ],
+    [
+     "<g>οἰκία, ἡ</g>",
+     "dom (synonim οἶκος)"
+    ],
+    [
+     "<g>παιδίον, τό</g>",
+     "dziecko (małe)"
+    ],
+    [
+     "<g>συναγωγή, ἡ</g>",
+     "synagoga"
+    ],
+    [
+     "<g>στρατιώτης, ου, ὁ</g>",
+     "żołnierz"
+    ],
+    [
+     "<g>φυλακή, ἡ</g>",
+     "straż, więzienie"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XX (s. 121).",
+   "s": 131
+  },
+  {
+   "t": "p",
+   "x": "<b>259.</b> Deklinacja <g>λυθείς, λυθεῖσα, λυθέν</g>, „rozwiązany (po rozwiązaniu)”, imiesłowu aorystu strony biernej od <g>λύω</g>, jest następująca:",
+   "s": 131
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Rodzaj męski",
+    "Rodzaj żeński",
+    "Rodzaj nijaki"
+   ],
+   "w": [
+    [
+     "lp N.V.",
+     "<g>λυθείς</g>",
+     "<g>λυθεῖσα</g>",
+     "<g>λυθέν</g>"
+    ],
+    [
+     "G.",
+     "<g>λυθέντος</g>",
+     "<g>λυθείσης</g>",
+     "<g>λυθέντος</g>"
+    ],
+    [
+     "D.",
+     "<g>λυθέντι</g>",
+     "<g>λυθείσῃ</g>",
+     "<g>λυθέντι</g>"
+    ],
+    [
+     "A.",
+     "<g>λυθέντα</g>",
+     "<g>λυθεῖσαν</g>",
+     "<g>λυθέν</g>"
+    ],
+    [
+     "lm N.V.",
+     "<g>λυθέντες</g>",
+     "<g>λυθεῖσαι</g>",
+     "<g>λυθέντα</g>"
+    ],
+    [
+     "G.",
+     "<g>λυθέντων</g>",
+     "<g>λυθεισῶν</g>",
+     "<g>λυθέντων</g>"
+    ],
+    [
+     "D.",
+     "<g>λυθεῖσι(ν)</g>",
+     "<g>λυθείσαις</g>",
+     "<g>λυθεῖσι(ν)</g>"
+    ],
+    [
+     "A.",
+     "<g>λυθέντας</g>",
+     "<g>λυθείσας</g>",
+     "<g>λυθέντα</g>"
+    ]
+   ],
+   "opis": "Imiesłów aorystu bierny od λύω (s. 121).",
+   "s": 131
+  },
+  {
+   "t": "p",
+   "x": "<b>260.</b> Podobnie jak imiesłów czasu teraźniejszego czynny i imiesłów aorystu czynny, imiesłów aorystu bierny odmienia się według deklinacji trzeciej w rodzaju męskim i nijakim, a według pierwszej w żeńskim.",
+   "s": 132
+  },
+  {
+   "t": "p",
+   "x": "<b>261.</b> Charakterystyczne <g>-θε</g>, które, jak pamiętamy, jest znakiem systemu aorystu biernego (szóstej z części głównych), występuje we wszystkich formach. To <g>-θε</g>, jak w reszcie systemu aorystu biernego, dodaje się do tematu czasownika.",
+   "s": 132
+  },
+  {
+   "t": "p",
+   "x": "<b>262.</b> Augment trzeba oczywiście odrzucić (z szóstej z części głównych), zanim będzie można utworzyć imiesłów aorystu bierny. Porównajmy §§251, 252.",
+   "s": 132
+  },
+  {
+   "t": "p",
+   "x": "<b>263.</b> Imiesłów aorystu bierny ma nieregularny akcent: akcent w mianowniku liczby pojedynczej rodzaju męskiego nie jest recesywny. W pozostałych formach deklinacji stosuje się regułę akcentu rzeczowników, z wyjątkiem oczywiście dopełniacza liczby mnogiej rodzaju żeńskiego, gdzie wchodzą w grę §§51, 228.",
+   "s": 132
+  },
+  {
+   "t": "p",
+   "x": "<b>264.</b> Podobnie jak inne imiesłowy aorystu, imiesłów aorystu bierny oznacza czynność poprzedzającą czas czasownika głównego; stosuje się do niego także wszystko, co powiedziano o użyciu imiesłowu przydawkowym i rzeczownikowym.",
+   "s": 132
+  },
+  {
+   "t": "p",
+   "x": "Przykłady:",
+   "s": 132
+  },
+  {
+   "t": "lista",
+   "x": [
+    "(1) <g>ἐκβληθέντα τὰ δαιμόνια ὑπὸ τοῦ κυρίου ἀπῆλθεν εἰς τὴν θάλασσαν</g>, „demony, wyrzucone przez Pana, odeszły do morza”, albo „gdy (lub po tym, jak) demony zostały wyrzucone przez Pana, odeszły do morza”.",
+    "(2) <g>ἐγερθέντι ἐκ νεκρῶν προσῆλθον αὐτῷ</g>, „przyszli do Niego, gdy został wskrzeszony z martwych”.",
+    "(3) <g>οἱ διδαχθέντες ὑπὸ τοῦ ἀποστόλου ἦλθον εἰς τὸν οἶκον</g>, „ci-nauczeni-przez-apostoła ludzie przyszli do domu”, albo „ludzie (ci, tamci), którzy zostali nauczeni przez apostoła, przyszli do domu”."
+   ],
+   "s": 132
+  },
+  {
+   "t": "p",
+   "x": "<b>265.</b> Następujące zestawienie posłuży do powtórzenia tego, czego dotychczas nauczyliśmy się o imiesłowach:",
+   "s": 133
+  },
+  {
+   "t": "p",
+   "x": "<b>I. Imiesłowy</b>",
+   "s": 133
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Czas",
+    "Strona",
+    "Imiesłów",
+    "Znaczenie"
+   ],
+   "w": [
+    [
+     "czas teraźniejszy",
+     "czynna",
+     "<g>λύων</g>",
+     "rozwiązujący"
+    ],
+    [
+     "",
+     "medialna",
+     "<g>λυόμενος</g>",
+     "rozwiązujący dla siebie"
+    ],
+    [
+     "",
+     "bierna",
+     "<g>λυόμενος</g>",
+     "będący rozwiązywanym"
+    ],
+    [
+     "aoryst",
+     "czynna",
+     "<g>λύσας</g>",
+     "rozwiązawszy"
+    ],
+    [
+     "",
+     "medialna",
+     "<g>λυσάμενος</g>",
+     "rozwiązawszy dla siebie"
+    ],
+    [
+     "",
+     "bierna",
+     "<g>λυθείς</g>",
+     "będąc rozwiązanym (rozwiązany)"
+    ]
+   ],
+   "opis": "Imiesłowy — zestawienie (s. 123).",
+   "s": 133
+  },
+  {
+   "t": "p",
+   "x": "<b>II. Rodzajnik z imiesłowem</b>",
+   "s": 133
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Czas",
+    "Strona",
+    "Forma",
+    "Możliwe przekłady"
+   ],
+   "w": [
+    [
+     "czas teraźniejszy",
+     "czynna",
+     "<g>ὁ λύων</g>",
+     "człowiek, który rozwiązuje; ten, kto rozwiązuje"
+    ],
+    [
+     "",
+     "medialna",
+     "<g>ὁ λυόμενος</g>",
+     "człowiek, który rozwiązuje dla siebie; ten, kto rozwiązuje dla siebie"
+    ],
+    [
+     "",
+     "bierna",
+     "<g>ὁ λυόμενος</g>",
+     "człowiek, który jest rozwiązywany; ten, kto jest rozwiązywany"
+    ],
+    [
+     "aoryst",
+     "czynna",
+     "<g>ὁ λύσας</g>",
+     "człowiek, który (był) rozwiązał; ten, kto rozwiązał"
+    ],
+    [
+     "",
+     "medialna",
+     "<g>ὁ λυσάμενος</g>",
+     "człowiek, który (był) rozwiązał dla siebie; ten, kto rozwiązał dla siebie"
+    ],
+    [
+     "",
+     "bierna",
+     "<g>ὁ λυθείς</g>",
+     "człowiek, który został rozwiązany; ten, kto został rozwiązany"
+    ]
+   ],
+   "opis": "Rodzajnik z imiesłowem — zestawienie (s. 123–124).",
+   "s": 133
+  },
+  {
+   "t": "nagl",
+   "x": "266. Genetivus absolutus"
+  },
+  {
+   "t": "p",
+   "x": "Rzeczownik lub zaimek z imiesłowem często stoi poza związkiem z resztą zdania w konstrukcji zwanej <i>genetivus absolutus</i> (dopełniaczem absolutnym).",
+   "s": 134
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>εἰπόντων ταῦτα τῶν ἀποστόλων οἱ μαθηταὶ ἀπῆλθον</g>, „apostołowie, powiedziawszy to, uczniowie odeszli”. Tu <g>εἰπόντων</g> i <g>τῶν ἀποστόλων</g> stoją w dopełniaczu absolutnym. <g>ἀποστόλων</g> nie jest podmiotem żadnego czasownika (podmiotem jedynego czasownika skończonego w zdaniu jest <g>μαθηταί</g>) ani nie ma żadnego innego związku ze szkieletem zdania. Jest więc <i>absolutne</i> (słowo to znaczy „uwolnione”, „oddzielone”). W przekładzie angielskim <i>the apostles having said</i> stoi w przypadku absolutnym, który w gramatyce angielskiej nazywa się <i>nominativus absolutus</i>. Ale ten nominativus absolutus jest w angielskim znacznie rzadszy niż genetivus absolutus w grece.",
+   "s": 134
+  },
+  {
+   "t": "p",
+   "x": "Zwykle więc lepiej jest tłumaczyć grecki dopełniacz absolutny zdaniem, rezygnując z jakiejkolwiek próby „dosłownego” przekładu. Na przykład zamiast „dosłownego” przekładu właśnie podanego zdania lepiej byłoby przetłumaczyć „gdy (lub po tym, jak) apostołowie powiedzieli to, uczniowie odeszli”. Oczywiście wszystko, co już powiedziano o czasie imiesłowu, stosuje się do imiesłowu w dopełniaczu absolutnym, tak samo jak w innych konstrukcjach.",
+   "s": 135
+  },
+  {
+   "t": "p",
+   "x": "Należy zauważyć, że dopełniacza absolutnego używa się tylko wtedy, gdy rzeczownik lub zaimek idący z imiesłowem jest inny niż podmiot czasownika skończonego. Tak więc w zdaniu <g>εἰπόντες ταῦτα οἱ ἀπόστολοι ἀπῆλθον</g>, „apostołowie, powiedziawszy to, odeszli”, albo „gdy apostołowie powiedzieli to, odeszli”, słowo <g>ἀπόστολοι</g> ma w zdaniu swoją konstrukcję; jest podmiotem czasownika głównego <g>ἀπῆλθον</g>. Nie jest więc „absolutne”. Ale w poprzednim przykładzie to nie apostołowie, lecz ktoś inny jest przedstawiony jako wykonujący czynność oznaczoną przez czasownik główny. Dlatego w tamtym przykładzie <g>ἀποστόλων</g> nie jest podmiotem zdania, lecz dopełniaczem absolutnym.",
+   "s": 135
+  },
+  {
+   "t": "p",
+   "x": "(2) <g>λέγοντος αὐτοῦ ταῦτα οἱ μαθηταὶ ἀπῆλθον</g>, „gdy mówił to, uczniowie odeszli”. Porównajmy <g>λέγων ταῦτα ἀπῆλθεν</g>, „gdy mówił to, odszedł” albo „odszedł, mówiąc to”.",
+   "s": 135
+  },
+  {
+   "t": "p",
+   "x": "(3) <g>τῶν μαθητῶν διδαχθέντων ὑπὸ τοῦ κυρίου ἐξῆλθον εἰς τὴν ἔρημον οἱ δοῦλοι</g>, „gdy uczniowie zostali nauczeni przez Pana, słudzy wyszli na pustynię”. Porównajmy <g>οἱ μαθηταὶ διδαχθέντες ὑπὸ τοῦ κυρίου ἐξῆλθον εἰς τὴν ἔρημον</g>, „gdy uczniowie zostali nauczeni przez Pana, wyszli na pustynię”.",
+   "s": 135
+  },
+  {
+   "t": "nagl",
+   "x": "267. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 136
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>πορευθέντος τοῦ ἄρχοντος πρὸς τὸν κύριον οἱ δοῦλοι εἶπον ταῦτα τοῖς μαθηταῖς.</g>",
+    "2. <g>πορευθεὶς πρὸς αὐτοὺς ὁ ἄρχων ἐπίστευσεν εἰς τὸν κύριον.</g>",
+    "3. <g>πιστευσάντων ὑμῶν εἰς τὸν κύριον εὐθὺς ἐπίστευσε καὶ ὁ ἄρχων.</g>",
+    "4. <g>εἰσελθόντος εἰς τὴν οἰκίαν τοῦ ἐγερθέντος ὑπὸ τοῦ κυρίου οἱ μαθηταὶ ἐθαύμασαν.</g>",
+    "5. <g>ἐκβληθέντος αὐτοῦ ἐκ τῆς συναγωγῆς συνήχθησαν οἱ ἄρχοντες.</g>",
+    "6. <g>ἐκβληθέντα ἐκ τῆς συναγωγῆς ἐδίδαξεν αὐτὸν ὁ κύριος.</g>",
+    "7. <g>εἰπόντος ταῦτα τοῦ πνεύματος τοῦ ἁγίου οἱ μαθηταὶ ἐκήρυξαν τὸν λόγον τοῦ θεοῦ.</g>",
+    "8. <g>τοῖς θεραπευθεῖσιν ὑπ' αὐτοῦ εἴπετε ῥήματα ἐλπίδος καὶ ζωῆς.</g>",
+    "9. <g>ἐλθόντος τούτου εἰς τὴν οἰκίαν αὐτοῦ εὐθέως εἴπομεν τοῖς ἄλλοις τὰ ῥήματα τὰ παραλημφθέντα ἀπὸ τοῦ κυρίου.</g>",
+    "10. <g>βληθέντες εἰς φυλακὴν διὰ τὸ εὐαγγέλιον τὸ κηρυχθὲν αὐτοῖς ὑπὸ τοῦ ἀποστόλου ἐδόξασαν ἐκεῖ τὸν σώσαντα αὐτούς.</g>",
+    "11. <g>ἀναληφθέντος αὐτοῦ εἰς οὐρανὸν εἰσῆλθον οἱ μαθηταὶ εἰς τὴν οἰκίαν αὐτῶν.</g>",
+    "12. <g>ἐδέξασθε τοὺς ἐκβληθέντας ἐκ τῆς συναγωγῆς καὶ τὰς δεξαμένας αὐτοὺς εἰς τὰς οἰκίας αὐτῶν.</g>",
+    "13. <g>αὗταί εἰσιν αἱ διωχθεῖσαι καὶ ἔτι διωκόμεναι ὑπὸ τῶν ἀρχόντων.</g>",
+    "14. <g>αὕτη ἐστὶν ἡ ἐλπὶς ἡ κηρυχθεῖσα ἐν τῷ κόσμῳ ὑπὸ τῶν ἰδόντων τὸν κύριον.</g>",
+    "15. <g>τῶν στρατιωτῶν διωξάντων ἡμᾶς εἰς τὴν οἰκίαν ἐδέξαντο ἡμᾶς οἱ ὄντες ἐκεῖ.</g>",
+    "16. <g>διωχθέντας ἡμᾶς ὑπὸ τῶν στρατιωτῶν ἐδέξαντο οἱ ὄντες ἐν τῇ οἰκίᾳ.</g>",
+    "17. <g>εἰσερχομένῳ σοι εἰς τὴν οἰκίαν προσῆλθον οἱ ἄρχοντες, εἰσελθόντα¹ δὲ ἐξέβαλον.</g>",
+    "18. <g>ταῦτα μὲν εἶπον αὐτοῖς προσφέρουσι τὰ παιδία τῷ κυρίῳ, ἐκεῖνα δὲ προσενεγκοῦσιν.</g>",
+    "19. <g>πορευομένου μὲν τοῦ κυρίου μετὰ τῶν μαθητῶν αὐτοῦ ἔλεγον οἱ ἀπόστολοι ταῦτα, ἐλθόντος δὲ εἰς τὴν οἰκίαν ἐκεῖνα.</g>",
+    "20. <g>ταῦτα εἶπον ὑμῖν ἔτι οὖσιν μετ' ἐμοῦ.</g>"
+   ],
+   "s": 136
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Jaki rzeczownik lub zaimek należy naturalnie dopowiedzieć jako ten, z którym zgadza się <g>εἰσελθόντα</g>?",
+   "s": 136
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 136
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. When the soldiers had taken the garments from the children, the disciples were cast out of the house.",
+    "2. When the disciples had been cast out of the synagogue, they came to us.",
+    "3. While we were coming into our house, the Lord said these things to the rulers.",
+    "4. The Lord said those things to you both while ye were with Him in the way and after ye had come to the ruler.",
+    "5. Those who had heard the apostle saying these things saw the house which had been destroyed by the soldiers.",
+    "6. When the rulers had heard the things which were being said by the Lord, they persecuted the disciples.",
+    "7. While the disciples were being persecuted by the rulers, the apostles were going into another house.",
+    "8. Those who went into the house of the ruler were my brothers.",
+    "9. When our names have been written into the book of life, we shall see the Lord.",
+    "10. Having been brought to the Lord by these disciples we see Him for ever.",
+    "11. These are the rulers who have become disciples of Thee.",
+    "12. When the apostle had been cast into prison, the disciples who had heard these things went away into another place.",
+    "13. After those women had been cast into prison, we went away into the desert.",
+    "14. When those who had been cast into prison had seen the man who had been raised up, they marvelled and believed on the Lord.",
+    "15. When the disciples had led to the Lord those who had been persecuted on account of Him, those servants came to us bringing good gifts.",
+    "16. Those who have not received this hope from God will not enter into the kingdom of heaven."
+   ],
+   "s": 137
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Co charakteryzuje imiesłów aorystu biernego?",
+   "opcje": [
+    "<g>-θε-</g>",
+    "<g>-σα-</g>",
+    "<g>-ομεν-</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Według jakich deklinacji odmienia się <g>λυθείς</g>?",
+   "opcje": [
+    "m. i n. — III, ż. — I",
+    "wszystkie — II",
+    "wszystkie — III"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest mianownik lp m. imiesłowu aorystu biernego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λυθείς</g>",
+    "<g>ἐλύθην</g>",
+    "<g>λυθείσα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest dopełniacz lp m. od <g>λυθείς</g>?",
+   "opcje": [
+    "<g>λυθέντος</g>",
+    "<g>λυθείσης</g>",
+    "<g>λυθεῖσι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest mianownik lp r. żeńskiego od <g>λυθείς</g>?",
+   "opcje": [
+    "<g>λυθεῖσα</g>",
+    "<g>λυθείσα</g>",
+    "<g>λυθέν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest dopełniacz lp r. żeńskiego od <g>λυθείς</g>?",
+   "opcje": [
+    "<g>λυθείσης</g>",
+    "<g>λυθέντος</g>",
+    "<g>λυθείσῃ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest mianownik lp r. nijakiego od <g>λυθείς</g>?",
+   "opcje": [
+    "<g>λυθέν</g>",
+    "<g>λυθείς</g>",
+    "<g>λυθέντα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest mianownik lm m. od <g>λυθείς</g>?",
+   "opcje": [
+    "<g>λυθέντες</g>",
+    "<g>λυθεῖσαι</g>",
+    "<g>λυθέντα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest celownik lm m. od <g>λυθείς</g>?",
+   "opcje": [
+    "<g>λυθεῖσι(ν)</g>",
+    "<g>λυθέντσι(ν)</g>",
+    "<g>λυθείσαις</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest imiesłów aorystu biernego od <g>βάλλω</g> (mian. lp m.)?",
+   "opcje": [
+    "<g>βληθείς</g>",
+    "<g>ἐβλήθην</g>",
+    "<g>βαλών</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest imiesłów aorystu biernego od <g>διδάσκω</g> (mian. lp m.)?",
+   "opcje": [
+    "<g>διδαχθείς</g>",
+    "<g>ἐδιδάχθην</g>",
+    "<g>διδάξας</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest imiesłów aorystu biernego od <g>ἐγείρω</g> (mian. lp m.)?",
+   "opcje": [
+    "<g>ἐγερθείς</g>",
+    "<g>ἠγέρθην</g>",
+    "<g>ἐγείρας</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest imiesłów aorystu biernego od <g>πορεύομαι</g> (mian. lp m.)?",
+   "opcje": [
+    "<g>πορευθείς</g>",
+    "<g>πορευόμενος</g>",
+    "<g>πορευσάμενος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest imiesłów aorystu 2 biernego od <g>γράφω</g> (mian. lp m.)?",
+   "opcje": [
+    "<g>γραφείς</g>",
+    "<g>γραφθείς</g>",
+    "<g>γράψας</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy imiesłów aorystu biernego ma augment?",
+   "opcje": [
+    "nie",
+    "tak",
+    "tylko w m."
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak imiesłów aorystu biernego ma akcent w mian. lp m.?",
+   "opcje": [
+    "nieregularny, nie recesywny",
+    "recesywny",
+    "na antepenultimie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest sens czasu imiesłowu aorystu biernego?",
+   "opcje": [
+    "czynność wcześniejsza od czasownika głównego",
+    "równoczesna",
+    "późniejsza"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὁ λυθείς</g>?",
+   "opcje": [
+    "ten, kto został rozwiązany",
+    "ten, kto rozwiązuje",
+    "ten, kto rozwiąże"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὁ λύσας</g>?",
+   "opcje": [
+    "ten, kto rozwiązał",
+    "ten, kto został rozwiązany",
+    "ten, kto rozwiązuje"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co to jest genetivus absolutus?",
+   "opcje": [
+    "rzeczownik/zaimek z imiesłowem w dopełniaczu, niezwiązany z resztą zdania",
+    "dopełniacz po przyimku",
+    "dopełniacz posesywny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Kiedy używa się genetivus absolutus?",
+   "opcje": [
+    "gdy rzeczownik z imiesłowem jest inny niż podmiot czasownika głównego",
+    "gdy jest taki sam jak podmiot",
+    "zawsze z czasownikiem εἰμί"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak najlepiej tłumaczyć genetivus absolutus?",
+   "opcje": [
+    "zdaniem czasowym",
+    "dosłownie jako imiesłów",
+    "jako rzeczownik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>εἰπόντων ταῦτα τῶν ἀποστόλων οἱ μαθηταὶ ἀπῆλθον</g>?",
+   "opcje": [
+    "gdy apostołowie powiedzieli to, uczniowie odeszli",
+    "apostołowie odeszli, mówiąc to",
+    "uczniowie powiedzieli to apostołom"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐκεῖ</g>?",
+   "opcje": [
+    "tam",
+    "natychmiast",
+    "wtedy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>εὐθέως</g>?",
+   "opcje": [
+    "natychmiast",
+    "tam",
+    "jeszcze"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>στρατιώτης</g>?",
+   "opcje": [
+    "żołnierz",
+    "uczeń",
+    "sługa"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>φυλακή</g>?",
+   "opcje": [
+    "straż, więzienie",
+    "synagoga",
+    "szata"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „having been cast out” (mian. lp m.).",
+   "odp": [
+    "ἐκβληθείς"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „having been taught” (mian. lp m.).",
+   "odp": [
+    "διδαχθείς"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „the soldier” (mianownik lp).",
+   "odp": [
+    "ὁ στρατιώτης"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy imiesłowu λυθείς.",
+   "pary": [
+    [
+     "<g>λυθεῖσα</g>",
+     "mian. lp r. żeński"
+    ],
+    [
+     "<g>λυθέντος</g>",
+     "dop. lp r. męski"
+    ],
+    [
+     "<g>λυθείσης</g>",
+     "dop. lp r. żeński"
+    ],
+    [
+     "<g>λυθέντες</g>",
+     "mian. lm r. męski"
+    ],
+    [
+     "<g>λυθεισῶν</g>",
+     "dop. lm r. żeński"
+    ],
+    [
+     "<g>λυθέν</g>",
+     "mian. lp r. nijaki"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj imiesłowy aorystu biernego do czasowników.",
+   "pary": [
+    [
+     "<g>βληθείς</g>",
+     "<g>βάλλω</g>"
+    ],
+    [
+     "<g>διδαχθείς</g>",
+     "<g>διδάσκω</g>"
+    ],
+    [
+     "<g>ἐγερθείς</g>",
+     "<g>ἐγείρω</g>"
+    ],
+    [
+     "<g>πορευθείς</g>",
+     "<g>πορεύομαι</g>"
+    ],
+    [
+     "<g>γραφείς</g>",
+     "<g>γράφω</g>"
+    ],
+    [
+     "<g>ἀναληφθείς</g>",
+     "<g>ἀναλαμβάνω</g>"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj słownictwo.",
+   "pary": [
+    [
+     "<g>ἱμάτιον</g>",
+     "szata"
+    ],
+    [
+     "<g>οἰκία</g>",
+     "dom"
+    ],
+    [
+     "<g>παιδίον</g>",
+     "małe dziecko"
+    ],
+    [
+     "<g>συναγωγή</g>",
+     "synagoga"
+    ],
+    [
+     "<g>στρατιώτης</g>",
+     "żołnierz"
+    ],
+    [
+     "<g>φυλακή</g>",
+     "więzienie"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>γραφείς</g>",
+   "napisany; imiesłów aor. 2 bierny od γράφω (odmienia się jak imiesłów aor. 1 bierny)"
+  ],
+  [
+   "<g>ἐκεῖ, przysł.</g>",
+   "tam"
+  ],
+  [
+   "<g>εὐθέως lub εὐθύς, przysł.</g>",
+   "natychmiast"
+  ],
+  [
+   "<g>ἱμάτιον, τό</g>",
+   "szata"
+  ],
+  [
+   "<g>οἰκία, ἡ</g>",
+   "dom (synonim οἶκος)"
+  ],
+  [
+   "<g>παιδίον, τό</g>",
+   "dziecko (małe)"
+  ],
+  [
+   "<g>συναγωγή, ἡ</g>",
+   "synagoga"
+  ],
+  [
+   "<g>στρατιώτης, ου, ὁ</g>",
+   "żołnierz"
+  ],
+  [
+   "<g>φυλακή, ἡ</g>",
+   "straż, więzienie"
+  ]
+ ]
+}

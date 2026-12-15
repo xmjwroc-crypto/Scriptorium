@@ -1,0 +1,1083 @@
+{
+ "id": "F03",
+ "par": "Lekcja XXIII",
+ "tytul": "Czasowniki ściągnięte",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XXIII, s. 143–149",
+ "strony": [
+  153,
+  154,
+  155,
+  156,
+  157,
+  158,
+  159
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "313. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἀγαπάω</g>",
+     "kocham (najczęstsze i najwznioślejsze słowo na „kocham” w Nowym Testamencie)"
+    ],
+    [
+     "<g>ἀκολουθέω</g>",
+     "idę za (z celownikiem)"
+    ],
+    [
+     "<g>Γαλιλαία, ἡ</g>",
+     "Galilea"
+    ],
+    [
+     "<g>δηλόω</g>",
+     "wskazuję, objawiam"
+    ],
+    [
+     "<g>εὐλογέω</g>",
+     "błogosławię"
+    ],
+    [
+     "<g>εὐχαριστέω</g>",
+     "dziękuję"
+    ],
+    [
+     "<g>ζητέω</g>",
+     "szukam"
+    ],
+    [
+     "<g>θεωρέω</g>",
+     "oglądam, spoglądam"
+    ],
+    [
+     "<g>καλέω, καλέσω, ἐκάλεσα, —, —, ἐκλήθην</g>",
+     "wołam, nazywam"
+    ],
+    [
+     "<g>λαλέω</g>",
+     "mówię"
+    ],
+    [
+     "<g>παρακαλέω</g>",
+     "zachęcam, pocieszam"
+    ],
+    [
+     "<g>περιπατέω</g>",
+     "chodzę"
+    ],
+    [
+     "<g>ποιέω</g>",
+     "czynię, robię"
+    ],
+    [
+     "<g>προσκυνέω</g>",
+     "oddaję cześć (zwykle z celownikiem)"
+    ],
+    [
+     "<g>σταυρόω</g>",
+     "krzyżuję"
+    ],
+    [
+     "<g>τηρέω</g>",
+     "zachowuję, strzegę"
+    ],
+    [
+     "<g>τιμάω</g>",
+     "czczę"
+    ],
+    [
+     "<g>φιλέω</g>",
+     "kocham (miłość zbliżona do przyjaźni; w Nowym Testamencie znacznie rzadsze niż ἀγαπάω)"
+    ],
+    [
+     "<g>χώρα, ἡ</g>",
+     "kraj"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XXIII (s. 143).",
+   "s": 153
+  },
+  {
+   "t": "nagl",
+   "x": "Reguły kontrakcji¹"
+  },
+  {
+   "t": "p",
+   "x": "<b>314.</b> Dwie samogłoski lub samogłoska i dyftong często zlewają się w jedną długą samogłoskę lub dyftong. Proces, przez który się zlewają, nazywa się <i>kontrakcją</i>.",
+   "s": 153
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Poniższe sformułowanie reguł kontrakcji jest w istotnych punktach tym, które podaje White, <i>Beginner's Greek Book</i>, 1895, s. 75n. Zostało tu użyte za uprzejmą zgodą Messrs. Ginn and Company.",
+   "s": 153
+  },
+  {
+   "t": "p",
+   "x": "<b>315.</b> Nie należy jednak sądzić, że kontrakcja zachodzi <i>zawsze</i>, gdy dwie samogłoski lub samogłoska i dyftong (nawet w połączeniach wymienionych w następujących regułach) spotykają się w obrębie wyrazu.",
+   "s": 154
+  },
+  {
+   "t": "p",
+   "x": "<b>316.</b> Reguły kontrakcji są następujące:",
+   "s": 154
+  },
+  {
+   "t": "nagl",
+   "x": "I. Samogłoska z samogłoską"
+  },
+  {
+   "t": "p",
+   "x": "1. Samogłoska otwarta i zamknięta, gdy otwarta stoi pierwsza, zlewają się w dyftong złożony z tych dwóch samogłosek.",
+   "s": 154
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>ε-ι</g> daje <g>ει</g>. Należy jednak zauważyć, że gdy samogłoska zamknięta stoi przed otwartą, dyftong nigdy się nie tworzy. Tak więc <g>ι-ε</g> (na przykład w <g>ἱερόν</g>) to zawsze dwie sylaby, nigdy dyftong.",
+   "s": 154
+  },
+  {
+   "t": "p",
+   "x": "2. Dwie jednakowe samogłoski tworzą wspólną długą.",
+   "s": 154
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>α-α</g> daje długie <g>α</g>; <g>ε-η</g> daje <g>η</g>; <g>ο-ω</g> daje <g>ω</g>.",
+   "s": 154
+  },
+  {
+   "t": "p",
+   "x": "3. Ale <g>ε-ε</g> daje <g>ει</g>, a <g>ο-ο</g> daje <g>ου</g>.",
+   "s": 154
+  },
+  {
+   "t": "p",
+   "x": "Reguła ta stanowi wyjątek od reguły 2.",
+   "s": 154
+  },
+  {
+   "t": "p",
+   "x": "4. Brzmienie <g>ο</g> (<g>ο</g> lub <g>ω</g>) zwycięża nad <g>α</g>, <g>ε</g> lub <g>η</g> (czy brzmienie <g>ο</g> stoi pierwsze, czy drugie) i tworzy <g>ω</g>.",
+   "s": 154
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>α-ο</g> daje <g>ω</g>; <g>ε-ω</g> daje <g>ω</g>.",
+   "s": 154
+  },
+  {
+   "t": "p",
+   "x": "5. Ale <g>ε-ο</g> i <g>ο-ε</g> dają <g>ου</g>. Reguła ta stanowi wyjątek od reguły 4.",
+   "s": 154
+  },
+  {
+   "t": "p",
+   "x": "6. Gdy <g>α</g> i <g>ε</g> lub <g>η</g> spotykają się, ta, która stoi pierwsza, zwycięża drugą i tworzy własną długą.",
+   "s": 154
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>α-ε</g> i <g>α-η</g> dają długie <g>α</g>; <g>ε-α</g> daje <g>η</g>.",
+   "s": 154
+  },
+  {
+   "t": "nagl",
+   "x": "II. Samogłoska z dyftongiem"
+  },
+  {
+   "t": "p",
+   "x": "1. Samogłoska znika przez wchłonięcie przed dyftongiem, który zaczyna się od tej samej samogłoski.",
+   "s": 154
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>ε-ει</g> daje <g>ει</g>; <g>ο-ου</g> daje <g>ου</g>.",
+   "s": 154
+  },
+  {
+   "t": "p",
+   "x": "2. Gdy samogłoska stoi przed dyftongiem, który nie zaczyna się od tej samej samogłoski, zlewa się z pierwszą samogłoską dyftongu. Druga samogłoska dyftongu znika, chyba że jest to <g>ι</g>, w którym to wypadku staje się podpisane.",
+   "s": 155
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>α-ει</g> daje <g>ᾳ</g> (<g>α</g> zlewa się najpierw z <g>ε</g> według I 6, a potem <g>ι</g> staje się podpisane); <g>α-ου</g> daje <g>ω</g> (<g>α</g> zlewa się z <g>ο</g> według I 4, a <g>υ</g> znika); <g>ε-ου</g> daje <g>ου</g> (<g>ε</g> zlewa się z <g>ο</g> według I 5, a <g>υ</g> znika).",
+   "s": 155
+  },
+  {
+   "t": "p",
+   "x": "3. Ale <g>ο-ει</g> i <g>ο-η</g> dają <g>οι</g>.",
+   "s": 155
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Połączenie",
+    "Wynik",
+    "Przykład"
+   ],
+   "w": [
+    [
+     "ε + ι",
+     "<g>ει</g>",
+     ""
+    ],
+    [
+     "α + α",
+     "długie α",
+     ""
+    ],
+    [
+     "ε + η",
+     "<g>η</g>",
+     ""
+    ],
+    [
+     "ο + ω",
+     "<g>ω</g>",
+     ""
+    ],
+    [
+     "ε + ε",
+     "<g>ει</g>",
+     "<g>φιλέετε → φιλεῖτε</g>"
+    ],
+    [
+     "ο + ο",
+     "<g>ου</g>",
+     ""
+    ],
+    [
+     "α + ο / ω",
+     "<g>ω</g>",
+     "<g>τιμάομεν → τιμῶμεν</g>"
+    ],
+    [
+     "ε + ω",
+     "<g>ω</g>",
+     "<g>φιλέω → φιλῶ</g>"
+    ],
+    [
+     "ε + ο / ο + ε",
+     "<g>ου</g>",
+     "<g>φιλέομεν → φιλοῦμεν</g>"
+    ],
+    [
+     "α + ε / η",
+     "długie α",
+     "<g>τιμάετε → τιμᾶτε</g>"
+    ],
+    [
+     "ε + α",
+     "<g>η</g>",
+     ""
+    ],
+    [
+     "ε + ει / ο + ου",
+     "ει / ου (wchłonięcie)",
+     ""
+    ],
+    [
+     "α + ει",
+     "<g>ᾳ</g>",
+     "<g>τιμάεις → τιμᾷς</g>"
+    ],
+    [
+     "α + ου",
+     "<g>ω</g>",
+     "<g>τιμάουσι → τιμῶσι</g>"
+    ],
+    [
+     "ε + ου",
+     "<g>ου</g>",
+     "<g>φιλέουσι → φιλοῦσι</g>"
+    ],
+    [
+     "ο + ει / ο + η",
+     "<g>οι</g>",
+     "<g>δηλόεις → δηλοῖς</g>"
+    ]
+   ],
+   "opis": "Zestawienie reguł kontrakcji (tabela dodana przez redakcję; przykłady zob. §§316–317).",
+   "s": 155
+  },
+  {
+   "t": "nagl",
+   "x": "III. Akcent sylab ściągniętych"
+  },
+  {
+   "t": "p",
+   "x": "1. Jeśli którakolwiek z sylab ściągniętych miała akcent, powstała sylaba otrzymuje akcent. Jeśli powstała sylaba jest paenultimą lub antepaenultimą, ogólne reguły akcentu (zob. §11) zawsze wskażą, jakiego rodzaju jest ten akcent. Jeśli powstała sylaba jest ultimą, ma cyrkumfleks.",
+   "s": 155
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>φιλέομεν</g> daje <g>φιλοῦμεν</g> według I 5. Ponieważ jedna z dwóch sylab, które zlały się w <g>ου</g>, miała akcent, <g>ου</g> musi mieć akcent. Ogólne reguły akcentu mówią, że jeśli ultima jest krótka, długa paenultima, jeśli w ogóle jest akcentowana, musi mieć cyrkumfleks. Stąd <g>φιλοῦμεν</g> jest poprawne. (2) <g>τιμαόμεθα</g> daje <g>τιμώμεθα</g> według I 4. Ponieważ jedna z dwóch sylab, które zlały się w <g>ω</g>, miała akcent, <g>ω</g> musi mieć akcent. Ale zgodnie z ogólnymi regułami akcentu tylko akut może stać na antepaenultimie. Dlatego <g>τιμώμεθα</g> jest poprawne. (3) <g>δηλόεις</g> daje <g>δηλοῖς</g> według II 3. Ponieważ jedna z dwóch sylab, które zlały się w <g>οι</g>, miała akcent, <g>οι</g> musi mieć akcent. Ogólne reguły akcentu pozwolą, by na długiej ultimie stał akut lub cyrkumfleks. Ale obecna reguła daje szczególną wskazówkę. Dlatego <g>δηλοῖς</g> jest poprawne.",
+   "s": 156
+  },
+  {
+   "t": "p",
+   "x": "2. Jeśli żadna z sylab ściągniętych nie miała akcentu, powstała sylaba nie otrzymuje żadnego.",
+   "s": 156
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>ἐφίλεε</g> daje <g>ἐφίλει</g> według I 3. Ponieważ żadna z dwóch sylab, które zlewają się w <g>ει</g>, nie jest akcentowana, <g>ει</g> nie otrzymuje akcentu i <g>ἐφίλει</g> jest poprawne.",
+   "s": 156
+  },
+  {
+   "t": "nagl",
+   "x": "System czasu teraźniejszego czasowników ściągniętych"
+  },
+  {
+   "t": "p",
+   "x": "<b>317.</b> Uczeń powinien wypisać w formach nieściągniętych system czasu teraźniejszego (czas teraźniejszy we wszystkich dotąd poznanych trybach oraz imperfectum) od <g>τιμάω</g>, „czczę”, <g>φιλέω</g>, „kocham”, i <g>δηλόω</g>, „objawiam”, a następnie wypisać formę ściągniętą obok każdej formy nieściągniętej, stosując reguły kontrakcji. Wyniki można sprawdzić według koniugacji tych czasowników podanej w §§590–592.",
+   "s": 156
+  },
+  {
+   "t": "p",
+   "x": "<b>318.</b> Należy zauważyć, że istnieją dwa wyjątki od reguł: (1) bezokolicznik czasu teraźniejszego czynny czasowników na <g>-αω</g> kontrahuje się z <g>-άειν</g> do <g>-ᾶν</g>, a nie do <g>-ᾷν</g>, oraz (2) bezokolicznik czasu teraźniejszego czynny czasowników na <g>-οω</g> kontrahuje się z <g>ο-ειν</g> do <g>-οῦν</g>, a nie do <g>-οῖν</g>.",
+   "s": 156
+  },
+  {
+   "t": "p",
+   "x": "<b>319.</b> Kontrakcję przeprowadza się we wszystkich formach deklinacji imiesłowów.",
+   "s": 156
+  },
+  {
+   "t": "p",
+   "x": "<b>320.</b> Ogólnie formy nieściągnięte tych czasowników na <g>-άω</g>, <g>-έω</g> i <g>-όω</g> nie występują w Nowym Testamencie. Powodem, dla którego w słownikach podaje się formy nieściągnięte, a nie ściągnięte, pierwszej osoby liczby pojedynczej czasu teraźniejszego oznajmującego czynnego, jest to, że formy nieściągnięte trzeba znać, zanim czasownik da się odmienić, bo ma wielkie znaczenie dla koniugacji, czy na przykład <g>τιμῶ</g> pochodzi z <g>τιμάω</g>, <g>τιμέω</g> czy <g>τιμόω</g>.",
+   "s": 156
+  },
+  {
+   "t": "nagl",
+   "x": "Części główne czasowników na -άω, -έω i -όω"
+  },
+  {
+   "t": "p",
+   "x": "<b>321.</b> Czasowniki, których temat kończy się na samogłoskę, regularnie wydłużają tę samogłoskę (zarówno <g>α</g>, jak i <g>ε</g> wydłużają się na <g>η</g>) przed przyrostkami czasu (np. <g>-σο/ε</g> systemu futurum, <g>-σα</g> systemu aorystu pierwszego i <g>-θε</g> systemu aorystu biernego). Tak więc części główne <g>τιμάω</g>, o ile je dotąd poznaliśmy, to <g>τιμάω, τιμήσω, ἐτίμησα, —, —, ἐτιμήθην</g> (a nie <g>τιμάω, τιμάσω</g> itd.); części główne <g>φιλέω</g> to <g>φιλέω, φιλήσω</g> itd.; a części główne <g>δηλόω</g> to <g>δηλόω, δηλώσω</g> itd. Należy zauważyć, że to wydłużenie końcowej samogłoski tematu tych czasowników „ściągniętych” nie ma nic wspólnego z kontrakcją. Kontrakcja występuje tylko w systemie czasu teraźniejszego.",
+   "s": 157
+  },
+  {
+   "t": "p",
+   "x": "<b>322.</b> Bardzo ważne jest, by uczeń nauczył się odwracać proces zawarty w tej regule. Tak więc, jeśli w ćwiczeniach z greckiego na angielski znajdzie się formę <g>φανερωθείς</g>, uczeń powinien najpierw powiedzieć sobie, że <g>-θε</g> w <g>φανερωθείς</g> jest oczywiście znakiem systemu aorystu biernego. Temat czasownika bez przyrostka czasu byłby <g>φανερω-</g>. Ale ponieważ końcowa samogłoska tematu czasownika jest wydłużana przed przyrostkiem czasu <g>-θε</g>, temat czasownika brzmiał <g>φανερο-</g>, a czasownik <g>φανερόω</g>. Albo jeśli znajdzie się formę <g>ἠρωτήθη</g>, uczeń powinien najpierw powiedzieć sobie, że <g>-θη</g> jest oczywiście końcówką aorystu biernego oznajmującego, trzeciej osoby liczby pojedynczej, jak <g>ἐλύθη</g>. Ale aoryst bierny oznajmujący ma augment, który, jeśli czasownik zaczyna się od samogłoski, polega na wydłużeniu tej samogłoski. Aby więc otrzymać czasownik, trzeba skrócić <g>η</g> na początku <g>ἠρωτήθη</g>. Ale <g>η</g> jest długą zarówno od <g>α</g>, jak i <g>ε</g>. Nie można więc ustalić, czy czasownik zaczynał się od <g>α</g>, czy <g>ε</g>. Znów, <g>η</g> tuż przed <g>-θη</g> w <g>ἠρωτήθη</g> było wydłużoną formą tematu czasownika. Temat czasownika kończył się więc na <g>α</g> lub <g>ε</g>. W rezultacie istnieją cztery możliwości co do czasownika,",
+   "s": 157
+  },
+  {
+   "t": "p",
+   "x": "od którego może pochodzić <g>ἠρωτήθη</g>; <g>ἠρωτήθη</g> mogło pochodzić od <g>ἀρωτέω</g>, <g>ἀρωτάω</g>, <g>ἐρωτέω</g> lub <g>ἐρωτάω</g>. Wypróbowując każdy z nich w słowniku, odkrywamy, że poprawny jest ostatni.",
+   "s": 158
+  },
+  {
+   "t": "p",
+   "x": "<b>323.</b> <g>καλέω</g> jest wyjątkiem od właśnie podanej reguły. Nie wydłuża końcowego <g>ε</g> tematu przed <g>σ</g> systemów futurum i aorystu. Aoryst bierny jest ponadto tworzony nieregularnie.",
+   "s": 158
+  },
+  {
+   "t": "nagl",
+   "x": "324. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 158
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>οὐκ εὐλογήσει ὁ θεὸς τὸν μὴ περιπατοῦντα κατὰ τὰς ἐντολὰς τοῦ Ἰησοῦ.</g>",
+    "2. <g>οἱ ἀγαπώμενοι ὑπὸ τοῦ Ἰησοῦ ἀγαπῶσι τὸν ἀγαπῶντα αὐτούς.</g>",
+    "3. <g>λαλοῦντος τοῦ Ἰησοῦ τοῖς ἀκολουθοῦσιν ἤρξατο ὁ ἄρχων παρακαλεῖν αὐτὸν ἀπελθεῖν.</g>",
+    "4. <g>ἀκολουθήσαντες τῷ λαλήσαντι ταῦτα ζητήσωμεν τὸν οἶκον αὐτοῦ.</g>",
+    "5. <g>εἰ ἀγαπῶμεν τὸν θεόν, τηρῶμεν τὰς ἐντολὰς αὐτοῦ καὶ ποιῶμεν τὰ λαλούμενα ἡμῖν ὑπὸ τοῦ Ἰησοῦ.</g>",
+    "6. <g>τοῦτο ποιήσαντος τοῦ Ἰησοῦ ἐλάλει περὶ αὐτοῦ ὁ θεραπευθεὶς τῷ ἀκολουθοῦντι ὄχλῳ.</g>",
+    "7. <g>ἐθεώρουν οἱ ἀπόστολοι τὰ ἔργα τὰ ποιούμενα ὑπὸ Ἰησοῦ ἐν τῷ περιπατεῖν αὐτοὺς σὺν αὐτῷ.</g>",
+    "8. <g>μετὰ τὸ βληθῆναι εἰς φυλακὴν τὸν προφήτην οὐκέτι περιεπάτει ὁ Ἰησοῦς ἐν τῇ χώρᾳ ἐκείνῃ.</g>",
+    "9. <g>οἱ ἀγαπῶντες τὸν θεὸν ποιοῦσι τὰς ἐντολὰς αὐτοῦ.</g>",
+    "10. <g>ταῦτα ἐποίουν τῷ Ἰησοῦ καὶ οἱ θεραπευθέντες ὑπ' αὐτοῦ.</g>",
+    "11. <g>ἐζήτουν αὐτὸν οἱ ὄχλοι, ἵνα θεωρῶσι τὰ ποιούμενα ὑπ' αὐτοῦ.</g>",
+    "12. <g>οὐ φιλοῦσι τὸν Ἰησοῦν οἱ μὴ ποιοῦντες τὰς ἐντολὰς αὐτοῦ.</g>",
+    "13. <g>ἀγαπῶμεν τὸν θεὸν ἐν ταῖς καρδίαις ἡμῶν ἀγαπῶντες καὶ τοὺς ἀδελφούς.</g>",
+    "14. <g>ταῦτα ἐλάλησεν ὁ Ἰησοῦς τοῖς ἀκολουθοῦσιν αὐτῷ ἔτι περιπατῶν μετ' αὐτῶν ἐν τῇ χώρᾳ τῶν Ἰουδαίων.</g>",
+    "15. <g>ἐὰν μὴ περιπατῶμεν κατὰ τὰς ἐντολὰς τοῦ Ἰησοῦ, οὐ θεωρήσομεν τὸ πρόσωπον αὐτοῦ.</g>",
+    "16. <g>μετὰ τὸ καλέσαι αὐτοὺς τὸν Ἰησοῦν οὐκέτι περιεπάτουν ἐν ταῖς ὁδοῖς τοῦ πονηροῦ οὐδὲ ἐποίουν τὰ πονηρά.</g>",
+    "17. <g>ταῦτα ἐποιεῖτε ἡμῖν διὰ τὸ ἀγαπᾶν ὑμᾶς τὸν καλέσαντα ὑμᾶς εἰς τὴν βασιλείαν αὐτοῦ.</g>",
+    "18. <g>τῷ Ἰησοῦ λαλήσαντι ταῦτα μετὰ τὸ ἐγερθῆναι ἐκ νεκρῶν προσεκύνησαν οἱ κληθέντες ὑπ' αὐτοῦ.</g>",
+    "19. <g>ἐθεώρουν τὸν Ἰησοῦν σταυρούμενον ὑπὸ τῶν στρατιωτῶν αἱ ἀκολουθήσασαι αὐτῷ ἐκ τῆς Γαλιλαίας.</g>",
+    "20. <g>οὐ θεωρήσομεν αὐτὸν ἐὰν μὴ ἀκολουθῶμεν αὐτῷ περιπατοῦντι ἐν τῇ Γαλιλαίᾳ.</g>"
+   ],
+   "s": 158
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 159
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. Those things spake Jesus to those who were following Him out of Galilee.",
+    "2. I was beholding Him who had loved me and died in behalf of me.",
+    "3. Let us worship the One who does these things and bless His holy name.",
+    "4. Those who were beholding Him as He was walking in Galilee were saying that they did not wish to follow Him.",
+    "5. Having followed Jesus as He was walking in Galilee, they beheld Him also after He had been raised up from the dead.",
+    "6. Let us seek the One who has spoken to us words of hope.",
+    "7. Let us bless the name of the One who walked with us in the world and was crucified in behalf of us.",
+    "8. If thou followest Him who does these things, thou wilt behold Him in His glory.",
+    "9. If we do not love those who bless us we will not love those who do evil things.",
+    "10. He loves us and makes manifest to us His glory, in order that we may bless God for ever.",
+    "11. While the multitudes were following Jesus and were hearing the things which were being spoken by Him, the rulers were saying that they did not love Him.",
+    "12. I will show to those who have followed me the things which have been shown to me by Jesus.",
+    "13. These are those who love Jesus and beheld His works and were called into His kingdom.",
+    "14. His brother exhorted him to follow Jesus in order that he might be with Him for ever.",
+    "15. This parable we speak to those who love God and keep His commandments.",
+    "16. This is the child that blesses God and loves Him."
+   ],
+   "s": 159
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Co to jest kontrakcja?",
+   "opcje": [
+    "zlanie się dwóch samogłosek lub samogłoski i dyftongu w jedną długą samogłoskę lub dyftong",
+    "skrócenie samogłoski",
+    "wymiana spółgłoski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy kontrakcja zachodzi zawsze, gdy samogłoski się spotkają?",
+   "opcje": [
+    "nie",
+    "tak",
+    "tylko w czasownikach"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "ε + ι daje:",
+   "opcje": [
+    "<g>ει</g>",
+    "<g>η</g>",
+    "<g>ῃ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "ε + ε daje:",
+   "opcje": [
+    "<g>ει</g>",
+    "<g>η</g>",
+    "<g>ε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "ο + ο daje:",
+   "opcje": [
+    "<g>ου</g>",
+    "<g>ω</g>",
+    "<g>ο</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "α + α daje:",
+   "opcje": [
+    "długie α",
+    "ε",
+    "ω"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "ε + η daje:",
+   "opcje": [
+    "<g>η</g>",
+    "<g>ει</g>",
+    "<g>ε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "ο + ω daje:",
+   "opcje": [
+    "<g>ω</g>",
+    "<g>ου</g>",
+    "<g>οι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "α + ο daje:",
+   "opcje": [
+    "<g>ω</g>",
+    "<g>ου</g>",
+    "<g>ᾳ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "ε + ω daje:",
+   "opcje": [
+    "<g>ω</g>",
+    "<g>ου</g>",
+    "<g>ει</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "ε + ο daje:",
+   "opcje": [
+    "<g>ου</g>",
+    "<g>ω</g>",
+    "<g>οι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "ο + ε daje:",
+   "opcje": [
+    "<g>ου</g>",
+    "<g>ω</g>",
+    "<g>οι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "α + ε daje:",
+   "opcje": [
+    "długie α",
+    "η",
+    "ει"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "ε + α daje:",
+   "opcje": [
+    "<g>η</g>",
+    "długie α",
+    "<g>ει</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "ε + ει daje:",
+   "opcje": [
+    "<g>ει</g>",
+    "<g>η</g>",
+    "<g>ου</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "ο + ου daje:",
+   "opcje": [
+    "<g>ου</g>",
+    "<g>ω</g>",
+    "<g>οι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "α + ει daje:",
+   "opcje": [
+    "<g>ᾳ</g>",
+    "<g>ει</g>",
+    "<g>η</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "α + ου daje:",
+   "opcje": [
+    "<g>ω</g>",
+    "<g>ου</g>",
+    "<g>ᾳ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "ε + ου daje:",
+   "opcje": [
+    "<g>ου</g>",
+    "<g>ω</g>",
+    "<g>ει</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "ο + ει daje:",
+   "opcje": [
+    "<g>οι</g>",
+    "<g>ου</g>",
+    "<g>ει</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "ο + η daje:",
+   "opcje": [
+    "<g>οι</g>",
+    "<g>ω</g>",
+    "<g>η</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co się dzieje z ι w dyftongu po kontrakcji z samogłoską (np. α-ει)?",
+   "opcje": [
+    "staje się podpisane",
+    "wypada",
+    "zostaje"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jeśli którakolwiek z sylab ściągniętych miała akcent, powstała sylaba:",
+   "opcje": [
+    "ma akcent",
+    "nie ma akcentu",
+    "zawsze ma gravis"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jeśli powstała sylaba jest ultimą, ma:",
+   "opcje": [
+    "cyrkumfleks",
+    "akut",
+    "gravis"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jeśli żadna z sylab ściągniętych nie miała akcentu:",
+   "opcje": [
+    "powstała sylaba nie ma akcentu",
+    "ma akut",
+    "ma cyrkumfleks"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co jest formą ściągniętą od <g>φιλέομεν</g>?",
+   "opcje": [
+    "<g>φιλοῦμεν</g>",
+    "<g>φιλῶμεν</g>",
+    "<g>φιλεῖμεν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co jest formą ściągniętą od <g>τιμαόμεθα</g>?",
+   "opcje": [
+    "<g>τιμώμεθα</g>",
+    "<g>τιμῶμεθα</g>",
+    "<g>τιμούμεθα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co jest formą ściągniętą od <g>δηλόεις</g>?",
+   "opcje": [
+    "<g>δηλοῖς</g>",
+    "<g>δηλεῖς</g>",
+    "<g>δηλῷς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co jest formą ściągniętą od <g>ἐφίλεε</g>?",
+   "opcje": [
+    "<g>ἐφίλει</g>",
+    "<g>ἐφίλη</g>",
+    "<g>ἐφίλου</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy bezokolicznik od czasowników na -αω to -ᾶν czy -ᾷν?",
+   "opcje": [
+    "<g>-ᾶν</g>",
+    "<g>-ᾷν</g>",
+    "<g>-άειν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy bezokolicznik od czasowników na -οω to -οῦν czy -οῖν?",
+   "opcje": [
+    "<g>-οῦν</g>",
+    "<g>-οῖν</g>",
+    "<g>-ῶν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy kontrakcja występuje także w futurum i aoryście?",
+   "opcje": [
+    "nie — tylko w systemie czasu teraźniejszego",
+    "tak",
+    "tylko w aoryście"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z końcową samogłoską tematu przed przyrostkami czasu (σ, θ)?",
+   "opcje": [
+    "wydłuża się (α, ε → η)",
+    "wypada",
+    "zostaje bez zmian"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest futurum od <g>τιμάω</g>?",
+   "opcje": [
+    "<g>τιμήσω</g>",
+    "<g>τιμάσω</g>",
+    "<g>τιμῶσω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest futurum od <g>φιλέω</g>?",
+   "opcje": [
+    "<g>φιλήσω</g>",
+    "<g>φιλέσω</g>",
+    "<g>φιλῶσω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest futurum od <g>δηλόω</g>?",
+   "opcje": [
+    "<g>δηλώσω</g>",
+    "<g>δηλόσω</g>",
+    "<g>δηλοῦσω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który czasownik jest wyjątkiem od reguły wydłużania końcowego ε?",
+   "opcje": [
+    "<g>καλέω</g>",
+    "<g>φιλέω</g>",
+    "<g>ποιέω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki przypadek bierze <g>ἀκολουθέω</g>?",
+   "opcje": [
+    "celownik",
+    "biernik",
+    "dopełniacz"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀγαπάω</g>?",
+   "opcje": [
+    "kocham",
+    "szukam",
+    "oglądam"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>περιπατέω</g>?",
+   "opcje": [
+    "chodzę",
+    "mówię",
+    "czynię"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ποιέω</g>?",
+   "opcje": [
+    "czynię, robię",
+    "mówię",
+    "zachowuję"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>λαλέω</g>?",
+   "opcje": [
+    "mówię",
+    "chodzę",
+    "krzyżuję"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>τηρέω</g>?",
+   "opcje": [
+    "zachowuję",
+    "oglądam",
+    "szukam"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „I love” (od ἀγαπάω, 1. os. lp, forma ściągnięta).",
+   "odp": [
+    "ἀγαπῶ"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „I do” (od ποιέω, forma ściągnięta).",
+   "odp": [
+    "ποιῶ"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „they love” (od ἀγαπάω, 3. os. lm, forma ściągnięta).",
+   "odp": [
+    "ἀγαπῶσι",
+    "ἀγαπῶσιν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.16) Zapisz po grecku: „This is the child that blesses God and loves Him.”",
+   "odp": [
+    "τοῦτό ἐστι τὸ τέκνον τὸ εὐλογοῦν τὸν θεὸν καὶ ἀγαπῶν αὐτόν",
+    "τοῦτό ἐστι τὸ τέκνον τὸ εὐλογοῦν τὸν θεὸν καὶ ἀγαπῶν αὐτὸν",
+    "τοῦτό ἐστιν τὸ τέκνον τὸ εὐλογοῦν τὸν θεὸν καὶ ἀγαπῶν αὐτόν",
+    "τοῦτό ἐστιν τὸ τέκνον τὸ εὐλογοῦν τὸν θεὸν καὶ ἀγαπῶν αὐτὸν"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj reguły kontrakcji.",
+   "pary": [
+    [
+     "ε + ε",
+     "<g>ει</g>"
+    ],
+    [
+     "ο + ο",
+     "<g>ου</g>"
+    ],
+    [
+     "α + ο",
+     "<g>ω</g>"
+    ],
+    [
+     "ε + ο",
+     "<g>ου</g>"
+    ],
+    [
+     "α + ει",
+     "<g>ᾳ</g>"
+    ],
+    [
+     "ο + ει",
+     "<g>οι</g>"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy nieściągnięte do ściągniętych.",
+   "pary": [
+    [
+     "<g>φιλέομεν</g>",
+     "<g>φιλοῦμεν</g>"
+    ],
+    [
+     "<g>τιμαόμεθα</g>",
+     "<g>τιμώμεθα</g>"
+    ],
+    [
+     "<g>δηλόεις</g>",
+     "<g>δηλοῖς</g>"
+    ],
+    [
+     "<g>ἐφίλεε</g>",
+     "<g>ἐφίλει</g>"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj słownictwo.",
+   "pary": [
+    [
+     "<g>ἀγαπάω</g>",
+     "kocham"
+    ],
+    [
+     "<g>ἀκολουθέω</g>",
+     "idę za"
+    ],
+    [
+     "<g>εὐλογέω</g>",
+     "błogosławię"
+    ],
+    [
+     "<g>ζητέω</g>",
+     "szukam"
+    ],
+    [
+     "<g>θεωρέω</g>",
+     "oglądam"
+    ],
+    [
+     "<g>λαλέω</g>",
+     "mówię"
+    ],
+    [
+     "<g>περιπατέω</g>",
+     "chodzę"
+    ],
+    [
+     "<g>σταυρόω</g>",
+     "krzyżuję"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἀγαπάω</g>",
+   "kocham (najczęstsze i najwznioślejsze słowo na „kocham” w Nowym Testamencie)"
+  ],
+  [
+   "<g>ἀκολουθέω</g>",
+   "idę za (z celownikiem)"
+  ],
+  [
+   "<g>Γαλιλαία, ἡ</g>",
+   "Galilea"
+  ],
+  [
+   "<g>δηλόω</g>",
+   "wskazuję, objawiam"
+  ],
+  [
+   "<g>εὐλογέω</g>",
+   "błogosławię"
+  ],
+  [
+   "<g>εὐχαριστέω</g>",
+   "dziękuję"
+  ],
+  [
+   "<g>ζητέω</g>",
+   "szukam"
+  ],
+  [
+   "<g>θεωρέω</g>",
+   "oglądam, spoglądam"
+  ],
+  [
+   "<g>καλέω, καλέσω, ἐκάλεσα, —, —, ἐκλήθην</g>",
+   "wołam, nazywam"
+  ],
+  [
+   "<g>λαλέω</g>",
+   "mówię"
+  ],
+  [
+   "<g>παρακαλέω</g>",
+   "zachęcam, pocieszam"
+  ],
+  [
+   "<g>περιπατέω</g>",
+   "chodzę"
+  ],
+  [
+   "<g>ποιέω</g>",
+   "czynię, robię"
+  ],
+  [
+   "<g>προσκυνέω</g>",
+   "oddaję cześć (zwykle z celownikiem)"
+  ],
+  [
+   "<g>σταυρόω</g>",
+   "krzyżuję"
+  ],
+  [
+   "<g>τηρέω</g>",
+   "zachowuję, strzegę"
+  ],
+  [
+   "<g>τιμάω</g>",
+   "czczę"
+  ],
+  [
+   "<g>φιλέω</g>",
+   "kocham (miłość zbliżona do przyjaźni; w Nowym Testamencie znacznie rzadsze niż ἀγαπάω)"
+  ],
+  [
+   "<g>χώρα, ἡ</g>",
+   "kraj"
+  ]
+ ]
+}

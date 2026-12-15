@@ -1,0 +1,890 @@
+{
+ "id": "C01",
+ "par": "Lekcja VIII",
+ "tytul": "Enklityki. Zaimki osobowe. Czas teraźniejszy od εἰμί",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson VIII, s. 44–51",
+ "strony": [
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "90. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>αὐτός, ή, ό</g>",
+     "on (zaimek)"
+    ],
+    [
+     "<g>δέ, spój.</g>",
+     "lecz, a"
+    ],
+    [
+     "<g>ἐγώ</g>",
+     "ja"
+    ],
+    [
+     "<g>εἰμί</g>",
+     "jestem"
+    ],
+    [
+     "<g>σύ</g>",
+     "ty"
+    ]
+   ],
+   "opis": "Słownictwo lekcji VIII (s. 44).",
+   "s": 54
+  },
+  {
+   "t": "p",
+   "x": "<b>91.</b> Spójnik <g>δέ</g> jest <i>postpozytywny</i> — to znaczy nie może stać na pierwszym miejscu w zdaniu. Zwykle stoi na drugim.",
+   "s": 54
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>ὁ δοῦλος γινώσκει τὸν ἀπόστολον, ὁ δὲ ἀπόστολος βλέπει τὸν κύριον</g>, „sługa zna apostoła, a apostoł widzi Pana”.",
+   "s": 54
+  },
+  {
+   "t": "nagl",
+   "x": "Enklityki"
+  },
+  {
+   "t": "p",
+   "x": "<b>92.</b> <i>Enklityk</i> to wyraz, który tak ściśle łączy się z poprzedzającym, że zwykle nie ma własnego akcentu. Enklityki odróżnia się od <i>proklityków</i>, które łączą się tak ściśle z <i>następującymi</i> wyrazami, że nie mają własnego akcentu (zob. §64). Proklityki nie rodzą żadnych szczególnych reguł akcentu; po prostu nie mają akcentu i nie powodują żadnych zmian w akcentowaniu wyrazów poprzedzających ani następujących. Inaczej jest z enklitykami, które dają początek następującym regułom:",
+   "s": 54
+  },
+  {
+   "t": "p",
+   "x": "<b>I. Akcentowanie wyrazu przed enklitykiem:</b>",
+   "s": 54
+  },
+  {
+   "t": "p",
+   "x": "(1) Wyraz przed enklitykiem nie zamienia akutu na ostatniej sylabie na gravis.",
+   "s": 54
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>ἀδελφὸς μου</g> jest błędne; <g>ἀδελφός μου</g> jest poprawne.",
+   "s": 54
+  },
+  {
+   "t": "p",
+   "x": "(2) Jeśli wyraz przed enklitykiem ma akut na antepenulcie albo cyrkumfleks na penulcie, otrzymuje dodatkowy akcent (akut) na ultimie.",
+   "s": 54
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>ἄνθρωπός μου</g>, <g>δῶρόν σου</g>, <g>ἄνθρωπός ἐστιν</g>, <g>δῶρόν ἐστιν</g>.",
+   "s": 55
+  },
+  {
+   "t": "p",
+   "x": "(3) Jeśli wyraz przed enklitykiem sam jest proklitykiem albo enklitykiem, ma akut na ultimie.",
+   "s": 55
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>εἴς με</g>, <g>ἄνθρωπός μού ἐστιν</g>.",
+   "s": 55
+  },
+  {
+   "t": "p",
+   "x": "<b>II. Przypadki, w których enklityk ma własny akcent:</b>",
+   "s": 55
+  },
+  {
+   "t": "p",
+   "x": "(1) Enklityk dwusylabowy zachowuje własny akcent, gdy następuje po wyrazie mającym akut na penulcie.",
+   "s": 55
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>ὥρα ἐστίν</g> jest poprawne, ponieważ <g>ἐστίν</g> jest enklitykiem dwusylabowym. Natomiast <g>ὥρα μου</g> jest poprawne, ponieważ <g>μου</g> jest enklitykiem jednosylabowym.",
+   "s": 55
+  },
+  {
+   "t": "p",
+   "x": "(2) Enklityk zachowuje akcent, gdy kładzie się na nim nacisk albo gdy rozpoczyna zdanie.",
+   "s": 55
+  },
+  {
+   "t": "p",
+   "x": "<b>93.</b> Pomocne w utrwaleniu tych reguł może być uważanie enklityka w każdym przypadku za tworzący jeden wyraz z poprzedzającym i zastosowanie wtedy ogólnych reguł akcentu. Reguły enklityczne można wówczas uważać za próby uniknięcia naruszeń reguł ogólnych. Tak więc, jeśli <g>ἀνθρωποσεστιν</g> albo <g>ἀνθρωποσμου</g> albo <g>ἀνθρωποσμε</g> uważa się za jeden wyraz, akcentowanie tego wyrazu narusza ogólną regułę, że akcent nie może się cofnąć dalej niż do antepenulty; a <g>δωρονμου</g> narusza ogólną regułę, że cyrkumfleks nie może się cofnąć dalej niż do penulty. Coś więc trzeba zrobić. I to, co się faktycznie robi, to wstawienie dodatkowego akcentu, który przerywa długi szereg nieakcentowanych sylab. Idąc za podobną zasadą, akcent w <g>ὡραεστιν</g> stałby się <g>ὥραέστιν</g>. Ale dwóch akutów nie chciano mieć bezpośrednio obok siebie w jednym wyrazie. Dlatego w tym przypadku przyjęto inne wyjście z trudności i enklitykowi pozostawiono własny akcent.",
+   "s": 55
+  },
+  {
+   "t": "p",
+   "x": "Należy jednak zauważyć, że ten sposób rozważania sprawy nie sprawdza się we wszystkich przypadkach; na przykład <g>ὡραμου</g> naruszałoby ogólną regułę, że akcent nie może stać na antepenulcie, jeśli ultima jest długa.",
+   "s": 56
+  },
+  {
+   "t": "nagl",
+   "x": "Zaimki osobowe"
+  },
+  {
+   "t": "p",
+   "x": "<b>94.</b> Odmiana zaimka osobowego pierwszej osoby jest następująca:",
+   "s": 56
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>ἐγώ</g> — ja",
+     "<g>ἡμεῖς</g> — my"
+    ],
+    [
+     "G.",
+     "<g>ἐμοῦ</g> lub <g>μου</g> — mnie, mój",
+     "<g>ἡμῶν</g> — nas, nasz"
+    ],
+    [
+     "D.",
+     "<g>ἐμοί</g> lub <g>μοι</g> — mnie (komu?)",
+     "<g>ἡμῖν</g> — nam"
+    ],
+    [
+     "A.",
+     "<g>ἐμέ</g> lub <g>με</g> — mnie (kogo?)",
+     "<g>ἡμᾶς</g> — nas"
+    ]
+   ],
+   "opis": "Paradygmat: zaimek 1. osoby (s. 46).",
+   "s": 56
+  },
+  {
+   "t": "p",
+   "x": "Formy <g>ἐμοῦ</g>, <g>ἐμοί</g>, <g>ἐμέ</g> są formami używanymi, gdy chce się położyć nacisk. Formy nienaciskowe, <g>μου</g>, <g>μοι</g>, <g>με</g>, są enklitykami.",
+   "s": 56
+  },
+  {
+   "t": "p",
+   "x": "<b>95.</b> Odmiana zaimka osobowego drugiej osoby jest następująca:",
+   "s": 56
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>σύ</g> — ty",
+     "<g>ὑμεῖς</g> — wy"
+    ],
+    [
+     "G.",
+     "<g>σοῦ</g> — ciebie, twój",
+     "<g>ὑμῶν</g> — was, wasz"
+    ],
+    [
+     "D.",
+     "<g>σοί</g> — tobie",
+     "<g>ὑμῖν</g> — wam"
+    ],
+    [
+     "A.",
+     "<g>σέ</g> — ciebie",
+     "<g>ὑμᾶς</g> — was"
+    ]
+   ],
+   "opis": "Paradygmat: zaimek 2. osoby (s. 46).",
+   "s": 56
+  },
+  {
+   "t": "p",
+   "x": "Formy <g>σοῦ</g>, <g>σοί</g> i <g>σέ</g> są enklitykami, chyba że kładzie się na nie nacisk. Gdy są naciskowe, mają akcenty podane w paradygmacie.",
+   "s": 56
+  },
+  {
+   "t": "p",
+   "x": "<b>96.</b> Odmiana zaimka osobowego trzeciej osoby jest następująca:",
+   "s": 57
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "M lp",
+    "Ż lp",
+    "N lp"
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>αὐτός</g> — on",
+     "<g>αὐτή</g> — ona",
+     "<g>αὐτό</g> — ono"
+    ],
+    [
+     "G.",
+     "<g>αὐτοῦ</g> — jego",
+     "<g>αὐτῆς</g> — jej",
+     "<g>αὐτοῦ</g> — jego"
+    ],
+    [
+     "D.",
+     "<g>αὐτῷ</g> — jemu",
+     "<g>αὐτῇ</g> — jej",
+     "<g>αὐτῷ</g> — jemu"
+    ],
+    [
+     "A.",
+     "<g>αὐτόν</g> — jego",
+     "<g>αὐτήν</g> — ją",
+     "<g>αὐτό</g> — je"
+    ]
+   ],
+   "opis": "Zaimek 3. osoby, liczba pojedyncza (s. 47).",
+   "s": 57
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "M lm",
+    "Ż lm",
+    "N lm"
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>αὐτοί</g> — oni",
+     "<g>αὐταί</g> — one",
+     "<g>αὐτά</g> — one"
+    ],
+    [
+     "G.",
+     "<g>αὐτῶν</g> — ich",
+     "<g>αὐτῶν</g> — ich",
+     "<g>αὐτῶν</g> — ich"
+    ],
+    [
+     "D.",
+     "<g>αὐτοῖς</g> — im",
+     "<g>αὐταῖς</g> — im",
+     "<g>αὐτοῖς</g> — im"
+    ],
+    [
+     "A.",
+     "<g>αὐτούς</g> — ich",
+     "<g>αὐτάς</g> — je",
+     "<g>αὐτά</g> — je"
+    ]
+   ],
+   "opis": "Zaimek 3. osoby, liczba mnoga (s. 47).",
+   "s": 57
+  },
+  {
+   "t": "p",
+   "x": "Zauważmy, że odmiana <g>αὐτός</g> jest jak odmiana <g>ἀγαθός</g> (z pominięciem wołacza), z wyjątkiem formy <g>αὐτό</g> w mianowniku i bierniku liczby pojedynczej rodzaju nijakiego.",
+   "s": 57
+  },
+  {
+   "t": "nagl",
+   "x": "97. Użycie zaimków"
+  },
+  {
+   "t": "p",
+   "x": "(1) Zaimek jest wyrazem, który stoi zamiast rzeczownika.",
+   "s": 57
+  },
+  {
+   "t": "p",
+   "x": "Przykład: zdanie „widzę ucznia i uczę go” znaczy to samo co „widzę ucznia i uczę ucznia”. Zaimek „go” stoi zamiast drugiego wystąpienia rzeczownika „uczeń”.",
+   "s": 57
+  },
+  {
+   "t": "p",
+   "x": "(2) Rzeczownik, który zaimek zastępuje, nazywa się jego <i>poprzednikiem</i> (<i>antecedent</i>).",
+   "s": 57
+  },
+  {
+   "t": "p",
+   "x": "Tak więc w zdaniu „widzę ucznia i uczę go” poprzednikiem „go” jest „uczeń”.",
+   "s": 57
+  },
+  {
+   "t": "p",
+   "x": "(3) Zaimek zgadza się ze swoim poprzednikiem w rodzaju i liczbie.",
+   "s": 57
+  },
+  {
+   "t": "p",
+   "x": "Przykłady:",
+   "s": 58
+  },
+  {
+   "t": "lista",
+   "x": [
+    "(a) <g>βλέπω τὸν μαθητὴν καὶ διδάσκω αὐτόν</g>, „widzę ucznia i uczę go”. Tu <g>μαθητήν</g> jest poprzednikiem <g>αὐτόν</g>, a ponieważ <g>μαθητήν</g> jest rodzaju męskiego i liczby pojedynczej, także <g>αὐτόν</g> jest rodzaju męskiego i liczby pojedynczej.",
+    "(b) <g>μένω ἐν τῷ οἴκῳ καὶ γινώσκω αὐτόν</g>, „pozostaję w domu i znam go (ten dom)”. Tu <g>οἴκῳ</g> jest poprzednikiem <g>αὐτόν</g>, a ponieważ <g>οἴκῳ</g> jest rodzaju męskiego i liczby pojedynczej, także <g>αὐτόν</g> jest rodzaju męskiego i liczby pojedynczej. W angielskim użyto rodzaju nijakiego, „it”, bo rzeczownik <i>house</i>, jak wszystkie rzeczowniki oznaczające rzeczy nieożywione, jest w angielskim nijaki. Ale w greckim wyraz „dom” jest rodzaju męskiego i dlatego zaimek męski odnosi się do niego. Przekłady „on”, „ona” itd., podane w paradygmacie rodzaju męskiego i żeńskiego greckiego zaimka trzeciej osoby, są więc poprawne tylko wtedy, gdy poprzednikami są rzeczowniki oznaczające osoby. W innych przypadkach zaimki będą w przekładzie angielskim nijakie, nawet gdy w greckim są męskie lub żeńskie. Zauważymy dalej, że zaimek nie zgadza się ze swoim poprzednikiem w przypadku, lecz tylko w rodzaju i liczbie. W podanym zdaniu poprzednik <g>οἴκῳ</g> jest w celowniku po przyimku <g>ἐν</g>, podczas gdy <g>αὐτόν</g> ma własną konstrukcję, będąc dopełnieniem czasownika <g>γινώσκω</g>.",
+    "(c) <g>ἡ ἐκκλησία διδάσκει ἐμέ, καὶ ἐγὼ διδάσκω αὐτήν</g>, „Kościół naucza mnie, a ja nauczam go”.",
+    "(d) <g>βλέπω τοὺς μαθητὰς καὶ διδάσκω αὐτούς</g>, „widzę uczniów i uczę ich”.",
+    "(e) <g>βλέπω τὰ τέκνα καὶ διδάσκω αὐτά</g>, „widzę dzieci i uczę je”. Zauważmy, że w angielskim w liczbie mnogiej zaimek osobowy ma tę samą formę dla wszystkich trzech rodzajów, podczas gdy w greckim się różni."
+   ],
+   "s": 58
+  },
+  {
+   "t": "p",
+   "x": "(4) Zaimków osobowych nie używa się w mianowniku, chyba że kładzie się na nie nacisk.",
+   "s": 58
+  },
+  {
+   "t": "lista",
+   "x": [
+    "(a) Powodem tej reguły jest to, że końcówka czasownika wystarczająco wskazuje, czy podmiot jest pierwszą, drugą czy trzecią osobą. Tak więc <g>λέγω</g> znaczy „mówię”. <g>ἐγώ</g> nie jest więc wstawiane, chyba że kładzie się na nie nacisk.",
+    "(b) Nacisk jest zwykle wywołany przez kontrast. Tak więc w zdaniu <g>ἐγὼ λέγω, σὺ δὲ γράφεις</g>, „ja mówię, ale ty piszesz”, <g>ἐγώ</g> i <g>σύ</g> są naciskowe, ponieważ są przeciwstawione sobie. A w zdaniu <g>ἐγὼ λέγω</g>, „ja mówię”, naturalnym wnioskiem jest, że ktoś inny <i>nie</i> mówi. Wstawienie naciskowego <g>ἐγώ</g> naturalnie sugeruje domniemany (choć tu niewyrażony) kontrast.",
+    "(c) <g>αὐτός</g> prawie nigdy nie jest używany jako zaimek osobowy w mianowniku. Jego miejsce w mianowniku zajmują zwykle pewne inne wyrazy, a sam ma w mianowniku użycie odrębne od użycia jako zaimek osobowy. Sprawy te zostaną zachowane do dalszej nauki."
+   ],
+   "s": 59
+  },
+  {
+   "t": "p",
+   "x": "(5) Aby wyrazić przynależność, należy użyć nienaciskowych form zaimków osobowych, a polskie wyrażenia w rodzaju „moje słowo” należy przekształcić na postać „słowo mnie”, zanim się je przetłumaczy na grecki.",
+   "s": 59
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: „moje słowo” — <g>ὁ λόγος μου</g>; „twoje słowo” — <g>ὁ λόγος σου</g>; „jego słowo” — <g>ὁ λόγος αὐτοῦ</g>; „jej słowo” — <g>ὁ λόγος αὐτῆς</g>; „jego (tego rzeczy) słowo” — <g>ὁ λόγος αὐτοῦ</g>; „ich słowo” — <g>ὁ λόγος αὐτῶν</g>.",
+   "s": 59
+  },
+  {
+   "t": "p",
+   "x": "Jeśli chce się podkreślić ideę przynależności — np. „<i>moje</i> słowo” — używa się zwykle przymiotnika dzierżawczego, którego nauczymy się później, zamiast dopełniacza zaimka osobowego.",
+   "s": 59
+  },
+  {
+   "t": "p",
+   "x": "(6) Po przyimkach używa się zwykle form naciskowych zaimków osobowych.",
+   "s": 59
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>ἐξ ἐμοῦ</g>, nie <g>ἐκ μου</g>; <g>ἀπ' ἐμοῦ</g>,¹ nie <g>ἀπό μου</g>; <g>δι' ἐμοῦ</g>, nie <g>διά μου</g>; <g>ἐν ἐμοί</g>, nie <g>ἐν μοι</g>. Ale <g>πρός με</g> jest częste.",
+   "s": 59
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Końcowa samogłoska przyimków jest często eliminowana (elizja) przed wyrazami zaczynającymi się od samogłoski. Elizję oznacza się apostrofem.",
+   "s": 59
+  },
+  {
+   "t": "nagl",
+   "x": "Czas teraźniejszy oznajmujący od εἰμί"
+  },
+  {
+   "t": "p",
+   "x": "<b>98.</b> Czas teraźniejszy oznajmujący czasownika <g>εἰμί</g>, „jestem”, jest następujący:",
+   "s": 60
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>εἰμί</g> — jestem",
+     "<g>ἐσμέν</g> — jesteśmy"
+    ],
+    [
+     "2.",
+     "<g>εἶ</g> — jesteś",
+     "<g>ἐστέ</g> — jesteście"
+    ],
+    [
+     "3.",
+     "<g>ἐστί(ν)</g> — jest",
+     "<g>εἰσί(ν)</g> — są"
+    ]
+   ],
+   "opis": "Paradygmat: εἰμί (s. 50).",
+   "s": 60
+  },
+  {
+   "t": "p",
+   "x": "Wszystkie te formy z wyjątkiem <g>εἶ</g> są enklitykami. Akcenty podane w paradygmacie występują tylko wtedy, gdy wymagają tego reguły podane wyżej w §92. <g>ἐστί(ν)</g> i <g>εἰσί(ν)</g> mają ruchome <g>ν</g> (zob. §44).",
+   "s": 60
+  },
+  {
+   "t": "p",
+   "x": "<b>99.</b> Czasownik <g>εἰμί</g> bierze orzecznik w mianowniku, nie w bierniku, aby dopełnić swego znaczenia.",
+   "s": 60
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>ὁ ἀπόστολος ἄνθρωπός ἐστιν</g>, „apostoł jest człowiekiem”; <g>ὁ ἀπόστολός ἐστιν ἀγαθός</g>, „apostoł jest dobry”.",
+   "s": 60
+  },
+  {
+   "t": "p",
+   "x": "W zdaniu „apostoł mówi słowo” stwierdza się, że apostoł robi coś ze słowem; „słowo” jest więc dopełnieniem czynności oznaczonej czasownikiem i stoi w bierniku. Ale w zdaniu „apostoł jest człowiekiem” nie stwierdza się, że apostoł robi cokolwiek człowiekowi. „Człowiek” stoi więc tu nie w bierniku, lecz w orzeczniku w mianowniku.",
+   "s": 60
+  },
+  {
+   "t": "nagl",
+   "x": "100. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 60
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>οἱ μαθηταί σου γινώσκουσι τὴν βασιλείαν καὶ ἄγουσι τοὺς ἀδελφοὺς αὐτῶν εἰς αὐτήν.</g>",
+    "2. <g>διδάσκω τοὺς ἀδελφούς μου καὶ λέγω αὐτοῖς παραβολήν.</g>",
+    "3. <g>ἄγει ὁ κύριός μου πρὸς τοὺς μαθητὰς αὐτοῦ.</g>",
+    "4. <g>δι' ἐμὲ βλέπεις σὺ τὸν θάνατον, σοὶ δὲ ἐγὼ λέγω λόγους κακούς.</g>",
+    "5. <g>διά σου ἄγει ὁ θεὸς τοὺς πιστοὺς εἰς τὴν βασιλείαν αὐτοῦ καὶ δι' αὐτῶν τοὺς ἄλλους.</g>",
+    "6. <g>δι' ἡμᾶς μένει ὁ κύριος ἐν τῷ κόσμῳ.</g>",
+    "7. <g>ἐγὼ εἰμι δοῦλος, σὺ δὲ ἀπόστολος.</g>",
+    "8. <g>ἀγαθός ἐστιν ὁ κύριος καὶ ἀγαθοὶ ἐστε ὑμεῖς.</g>",
+    "9. <g>μαθηταὶ ἐστε τοῦ κυρίου καὶ ἀδελφοὶ τῶν ἀποστόλων αὐτοῦ.</g>",
+    "10. <g>ὁ ἀπόστολος πιστός ἐστιν, οἱ δὲ δοῦλοι αὐτοῦ κακοί.</g>",
+    "11. <g>ἡ ἐκκλησία πιστή ἐστιν, ἡμεῖς δὲ βλέπομεν αὐτήν.</g>",
+    "12. <g>βλέπομέν σε καὶ λέγομέν σοι παραβολήν.</g>",
+    "13. <g>δοῦλοι ἐσμέν, δούλους δὲ διδάσκομεν.</g>",
+    "14. <g>οἱ δοῦλοι ἡμῶν βλέπουσιν ἡμᾶς, ἡμεῖς δὲ διδάσκομεν αὐτούς.</g>",
+    "15. <g>ἀφ' ὑμῶν λαμβάνει ὁ ἀδελφός μου δῶρα καλά, καὶ πέμπει αὐτὰ πρός με διὰ τῶν δούλων αὐτοῦ.</g>",
+    "16. <g>γινώσκομεν τὴν ὁδόν, καὶ δι' αὐτῆς ἄγομέν σε εἰς τὸν οἶκον ἡμῶν.</g>",
+    "17. <g>μετὰ τῶν ἀδελφῶν ἡμῶν βλέπομεν τοὺς μαθητὰς τοῦ κυρίου ἡμῶν.</g>",
+    "18. <g>μετὰ τὰς ἡμέρας τὰς κακὰς βλέπομεν τὴν βασιλείαν τοῦ κυρίου ἡμῶν.</g>",
+    "19. <g>μεθ' ἡμῶν βλέπεις αὐτόν.</g>",
+    "20. <g>μεθ' ὑμῶν ἐσμεν ἐν τοῖς οἴκοις ὑμῶν.</g>"
+   ],
+   "s": 60
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 61
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. Your servants are in the house of the Lord.",
+    "2. My house is in the desert.",
+    "3. The prophet knows his disciples and brings them into his houses.",
+    "4. Through my word ye have glory.",
+    "5. On account of our children ye see evil days.",
+    "6. In our days the world is evil.",
+    "7. God knows our souls and brings them out of death.",
+    "8. Ye are our sons and we are your disciples.",
+    "9. We are in the kingdom of God with Thy faithful disciples.",
+    "10. We say a parable to thee, but thou sayest another word to us.",
+    "11. The way is bad, but we lead the children in it.",
+    "12. My brother takes gifts from you, but ye write an evil word to him.",
+    "13. My house is bad, but your disciples bring the children out of it.",
+    "14. My disciples are leading their brethren to me.",
+    "15. I see and know my sons and lead them to my Lord.",
+    "16. God knows his Church and leads it out of death into his kingdom.",
+    "17. Thy commandments are good and righteous, and lead us into life.",
+    "18. Our Lord is sending His apostles to me.",
+    "19. We are sending our servants into your house, but ye are taking our gifts from us.",
+    "20. Ye are good, but your disciples are evil."
+   ],
+   "s": 61
+  },
+  {
+   "t": "przyp",
+   "x": "[Przypisy oryginału do ćw. I: przed przydechem mocnym <g>π</g> z <g>ἀπ'</g> staje się <g>φ</g>; przed przydechem mocnym <g>τ</g> z <g>μετ'</g> staje się <g>θ</g>.]",
+   "s": 61
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest enklityk?",
+   "opcje": [
+    "wyrazem, który tak ściśle łączy się z poprzedzającym, że zwykle nie ma własnego akcentu",
+    "wyrazem, który łączy się z następującym i nie ma akcentu",
+    "wyrazem zawsze akcentowanym"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym różni się proklityk od enklityka?",
+   "opcje": [
+    "proklityk łączy się z następującym wyrazem, enklityk z poprzedzającym",
+    "proklityk jest zawsze rzeczownikiem",
+    "nie różnią się"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy akut na ostatniej sylabie wyrazu przed enklitykiem zamienia się w gravis?",
+   "opcje": [
+    "nie",
+    "tak",
+    "tylko w liczbie mnogiej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które zapisy są poprawne?",
+   "opcje": [
+    "<g>ἀδελφός μου</g>",
+    "<g>ἀδελφὸς μου</g>",
+    "<g>ἀδελφῶς μου</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co się dzieje z wyrazem mającym akut na antepenulcie, gdy następuje po nim enklityk?",
+   "opcje": [
+    "dostaje dodatkowy akut na ultimie",
+    "traci akcent",
+    "zamienia akut w gravis"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak zapisuje się „człowiek jest” z akcentem?",
+   "opcje": [
+    "<g>ἄνθρωπός ἐστιν</g>",
+    "<g>ἄνθρωπος ἐστιν</g>",
+    "<g>ἀνθρώπος ἐστίν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego <g>ὥρα ἐστίν</g> ma akcent na enklityku?",
+   "opcje": [
+    "bo enklityk dwusylabowy zachowuje akcent po wyrazie z akutem na penulcie",
+    "bo <g>ὥρα</g> jest czasownikiem",
+    "bo to początek zdania"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Kiedy enklityk zachowuje własny akcent?",
+   "opcje": [
+    "gdy kładzie się na niego nacisk lub gdy rozpoczyna zdanie",
+    "nigdy",
+    "zawsze"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które formy zaimka 1. osoby są naciskowe?",
+   "opcje": [
+    "<g>ἐμοῦ, ἐμοί, ἐμέ</g>",
+    "<g>μου, μοι, με</g>",
+    "<g>ἡμῶν, ἡμῖν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest mianownik liczby mnogiej zaimka 2. osoby?",
+   "opcje": [
+    "<g>ὑμεῖς</g>",
+    "<g>ἡμεῖς</g>",
+    "<g>σύ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest biernik liczby mnogiej zaimka 1. osoby?",
+   "opcje": [
+    "<g>ἡμᾶς</g>",
+    "<g>ὑμᾶς</g>",
+    "<g>ἡμῖν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest celownik liczby mnogiej zaimka 2. osoby?",
+   "opcje": [
+    "<g>ὑμῖν</g>",
+    "<g>ὑμῶν</g>",
+    "<g>ὑμᾶς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Z czym zgadza się zaimek 3. osoby ze swoim poprzednikiem?",
+   "opcje": [
+    "w rodzaju i liczbie (nie w przypadku)",
+    "w rodzaju, liczbie i przypadku",
+    "tylko w przypadku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakiego rodzaju zaimka użyje greka, odnosząc się do <g>οἶκος</g> (dom)?",
+   "opcje": [
+    "męskiego",
+    "nijakiego",
+    "żeńskiego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Kiedy używa się zaimka osobowego w mianowniku?",
+   "opcje": [
+    "gdy kładzie się na niego nacisk (np. kontrast)",
+    "zawsze",
+    "nigdy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak powiedzieć „jego słowo”?",
+   "opcje": [
+    "<g>ὁ λόγος αὐτοῦ</g>",
+    "<g>ὁ λόγος αὐτός</g>",
+    "<g>αὐτοῦ λόγος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak powiedzieć „moje słowo”?",
+   "opcje": [
+    "<g>ὁ λόγος μου</g>",
+    "<g>ὁ λόγος ἐμέ</g>",
+    "<g>ὁ ἐγώ λόγος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakich form zaimków osobowych używa się zwykle po przyimkach?",
+   "opcje": [
+    "naciskowych",
+    "enklitycznych",
+    "żadnych"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy <g>δέ</g> może stać na pierwszym miejscu w zdaniu?",
+   "opcje": [
+    "nie — jest postpozytywne",
+    "tak",
+    "tylko po przecinku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W jakim przypadku stoi orzecznik przy <g>εἰμί</g>?",
+   "opcje": [
+    "w mianowniku",
+    "w bierniku",
+    "w celowniku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>εἶ</g>?",
+   "opcje": [
+    "jesteś",
+    "jestem",
+    "jest"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>εἰσίν</g>?",
+   "opcje": [
+    "są",
+    "jest",
+    "jesteśmy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Która forma <g>εἰμί</g> nie jest enklitykiem?",
+   "opcje": [
+    "<g>εἶ</g>",
+    "<g>ἐστίν</g>",
+    "<g>εἰμί</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.2) Zapisz po grecku: „My house is in the desert.”",
+   "odp": [
+    "ὁ οἶκός μου ἐστὶν ἐν τῇ ἐρήμῳ",
+    "ὁ οἶκός μου ἐν τῇ ἐρήμῳ ἐστίν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.8) Zapisz po grecku: „Ye are our sons.”",
+   "odp": [
+    "υἱοὶ ἡμῶν ἐστε",
+    "υἱοὶ ἐστε ἡμῶν",
+    "ὑμεῖς ἐστε υἱοὶ ἡμῶν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.14) Zapisz po grecku: „My disciples are leading their brethren to me.”",
+   "odp": [
+    "οἱ μαθηταί μου ἄγουσι τοὺς ἀδελφοὺς αὐτῶν πρός με",
+    "οἱ μαθηταί μου ἄγουσιν τοὺς ἀδελφοὺς αὐτῶν πρός με"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.18) Zapisz po grecku: „Our Lord is sending His apostles to me.”",
+   "odp": [
+    "ὁ κύριος ἡμῶν πέμπει τοὺς ἀποστόλους αὐτοῦ πρός με"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Wpisz „ja” po grecku.",
+   "odp": [
+    "ἐγώ"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Wpisz „my” po grecku.",
+   "odp": [
+    "ἡμεῖς"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy zaimka 1. i 2. osoby.",
+   "pary": [
+    [
+     "<g>ἐγώ</g>",
+     "ja"
+    ],
+    [
+     "<g>σύ</g>",
+     "ty"
+    ],
+    [
+     "<g>ἡμεῖς</g>",
+     "my"
+    ],
+    [
+     "<g>ὑμεῖς</g>",
+     "wy"
+    ],
+    [
+     "<g>ἡμῶν</g>",
+     "nas / nasz"
+    ],
+    [
+     "<g>ὑμῖν</g>",
+     "wam"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy <g>εἰμί</g>.",
+   "pary": [
+    [
+     "<g>εἰμί</g>",
+     "jestem"
+    ],
+    [
+     "<g>εἶ</g>",
+     "jesteś"
+    ],
+    [
+     "<g>ἐστίν</g>",
+     "jest"
+    ],
+    [
+     "<g>ἐσμέν</g>",
+     "jesteśmy"
+    ],
+    [
+     "<g>ἐστέ</g>",
+     "jesteście"
+    ],
+    [
+     "<g>εἰσίν</g>",
+     "są"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>αὐτός, ή, ό</g>",
+   "on (zaimek)"
+  ],
+  [
+   "<g>δέ, spój.</g>",
+   "lecz, a"
+  ],
+  [
+   "<g>ἐγώ</g>",
+   "ja"
+  ],
+  [
+   "<g>εἰμί</g>",
+   "jestem"
+  ],
+  [
+   "<g>σύ</g>",
+   "ty"
+  ]
+ ]
+}

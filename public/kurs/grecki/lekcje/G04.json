@@ -1,0 +1,1616 @@
+{
+ "id": "G04",
+ "par": "Lekcja XXXI",
+ "tytul": "Koniugacja δίδωμι. Aoryst drugi od γινώσκω. Rodzajnik przed μέν i δέ. Imiesłów aorystu oznaczający tę samą czynność co czasownik główny. Końcówki aorystu pierwszego przy tematach aorystu drugiego",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XXXI, s. 200–209",
+ "strony": [
+  210,
+  211,
+  212,
+  213,
+  214,
+  215,
+  216,
+  217,
+  218,
+  219
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "481. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>αἰώνιος, ον, przym. o dwóch zakończeniach (rodzaj żeński jak męski)</g>",
+     "wieczny"
+    ],
+    [
+     "<g>ἀντί, przyim. z dop.</g>",
+     "zamiast"
+    ],
+    [
+     "<g>ἀποδίδωμι</g>",
+     "oddaję, wydaję to, co się należy lub co obiecano; płacę"
+    ],
+    [
+     "<g>γυνή, γυναικός, ἡ (z nieregularnym akcentem w niektórych formach, zob. §566)</g>",
+     "kobieta, żona"
+    ],
+    [
+     "<g>δίδωμι</g>",
+     "daję"
+    ],
+    [
+     "<g>ἔγνων, aor. 2. (forma na -μι) od γινώσκω</g>",
+     "poznałem"
+    ],
+    [
+     "<g>ἐξουσία, ἡ</g>",
+     "władza"
+    ],
+    [
+     "<g>ἔσχον, aor. 2. od ἔχω</g>",
+     "miałem"
+    ],
+    [
+     "<g>ζάω (w systemie czasu teraźniejszego ma η zamiast α, np. ζῇς, ζῇ zamiast ζᾷς, ζᾷ)</g>",
+     "żyję"
+    ],
+    [
+     "<g>ἰδού, partykuła wskazująca</g>",
+     "oto!"
+    ],
+    [
+     "<g>μόνος, η, ον, przym.</g>",
+     "sam, jedyny"
+    ],
+    [
+     "<g>μυστήριον, τό</g>",
+     "tajemnica"
+    ],
+    [
+     "<g>ὁράω (system czasu teraźniejszego jest znacznie rzadszy niż βλέπω; zwykłym czasownikiem „widzieć” w NT jest βλέπω, ὄψομαι, εἶδον, ἑώρακα, (ὤμμαι), ὤφθην; ponieważ jednak βλέπω ma też futurum βλέψω i aoryst ἔβλεψα, wygodniej może być podawać ὄψομαι itd. jako formy podstawowe ὁράω niż βλέπω)</g>",
+     "widzę"
+    ],
+    [
+     "<g>παραδίδωμι</g>",
+     "wydaję, przekazuję"
+    ],
+    [
+     "<g>πειράζω</g>",
+     "kuszę"
+    ],
+    [
+     "<g>ποῖος, α, ον, zaimek pytajny</g>",
+     "jakiego rodzaju?"
+    ],
+    [
+     "<g>Σίμων, Σίμωνος, ὁ</g>",
+     "Szymon"
+    ],
+    [
+     "<g>χείρ, χειρός, ἡ</g>",
+     "ręka"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XXXI (s. 200).",
+   "s": 210
+  },
+  {
+   "t": "nagl",
+   "x": "482–483. Koniugacja na -μι"
+  },
+  {
+   "t": "p",
+   "x": "<b>482.</b> Poznane dotąd czasowniki, z wyjątkiem nieregularnego czasownika <g>εἰμί</g>, należą wszystkie do tej samej koniugacji. Mają rozmaite sposoby tworzenia swoich form podstawowych, ale końcówki dodawane do form podstawowych są wszystkie tego samego typu. W grece jest tylko jedna inna koniugacja. Nazywa się ją <i>koniugacją na -μι</i> (dla odróżnienia od koniugacji na <g>-ω</g>, której dotąd się uczyliśmy), ponieważ jej pierwsza osoba liczby pojedynczej czasu teraźniejszego czynnego trybu oznajmującego kończy się na <g>-μι</g>.",
+   "s": 211
+  },
+  {
+   "t": "p",
+   "x": "<b>483.</b> Czasowniki na <g>-μι</g> różnią się od czasowników na <g>-ω</g> tylko w systemie czasu teraźniejszego i aorystu drugiego.",
+   "s": 211
+  },
+  {
+   "t": "p",
+   "x": "<b>484.</b> Formy podstawowe czasownika na <g>-μι</g>, <g>δίδωμι</g>, „daję”, są następujące:",
+   "s": 211
+  },
+  {
+   "t": "p",
+   "x": "<g>δίδωμι, δώσω, ἔδωκα, δέδωκα, δέδομαι, ἐδόθην</g>.",
+   "s": 211
+  },
+  {
+   "t": "p",
+   "x": "<b>485.</b> Tematem <g>δίδωμι</g> jest <g>δο-</g>. Gdyby był to czasownik na <g>-ω</g>, jego pierwszą formą byłoby <g>δόω</g>.",
+   "s": 211
+  },
+  {
+   "t": "p",
+   "x": "<b>486.</b> Futurum <g>δώσω</g> jest zupełnie regularne; końcowe <g>ο</g> tematu wydłuża się przed <g>σ</g> futurum dokładnie tak jak (na przykład) w <g>δηλόω</g>. Od <g>δώσω</g> tworzy się całe futurum czynne i medialne dokładnie tak samo jak odpowiednie formy <g>λύω</g>.",
+   "s": 211
+  },
+  {
+   "t": "p",
+   "x": "<b>487.</b> Aoryst pierwszy <g>ἔδωκα</g> jest tworzony zupełnie regularnie, z tą różnicą, że zamiast <g>σ</g> stoi <g>κ</g>.",
+   "s": 211
+  },
+  {
+   "t": "p",
+   "x": "<b>488.</b> Perfectum czynne <g>δέδωκα</g> jest zupełnie regularne. Od <g>δέδωκα</g> tworzy się całe perfectum czynne zupełnie regularnie.",
+   "s": 211
+  },
+  {
+   "t": "p",
+   "x": "<b>489.</b> Perfectum medialne <g>δέδομαι</g> jest zupełnie regularne, z tą różnicą, że końcowa samogłoska tematu nie wydłuża się przed końcówkami osobowymi (zob. §448). Od <g>δέδομαι</g> całe perfectum medialne i bierne tworzy się zupełnie regularnie.",
+   "s": 211
+  },
+  {
+   "t": "p",
+   "x": "<b>490.</b> Aoryst bierny <g>ἐδόθην</g> jest zupełnie regularny, z tą różnicą, że końcowa samogłoska tematu nie wydłuża się przed przyrostkiem czasu <g>-θε</g>. Od <g>ἐδόθην</g> całe aoryst bierny i futurum bierne tworzy się zupełnie regularnie.",
+   "s": 212
+  },
+  {
+   "t": "nagl",
+   "x": "System czasu teraźniejszego δίδωμι"
+  },
+  {
+   "t": "p",
+   "x": "<b>491.</b> Znakiem systemu czasu teraźniejszego <g>δίδωμι</g> jest reduplikacja (innej postaci niż w perfectum), która jest dodana jako przedrostek do tematu.",
+   "s": 212
+  },
+  {
+   "t": "p",
+   "x": "<b>492.</b> Czas teraźniejszy czynny oznajmujący od <g>δίδωμι</g> jest następujący:",
+   "s": 212
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>δίδωμι</g>, daję",
+     "<g>δίδομεν</g>, dajemy"
+    ],
+    [
+     "2.",
+     "<g>δίδως</g>, dajesz",
+     "<g>δίδοτε</g>, dajecie"
+    ],
+    [
+     "3.",
+     "<g>δίδωσι(ν)</g>, daje",
+     "<g>διδόασι(ν)</g>, dają"
+    ]
+   ],
+   "opis": "Praesens activi od δίδωμι (s. 202).",
+   "s": 212
+  },
+  {
+   "t": "p",
+   "x": "<b>493.</b> Końcowa samogłoska tematu (temat z reduplikacją to <g>διδο-</g>) wydłuża się w liczbie pojedynczej, ale nie w mnogiej.",
+   "s": 212
+  },
+  {
+   "t": "p",
+   "x": "<b>494.</b> Końcówki osobowe dodaje się bezpośrednio do tematu, bez żadnej samogłoski zmiennej.",
+   "s": 212
+  },
+  {
+   "t": "p",
+   "x": "<b>495.</b> Końcówkami osobowymi są <g>-μι, -ς, -τι, -μεν, -τε, -ασι</g>.",
+   "s": 212
+  },
+  {
+   "t": "p",
+   "x": "<b>496.</b> Czas teraźniejszy czynny trybu łączącego jest następujący:",
+   "s": 212
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>διδῶ</g>",
+     "<g>διδῶμεν</g>"
+    ],
+    [
+     "2.",
+     "<g>διδῷς</g>",
+     "<g>διδῶτε</g>"
+    ],
+    [
+     "3.",
+     "<g>διδῷ</g>",
+     "<g>διδῶσι(ν)</g>"
+    ]
+   ],
+   "opis": "Coniunctivus praesentis activi od δίδωμι (s. 202).",
+   "s": 212
+  },
+  {
+   "t": "p",
+   "x": "<b>497.</b> Zaszła tu kontrakcja, jak wskazuje akcent. Końcówki osobowe są takie same jak w czasownikach na <g>-ω</g>.",
+   "s": 213
+  },
+  {
+   "t": "p",
+   "x": "<b>498.</b> Czas teraźniejszy czynny trybu rozkazującego jest następujący:",
+   "s": 213
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "2.",
+     "<g>δίδου</g>, daj (ty)",
+     "<g>δίδοτε</g>, dajcie (wy)"
+    ],
+    [
+     "3.",
+     "<g>διδότω</g>, niech daje",
+     "<g>διδότωσαν</g>, niech dają"
+    ]
+   ],
+   "opis": "Imperativus praesentis activi od δίδωμι (s. 203).",
+   "s": 213
+  },
+  {
+   "t": "p",
+   "x": "<b>499.</b> Bezokolicznik czasu teraźniejszego czynny to <g>διδόναι</g>, „dawać”. Należy zwrócić uwagę na nieregularny akcent.",
+   "s": 213
+  },
+  {
+   "t": "p",
+   "x": "<b>500.</b> Imiesłów czasu teraźniejszego czynny to <g>διδούς, διδοῦσα, διδόν</g>, „dający”.",
+   "s": 213
+  },
+  {
+   "t": "p",
+   "x": "<b>501.</b> Dopełniacz liczby pojedynczej to <g>διδόντος, διδούσης, διδόντος</g>. Rodzaj męski i nijaki odmieniają się regularnie według trzeciej deklinacji, a żeński regularnie według pierwszej. Celownik liczby mnogiej rodzaju męskiego i nijakiego to <g>διδοῦσι(ν)</g>.",
+   "s": 213
+  },
+  {
+   "t": "p",
+   "x": "<b>502.</b> Akcent jest nieregularny w mianowniku, nie będąc cofniętym. Potem stosuje się on ogólnej reguły rzeczownikowej, z wyjątkiem dopełniacza liczby mnogiej rodzaju żeńskiego, <g>διδουσῶν</g>, gdzie stosuje się szczególną regułę dla rzeczowników pierwszej deklinacji (zob. §§14, 51).",
+   "s": 213
+  },
+  {
+   "t": "p",
+   "x": "<b>503.</b> Imperfectum czynne oznajmujące jest następujące:",
+   "s": 213
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>ἐδίδουν</g>, dawałem",
+     "<g>ἐδίδομεν</g>, dawaliśmy"
+    ],
+    [
+     "2.",
+     "<g>ἐδίδους</g>, dawałeś",
+     "<g>ἐδίδοτε</g>, dawaliście"
+    ],
+    [
+     "3.",
+     "<g>ἐδίδου</g>, dawał",
+     "<g>ἐδίδοσαν</g>, dawali"
+    ]
+   ],
+   "opis": "Imperfectum activi od δίδωμι (s. 203).",
+   "s": 213
+  },
+  {
+   "t": "p",
+   "x": "<b>504.</b> Charakterystyczna reduplikacja <g>δι-</g> czasu teraźniejszego oczywiście występuje tu, ponieważ imperfectum jest zawsze częścią systemu czasu teraźniejszego. Augment jest regularny. Końcowa samogłoska tematu wydłuża się w liczbie pojedynczej, jak w czasie teraźniejszym. Ale w imperfectum wydłuża się do <g>ου</g> zamiast do <g>ω</g>. Pojawiają się te same końcówki poboczne co w koniugacji na <g>-ω</g>, z tą różnicą, że w trzeciej osobie liczby mnogiej występuje alternatywna końcówka <g>-σαν</g> zamiast <g>-ν</g>. (Zob. §127.)",
+   "s": 214
+  },
+  {
+   "t": "p",
+   "x": "<b>505.</b> Czas teraźniejszy i imperfectum medialne i bierne od <g>δίδωμι</g> można znaleźć w §596. Tylko niewielka ich liczba występuje w Nowym Testamencie. Można je łatwo rozpoznać, gdy się pojawią.",
+   "s": 214
+  },
+  {
+   "t": "nagl",
+   "x": "Aoryst czynny od δίδωμι"
+  },
+  {
+   "t": "p",
+   "x": "<b>506.</b> Aoryst czynny od <g>δίδωμι</g> jest osobliwy tym, że w trybie oznajmującym jest aorystem pierwszym, a w pozostałych trybach drugim.",
+   "s": 214
+  },
+  {
+   "t": "p",
+   "x": "<b>507.</b> Aoryst czynny oznajmujący jest następujący:",
+   "s": 214
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>ἔδωκα</g>, dałem",
+     "<g>ἐδώκαμεν</g>, daliśmy"
+    ],
+    [
+     "2.",
+     "<g>ἔδωκας</g>, dałeś",
+     "<g>ἐδώκατε</g>, daliście"
+    ],
+    [
+     "3.",
+     "<g>ἔδωκε(ν)</g>, dał",
+     "<g>ἔδωκαν</g>, dali"
+    ]
+   ],
+   "opis": "Aoristus activi od δίδωμι (s. 204).",
+   "s": 214
+  },
+  {
+   "t": "p",
+   "x": "<b>508.</b> Zauważymy, że koniugacja jest dokładnie jak koniugacja <g>ἔλυσα</g>, aorystu pierwszego czynnego od <g>λύω</g>. Ale przyrostkiem czasu jest <g>κ</g> zamiast <g>σ</g>. Zob. §§171–177.",
+   "s": 214
+  },
+  {
+   "t": "p",
+   "x": "<b>509.</b> Aoryst czynny trybu łączącego jest następujący:",
+   "s": 214
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>δῶ</g>",
+     "<g>δῶμεν</g>"
+    ],
+    [
+     "2.",
+     "<g>δῷς</g>",
+     "<g>δῶτε</g>"
+    ],
+    [
+     "3.",
+     "<g>δῷ</g>",
+     "<g>δῶσι(ν)</g>"
+    ]
+   ],
+   "opis": "Coniunctivus aoristi activi od δίδωμι (s. 204).",
+   "s": 214
+  },
+  {
+   "t": "p",
+   "x": "<b>510.</b> Koniugacja jest dokładnie jak czas teraźniejszy czynny trybu łączącego. Ale aoryst drugi ma sam temat czasownika, podczas gdy czas teraźniejszy dodaje jako przedrostek reduplikację <g>δι-</g>.",
+   "s": 214
+  },
+  {
+   "t": "p",
+   "x": "<b>511.</b> Aoryst czynny trybu rozkazującego jest następujący:",
+   "s": 215
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "2.",
+     "<g>δός</g>, daj (ty)",
+     "<g>δότε</g>, dajcie (wy)"
+    ],
+    [
+     "3.",
+     "<g>δότω</g>, niech da",
+     "<g>δότωσαν</g>, niech dadzą"
+    ]
+   ],
+   "opis": "Imperativus aoristi activi od δίδωμι (s. 205).",
+   "s": 215
+  },
+  {
+   "t": "p",
+   "x": "<b>512.</b> Te formy są jak czas teraźniejszy (bez reduplikacji), z wyjątkiem <g>δός</g> w drugiej osobie liczby pojedynczej.",
+   "s": 215
+  },
+  {
+   "t": "p",
+   "x": "<b>513.</b> Bezokolicznik aorystu czynny to <g>δοῦναι</g>, „dać”.",
+   "s": 215
+  },
+  {
+   "t": "p",
+   "x": "<b>514.</b> Imiesłów aorystu czynny to <g>δούς, δοῦσα, δόν</g>, „dawszy”.",
+   "s": 215
+  },
+  {
+   "t": "p",
+   "x": "Odmienia się jak imiesłów czasu teraźniejszego <g>διδούς</g>.",
+   "s": 215
+  },
+  {
+   "t": "p",
+   "x": "<b>515.</b> Aoryst medialny od <g>δίδωμι</g> występuje w Nowym Testamencie tylko bardzo kilka razy. Formy można łatwo zrozumieć za pomocą słownika.",
+   "s": 215
+  },
+  {
+   "t": "nagl",
+   "x": "Aoryst drugi od γινώσκω"
+  },
+  {
+   "t": "p",
+   "x": "<b>516.</b> <g>γινώσκω</g>, „znam”, jest czasownikiem na <g>-ω</g>. Ale ma aoryst drugi czynny w formie na <g>-μι</g>. Temat to <g>γνο-</g>, który niemal wszędzie jest wydłużony do <g>γνω-</g>.",
+   "s": 215
+  },
+  {
+   "t": "p",
+   "x": "<b>517.</b> Nauczmy się koniugacji w §589.",
+   "s": 215
+  },
+  {
+   "t": "nagl",
+   "x": "Rodzajnik przed μέν i δέ"
+  },
+  {
+   "t": "p",
+   "x": "<b>518.</b> Przed <g>μέν</g> lub <g>δέ</g> rodzajnik jest często używany jako zaimek oznaczający „on, ona, ono, oni”.",
+   "s": 215
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>τοῦτο ἠρώτησαν αὐτόν. ὁ δὲ ἀπεκρίθη αὐτοῖς</g>, „o to go zapytali. A on im odpowiedział”. (2) <g>ἦλθον πρὸς αὐτοὺς αἰτῶν τι παρ' αὐτῶν· οἱ δὲ ἐποίησαν οὐδέν</g>, „przyszedłem do nich, prosząc ich o coś. Ale oni nic nie uczynili”.",
+   "s": 215
+  },
+  {
+   "t": "p",
+   "x": "<b>519.</b> Należy bardzo uważnie zauważyć, że to użycie jest zupełnie inne od wszystkich dotąd poznanych użyć rodzajnika. Na przykład w wyrażeniu <g>οἱ ἐν τῷ οἴκῳ</g>, „ci w domu”, byłoby wielkim błędem sądzić, że rodzajnik jest użyty jako zaimek oznaczający „ci”. Przeciwnie, angielski idiom „those in the house” (w którym „those” wcale nie jest zaimkiem wskazującym) wyraża się w grece, mówiąc „ci-w-domu ludzie”. W tym greckim wyrażeniu <g>οἱ</g> jest tak samo zwykłym rodzajnikiem jak w wyrażeniu <g>οἱ ἀγαθοί</g>, „dobrzy ludzie”, a <g>ἐν τῷ οἴκῳ</g> jest traktowane jak przymiotnik taki jak <g>ἀγαθός</g>. Albo, by wziąć inny przykład, byłoby wielkim błędem sądzić, że w wyrażeniu <g>ὁ λύων</g>, „ten, kto rozwiązuje”, rodzajnik jest użyty jako zaimek oznaczający „on”. Przeciwnie, rodzajnik jest tu tak samo rodzajnikiem jak w wyrażeniu <g>ὁ ἀγαθός</g>, „dobry człowiek”. Ale przed <g>δέ</g> rodzajnik może rzeczywiście być użyty jako zaimek. W <g>ὁ δὲ εἶπεν</g>, „ale on powiedział”, nie ma żadnego przymiotnika ani wyrażenia przymiotnikowego, do którego <g>ὁ</g> mogłoby się odnosić.",
+   "s": 216
+  },
+  {
+   "t": "nagl",
+   "x": "520. Imiesłów aorystu oznaczający tę samą czynność co czasownik główny"
+  },
+  {
+   "t": "p",
+   "x": "Imiesłów aorystu bywa niekiedy użyty dla oznaczenia tej samej czynności co czasownik główny.",
+   "s": 216
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>ἀποκριθεὶς εἶπεν ὁ Ἰησοῦς</g>, „Jezus powiedział w odpowiedzi” lub „Jezus odpowiedział i powiedział”. W §§233, 254 powiedziano, że imiesłów czasu teraźniejszego oznacza czynność współczesną czynności czasownika głównego, a imiesłów aorystu — czynność poprzedzającą czynność czasownika głównego. Tę regułę trzeba było mocno wpoić w umysł, zanim można było rozważać wyjątki od niej. Ale w rzeczywistości reguła nie oddaje w pełni faktów. Ściśle mówiąc, czasy w imiesłowie nie mają związku z czasem, a ich podstawowy, nieczasowy charakter ujawnia się w omawianym teraz użyciu. W <g>ἀποκριθεὶς εἶπεν</g> „odpowiadanie” i „mówienie” oznaczają dokładnie tę samą czynność, a imiesłów po prostu określa dokładniej czynność oznaczoną przez <g>εἶπεν</g>. Wyrażenie to nie znaczy jednak „podczas gdy odpowiadał, powiedział”. To byłoby raczej <g>ἀποκρινόμενος εἶπεν</g>. Zaleca się, aby dla wyrażenia <g>ἀποκριθεὶς εἶπεν</g>, które jest niezmiernie częste w Ewangeliach, przyjąć niezmiennie swobodny przekład „odpowiedział i powiedział”. I jest niezmiernie ważne, aby ten idiom nie przesłonił faktu, że w większości wypadków imiesłów aorystu oznacza czynność poprzedzającą czas czasownika głównego. Uczeń powinien starannie unikać jakiegokolwiek pomieszania między imiesłowem czasu teraźniejszego a imiesłowem aorystu.",
+   "s": 217
+  },
+  {
+   "t": "p",
+   "x": "(2) <g>ὁ δὲ ἀποκριθεὶς εἶπεν</g>, „a on odpowiedział i powiedział” (z lekkim naciskiem na „on”). Oczywiście <g>ἀποκριθείς</g> można tu wziąć jako imiesłów rzeczownikowy z <g>ὁ</g>, a zdanie mogłoby znaczyć „a ten, który odpowiedział, powiedział” lub „a ten, który odpowiedział, rzekł”. Ale w bardzo wielu miejscach, gdzie te słowa występują w Ewangeliach, rodzajnik należy rozumieć jako zaimek, a <g>ἀποκριθείς</g> jest z nim połączone tylko luźno, w sposób wskazany w powyższym przekładzie.",
+   "s": 217
+  },
+  {
+   "t": "nagl",
+   "x": "521. Końcówki aorystu pierwszego przy tematach aorystu drugiego"
+  },
+  {
+   "t": "p",
+   "x": "Bardzo często w Nowym Testamencie końcówki aorystu pierwszego zamiast końcówek aorystu drugiego są używane przy tematach aorystu drugiego.",
+   "s": 217
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>εἶπαν</g> zamiast <g>εἶπον</g> (3. os. lm), <g>εἰπόν</g> zamiast <g>εἰπέ</g> (tryb rozkazujący). To użycie jest znacznie częstsze w niektórych częściach aorystu niż w innych. <g>εἶπον</g> w trybie oznajmującym ma niemal wyłącznie formy aorystu pierwszego. Zob. §186, przypis.",
+   "s": 217
+  },
+  {
+   "t": "nagl",
+   "x": "522. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 217
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>παρέδωκα γὰρ ὑμῖν ἐν πρώτοις ὃ καὶ παρέλαβον, ὅτι Χριστὸς ἀπέθανεν ὑπὲρ τῶν ἁμαρτιῶν ἡμῶν κατὰ τὰς γραφάς.</g>",
+    "2. <g>μὴ ἔχοντος δὲ αὐτοῦ ἀποδοῦναι ἀπέλυσεν αὐτὸν ὁ κύριος αὐτοῦ.</g>",
+    "3. <g>καὶ ἀποκριθεὶς πᾶς ὁ λαὸς εἶπεν Τὸ αἷμα αὐτοῦ ἐφ' ἡμᾶς καὶ ἐπὶ τὰ τέκνα ἡμῶν.</g>",
+    "4. <g>θέλω δὲ τούτῳ τῷ ἐσχάτῳ δοῦναι ὡς καὶ σοί.</g>",
+    "5. <g>ἐσθιόντων δὲ αὐτῶν λαβὼν ὁ Ἰησοῦς ἄρτον καὶ εὐλογήσας ἔκλασεν¹ καὶ δοὺς τοῖς μαθηταῖς εἶπεν Λάβετε φάγετε, τοῦτό ἐστιν τὸ σῶμά μου. καὶ λαβὼν ποτήριον² καὶ εὐχαριστήσας ἔδωκεν αὐτοῖς λέγων Πίετε ἐξ αὐτοῦ πάντες.</g>",
+    "6. <g>καὶ εἶπαν λέγοντες πρὸς αὐτόν Εἰπὸν ἡμῖν ἐν ποίᾳ ἐξουσίᾳ ταῦτα ποιεῖς, ἢ τίς ἐστιν ὁ δούς σοι τὴν ἐξουσίαν ταύτην. ἀποκριθεὶς δὲ εἶπεν πρὸς αὐτούς Ἐρωτήσω κἀγὼ³ λόγον, καὶ εἴπατέ μοι.</g>",
+    "7. <g>ὁ γὰρ ἄρτος τοῦ θεοῦ ἐστιν ὁ καταβαίνων ἐκ τοῦ οὐρανοῦ καὶ ζωὴν διδοὺς τῷ κόσμῳ.</g>",
+    "8. <g>λέγει αὐτοῖς Ὑμεῖς δὲ τίνα με λέγετε εἶναι; ἀποκριθεὶς δὲ Σίμων Πέτρος εἶπεν Σὺ εἶ ὁ Χριστὸς ὁ υἱὸς τοῦ θεοῦ τοῦ ζῶντος.</g>",
+    "9. <g>λέγει αὐτῷ ὁ Ἰησοῦς Πορεύου· ὁ υἱός σου ζῇ. ἐπίστευσεν ὁ ἄνθρωπος τῷ λόγῳ ὃν εἶπεν αὐτῷ ὁ Ἰησοῦς καὶ ἐπορεύετο.</g>",
+    "10. <g>ὁρᾶτε μή τις κακὸν ἀντὶ κακοῦ τινι ἀποδῷ.</g>",
+    "11. <g>ἦλθεν ἡ ὥρα, ἰδοὺ παραδίδοται ὁ υἱὸς τοῦ ἀνθρώπου εἰς τὰς χεῖρας τῶν ἁμαρτωλῶν. ἐγείρεσθε, ἄγωμεν⁴· ἰδοὺ ὁ παραδιδούς με ἤγγικεν.</g>",
+    "12. <g>καὶ ἰδοὺ εἷς προσελθὼν αὐτῷ εἶπεν Διδάσκαλε, τί ἀγαθὸν ποιήσω ἵνα σχῶ ζωὴν αἰώνιον; ὁ δὲ εἶπεν αὐτῷ Τί με ἐρωτᾷς περὶ τοῦ ἀγαθοῦ; εἷς ἐστιν ὁ ἀγαθός· εἰ δὲ θέλεις εἰς τὴν ζωὴν εἰσελθεῖν τήρει τὰς ἐντολάς.</g>",
+    "13. <g>καὶ προσελθὼν ὁ πειράζων εἶπεν αὐτῷ Εἰ υἱὸς εἶ τοῦ θεοῦ, εἰπὲ ἵνα οἱ λίθοι οὗτοι ἄρτοι γένωνται. ὁ δὲ ἀποκριθεὶς εἶπεν Γέγραπται Οὐκ ἐπ' ἄρτῳ μόνῳ ζήσεται ὁ ἄνθρωπος.</g>",
+    "14. <g>καὶ προσελθόντες οἱ μαθηταὶ εἶπαν αὐτῷ Διὰ τί ἐν παραβολαῖς λαλεῖς αὐτοῖς. ὁ δὲ ἀποκριθεὶς εἶπεν ὅτι⁵ Ὑμῖν δέδοται γνῶναι τὰ μυστήρια τῆς βασιλείας τῶν οὐρανῶν, ἐκείνοις δὲ οὐ δέδοται.</g>",
+    "15. <g>ἔλεγον αὐτῷ οἱ μαθηταί Ἀπόλυσον αὐτούς. ὁ δὲ ἀποκριθεὶς εἶπεν αὐτοῖς Δότε αὐτοῖς ὑμεῖς φαγεῖν.</g>"
+   ],
+   "s": 217
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Aoryst czynny oznajmujący od <g>κλάω</g>, „łamię”.",
+   "s": 218
+  },
+  {
+   "t": "przyp",
+   "x": "² <g>ποτήριον, τό</g>, „kielich”.",
+   "s": 218
+  },
+  {
+   "t": "przyp",
+   "x": "³ <g>κἀγώ</g> stoi za <g>καὶ ἐγώ</g>.",
+   "s": 218
+  },
+  {
+   "t": "przyp",
+   "x": "⁴ <g>ἄγω</g> bywa niekiedy używane w znaczeniu nieprzechodnim, „idę”.",
+   "s": 218
+  },
+  {
+   "t": "przyp",
+   "x": "⁵ <g>ὅτι</g> często wprowadza mowę niezależną (zamiast zależnej). Gdy wprowadza mowę niezależną, trzeba je pozostawić nieprzetłumaczone. W takich wypadkach zajmuje miejsce naszych cudzysłowów.",
+   "s": 218
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 219
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. The woman besought the apostle that he might give her something. But he¹ answered her nothing.",
+    "2. Those who had killed the women said that they had known the king. But he answered and said that he was not willing to give them what they asked.",
+    "3. If we believe on Him who loved us and gave Himself in behalf of us, we shall have eternal life instead of death.",
+    "4. While the apostle was giving to the children the things which they had asked, the women were giving gifts to us.",
+    "5. The Lord delivered over the gospel to the apostles, and they delivered it over to the Gentiles.",
+    "6. What shall we give back to Him who gave Himself in behalf of us?",
+    "7. Behold He gives us eternal life. Let us therefore do His will.",
+    "8. What shall anyone give instead of his life?",
+    "9. Whatever we give to Him will not be enough.",
+    "10. Whatever thou wishest that men should give to thee, give thou also to them.",
+    "11. Let them give thanks to those who delivered over to them the gospel.",
+    "12. They asked the Lord what they should give to Him. And He answered and said to them that to do the will of God is greater than all the gifts.",
+    "13. Those women are giving back to the children the things which they have taken from them, lest the king cast them out of the city.",
+    "14. When the priests had said these things to those who were in the city, the apostle departed.",
+    "15. What is this? Will he give us his flesh?",
+    "16. Whatever He asks I will give. But He gave to me eternal life."
+   ],
+   "s": 219
+  },
+  {
+   "t": "przyp",
+   "x": "¹ We wszystkich takich wypadkach lekki nacisk na „he” w angielskim należy wyrazić w grece zaimkowym użyciem rodzajnika przed <g>δέ</g>.",
+   "s": 219
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Czym różnią się czasowniki na -μι od czasowników na -ω?",
+   "opcje": [
+    "tylko w systemie czasu teraźniejszego i aorystu drugiego",
+    "we wszystkich czasach",
+    "tylko w perfectum"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego koniugacja nazywa się „na -μι”?",
+   "opcje": [
+    "1. os. lp praes. act. kończy się na -μι",
+    "ma tylko 1. os.",
+    "ma końcówkę -μι w futurum"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest temat <g>δίδωμι</g>?",
+   "opcje": [
+    "<g>δο-</g>",
+    "<g>διδο-</g>",
+    "<g>δω-</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Futurum od <g>δίδωμι</g>:",
+   "opcje": [
+    "<g>δώσω</g>",
+    "<g>δόσω</g>",
+    "<g>δίδωσω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst pierwszy od <g>δίδωμι</g>:",
+   "opcje": [
+    "<g>ἔδωκα</g>",
+    "<g>ἔδωσα</g>",
+    "<g>ἔδοσα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Perfectum czynne od <g>δίδωμι</g>:",
+   "opcje": [
+    "<g>δέδωκα</g>",
+    "<g>δέδοκα</g>",
+    "<g>ἔδωκα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Perfectum medialne od <g>δίδωμι</g>:",
+   "opcje": [
+    "<g>δέδομαι</g>",
+    "<g>δέδωμαι</g>",
+    "<g>δέδωκαι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst bierny od <g>δίδωμι</g>:",
+   "opcje": [
+    "<g>ἐδόθην</g>",
+    "<g>ἐδώθην</g>",
+    "<g>ἐδώσθην</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Znakiem systemu czasu teraźniejszego <g>δίδωμι</g> jest:",
+   "opcje": [
+    "reduplikacja δι-",
+    "augment",
+    "przyrostek -κα"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "1. os. lp czasu teraźniejszego:",
+   "opcje": [
+    "<g>δίδωμι</g>",
+    "<g>δίδω</g>",
+    "<g>δίδομι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "2. os. lp czasu teraźniejszego:",
+   "opcje": [
+    "<g>δίδως</g>",
+    "<g>δίδοις</g>",
+    "<g>δίδοσι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "3. os. lp czasu teraźniejszego:",
+   "opcje": [
+    "<g>δίδωσι(ν)</g>",
+    "<g>δίδοσι(ν)</g>",
+    "<g>διδόασι(ν)</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "1. os. lm czasu teraźniejszego:",
+   "opcje": [
+    "<g>δίδομεν</g>",
+    "<g>δίδωμεν</g>",
+    "<g>διδῶμεν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "2. os. lm czasu teraźniejszego:",
+   "opcje": [
+    "<g>δίδοτε</g>",
+    "<g>δίδωτε</g>",
+    "<g>διδῶτε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "3. os. lm czasu teraźniejszego:",
+   "opcje": [
+    "<g>διδόασι(ν)</g>",
+    "<g>δίδωσι(ν)</g>",
+    "<g>διδῶσι(ν)</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W którym miejscu wydłuża się samogłoska tematu w praesens?",
+   "opcje": [
+    "w liczbie pojedynczej",
+    "w liczbie mnogiej",
+    "wszędzie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Końcówki osobowe czasu teraźniejszego -μι dodaje się:",
+   "opcje": [
+    "bezpośrednio, bez samogłoski zmiennej",
+    "z ο/ε",
+    "z η"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Tryb łączący praesens, 1. os. lp:",
+   "opcje": [
+    "<g>διδῶ</g>",
+    "<g>δίδω</g>",
+    "<g>δῶ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Tryb łączący praesens, 2. os. lp:",
+   "opcje": [
+    "<g>διδῷς</g>",
+    "<g>δίδοις</g>",
+    "<g>δῷς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Tryb łączący praesens, 3. os. lp:",
+   "opcje": [
+    "<g>διδῷ</g>",
+    "<g>δίδῃ</g>",
+    "<g>δῷ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Tryb łączący praesens, 1. os. lm:",
+   "opcje": [
+    "<g>διδῶμεν</g>",
+    "<g>δῶμεν</g>",
+    "<g>δίδομεν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Tryb łączący praesens, 2. os. lm:",
+   "opcje": [
+    "<g>διδῶτε</g>",
+    "<g>δῶτε</g>",
+    "<g>δίδοτε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Tryb łączący praesens, 3. os. lm:",
+   "opcje": [
+    "<g>διδῶσι(ν)</g>",
+    "<g>δῶσι(ν)</g>",
+    "<g>διδόασι(ν)</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz praesens, 2. os. lp:",
+   "opcje": [
+    "<g>δίδου</g>",
+    "<g>δός</g>",
+    "<g>δίδοτε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz praesens, 3. os. lp:",
+   "opcje": [
+    "<g>διδότω</g>",
+    "<g>δότω</g>",
+    "<g>διδότωσαν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz praesens, 2. os. lm:",
+   "opcje": [
+    "<g>δίδοτε</g>",
+    "<g>δότε</g>",
+    "<g>διδότωσαν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz praesens, 3. os. lm:",
+   "opcje": [
+    "<g>διδότωσαν</g>",
+    "<g>δότωσαν</g>",
+    "<g>διδότω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Bezokolicznik praesens:",
+   "opcje": [
+    "<g>διδόναι</g>",
+    "<g>δοῦναι</g>",
+    "<g>δίδοναι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imiesłów praesens (m., n.):",
+   "opcje": [
+    "<g>διδούς, διδοῦσα, διδόν</g>",
+    "<g>δούς, δοῦσα, δόν</g>",
+    "<g>διδῶν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lp (m.) imiesłowu praesens:",
+   "opcje": [
+    "<g>διδόντος</g>",
+    "<g>διδούσης</g>",
+    "<g>δόντος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Celownik lm (m., n.) imiesłowu praesens:",
+   "opcje": [
+    "<g>διδοῦσι(ν)</g>",
+    "<g>διδόντι</g>",
+    "<g>διδούσαις</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imperfectum, 1. os. lp:",
+   "opcje": [
+    "<g>ἐδίδουν</g>",
+    "<g>ἐδίδων</g>",
+    "<g>ἔδιδον</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imperfectum, 2. os. lp:",
+   "opcje": [
+    "<g>ἐδίδους</g>",
+    "<g>ἐδίδως</g>",
+    "<g>ἐδίδοις</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imperfectum, 3. os. lp:",
+   "opcje": [
+    "<g>ἐδίδου</g>",
+    "<g>ἐδίδω</g>",
+    "<g>ἐδίδοσαν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imperfectum, 1. os. lm:",
+   "opcje": [
+    "<g>ἐδίδομεν</g>",
+    "<g>ἐδίδουμεν</g>",
+    "<g>ἐδώκαμεν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imperfectum, 2. os. lm:",
+   "opcje": [
+    "<g>ἐδίδοτε</g>",
+    "<g>ἐδίδωτε</g>",
+    "<g>ἐδώκατε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imperfectum, 3. os. lm:",
+   "opcje": [
+    "<g>ἐδίδοσαν</g>",
+    "<g>ἐδίδουν</g>",
+    "<g>ἐδώκαν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Samogłoska tematu w imperfectum singularis wydłuża się do:",
+   "opcje": [
+    "ου",
+    "ω",
+    "η"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst <g>δίδωμι</g> w trybie oznajmującym jest:",
+   "opcje": [
+    "pierwszy (z -κ-)",
+    "drugi",
+    "bierny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst <g>δίδωμι</g> w pozostałych trybach jest:",
+   "opcje": [
+    "drugi",
+    "pierwszy",
+    "medialny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst ind., 1. os. lp:",
+   "opcje": [
+    "<g>ἔδωκα</g>",
+    "<g>ἔδων</g>",
+    "<g>ἔδοκα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst ind., 2. os. lp:",
+   "opcje": [
+    "<g>ἔδωκας</g>",
+    "<g>ἔδως</g>",
+    "<g>ἔδοκας</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst ind., 3. os. lp:",
+   "opcje": [
+    "<g>ἔδωκε(ν)</g>",
+    "<g>ἔδω</g>",
+    "<g>ἔδοκε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst ind., 1. os. lm:",
+   "opcje": [
+    "<g>ἐδώκαμεν</g>",
+    "<g>ἔδομεν</g>",
+    "<g>ἔδωκαμεν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst ind., 2. os. lm:",
+   "opcje": [
+    "<g>ἐδώκατε</g>",
+    "<g>ἔδοτε</g>",
+    "<g>ἔδωκατε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst ind., 3. os. lm:",
+   "opcje": [
+    "<g>ἔδωκαν</g>",
+    "<g>ἔδοσαν</g>",
+    "<g>ἐδίδοσαν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst conj., 1. os. lp:",
+   "opcje": [
+    "<g>δῶ</g>",
+    "<g>διδῶ</g>",
+    "<g>δοῦ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst conj., 2. os. lp:",
+   "opcje": [
+    "<g>δῷς</g>",
+    "<g>διδῷς</g>",
+    "<g>δός</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst conj., 3. os. lp:",
+   "opcje": [
+    "<g>δῷ</g>",
+    "<g>διδῷ</g>",
+    "<g>δότω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst conj., 1. os. lm:",
+   "opcje": [
+    "<g>δῶμεν</g>",
+    "<g>διδῶμεν</g>",
+    "<g>δόμεν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst conj., 2. os. lm:",
+   "opcje": [
+    "<g>δῶτε</g>",
+    "<g>διδῶτε</g>",
+    "<g>δότε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst conj., 3. os. lm:",
+   "opcje": [
+    "<g>δῶσι(ν)</g>",
+    "<g>διδῶσι(ν)</g>",
+    "<g>δόσι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst rozkaz, 2. os. lp:",
+   "opcje": [
+    "<g>δός</g>",
+    "<g>δίδου</g>",
+    "<g>δότε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst rozkaz, 3. os. lp:",
+   "opcje": [
+    "<g>δότω</g>",
+    "<g>διδότω</g>",
+    "<g>δότωσαν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst rozkaz, 2. os. lm:",
+   "opcje": [
+    "<g>δότε</g>",
+    "<g>δίδοτε</g>",
+    "<g>δός</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Aoryst rozkaz, 3. os. lm:",
+   "opcje": [
+    "<g>δότωσαν</g>",
+    "<g>διδότωσαν</g>",
+    "<g>δότω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Bezokolicznik aorystu:",
+   "opcje": [
+    "<g>δοῦναι</g>",
+    "<g>διδόναι</g>",
+    "<g>δόναι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imiesłów aorystu:",
+   "opcje": [
+    "<g>δούς, δοῦσα, δόν</g>",
+    "<g>διδούς, διδοῦσα, διδόν</g>",
+    "<g>δοθείς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἰδού</g>?",
+   "opcje": [
+    "oto!",
+    "dlaczego?",
+    "gdzie?"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀποδίδωμι</g>?",
+   "opcje": [
+    "oddaję, płacę",
+    "daję",
+    "biorę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>παραδίδωμι</g>?",
+   "opcje": [
+    "wydaję, przekazuję",
+    "kupuję",
+    "daję w zamian"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἔγνων</g>?",
+   "opcje": [
+    "poznałem",
+    "miałem",
+    "widziałem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἔσχον</g>?",
+   "opcje": [
+    "miałem",
+    "poznałem",
+    "widziałem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>αἰώνιος</g>?",
+   "opcje": [
+    "wieczny",
+    "ziemski",
+    "doczesny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀντί</g>?",
+   "opcje": [
+    "zamiast",
+    "przed",
+    "po"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐξουσία</g>?",
+   "opcje": [
+    "władza",
+    "siła",
+    "księga"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>γυνή</g>?",
+   "opcje": [
+    "kobieta, żona",
+    "mężczyzna",
+    "dziecko"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>χείρ</g>?",
+   "opcje": [
+    "ręka",
+    "noga",
+    "oko"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>μυστήριον</g>?",
+   "opcje": [
+    "tajemnica",
+    "znak",
+    "nauka"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>πειράζω</g>?",
+   "opcje": [
+    "kuszę",
+    "pytam",
+    "proszę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ποῖος</g>?",
+   "opcje": [
+    "jakiego rodzaju?",
+    "kto?",
+    "gdzie?"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Przed μέν i δέ rodzajnik bywa używany jako:",
+   "opcje": [
+    "zaimek „on, ona, ono, oni”",
+    "przyimek",
+    "spójnik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὁ δὲ ἀπεκρίθη αὐτοῖς</g>?",
+   "opcje": [
+    "a on im odpowiedział",
+    "a ten, który odpowiedział im",
+    "a jemu odpowiedzieli"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W <g>οἱ ἐν τῷ οἴκῳ</g> rodzajnik jest:",
+   "opcje": [
+    "zwykłym rodzajnikiem (nie zaimkiem)",
+    "zaimkiem wskazującym",
+    "przyimkiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy zwykle <g>ἀποκριθεὶς εἶπεν</g>?",
+   "opcje": [
+    "odpowiedział i powiedział",
+    "podczas gdy odpowiadał, powiedział",
+    "po odpowiedzi poszedł"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imiesłów aorystu oznacza tę samą czynność w:",
+   "opcje": [
+    "<g>ἀποκριθεὶς εἶπεν</g>",
+    "<g>ἰδὼν ἦλθεν</g>",
+    "<g>ἔχων ἦλθεν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Wyrażenie bliższe „podczas gdy odpowiadał, powiedział”:",
+   "opcje": [
+    "<g>ἀποκρινόμενος εἶπεν</g>",
+    "<g>ἀποκριθεὶς εἶπεν</g>",
+    "<g>ἀπεκρίθη</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>εἶπαν</g> zamiast <g>εἶπον</g>?",
+   "opcje": [
+    "końcówka aorystu pierwszego na temacie aorystu drugiego",
+    "inny czas",
+    "inna osoba"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Rozkaz aorystu od <g>λέγω</g> z końcówką aorystu pierwszego:",
+   "opcje": [
+    "<g>εἰπόν</g>",
+    "<g>εἰπέ</g>",
+    "<g>εἶπον</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „daję” (1. os. lp).",
+   "odp": [
+    "δίδωμι"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „dałem” (aoryst, 1. os. lp).",
+   "odp": [
+    "ἔδωκα"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „dać” (bezokolicznik aorystu).",
+   "odp": [
+    "δοῦναι"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „daj!” (aoryst, 2. os. lp).",
+   "odp": [
+    "δός"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy praesens activi od δίδωμι.",
+   "pary": [
+    [
+     "<g>δίδωμι</g>",
+     "1. lp"
+    ],
+    [
+     "<g>δίδως</g>",
+     "2. lp"
+    ],
+    [
+     "<g>δίδωσι(ν)</g>",
+     "3. lp"
+    ],
+    [
+     "<g>δίδομεν</g>",
+     "1. lm"
+    ],
+    [
+     "<g>δίδοτε</g>",
+     "2. lm"
+    ],
+    [
+     "<g>διδόασι(ν)</g>",
+     "3. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy aoristu od δίδωμι.",
+   "pary": [
+    [
+     "<g>ἔδωκα</g>",
+     "1. lp"
+    ],
+    [
+     "<g>ἔδωκας</g>",
+     "2. lp"
+    ],
+    [
+     "<g>ἔδωκε(ν)</g>",
+     "3. lp"
+    ],
+    [
+     "<g>ἐδώκαμεν</g>",
+     "1. lm"
+    ],
+    [
+     "<g>ἐδώκατε</g>",
+     "2. lm"
+    ],
+    [
+     "<g>ἔδωκαν</g>",
+     "3. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy podstawowe δίδωμι.",
+   "pary": [
+    [
+     "<g>δώσω</g>",
+     "futurum"
+    ],
+    [
+     "<g>ἔδωκα</g>",
+     "aoryst"
+    ],
+    [
+     "<g>δέδωκα</g>",
+     "perfectum czynne"
+    ],
+    [
+     "<g>δέδομαι</g>",
+     "perfectum medialne"
+    ],
+    [
+     "<g>ἐδόθην</g>",
+     "aoryst bierny"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>αἰώνιος, ον, przym. o dwóch zakończeniach (rodzaj żeński jak męski)</g>",
+   "wieczny"
+  ],
+  [
+   "<g>ἀντί, przyim. z dop.</g>",
+   "zamiast"
+  ],
+  [
+   "<g>ἀποδίδωμι</g>",
+   "oddaję, wydaję to, co się należy lub co obiecano; płacę"
+  ],
+  [
+   "<g>γυνή, γυναικός, ἡ (z nieregularnym akcentem w niektórych formach, zob. §566)</g>",
+   "kobieta, żona"
+  ],
+  [
+   "<g>δίδωμι</g>",
+   "daję"
+  ],
+  [
+   "<g>ἔγνων, aor. 2. (forma na -μι) od γινώσκω</g>",
+   "poznałem"
+  ],
+  [
+   "<g>ἐξουσία, ἡ</g>",
+   "władza"
+  ],
+  [
+   "<g>ἔσχον, aor. 2. od ἔχω</g>",
+   "miałem"
+  ],
+  [
+   "<g>ζάω (w systemie czasu teraźniejszego ma η zamiast α, np. ζῇς, ζῇ zamiast ζᾷς, ζᾷ)</g>",
+   "żyję"
+  ],
+  [
+   "<g>ἰδού, partykuła wskazująca</g>",
+   "oto!"
+  ],
+  [
+   "<g>μόνος, η, ον, przym.</g>",
+   "sam, jedyny"
+  ],
+  [
+   "<g>μυστήριον, τό</g>",
+   "tajemnica"
+  ],
+  [
+   "<g>ὁράω (system czasu teraźniejszego jest znacznie rzadszy niż βλέπω; zwykłym czasownikiem „widzieć” w NT jest βλέπω, ὄψομαι, εἶδον, ἑώρακα, (ὤμμαι), ὤφθην; ponieważ jednak βλέπω ma też futurum βλέψω i aoryst ἔβλεψα, wygodniej może być podawać ὄψομαι itd. jako formy podstawowe ὁράω niż βλέπω)</g>",
+   "widzę"
+  ],
+  [
+   "<g>παραδίδωμι</g>",
+   "wydaję, przekazuję"
+  ],
+  [
+   "<g>πειράζω</g>",
+   "kuszę"
+  ],
+  [
+   "<g>ποῖος, α, ον, zaimek pytajny</g>",
+   "jakiego rodzaju?"
+  ],
+  [
+   "<g>Σίμων, Σίμωνος, ὁ</g>",
+   "Szymon"
+  ],
+  [
+   "<g>χείρ, χειρός, ἡ</g>",
+   "ręka"
+  ]
+ ]
+}

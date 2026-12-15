@@ -1,0 +1,1225 @@
+{
+ "id": "G02",
+ "par": "Lekcja XXIX",
+ "tytul": "Czas perfectum. Powtórzenie λύω",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XXIX, s. 183–191",
+ "strony": [
+  193,
+  194,
+  195,
+  196,
+  197,
+  198,
+  199,
+  200,
+  201
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "425. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἀκήκοα, perf. czynny od ἀκούω</g>",
+     "słyszałem"
+    ],
+    [
+     "<g>βεβάπτισμαι, perf. bierny od βαπτίζω</g>",
+     "zostałem ochrzczony"
+    ],
+    [
+     "<g>γέγονα, perf. od γίνομαι (γίνεται — zdarza się, dzieje się)</g>",
+     "stałem się"
+    ],
+    [
+     "<g>γέγραφα, γέγραμμαι, perf. czynny i bierny od γράφω</g>",
+     "napisałem; jest napisane"
+    ],
+    [
+     "<g>γεννάω</g>",
+     "rodzę, płodzę"
+    ],
+    [
+     "<g>ἐγγίζω</g>",
+     "zbliżam się"
+    ],
+    [
+     "<g>ἐγήγερται, perf. bierny, 3. os. lp, od ἐγείρω</g>",
+     "został wzbudzony, powstał"
+    ],
+    [
+     "<g>ἔγνωκα, perf. czynny od γινώσκω</g>",
+     "poznałem, znam"
+    ],
+    [
+     "<g>ἐλήλυθα, perf. od ἔρχομαι</g>",
+     "przyszedłem, jestem tu"
+    ],
+    [
+     "<g>ἐρρέθην, aor. bierny (imiesłów aor. biernego: ῥηθείς) od λέγω</g>",
+     "powiedziano"
+    ],
+    [
+     "<g>ἑώρακα, perf. czynny od βλέπω (ὁράω)</g>",
+     "widziałem"
+    ],
+    [
+     "<g>θνῄσκω (używane tylko w perfekcie τέθνηκα „nie żyję” i w pluskwamperfekcie; w innych czasach używa się ἀποθνῄσκω)</g>",
+     "umieram"
+    ],
+    [
+     "<g>μαρτυρέω</g>",
+     "świadczę"
+    ],
+    [
+     "<g>Πέτρος, ὁ</g>",
+     "Piotr"
+    ],
+    [
+     "<g>πληρόω</g>",
+     "wypełniam"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XXIX (s. 183).",
+   "s": 193
+  },
+  {
+   "t": "p",
+   "x": "<b>426.</b> Perfectum czynne oznajmujące od <g>λύω</g> jest następujące:",
+   "s": 193
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>λέλυκα</g>",
+     "<g>λελύκαμεν</g>"
+    ],
+    [
+     "2.",
+     "<g>λέλυκας</g>",
+     "<g>λελύκατε</g>"
+    ],
+    [
+     "3.",
+     "<g>λέλυκε(ν)</g>",
+     "<g>λελύκασι(ν)</g> (lub <g>λέλυκαν</g>)"
+    ]
+   ],
+   "opis": "Perfectum activi od λύω (s. 183).",
+   "s": 193
+  },
+  {
+   "t": "p",
+   "x": "<b>427.</b> Bezokolicznik perfectum czynny od <g>λύω</g> to <g>λελυκέναι</g>. Należy zwrócić uwagę na nieregularny akcent.",
+   "s": 193
+  },
+  {
+   "t": "p",
+   "x": "<b>428.</b> Imiesłów perfectum czynny od <g>λύω</g> to <g>λελυκώς, λελυκυῖα, λελυκός</g>. Należy zwrócić uwagę na nieregularny akcent.",
+   "s": 194
+  },
+  {
+   "t": "p",
+   "x": "<b>429.</b> Podane wyżej formy tworzą <i>system perfectum</i>, utworzony od czwartej z form podstawowych, <g>λέλυκα</g>.",
+   "s": 194
+  },
+  {
+   "t": "p",
+   "x": "<b>430.</b> System perfectum tworzy się przez dodanie <g>κ</g> (w trybie oznajmującym <g>κα</g>) do tematu czasownika i przez przedrostek, czyli <i>reduplikację</i>. Reduplikacja polega na pierwszej spółgłosce tematu czasownika, po której następuje <g>ε</g>.",
+   "s": 194
+  },
+  {
+   "t": "p",
+   "x": "<b>431.</b> Perfectum, będąc czasem głównym, mogłoby mieć główne końcówki osobowe. Ale w trybie oznajmującym końcówki są dokładnie takie jak (poboczne) końcówki aorystu pierwszego, z wyjątkiem trzeciej osoby liczby mnogiej, a nawet w trzeciej osobie liczby mnogiej <g>λέλυκαν</g> bywa używane zamiast <g>λελύκασι(ν)</g>.",
+   "s": 194
+  },
+  {
+   "t": "p",
+   "x": "<b>432.</b> Perfectum czynne trybu łączącego jest tak rzadkie, że nie trzeba go się uczyć.",
+   "s": 194
+  },
+  {
+   "t": "p",
+   "x": "<b>433.</b> Deklinacja imiesłowu perfectum czynnego jest następująca:",
+   "s": 194
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "lp m.",
+    "lp ż.",
+    "lp n.",
+    "lm m.",
+    "lm ż.",
+    "lm n."
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>λελυκώς</g>",
+     "<g>λελυκυῖα</g>",
+     "<g>λελυκός</g>",
+     "<g>λελυκότες</g>",
+     "<g>λελυκυῖαι</g>",
+     "<g>λελυκότα</g>"
+    ],
+    [
+     "G.",
+     "<g>λελυκότος</g>",
+     "<g>λελυκυίας</g>",
+     "<g>λελυκότος</g>",
+     "<g>λελυκότων</g>",
+     "<g>λελυκυιῶν</g>",
+     "<g>λελυκότων</g>"
+    ],
+    [
+     "D.",
+     "<g>λελυκότι</g>",
+     "<g>λελυκυίᾳ</g>",
+     "<g>λελυκότι</g>",
+     "<g>λελυκόσι(ν)</g>",
+     "<g>λελυκυίαις</g>",
+     "<g>λελυκόσι(ν)</g>"
+    ],
+    [
+     "A.",
+     "<g>λελυκότα</g>",
+     "<g>λελυκυῖαν</g>",
+     "<g>λελυκός</g>",
+     "<g>λελυκότας</g>",
+     "<g>λελυκυίας</g>",
+     "<g>λελυκότα</g>"
+    ]
+   ],
+   "opis": "Deklinacja imiesłowu perfectum czynnego (s. 184).",
+   "s": 194
+  },
+  {
+   "t": "p",
+   "x": "<b>434.</b> Zauważymy, że imiesłów perfectum czynny, podobnie jak inne imiesłowy czynne i imiesłów aorystu biernego, odmienia się według trzeciej deklinacji w rodzaju męskim i nijakim, a według pierwszej w żeńskim.",
+   "s": 195
+  },
+  {
+   "t": "nagl",
+   "x": "Tworzenie tematu perfectum w różnych czasownikach"
+  },
+  {
+   "t": "p",
+   "x": "<b>435.</b> Jeśli temat czasownika zaczyna się od samogłoski lub dyftongu, reduplikacja polega na wydłużeniu tej samogłoski lub dyftongu. W tym wypadku reduplikacja jest jak augment.",
+   "s": 195
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: Perfectum czynne od <g>ἐλπίζω</g> to <g>ἤλπικα</g>, a od <g>αἰτέω</g> — <g>ᾔτηκα</g>.",
+   "s": 195
+  },
+  {
+   "t": "p",
+   "x": "<b>436.</b> Jeśli temat czasownika zaczyna się od dwóch spółgłosek, reduplikacja w pewnych wypadkach (bynajmniej nie zawsze) polega na dodaniu przedrostka <g>ἐ</g> (jak augment) zamiast powtórzenia pierwszej spółgłoski z <g>ε</g>.",
+   "s": 195
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>ἔγνωκα</g> to perfectum od <g>γινώσκω</g>. Ale <g>γέγραφα</g> to perfectum od <g>γράφω</g>.",
+   "s": 195
+  },
+  {
+   "t": "p",
+   "x": "<b>437.</b> Tematy czasowników zaczynające się od <g>φ</g>, <g>θ</g> lub <g>χ</g> reduplikuje się odpowiednio przez <g>π</g>, <g>τ</g> i <g>κ</g>.",
+   "s": 195
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>πεφίληκα</g> jest perfectum od <g>φιλέω</g>; <g>τέθνηκα</g>, „nie żyję”, jest perfectum od <g>θνῄσκω</g> (czasu teraźniejszego nie ma w Nowym Testamencie).",
+   "s": 195
+  },
+  {
+   "t": "p",
+   "x": "<b>438.</b> Jeśli temat czasownika kończy się samogłoską, samogłoska ta wydłuża się regularnie przed <g>κ</g> perfectum czynnego, tak jak przed <g>σ</g> futurum i aorystu pierwszego.",
+   "s": 195
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>ἠγάπηκα</g> od <g>ἀγαπάω</g>, <g>πεφίληκα</g> od <g>φιλέω</g>.",
+   "s": 195
+  },
+  {
+   "t": "p",
+   "x": "<b>439.</b> Jeśli temat czasownika kończy się na <g>τ</g>, <g>δ</g> lub <g>θ</g>, to <g>τ</g>, <g>δ</g> lub <g>θ</g> odpada przed <g>κ</g> perfectum.",
+   "s": 195
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>ἤλπικα</g> od <g>ἐλπίζω</g> (temat <g>ἐλπιδ-</g>).",
+   "s": 195
+  },
+  {
+   "t": "p",
+   "x": "<b>440.</b> Niektóre czasowniki mają <i>perfectum drugie</i>, które odmienia się jak perfectum pierwsze, z tą różnicą, że nie ma <g>κ</g>.",
+   "s": 196
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>γέγραφα</g> od <g>γράφω</g>; <g>ἀκήκοα</g> od <g>ἀκούω</g>.",
+   "s": 196
+  },
+  {
+   "t": "p",
+   "x": "<b>441.</b> Ogólnie uczeń powinien pamiętać to, co powiedziano w §159 o różnorodności w tworzeniu systemów czasowych czasownika greckiego.",
+   "s": 196
+  },
+  {
+   "t": "nagl",
+   "x": "Perfectum medialne i bierne"
+  },
+  {
+   "t": "p",
+   "x": "<b>442.</b> Perfectum medialne i bierne oznajmujące od <g>λύω</g> jest następujące:",
+   "s": 196
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>λέλυμαι</g>",
+     "<g>λελύμεθα</g>"
+    ],
+    [
+     "2.",
+     "<g>λέλυσαι</g>",
+     "<g>λέλυσθε</g>"
+    ],
+    [
+     "3.",
+     "<g>λέλυται</g>",
+     "<g>λέλυνται</g>"
+    ]
+   ],
+   "opis": "Perfectum medii et passivi od λύω (s. 186).",
+   "s": 196
+  },
+  {
+   "t": "p",
+   "x": "<b>443.</b> Bezokolicznik perfectum medialny i bierny od <g>λύω</g> to <g>λελύσθαι</g>. Należy zwrócić uwagę na nieregularny akcent.",
+   "s": 196
+  },
+  {
+   "t": "p",
+   "x": "<b>444.</b> Imiesłów perfectum medialny i bierny od <g>λύω</g> to <g>λελυμένος, η, ον</g> (odmieniany jak zwykły przymiotnik drugiej i pierwszej deklinacji). Należy zwrócić uwagę na nieregularny akcent.",
+   "s": 196
+  },
+  {
+   "t": "p",
+   "x": "<b>445.</b> Podane wyżej formy tworzą <i>system perfectum medialnego</i>, utworzony od piątej z form podstawowych, <g>λέλυμαι</g>.",
+   "s": 196
+  },
+  {
+   "t": "p",
+   "x": "<b>446.</b> Reduplikacja jest taka sama jak w perfectum czynnym.",
+   "s": 196
+  },
+  {
+   "t": "p",
+   "x": "<b>447.</b> W trybie oznajmującym główne końcówki medialne (zob. §111) dodaje się bezpośrednio do tematu, bez samogłoski zmiennej. Nie ulegają żadnej zmianie. Tak też w bezokoliczniku i imiesłowie <g>-σθαι</g> i <g>-μενος</g> dodaje się bezpośrednio do tematu.",
+   "s": 196
+  },
+  {
+   "t": "p",
+   "x": "<b>448.</b> Jeśli temat czasownika kończy się samogłoską, samogłoska ta wydłuża się regularnie przed końcówkami perfectum medialnego i biernego, tak jak przed przyrostkami czasów w futurum, aoryście pierwszym, perfectum czynnym i aoryście biernym.",
+   "s": 197
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>μεμαρτύρημαι</g> od <g>μαρτυρέω</g>.",
+   "s": 197
+  },
+  {
+   "t": "p",
+   "x": "<b>449.</b> Jeśli temat czasownika kończy się spółgłoską, przy dodawaniu końcówek perfectum medialnego i biernego zachodzą rozmaite zmiany. Najlepiej uczyć się ich przez obserwację w poszczególnych czasownikach.",
+   "s": 197
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>γέγραμμαι</g> (3. os. lp <g>γέγραπται</g>) od <g>γράφω</g>.",
+   "s": 197
+  },
+  {
+   "t": "nagl",
+   "x": "450. Czas zaprzeszły"
+  },
+  {
+   "t": "p",
+   "x": "Czas zaprzeszły jest tak rzadki, że jego form nie trzeba się uczyć. Jest czasem pobocznym. Zaprzeszły czynny należy do systemu perfectum, a zaprzeszły medialny i bierny do systemu perfectum medialnego.",
+   "s": 197
+  },
+  {
+   "t": "nagl",
+   "x": "Użycie perfectum"
+  },
+  {
+   "t": "p",
+   "x": "<b>451.</b> Nie ma czasu polskiego ani angielskiego, który odpowiadałby greckiemu perfectum. Przekłady „rozwiązałem” dla <g>λέλυκα</g>, „rozwiązałem dla siebie” dla <g>λέλυμαι</g> (medium) i „zostałem rozwiązany” dla <g>λέλυμαι</g> (passivum) mogą często wystarczyć w ćwiczeniach. Ale są w najlepszym razie prowizoryczne. Zauważono już (zob. §169), że te same wyrażenia mogą często tłumaczyć raczej czas aorystu niż perfectum.",
+   "s": 197
+  },
+  {
+   "t": "p",
+   "x": "<b>452.</b> Greckie perfectum oznacza obecny stan wynikający z przeszłej czynności.",
+   "s": 197
+  },
+  {
+   "t": "p",
+   "x": "Przykłady:",
+   "s": 197
+  },
+  {
+   "t": "p",
+   "x": "(1) Przypuśćmy, że ktoś pyta urzędnika: „Jaki jest twój stosunek do tego więźnia?”, a on odpowiada: „Uwolniłem go”. Czasownik w tej odpowiedzi urzędnika byłby <g>λέλυκα</g>. Perfectum wyrażałoby obecny stan urzędnika (w odniesieniu do więźnia) wynikający z jego przeszłego czynu uwolnienia. Ale jeśli, z drugiej strony, ktoś zapytałby urzędnika: „Jaka jest historia twoich stosunków z tym więźniem?”, a on odpowiedziałby: „Uwolniłem więźnia trzy razy i trzy razy znów go uwięziłem”, pierwszym czasownikiem tej odpowiedzi urzędnika byłoby <g>ἔλυσα</g>, nie <g>λέλυκα</g>, bo nie ma tu myśli o obecnym stanie wynikającym z przeszłej czynności. Istotnie, czyn uwolnienia nie miał skutku trwającego do teraźniejszości. Ale nawet gdyby miał trwały skutek, czasownik odnoszący się do niego byłby aorystem, nie perfectum, chyba że szczególnie miano na uwadze obecny skutek, a nie tylko przeszły czyn. Tak więc nawet jeśli po pytaniu „Co zrobiłeś?” urzędnik powiedziałby tylko „Uwolniłem więźnia” i nawet jeśli faktycznie uwolnienie miało trwały skutek, mógłby bardzo dobrze być użyty aoryst <g>ἔλυσα</g>; bo przedmiotem rozważania mogłaby być historia postępowania urzędnika z więźniem, a nie obecny jego stosunek do niego. Różnica jest często subtelna. Ale perfectum nie należy używać w ćwiczeniach, jeśli nie widzimy wyraźnego powodu porzucenia aorystu.",
+   "s": 198
+  },
+  {
+   "t": "p",
+   "x": "(2) Perfectum bierne jest często znacznie łatwiejsze do przetłumaczenia niż perfectum czynne. Tak <g>γέγραπται</g> znaczy „jest napisane” (w Piśmie). Tu „jest napisane” nie jest wcale czasem teraźniejszym, lecz bardzo dobrze oddaje greckie perfectum; znaczenie jest „stoi napisane”. Zarówno polski, jak i grecki odnoszą się tu do obecnego stanu wynikającego z aktu pisania, który nastąpił dawno temu.",
+   "s": 198
+  },
+  {
+   "t": "p",
+   "x": "(3) Imiesłów perfectum bierny można często przetłumaczyć zwięźle prostym imiesłowem biernym. Tak <g>λόγος γεγραμμένος</g> znaczy „słowo napisane”, <g>ἠγαπημένος</g> znaczy „umiłowany” itd. Ale grecki imiesłów perfectum czynny jest bardzo trudny do przetłumaczenia. Uczeń powinien starannie unikać myślenia, że „rozwiązawszy” jest szczególnie związane z perfectum. Przeciwnie, w przytłaczającej większości wypadków „rozwiązawszy” jest dosłownym tłumaczeniem aorystu, nie perfectum — imiesłów „mając” wskazuje jedynie, że czynność nastąpiła przed czynnością czasownika głównego w zdaniu. Ogólnie należy zauważyć, że grecki aoryst jest niezmiernie częstszy od perfectum.",
+   "s": 199
+  },
+  {
+   "t": "p",
+   "x": "(4) <g>ἐλήλυθα</g>, perfectum od <g>ἔρχομαι</g>, znaczy „jestem przyszły (jestem tu)”, a <g>γέγονα</g> znaczy „stałem się (jestem)”. Tak się składa, że dzięki szczególnej naturze czasowników „przychodzić” i „stawać się” w angielskim mamy zgrabny sposób tłumaczenia greckiego perfectum od <g>ἔρχομαι</g> i <g>γίνομαι</g>.",
+   "s": 199
+  },
+  {
+   "t": "p",
+   "x": "Oczywiście uczeń nie powinien myśleć, że „jestem przyszły” ma cokolwiek wspólnego ze stroną bierną. Nie jest to wcale jak „jestem rozwiązany”.",
+   "s": 199
+  },
+  {
+   "t": "p",
+   "x": "<b>453.</b> Koniugacja <g>λύω</g> została teraz ukończona. Uczeń powinien ją gruntownie powtórzyć jako całość, posługując się paradygmatem podanym w §589. Czasownika należy uczyć się w kolumnach, ściśle w podanym porządku. Tak więc „czas teraźniejszy czynny” powinien tworzyć w umyśle ucznia jedną ideę, a pod nią powinny być zebrane rozmaite tryby. Należy szczególnie zauważyć, jak rozmaite części czasownika wiążą się z kilkoma formami podstawowymi.",
+   "s": 199
+  },
+  {
+   "t": "nagl",
+   "x": "454. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 199
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>οὐδείς ἐστιν δίκαιος κατὰ τὸν νόμον εἰ μὴ ὁ ποιήσας πάντα τὰ γεγραμμένα ἐν τῷ βιβλίῳ τοῦ νόμου.</g>",
+    "2. <g>εὐηγγελίσατο πάντα τὸν λαὸν λέγων ὅτι ἤγγικεν ἡ βασιλεία τῶν οὐρανῶν.</g>",
+    "3. <g>ὃ ἑωράκαμεν καὶ ἀκηκόαμεν λέγομεν καὶ ὑμῖν, ἵνα καὶ ὑμεῖς πιστεύσητε εἰς τὸν Χριστόν.</g>",
+    "4. <g>καὶ ἐν τούτῳ γινώσκομεν ὅτι ἐγνώκαμεν αὐτόν, ἐὰν τὰς ἐντολὰς αὐτοῦ τηρῶμεν.</g>",
+    "5. <g>ὁ ἀγαπῶν τὸν γεννήσαντα ἀγαπᾷ τὸν γεγεννημένον ἐξ αὐτοῦ.</g>",
+    "6. <g>πᾶς ὁ γεγεννημένος ἐκ τοῦ θεοῦ οὐχ ἁμαρτάνει, ἀλλ' ὁ γεννηθεὶς ἐκ τοῦ θεοῦ τηρεῖ αὐτόν.</g>",
+    "7. <g>τοῦτο γέγονεν,¹ ὅτι οὕτως γέγραπται διὰ τοῦ προφήτου.</g>",
+    "8. <g>τὸ γεγεννημένον ἐκ τῆς σαρκὸς σάρξ ἐστιν, καὶ τὸ γεγεννημένον ἐκ τοῦ πνεύματος πνεῦμά ἐστιν.</g>",
+    "9. <g>αὕτη δέ ἐστιν ἡ κρίσις, ὅτι τὸ φῶς ἐλήλυθεν εἰς τὸν κόσμον καὶ ἠγάπησαν οἱ ἄνθρωποι τὸ σκότος.</g>",
+    "10. <g>ἔλεγον οὖν οἱ Ἰουδαῖοι τῷ τεθεραπευμένῳ Οὐκ ἔξεστιν ποιῆσαι τοῦτο.</g>",
+    "11. <g>ἐγὼ ἐλήλυθα ἐν τῷ ὀνόματι τοῦ πατρός μου καὶ οὐ δέχεσθέ με.</g>",
+    "12. <g>ἀλλ' εἶπον ὑμῖν ὅτι καὶ ἑωράκατέ με καὶ οὐ πιστεύετε.</g>",
+    "13. <g>ἐὰν μὴ φάγητε τὴν σάρκα τοῦ υἱοῦ τοῦ ἀνθρώπου καὶ πίητε αὐτοῦ τὸ αἷμα, οὐκ ἔχετε ζωὴν ἐν ἑαυτοῖς.</g>",
+    "14. <g>τὰ ῥήματα ἃ ἐγὼ λελάληκα ὑμῖν πνεῦμά ἐστιν καὶ ζωή ἐστιν.</g>",
+    "15. <g>ἀπεκρίθη αὐτῷ Πέτρος Κύριε, πρὸς τίνα ἀπελευσόμεθα; ῥήματα ζωῆς ἔχεις, καὶ ἡμεῖς πεπιστεύκαμεν καὶ ἐγνώκαμεν ὅτι σὺ εἶ ὁ ἅγιος τοῦ θεοῦ.</g>",
+    "16. <g>ταῦτα αὐτοῦ λαλοῦντος πολλοὶ ἐπίστευσαν εἰς αὐτόν.</g>",
+    "17. <g>γέγραπται ὅτι δύο ἀνθρώπων ἡ μαρτυρία ἀληθής ἐστιν.</g>",
+    "18. <g>ταῦτα εἶπεν πρὸς τοὺς πεπιστευκότας εἰς αὐτὸν Ἰουδαίους.</g>",
+    "19. <g>νῦν δὲ ζητεῖτέ με ἀποκτεῖναι, ἄνθρωπον ὃς τὴν ἀλήθειαν ὑμῖν λελάληκα,² ἣν ἤκουσα παρὰ τοῦ θεοῦ.</g>",
+    "20. <g>εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου.</g>"
+   ],
+   "s": 199
+  },
+  {
+   "t": "przyp",
+   "x": "¹ <g>γίνομαι</g> znaczy tu „zdarzać się, dziać się, stawać się”.",
+   "s": 200
+  },
+  {
+   "t": "przyp",
+   "x": "² Zaimek względny zgadza się ze swym poprzednikiem w osobie, a także w rodzaju i liczbie. W tym zdaniu poprzednikiem <g>ὅς</g> jest <g>ἄνθρωπον</g>, które jest pierwszej osoby, bo stoi w przydawce do zaimka osobowego pierwszej osoby, <g>με</g>.",
+   "s": 200
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 200
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. Where is the priest? He is already come.",
+    "2. All the baptized disciples are in the small city.",
+    "3. The priests having been baptized came together into the same house.",
+    "4. Where is the multitude? It has already come near.",
+    "5. What is in thy heart? I have believed on the Lord.",
+    "6. Art thou faithful? I have kept the faith.",
+    "7. It is written through the prophet that the Messiah is coming in these days, and we know that His kingdom is come near.",
+    "8. Children beloved by your Father, enter ye into the joy kept in heaven for those who have believed on Christ.",
+    "9. Who is this man? He is a child begotten by God.",
+    "10. Having been crucified by the soldiers the Lord died, but now He is risen.",
+    "11. Brethren beloved by all the disciples, why do ye not pity the little ones?",
+    "12. Those who are come out of the darkness into the light know that God will do all the things written in the Law and the prophets.",
+    "13. All the things written or spoken through this prophet are true.",
+    "14. This is come to pass in order that that which was said by the Lord through the prophet might be fulfilled.",
+    "15. If thou art already loosed, give thanks to Him who loosed you.",
+    "16. Where is the prophet whom the soldiers persecuted? He is become king of many cities."
+   ],
+   "s": 200
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jak jest 1. os. lp perfectum czynnego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λέλυκα</g>",
+    "<g>ἔλυκα</g>",
+    "<g>λέλυσα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "2. os. lp perfectum czynnego:",
+   "opcje": [
+    "<g>λέλυκας</g>",
+    "<g>λέλυκες</g>",
+    "<g>ἔλυκας</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "3. os. lp perfectum czynnego:",
+   "opcje": [
+    "<g>λέλυκε(ν)</g>",
+    "<g>λέλυκα</g>",
+    "<g>λέλυκεν ὁ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "1. os. lm perfectum czynnego:",
+   "opcje": [
+    "<g>λελύκαμεν</g>",
+    "<g>λελύκομεν</g>",
+    "<g>λέλυκαμεν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "2. os. lm perfectum czynnego:",
+   "opcje": [
+    "<g>λελύκατε</g>",
+    "<g>λελύκετε</g>",
+    "<g>λέλυκατε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "3. os. lm perfectum czynnego:",
+   "opcje": [
+    "<g>λελύκασι(ν)</g>",
+    "<g>λέλυκουσι</g>",
+    "<g>λελύκωσι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Bezokolicznik perfectum czynny:",
+   "opcje": [
+    "<g>λελυκέναι</g>",
+    "<g>λελύκαι</g>",
+    "<g>λύσαι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imiesłów perfectum czynny (m.):",
+   "opcje": [
+    "<g>λελυκώς</g>",
+    "<g>λελυμένος</g>",
+    "<g>λύσας</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imiesłów perfectum czynny (ż.):",
+   "opcje": [
+    "<g>λελυκυῖα</g>",
+    "<g>λελυκώσα</g>",
+    "<g>λελυκά</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imiesłów perfectum czynny (n.):",
+   "opcje": [
+    "<g>λελυκός</g>",
+    "<g>λελυκώς</g>",
+    "<g>λελυμένον</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lp (m.) imiesłowu perfectum czynnego:",
+   "opcje": [
+    "<g>λελυκότος</g>",
+    "<g>λελυκώς</g>",
+    "<g>λελυκυίας</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Perfectum czynny imiesłów odmienia się:",
+   "opcje": [
+    "III deklinacja (m., n.), I (ż.)",
+    "tylko II deklinacja",
+    "tylko I deklinacja"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Z czego składa się system perfectum czynnego?",
+   "opcje": [
+    "reduplikacja + κ",
+    "augment + σ",
+    "θη"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Reduplikacja polega na:",
+   "opcje": [
+    "pierwszej spółgłosce tematu + ε",
+    "samym ε",
+    "wydłużeniu końcówki"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Reduplikacja w temacie na samogłoskę:",
+   "opcje": [
+    "wydłużenie samogłoski (jak augment)",
+    "powtórzenie spółgłoski",
+    "brak"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Perfectum od <g>ἐλπίζω</g>:",
+   "opcje": [
+    "<g>ἤλπικα</g>",
+    "<g>ἐλέλπικα</g>",
+    "<g>ἔλπικα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Perfectum od <g>αἰτέω</g>:",
+   "opcje": [
+    "<g>ᾔτηκα</g>",
+    "<g>αἴτηκα</g>",
+    "<g>ἐαίτηκα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Perfectum od <g>γινώσκω</g>:",
+   "opcje": [
+    "<g>ἔγνωκα</g>",
+    "<g>γέγνωκα</g>",
+    "<g>γεγίνωκα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Perfectum czynne od <g>γράφω</g>:",
+   "opcje": [
+    "<g>γέγραφα</g>",
+    "<g>ἔγραφα</g>",
+    "<g>γέγραψα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "φ, θ, χ reduplikuje się przez:",
+   "opcje": [
+    "π, τ, κ",
+    "φ, θ, χ",
+    "ε"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Perfectum od <g>φιλέω</g>:",
+   "opcje": [
+    "<g>πεφίληκα</g>",
+    "<g>φεφίληκα</g>",
+    "<g>ἐφίληκα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Perfectum od <g>θνῄσκω</g>:",
+   "opcje": [
+    "<g>τέθνηκα</g>",
+    "<g>θέθνηκα</g>",
+    "<g>ἔθνηκα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Perfectum od <g>ἀγαπάω</g>:",
+   "opcje": [
+    "<g>ἠγάπηκα</g>",
+    "<g>ἀγάπηκα</g>",
+    "<g>ἀγεγάπηκα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z τ, δ, θ tematu przed κ perfectum?",
+   "opcje": [
+    "odpada",
+    "zostaje",
+    "zamienia się w σ"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym różni się perfectum drugie od pierwszego?",
+   "opcje": [
+    "nie ma κ",
+    "ma θ",
+    "nie ma reduplikacji"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Przykład perfectum drugiego:",
+   "opcje": [
+    "<g>ἀκήκοα</g>",
+    "<g>λέλυκα</g>",
+    "<g>ἔγνωκα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "1. os. lp perfectum medialnego i biernego:",
+   "opcje": [
+    "<g>λέλυμαι</g>",
+    "<g>λέλυκα</g>",
+    "<g>ἐλύθην</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "2. os. lp perfectum medialnego i biernego:",
+   "opcje": [
+    "<g>λέλυσαι</g>",
+    "<g>λέλυται</g>",
+    "<g>λέλυσθε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "3. os. lp perfectum medialnego i biernego:",
+   "opcje": [
+    "<g>λέλυται</g>",
+    "<g>λέλυσαι</g>",
+    "<g>λέλυνται</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "1. os. lm perfectum medialnego i biernego:",
+   "opcje": [
+    "<g>λελύμεθα</g>",
+    "<g>λέλυμαι</g>",
+    "<g>λέλυσθε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "2. os. lm perfectum medialnego i biernego:",
+   "opcje": [
+    "<g>λέλυσθε</g>",
+    "<g>λέλυνται</g>",
+    "<g>λελύμεθα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "3. os. lm perfectum medialnego i biernego:",
+   "opcje": [
+    "<g>λέλυνται</g>",
+    "<g>λέλυται</g>",
+    "<g>λέλυσθε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Bezokolicznik perfectum medialny i bierny:",
+   "opcje": [
+    "<g>λελύσθαι</g>",
+    "<g>λελυκέναι</g>",
+    "<g>λυθῆναι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Imiesłów perfectum medialny i bierny:",
+   "opcje": [
+    "<g>λελυμένος</g>",
+    "<g>λελυκώς</g>",
+    "<g>λυθείς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Końcówki perfectum medialnego dodaje się:",
+   "opcje": [
+    "bezpośrednio do tematu, bez samogłoski zmiennej",
+    "z ο/ε",
+    "z η"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "3. os. lp perfectum biernego od <g>γράφω</g>:",
+   "opcje": [
+    "<g>γέγραπται</g>",
+    "<g>γέγραφται</g>",
+    "<g>γέγραμται</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Perfectum bierne od <g>μαρτυρέω</g>, 1. os.:",
+   "opcje": [
+    "<g>μεμαρτύρημαι</g>",
+    "<g>μεμαρτύρεμαι</g>",
+    "<g>ἐμαρτύρημαι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy czas zaprzeszły trzeba umieć?",
+   "opcje": [
+    "nie, jest bardzo rzadki",
+    "tak",
+    "tylko czynny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza perfectum?",
+   "opcje": [
+    "obecny stan wynikający z przeszłej czynności",
+    "czynność przeszłą bez związku z teraźniejszością",
+    "przyszłą czynność"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>γέγραπται</g>?",
+   "opcje": [
+    "jest napisane",
+    "napisał",
+    "będzie napisane"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐλήλυθα</g>?",
+   "opcje": [
+    "przyszedłem, jestem tu",
+    "poszedłem",
+    "pójdę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>γέγονα</g>?",
+   "opcje": [
+    "stałem się (jestem)",
+    "urodzę się",
+    "umarłem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἤγγικεν ἡ βασιλεία</g>?",
+   "opcje": [
+    "królestwo się przybliżyło",
+    "królestwo odeszło",
+    "królestwo jest daleko"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐγγίζω</g>?",
+   "opcje": [
+    "zbliżam się",
+    "oddalam się",
+    "wchodzę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>γεννάω</g>?",
+   "opcje": [
+    "rodzę, płodzę",
+    "piszę",
+    "umieram"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>πληρόω</g>?",
+   "opcje": [
+    "wypełniam",
+    "napełniam wodą",
+    "wołam"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>μαρτυρέω</g>?",
+   "opcje": [
+    "świadczę",
+    "piszę",
+    "widzę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>Πέτρος</g>?",
+   "opcje": [
+    "Piotr",
+    "Paweł",
+    "Jakub"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἑώρακα</g>?",
+   "opcje": [
+    "widziałem",
+    "słyszałem",
+    "poznałem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀκήκοα</g>?",
+   "opcje": [
+    "słyszałem",
+    "widziałem",
+    "napisałem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Z jakim czasownikiem związane jest <g>ἐγήγερται</g>?",
+   "opcje": [
+    "<g>ἐγείρω</g>",
+    "<g>ἔρχομαι</g>",
+    "<g>γίνομαι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>λόγος γεγραμμένος</g>?",
+   "opcje": [
+    "słowo napisane",
+    "słowo, które napisał",
+    "słowo napisze"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἠγαπημένος</g>?",
+   "opcje": [
+    "umiłowany",
+    "kochający",
+    "miłość"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy „rozwiązawszy” wiąże się szczególnie z perfectum?",
+   "opcje": [
+    "nie, najczęściej tłumaczy aoryst",
+    "tak, zawsze",
+    "tylko w stronie biernej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „rozwiązałem” (perfectum czynne od λύω, 1. os. lp).",
+   "odp": [
+    "λέλυκα"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „jest napisane” (3. os. lp perfectum od γράφω).",
+   "odp": [
+    "γέγραπται"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „bezokolicznik perfectum czynny od λύω”.",
+   "odp": [
+    "λελυκέναι"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „słyszałem” (perfectum od ἀκούω).",
+   "odp": [
+    "ἀκήκοα"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy perfectum czynnego od λύω.",
+   "pary": [
+    [
+     "<g>λέλυκα</g>",
+     "1. lp"
+    ],
+    [
+     "<g>λέλυκας</g>",
+     "2. lp"
+    ],
+    [
+     "<g>λέλυκε(ν)</g>",
+     "3. lp"
+    ],
+    [
+     "<g>λελύκαμεν</g>",
+     "1. lm"
+    ],
+    [
+     "<g>λελύκατε</g>",
+     "2. lm"
+    ],
+    [
+     "<g>λελύκασι(ν)</g>",
+     "3. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy perfectum medialnego i biernego od λύω.",
+   "pary": [
+    [
+     "<g>λέλυμαι</g>",
+     "1. lp"
+    ],
+    [
+     "<g>λέλυσαι</g>",
+     "2. lp"
+    ],
+    [
+     "<g>λέλυται</g>",
+     "3. lp"
+    ],
+    [
+     "<g>λελύμεθα</g>",
+     "1. lm"
+    ],
+    [
+     "<g>λέλυσθε</g>",
+     "2. lm"
+    ],
+    [
+     "<g>λέλυνται</g>",
+     "3. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj perfectum do czasownika.",
+   "pary": [
+    [
+     "<g>γέγραφα</g>",
+     "<g>γράφω</g>"
+    ],
+    [
+     "<g>ἀκήκοα</g>",
+     "<g>ἀκούω</g>"
+    ],
+    [
+     "<g>ἔγνωκα</g>",
+     "<g>γινώσκω</g>"
+    ],
+    [
+     "<g>ἑώρακα</g>",
+     "<g>βλέπω, ὁράω</g>"
+    ],
+    [
+     "<g>ἐλήλυθα</g>",
+     "<g>ἔρχομαι</g>"
+    ],
+    [
+     "<g>γέγονα</g>",
+     "<g>γίνομαι</g>"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἀκήκοα, perf. czynny od ἀκούω</g>",
+   "słyszałem"
+  ],
+  [
+   "<g>βεβάπτισμαι, perf. bierny od βαπτίζω</g>",
+   "zostałem ochrzczony"
+  ],
+  [
+   "<g>γέγονα, perf. od γίνομαι (γίνεται — zdarza się, dzieje się)</g>",
+   "stałem się"
+  ],
+  [
+   "<g>γέγραφα, γέγραμμαι, perf. czynny i bierny od γράφω</g>",
+   "napisałem; jest napisane"
+  ],
+  [
+   "<g>γεννάω</g>",
+   "rodzę, płodzę"
+  ],
+  [
+   "<g>ἐγγίζω</g>",
+   "zbliżam się"
+  ],
+  [
+   "<g>ἐγήγερται, perf. bierny, 3. os. lp, od ἐγείρω</g>",
+   "został wzbudzony, powstał"
+  ],
+  [
+   "<g>ἔγνωκα, perf. czynny od γινώσκω</g>",
+   "poznałem, znam"
+  ],
+  [
+   "<g>ἐλήλυθα, perf. od ἔρχομαι</g>",
+   "przyszedłem, jestem tu"
+  ],
+  [
+   "<g>ἐρρέθην, aor. bierny (imiesłów aor. biernego: ῥηθείς) od λέγω</g>",
+   "powiedziano"
+  ],
+  [
+   "<g>ἑώρακα, perf. czynny od βλέπω (ὁράω)</g>",
+   "widziałem"
+  ],
+  [
+   "<g>θνῄσκω (używane tylko w perfekcie τέθνηκα „nie żyję” i w pluskwamperfekcie; w innych czasach używa się ἀποθνῄσκω)</g>",
+   "umieram"
+  ],
+  [
+   "<g>μαρτυρέω</g>",
+   "świadczę"
+  ],
+  [
+   "<g>Πέτρος, ὁ</g>",
+   "Piotr"
+  ],
+  [
+   "<g>πληρόω</g>",
+   "wypełniam"
+  ]
+ ]
+}

@@ -1,0 +1,656 @@
+{
+ "id": "D03",
+ "par": "Lekcja XV",
+ "tytul": "Aoryst drugi czynny i medialny oznajmujący",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XV, s. 87–91",
+ "strony": [
+  97,
+  98,
+  99,
+  100,
+  101
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "186. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>γάρ, spój., postpozytywny (zob. §91)</g>",
+     "bo, gdyż"
+    ],
+    [
+     "<g>ἔβαλον, aor. 2 od βάλλω</g>",
+     "rzuciłem"
+    ],
+    [
+     "<g>ἐγενόμην, dep. aor. 2 od γίνομαι</g>",
+     "stałem się"
+    ],
+    [
+     "<g>εἶδον, aor. 2 od βλέπω (także od ὁράω)</g>",
+     "zobaczyłem"
+    ],
+    [
+     "<g>εἶπον, aor. 2 od λέγω</g>",
+     "powiedziałem"
+    ],
+    [
+     "<g>ἔλαβον, aor. 2 od λαμβάνω</g>",
+     "wziąłem"
+    ],
+    [
+     "<g>ἤγαγον, aor. 2 od ἄγω</g>",
+     "przyprowadziłem"
+    ],
+    [
+     "<g>ἦλθον, aor. 2 od ἔρχομαι</g>",
+     "przyszedłem, poszedłem"
+    ],
+    [
+     "<g>ἤνεγκα, aor. 1 od φέρω</g>",
+     "przyniosłem (odmienia się jak aor. 1 od λύω, ale z -κα zamiast -σα)"
+    ],
+    [
+     "<g>λείπω, aor. 2 ἔλιπον</g>",
+     "zostawiam"
+    ],
+    [
+     "<g>ὄψομαι, dep. fut. od βλέπω (także od ὁράω)</g>",
+     "zobaczę"
+    ],
+    [
+     "<g>πίπτω, aor. 2 ἔπεσον</g>",
+     "upadam"
+    ],
+    [
+     "<g>προσφέρω</g>",
+     "przynoszę do (z acc. rzeczy i dat. osoby)"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XV (s. 87). Przykład przy προσφέρω: προσφέρω τὰ τέκνα τῷ κυρίῳ, „przynoszę dzieci do Pana”.",
+   "s": 97
+  },
+  {
+   "t": "przyp",
+   "x": "¹ W Nowym Testamencie εἶδον ma w trybie oznajmującym prawie wyłącznie końcówki aorystu pierwszego zamiast końcówek aorystu drugiego, a także w innych czasownikach końcówki aorystu pierwszego bywają często stawiane na tematach aorystu drugiego (zob. J. H. Moulton, <i>A Grammar of New Testament Greek</i>, t. II, 1920, s. 208n.). Jest więc pewnym ustępstwem wobec słabości traktowanie tu εἶδον itd. wszędzie jako aorystów drugich. Ale to postępowanie będzie prawdopodobnie lepsze, dopóki natura aorystu drugiego nie stanie się uczniowi dokładnie znana. Końcówki aorystu pierwszego można potem łatwo rozpoznać, gdy się pojawią. Porównaj §521.",
+   "s": 97
+  },
+  {
+   "t": "p",
+   "x": "<b>187.</b> Zauważono już, że aoryst drugi nie jest innym czasem niż aoryst pierwszy, lecz tylko innym sposobem tworzenia tego samego czasu. Bardzo niewiele czasowników ma więc zarówno aoryst pierwszy, jak i drugi, tak samo jak bardzo niewiele czasowników angielskich tworzy swoje preteritum zarówno przez dodanie <i>-ed</i>, jak i przez zmiany wewnątrz wyrazu.",
+   "s": 98
+  },
+  {
+   "t": "p",
+   "x": "Tak więc preteritum od <i>live</i> to <i>lived</i>, a od <i>rise</i> — <i>rose</i>, ale <i>live</i> nie ma preteritum <i>love</i>, ani <i>rise</i> preteritum <i>rised</i>. Użycia czasu <i>lived</i> są dokładnie takie same jak użycia czasu <i>rose</i>. Tak samo w greckim użycia aorystu drugiego są dokładnie takie same jak użycia aorystu pierwszego.",
+   "s": 98
+  },
+  {
+   "t": "p",
+   "x": "<b>188.</b> Nie można z góry określić, czy czasownik będzie miał aoryst pierwszy czy drugi, ani — jeśli ma aoryst drugi — jaka będzie forma tego aorystu. Te sprawy można rozstrzygnąć tylko przez zbadanie słownika dla każdego czasownika osobno.",
+   "s": 98
+  },
+  {
+   "t": "p",
+   "x": "<b>189.</b> <i>System aorystu drugiego</i> (obejmujący wszystkie tryby aorystu drugiego czynnego i medialnego) różni się od <i>systemu czasu teraźniejszego</i> (obejmującego wszystkie tryby czasu teraźniejszego i imperfectum czynnych, medialnych i biernych) nie przez dodanie <g>-σα</g> ani innego przyrostka czasu do tematu czasownika, lecz przez różnice, w stosunku do czasu teraźniejszego, wewnątrz wyrazu. Zwykle te różnice oznaczają, że aoryst drugi wrócił bliżej do rzeczywistego, zasadniczego tematu czasownika niż czas teraźniejszy.",
+   "s": 98
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>λαμβάνω</g> ma aoryst drugi <g>ἔλαβον</g>, przy czym <g>λαβ-</g> jest tematem aorystu drugiego, a <g>λαμβαν-</g> tematem czasu teraźniejszego. (2) <g>βάλλω</g> ma aoryst drugi <g>ἔβαλον</g>, przy czym <g>βαλ-</g> jest tematem aorystu drugiego, a <g>βαλλ-</g> tematem czasu teraźniejszego.",
+   "s": 98
+  },
+  {
+   "t": "p",
+   "x": "<b>190.</b> Na temacie aorystu drugiego tworzy się aoryst drugi czynny i medialny. Aoryst bierny wszystkich czasowników jest inny niż aoryst medialny, niezależnie od tego, czy aoryst medialny jest pierwszy czy drugi. <g>ἐλιπόμην</g>, aoryst medialny od <g>λείπω</g>, nie znaczy więc „zostałem zostawiony”. Aby przetłumaczyć „zostałem zostawiony”, użyto by całkiem innej formy, aorystu biernego.",
+   "s": 98
+  },
+  {
+   "t": "p",
+   "x": "<b>191.</b> Aoryst drugi, będąc czasem wtórnym, ma augment, całkiem taki sam jak augment imperfectum. Tak więc temat aorystu drugiego taki jak <g>λιπ-</g> (od <g>λείπω</g>), który zaczyna się od spółgłoski, przyjmuje przedrostek <g>ἐ</g> jako augment (temat <g>λιπ-</g> daje więc <g>ἔλιπον</g>), natomiast temat aorystu drugiego taki jak <g>ἐλθ-</g>, który zaczyna się od samogłoski, wydłuża tę samogłoskę (temat <g>ἐλθ-</g> daje więc <g>ἦλθον</g>).",
+   "s": 99
+  },
+  {
+   "t": "p",
+   "x": "<b>192.</b> Aoryst drugi, będąc czasem wtórnym, ma wtórne końcówki osobowe. Między nimi a tematem stoi samogłoska zmienna <g>ο</g>/<g>ε</g>, dokładnie tak jak w czasie teraźniejszym i imperfectum. Aoryst drugi oznajmujący odmienia się więc dokładnie jak imperfectum, z tą różnicą, że imperfectum tworzy się od tematu czasu teraźniejszego, a aoryst drugi oznajmujący — od tematu aorystu drugiego. Tak więc <g>ἐλείπομεν</g> znaczy „zostawialiśmy” (imperfectum), natomiast <g>ἐλίπομεν</g> znaczy „zostawiliśmy” (aoryst drugi). Czasem jedna litera służy do odróżnienia imperfectum od aorystu drugiego. <g>ἐβάλλομεν</g> na przykład znaczy „rzucaliśmy” (imperfectum), natomiast <g>ἐβάλομεν</g> znaczy „rzuciliśmy” (aoryst drugi).",
+   "s": 99
+  },
+  {
+   "t": "p",
+   "x": "<b>193.</b> Aoryst drugi czynny oznajmujący od <g>λείπω</g>, „zostawiam”, jest następujący:",
+   "s": 99
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>ἔλιπον</g> — zostawiłem",
+     "<g>ἐλίπομεν</g> — zostawiliśmy"
+    ],
+    [
+     "2.",
+     "<g>ἔλιπες</g> — zostawiłeś",
+     "<g>ἐλίπετε</g> — zostawiliście"
+    ],
+    [
+     "3.",
+     "<g>ἔλιπε(ν)</g> — zostawił",
+     "<g>ἔλιπον</g> — zostawili"
+    ]
+   ],
+   "opis": "Paradygmat: aoryst drugi czynny od λείπω (s. 89).",
+   "s": 99
+  },
+  {
+   "t": "p",
+   "x": "<b>194.</b> Aoryst drugi medialny oznajmujący od <g>λείπω</g> jest następujący:",
+   "s": 100
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>ἐλιπόμην</g>",
+     "<g>ἐλιπόμεθα</g>"
+    ],
+    [
+     "2.",
+     "<g>ἐλίπου</g>",
+     "<g>ἐλίπεσθε</g>"
+    ],
+    [
+     "3.",
+     "<g>ἐλίπετο</g>",
+     "<g>ἐλίποντο</g>"
+    ]
+   ],
+   "opis": "Paradygmat: aoryst drugi medialny od λείπω (s. 90).",
+   "s": 100
+  },
+  {
+   "t": "nagl",
+   "x": "195. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 100
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>καὶ εἴδομεν τὸν κύριον καὶ ἠκούσαμεν τοὺς λόγους αὐτοῦ.</g>",
+    "2. <g>οὐδὲ γὰρ εἰσῆλθες εἰς τοὺς οἴκους αὐτῶν οὐδὲ εἶπες αὐτοῖς παραβολήν.</g>",
+    "3. <g>ἐν ἐκείνῃ τῇ ὥρᾳ ἐγένοντο μαθηταὶ τοῦ κυρίου.</g>",
+    "4. <g>οὗτοι μὲν ἐγένοντο μαθηταὶ ἀγαθοί, ἐκεῖνοι δὲ ἔτι ἦσαν πονηροί.</g>",
+    "5. <g>προσέφερον αὐτῷ τοὺς τυφλούς.</g>",
+    "6. <g>ἔπεσον ἐκ τοῦ οὐρανοῦ οἱ ἄγγελοι οἱ πονηροί.</g>",
+    "7. <g>τὰ μὲν δαιμόνια ἐξεβάλετε, τὰ δὲ τέκνα ἐθεραπεύσατε.</g>",
+    "8. <g>τοὺς μὲν πονηροὺς συνηγάγετε ὑμεῖς εἰς τοὺς οἴκους ὑμῶν, τοὺς δὲ ἀγαθοὺς ἡμεῖς.</g>",
+    "9. <g>οὐκ ἐκήρυξας τὸ εὐαγγέλιον ἐν τῇ ἐκκλησίᾳ, οὐδὲ γὰρ ἐγένου μαθητής.</g>",
+    "10. <g>νῦν μὲν λέγετε λόγους ἀγαθούς, εἶπον δὲ οὗτοι τοὺς αὐτοὺς λόγους καὶ ἐν ταῖς ἡμέραις ἐκείναις.</g>",
+    "11. <g>ἐπιστεύσαμεν εἰς τὸν κύριον, οἱ γὰρ μαθηταὶ ἤγαγον ἡμᾶς πρὸς αὐτόν.</g>",
+    "12. <g>ταῦτα μὲν εἶπον ὑμῖν ἐν τῷ ἱερῷ, ἐκεῖνα δὲ οὔπω λέγω.</g>",
+    "13. <g>τότε μὲν εἰσήλθετε εἰς τὴν ἐκκλησίαν, ἐν ἐκείνῃ δὲ τῇ ἡμέρᾳ εἰσελεύσεσθε εἰς τὸν οὐρανόν.</g>",
+    "14. <g>τότε ὀψόμεθα τὸν κύριον ἐν τῇ δόξῃ αὐτοῦ· ἐπιστεύσαμεν γὰρ εἰς αὐτόν.</g>",
+    "15. <g>ὁ μὲν κύριος ἐξῆλθε τότε ἐκ τοῦ κόσμου, οἱ δὲ μαθηταὶ αὐτοῦ ἔτι μένουσιν ἐν αὐτῷ.</g>",
+    "16. <g>ταύτας τὰς ἐντολὰς ἔλαβον ἀπὸ τοῦ κυρίου, ἤμην γὰρ μαθητὴς αὐτοῦ.</g>",
+    "17. <g>τότε μὲν παρελάβετε τὴν ἐπαγγελίαν παρὰ τοῦ κυρίου, νῦν δὲ καὶ κηρύσσετε αὐτὴν ἐν τῷ κόσμῳ.</g>",
+    "18. <g>ἤλθετε πρὸς τὸν κύριον καὶ παρελάβετε παρ' αὐτοῦ ταῦτα.</g>",
+    "19. <g>συνήγαγεν ἡμᾶς αὐτὸς εἰς τὴν ἐκκλησίαν αὐτοῦ.</g>",
+    "20. <g>εἶδον οἱ ἄνθρωποι τὸν υἱὸν τοῦ θεοῦ· ἐγένετο γὰρ αὐτὸς ἄνθρωπος καὶ ἔμενεν ἐν τούτῳ τῷ κόσμῳ.</g>"
+   ],
+   "s": 100
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 101
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. We did not see Him, for we were not yet disciples of Him.",
+    "2. The apostle brought the sinners to Him.",
+    "3. Ye did not hear me, but ye came to my disciples.",
+    "4. Ye entered into this house, but the others went out of it.",
+    "5. The sinners were going into their houses, but the apostles saw the Lord.",
+    "6. In those days we shall see the Lord, but in the evil days we did not see Him.",
+    "7. Thy brothers were taking gifts from the children, but the apostles took the children from them.",
+    "8. You became a servant of the apostle, but the apostle became to you even a brother.",
+    "9. Ye have become a church of God, for ye have believed on His Son.",
+    "10. He has gathered together His disciples into His kingdom.",
+    "11. The faithful teacher said that the Lord is good.",
+    "12. They believed in the Lord and brought others also to Him.",
+    "13. They heard the children and came to them.",
+    "14. We received joy and peace from God, because we were already entering into His kingdom.",
+    "15. The disciples say that the apostles saw the Lord and received this from Him.",
+    "16. You went out into the desert, but the apostle said these things to his brethren."
+   ],
+   "s": 101
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Czy aoryst drugi to inny czas niż pierwszy?",
+   "opcje": [
+    "nie — tylko inny sposób tworzenia",
+    "tak",
+    "tak, jest przyszły"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy czasownik ma zwykle i aoryst pierwszy, i drugi?",
+   "opcje": [
+    "nie, bardzo niewiele ma oba",
+    "tak, zawsze",
+    "tylko deponentne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest temat aorystu drugiego od <g>λαμβάνω</g>?",
+   "opcje": [
+    "<g>λαβ-</g>",
+    "<g>λαμβαν-</g>",
+    "<g>ληψ-</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest temat aorystu drugiego od <g>βάλλω</g>?",
+   "opcje": [
+    "<g>βαλ-</g>",
+    "<g>βαλλ-</g>",
+    "<g>βλ-</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym aoryst drugi różni się od systemu czasu teraźniejszego?",
+   "opcje": [
+    "zmianą wewnątrz wyrazu (temat), nie przyrostkiem σα",
+    "dodaniem σα",
+    "nie różni się"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie końcówki i jaką samogłoskę ma aoryst drugi oznajmujący?",
+   "opcje": [
+    "wtórne końcówki i samogłoskę zmienną ο/ε",
+    "pierwotne końcówki",
+    "przyrostek σα"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 1. os. lp aorystu drugiego od <g>λείπω</g>?",
+   "opcje": [
+    "<g>ἔλιπον</g>",
+    "<g>ἔλειπον</g>",
+    "<g>ἔλειψα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐλίπομεν</g>?",
+   "opcje": [
+    "zostawiliśmy",
+    "zostawialiśmy",
+    "zostawimy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐλείπομεν</g>?",
+   "opcje": [
+    "zostawialiśmy",
+    "zostawiliśmy",
+    "zostawimy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐβάλομεν</g>?",
+   "opcje": [
+    "rzuciliśmy",
+    "rzucaliśmy",
+    "rzucimy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 2. os. lp aorystu drugiego medialnego od <g>λείπω</g>?",
+   "opcje": [
+    "<g>ἐλίπου</g>",
+    "<g>ἔλιπες</g>",
+    "<g>ἐλίπετο</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lm aorystu drugiego medialnego od <g>λείπω</g>?",
+   "opcje": [
+    "<g>ἐλίποντο</g>",
+    "<g>ἐλίπετο</g>",
+    "<g>ἔλιπον</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>εἶδον</g>?",
+   "opcje": [
+    "zobaczyłem",
+    "powiedziałem",
+    "wziąłem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>εἶπον</g>?",
+   "opcje": [
+    "powiedziałem",
+    "zobaczyłem",
+    "przyszedłem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἔλαβον</g>?",
+   "opcje": [
+    "wziąłem",
+    "zostawiłem",
+    "rzuciłem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἦλθον</g>?",
+   "opcje": [
+    "przyszedłem",
+    "poszedłem do domu",
+    "przyniosłem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἤγαγον</g>?",
+   "opcje": [
+    "przyprowadziłem",
+    "przyniosłem",
+    "upadłem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἔπεσον</g>?",
+   "opcje": [
+    "upadłem",
+    "rzuciłem",
+    "zostawiłem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐγενόμην</g>?",
+   "opcje": [
+    "stałem się",
+    "byłem",
+    "przyszedłem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>γάρ</g>?",
+   "opcje": [
+    "bo, gdyż (postpozytywne)",
+    "lecz",
+    "także"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest futurum od <g>βλέπω</g> (dep.)?",
+   "opcje": [
+    "<g>ὄψομαι</g>",
+    "<g>βλέψομαι</g>",
+    "<g>ὄψω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest aoryst od <g>φέρω</g> (1. os. lp)?",
+   "opcje": [
+    "<g>ἤνεγκα</g>",
+    "<g>ἤνεγκον</g>",
+    "<g>ἔφερα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki przypadek bierze osoba przy <g>προσφέρω</g>?",
+   "opcje": [
+    "celownik",
+    "biernik",
+    "dopełniacz"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.2) Zapisz po grecku: „The apostle brought the sinners to Him.”",
+   "odp": [
+    "ὁ ἀπόστολος ἤγαγε τοὺς ἁμαρτωλοὺς πρὸς αὐτόν",
+    "ὁ ἀπόστολος ἤγαγεν τοὺς ἁμαρτωλοὺς πρὸς αὐτόν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.3) Zapisz po grecku: „Ye did not hear me.”",
+   "odp": [
+    "οὐκ ἠκούσατέ μου",
+    "οὐκ ἠκούσατε ἐμοῦ",
+    "οὐκ ἠκούσατέ με"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.13) Zapisz po grecku: „They heard the children.”",
+   "odp": [
+    "ἤκουσαν τῶν τέκνων",
+    "ἤκουσαν τὰ τέκνα"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „I said”.",
+   "odp": [
+    "εἶπον"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „we saw”.",
+   "odp": [
+    "εἴδομεν",
+    "εἴδαμεν"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj aoryst do znaczenia.",
+   "pary": [
+    [
+     "<g>εἶδον</g>",
+     "zobaczyłem"
+    ],
+    [
+     "<g>εἶπον</g>",
+     "powiedziałem"
+    ],
+    [
+     "<g>ἔλαβον</g>",
+     "wziąłem"
+    ],
+    [
+     "<g>ἦλθον</g>",
+     "przyszedłem"
+    ],
+    [
+     "<g>ἤγαγον</g>",
+     "przyprowadziłem"
+    ],
+    [
+     "<g>ἔβαλον</g>",
+     "rzuciłem"
+    ],
+    [
+     "<g>ἔπεσον</g>",
+     "upadłem"
+    ],
+    [
+     "<g>ἐγενόμην</g>",
+     "stałem się"
+    ],
+    [
+     "<g>ἔλιπον</g>",
+     "zostawiłem"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy aorystu drugiego czynnego od λείπω.",
+   "pary": [
+    [
+     "<g>ἔλιπον</g>",
+     "1. lp"
+    ],
+    [
+     "<g>ἔλιπες</g>",
+     "2. lp"
+    ],
+    [
+     "<g>ἔλιπε</g>",
+     "3. lp"
+    ],
+    [
+     "<g>ἐλίπομεν</g>",
+     "1. lm"
+    ],
+    [
+     "<g>ἐλίπετε</g>",
+     "2. lm"
+    ],
+    [
+     "<g>ἔλιπον</g>",
+     "3. lm (jak 1. lp)"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>γάρ, spój., postpozytywny (zob. §91)</g>",
+   "bo, gdyż"
+  ],
+  [
+   "<g>ἔβαλον, aor. 2 od βάλλω</g>",
+   "rzuciłem"
+  ],
+  [
+   "<g>ἐγενόμην, dep. aor. 2 od γίνομαι</g>",
+   "stałem się"
+  ],
+  [
+   "<g>εἶδον, aor. 2 od βλέπω (także od ὁράω)</g>",
+   "zobaczyłem"
+  ],
+  [
+   "<g>εἶπον, aor. 2 od λέγω</g>",
+   "powiedziałem"
+  ],
+  [
+   "<g>ἔλαβον, aor. 2 od λαμβάνω</g>",
+   "wziąłem"
+  ],
+  [
+   "<g>ἤγαγον, aor. 2 od ἄγω</g>",
+   "przyprowadziłem"
+  ],
+  [
+   "<g>ἦλθον, aor. 2 od ἔρχομαι</g>",
+   "przyszedłem, poszedłem"
+  ],
+  [
+   "<g>ἤνεγκα, aor. 1 od φέρω</g>",
+   "przyniosłem (odmienia się jak aor. 1 od λύω, ale z -κα zamiast -σα)"
+  ],
+  [
+   "<g>λείπω, aor. 2 ἔλιπον</g>",
+   "zostawiam"
+  ],
+  [
+   "<g>ὄψομαι, dep. fut. od βλέπω (także od ὁράω)</g>",
+   "zobaczę"
+  ],
+  [
+   "<g>πίπτω, aor. 2 ἔπεσον</g>",
+   "upadam"
+  ],
+  [
+   "<g>προσφέρω</g>",
+   "przynoszę do (z acc. rzeczy i dat. osoby)"
+  ]
+ ]
+}

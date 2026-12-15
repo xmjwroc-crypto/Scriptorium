@@ -1,0 +1,843 @@
+{
+ "id": "E03",
+ "par": "Lekcja XIX",
+ "tytul": "Imiesłowy aorystu czynne i medialne. Przeczenia οὐ i μή",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XIX, s. 113–120",
+ "strony": [
+  123,
+  124,
+  125,
+  126,
+  127,
+  128,
+  129,
+  130
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "241. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἀγαγών</g>",
+     "przyprowadziwszy; imiesłów aor. 2 czynny od ἄγω"
+    ],
+    [
+     "<g>ἀπέθανον</g>",
+     "umarłem; aor. 2 od ἀποθνῄσκω"
+    ],
+    [
+     "<g>ἀπεκρίθην</g>",
+     "odpowiedziałem; aor. oznajmujący, w formie bierny, od ἀποκρίνομαι"
+    ],
+    [
+     "<g>εἰπών</g>",
+     "powiedziawszy; imiesłów aor. 2 czynny od λέγω"
+    ],
+    [
+     "<g>ἐλθών</g>",
+     "przyszedłszy; imiesłów aor. 2 od ἔρχομαι"
+    ],
+    [
+     "<g>ἐνεγκών</g>",
+     "przyniósłszy; imiesłów aor. 2 czynny od φέρω (aor. 1 ἤνεγκα jest w oznajmującym częstszy)"
+    ],
+    [
+     "<g>ἰδών</g>",
+     "ujrzawszy; imiesłów aor. 2 czynny od βλέπω (lub ὁράω)"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XIX (s. 113).",
+   "s": 123
+  },
+  {
+   "t": "p",
+   "x": "<b>242.</b> Deklinacja <g>λύσας, λύσασα, λῦσαν</g>, „rozwiązawszy”, imiesłowu aorystu strony czynnej od <g>λύω</g>, jest następująca:",
+   "s": 123
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Rodzaj męski",
+    "Rodzaj żeński",
+    "Rodzaj nijaki"
+   ],
+   "w": [
+    [
+     "lp N.V.",
+     "<g>λύσας</g>",
+     "<g>λύσασα</g>",
+     "<g>λῦσαν</g>"
+    ],
+    [
+     "G.",
+     "<g>λύσαντος</g>",
+     "<g>λυσάσης</g>",
+     "<g>λύσαντος</g>"
+    ],
+    [
+     "D.",
+     "<g>λύσαντι</g>",
+     "<g>λυσάσῃ</g>",
+     "<g>λύσαντι</g>"
+    ],
+    [
+     "A.",
+     "<g>λύσαντα</g>",
+     "<g>λύσασαν</g>",
+     "<g>λῦσαν</g>"
+    ],
+    [
+     "lm N.V.",
+     "<g>λύσαντες</g>",
+     "<g>λύσασαι</g>",
+     "<g>λύσαντα</g>"
+    ],
+    [
+     "G.",
+     "<g>λυσάντων</g>",
+     "<g>λυσασῶν</g>",
+     "<g>λυσάντων</g>"
+    ],
+    [
+     "D.",
+     "<g>λύσασι(ν)</g>",
+     "<g>λυσάσαις</g>",
+     "<g>λύσασι(ν)</g>"
+    ],
+    [
+     "A.",
+     "<g>λύσαντας</g>",
+     "<g>λυσάσας</g>",
+     "<g>λύσαντα</g>"
+    ]
+   ],
+   "opis": "Imiesłów aorystu czynny od λύω (s. 113).",
+   "s": 123
+  },
+  {
+   "t": "p",
+   "x": "<b>243.</b> Podobnie jak imiesłów czasu teraźniejszego czynny, imiesłów aorystu czynny odmienia się według deklinacji trzeciej w rodzaju męskim i nijakim, a według pierwszej w żeńskim.",
+   "s": 124
+  },
+  {
+   "t": "p",
+   "x": "<b>244.</b> Charakterystyczne <g>σα</g>, które, jak pamiętamy, jest znakiem systemu aorystu (trzeciej z części głównych), występuje we wszystkich formach. To <g>σα</g>, jak w reszcie systemu aorystu, jest dodawane do tematu czasownika.",
+   "s": 124
+  },
+  {
+   "t": "p",
+   "x": "<b>245.</b> Augment występuje jednak tylko w trybie oznajmującym. Tak więc, choć aoryst czynny oznajmujący od <g>λύω</g> to <g>ἔλυσα</g>, imiesłów aorystu czynny nie jest <g>ἐλύσας</g>, lecz <g>λύσας</g>, a choć aoryst czynny oznajmujący od <g>ἀκούω</g> to <g>ἤκουσα</g>, imiesłów aorystu czynny nie jest <g>ἠκούσας</g>, lecz <g>ἀκούσας</g>.",
+   "s": 124
+  },
+  {
+   "t": "p",
+   "x": "<b>246.</b> Deklinacja <g>λυσάμενος, η, ον</g>, „rozwiązawszy dla siebie”, imiesłowu aorystu medialnego od <g>λύω</g>, jest następująca:",
+   "s": 124
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Rodzaj męski",
+    "Rodzaj żeński",
+    "Rodzaj nijaki"
+   ],
+   "w": [
+    [
+     "lp N.V.",
+     "<g>λυσάμενος</g>",
+     "<g>λυσαμένη</g>",
+     "<g>λυσάμενον</g>"
+    ],
+    [
+     "G.",
+     "<g>λυσαμένου</g>",
+     "<g>λυσαμένης</g>",
+     "<g>λυσαμένου</g>"
+    ],
+    [
+     "D.",
+     "<g>λυσαμένῳ</g>",
+     "<g>λυσαμένῃ</g>",
+     "<g>λυσαμένῳ</g>"
+    ],
+    [
+     "A.",
+     "<g>λυσάμενον</g>",
+     "<g>λυσαμένην</g>",
+     "<g>λυσάμενον</g>"
+    ],
+    [
+     "lm N.V.",
+     "<g>λυσάμενοι</g>",
+     "<g>λυσάμεναι</g>",
+     "<g>λυσάμενα</g>"
+    ],
+    [
+     "G.",
+     "<g>λυσαμένων</g>",
+     "<g>λυσαμένων</g>",
+     "<g>λυσαμένων</g>"
+    ],
+    [
+     "D.",
+     "<g>λυσαμένοις</g>",
+     "<g>λυσαμέναις</g>",
+     "<g>λυσαμένοις</g>"
+    ],
+    [
+     "A.",
+     "<g>λυσαμένους</g>",
+     "<g>λυσαμένας</g>",
+     "<g>λυσάμενα</g>"
+    ]
+   ],
+   "opis": "Imiesłów aorystu medialny od λύω (s. 114).",
+   "s": 124
+  },
+  {
+   "t": "p",
+   "x": "<b>247.</b> Podobnie jak imiesłów czasu teraźniejszego medialny i bierny, imiesłów aorystu medialny (aoryst bierny jest zupełnie inny) odmienia się jak zwykły przymiotnik drugiej i pierwszej deklinacji.",
+   "s": 124
+  },
+  {
+   "t": "p",
+   "x": "<b>248.</b> Podobnie jak imiesłów aorystu czynny i reszta systemu aorystu, imiesłów aorystu medialny tworzy się od tematu aorystu. Charakterystyczne <g>σα</g> występuje we wszystkich formach.",
+   "s": 125
+  },
+  {
+   "t": "p",
+   "x": "<b>249.</b> Deklinacja <g>ἰδών, ἰδοῦσα, ἰδόν</g>, „ujrzawszy”, imiesłowu aorystu drugiego czynnego od <g>βλέπω</g> (można go też uważać za pochodzący od <g>ὁράω</g>), jest następująca:",
+   "s": 125
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Rodzaj męski",
+    "Rodzaj żeński",
+    "Rodzaj nijaki"
+   ],
+   "w": [
+    [
+     "lp N.V.",
+     "<g>ἰδών</g>",
+     "<g>ἰδοῦσα</g>",
+     "<g>ἰδόν</g>"
+    ],
+    [
+     "G.",
+     "<g>ἰδόντος</g>",
+     "<g>ἰδούσης</g>",
+     "<g>ἰδόντος</g>"
+    ],
+    [
+     "D.",
+     "<g>ἰδόντι</g>",
+     "<g>ἰδούσῃ</g>",
+     "<g>ἰδόντι</g>"
+    ],
+    [
+     "A.",
+     "<g>ἰδόντα</g>",
+     "<g>ἰδοῦσαν</g>",
+     "<g>ἰδόν</g>"
+    ],
+    [
+     "lm N.V.",
+     "<g>ἰδόντες</g>",
+     "<g>ἰδοῦσαι</g>",
+     "<g>ἰδόντα</g>"
+    ],
+    [
+     "G.",
+     "<g>ἰδόντων</g>",
+     "<g>ἰδουσῶν</g>",
+     "<g>ἰδόντων</g>"
+    ],
+    [
+     "D.",
+     "<g>ἰδοῦσι(ν)</g>",
+     "<g>ἰδούσαις</g>",
+     "<g>ἰδοῦσι(ν)</g>"
+    ],
+    [
+     "A.",
+     "<g>ἰδόντας</g>",
+     "<g>ἰδούσας</g>",
+     "<g>ἰδόντα</g>"
+    ]
+   ],
+   "opis": "Imiesłów aorystu drugiego czynny od βλέπω / ὁράω (s. 115).",
+   "s": 125
+  },
+  {
+   "t": "p",
+   "x": "<b>250.</b> Zauważymy, że imiesłów aorystu drugiego czynny odmienia się jak imiesłów czasu teraźniejszego czynny, z tą różnicą, że ma nieregularny akcent. Akcent w pierwszej formie nie idzie za regułą czasownikową akcentu recesywnego, lecz stoi na ultimie. Potem stosuje się regułę rzeczownikową: akcent pozostaje na tej samej sylabie we wszystkich formach, z wyjątkiem dopełniacza liczby mnogiej rodzaju żeńskiego, gdzie wchodzi w grę §51.",
+   "s": 125
+  },
+  {
+   "t": "p",
+   "x": "<b>251.</b> Pamiętamy, że augment występuje tylko w trybie oznajmującym. Trzeba go więc odrzucić z trzeciej z części głównych, zanim będzie można utworzyć imiesłów aorystu. W czasownikach nieregularnych, jak <g>βλέπω</g> (<g>ὁράω</g>), odrzucenie augmentu w aoryście drugim bywa czasem trudne. Trzecią z części głównych od <g>βλέπω</g> (<g>ὁράω</g>) jest <g>εἶδον</g>. Bez augmentu temat aorystu drugiego to <g>ἰδ-</g>, bo <g>ι</g> zostało tu nieregularnie wydłużone augmentem na <g>ει</g>. Z drugiej strony imiesłów aorystu drugiego od <g>λέγω</g> to <g>εἰπών</g> (<g>εἶπον</g> jest aorystem drugim oznajmującym), bo tu <g>εἰπ-</g> było tematem aorystu drugiego i, uważane za dostatecznie długie, nie zostało w ogóle zmienione augmentem.",
+   "s": 126
+  },
+  {
+   "t": "p",
+   "x": "<b>252.</b> Poza kilkoma takimi czasownikami, gdzie odrzucenie augmentu z trzeciej z części głównych, by otrzymać temat aorystu, do którego dodaje się <g>-ων</g>, by utworzyć imiesłów, mogłoby sprawić trudność, od ucznia oczekuje się, że sam wykona potrzebne czynności. Jeśli więc w ćwiczeniach znajdzie się formę <g>ἀποθανών</g>, uczeń ma zobaczyć, że ta forma jest imiesłowem aorystu drugiego, którego tryb oznajmujący (z augmentem) to <g>ἀπέθανον</g>. Forma ta, ponieważ czasownik jest nieregularny, znajdzie się w słowniczku ogólnym.",
+   "s": 126
+  },
+  {
+   "t": "p",
+   "x": "<b>253.</b> Imiesłów aorystu drugiego medialny odmienia się dokładnie jak imiesłów czasu teraźniejszego medialny i różni się od niego tylko tym, że tworzy się go od tematu aorystu drugiego zamiast od tematu czasu teraźniejszego. Tak więc <g>λαβόμενος</g> jest imiesłowem aorystu drugiego medialnym od <g>λαμβάνω</g>, przy czym <g>ἔλαβον</g> jest aorystem drugim czynnym oznajmującym (trzecia z części głównych).",
+   "s": 126
+  },
+  {
+   "t": "nagl",
+   "x": "254. Użycie imiesłowu aorystu"
+  },
+  {
+   "t": "p",
+   "x": "Zgodnie z zasadą sformułowaną w §233, że czas imiesłowu jest względny wobec czasu czasownika głównego, imiesłów aorystu oznacza czynność poprzedzającą czynność czasownika głównego, bez względu na to, czy czynność czasownika głównego jest przeszła, teraźniejsza czy przyszła.",
+   "s": 126
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>ὁ ἀπόστολος εἰπὼν ταῦτα ἐν τῷ ἱερῷ βλέπει τὸν κύριον</g>, „apostoł, powiedziawszy to w świątyni, widzi Pana”. Tu <g>εἰπών</g>, imiesłów aorystu, oznacza czynność poprzedzającą czynność oznaczoną przez <g>βλέπει</g>. Porównajmy przykład (1) w §232.",
+   "s": 127
+  },
+  {
+   "t": "p",
+   "x": "(2) <g>εἰπὼν ταῦτα ἀπῆλθεν</g>, „powiedziawszy to, odszedł”. Dosłowny przekład imiesłowu jest tu zupełnie możliwy. Ale bardziej idiomatyczne byłoby: „gdy to powiedział, odszedł” albo „po tym, jak to powiedział, odszedł”. Porównajmy <g>λέγων ταῦτα ἀπῆλθεν</g>, „odszedł, mówiąc to” lub „odszedł, gdy to mówił”. Zauważmy, że gdy imiesłów grecki czasu teraźniejszego tłumaczy się zdaniem czasowym, spójnikiem wprowadzającym to zdanie jest naturalnie „gdy” (<i>while</i>), a gdy tłumaczy się imiesłów aorystu, spójnikiem jest naturalnie „gdy” (<i>when</i>) lub „po tym, jak”. W wypadku imiesłowu aorystu czasownik zdania czasowego będzie często w czasie dokonanym („zobaczył”, itd.) albo zaprzeszłym („był zobaczył”, itd.) — dokonanym, gdy czasownik główny jest teraźniejszy lub przyszły, a zaprzeszłym, gdy czasownik główny jest przeszły.",
+   "s": 127
+  },
+  {
+   "t": "p",
+   "x": "(3) <g>εἰπὼν ταῦτα ἀπέρχεται</g>, „powiedziawszy to, odchodzi”, albo „po tym, jak to powiedział, odchodzi”.",
+   "s": 127
+  },
+  {
+   "t": "p",
+   "x": "(4) <g>προσῆλθον αὐτῷ εἰπόντι ταῦτα</g>, „przyszli do niego po tym, jak to powiedział”. Tu dosłowny przekład imiesłowu byłby absolutnie niemożliwy w polszczyźnie, bo w zdaniu „przyszli do niego powiedziawszy to” „powiedziawszy” zgadzałoby się nie z „nim”, lecz z podmiotem zdania, „oni”, i zdanie byłoby przekładem nie <g>προσῆλθον αὐτῷ εἰπόντι ταῦτα</g>, lecz <g>προσῆλθον αὐτῷ εἰπόντες ταῦτα</g>. Porównajmy ze zdaniem <g>προσῆλθον αὐτῷ εἰπόντι ταῦτα</g> zdanie <g>προσῆλθον αὐτῷ λέγοντι ταῦτα</g>, które znaczy „przyszli do niego, gdy mówił to”.",
+   "s": 127
+  },
+  {
+   "t": "p",
+   "x": "(5) <g>ἐλθόντες πρὸς τὸν κύριον ὀψόμεθα αὐτόν</g>, „przyszedłszy do Pana, ujrzymy Go”, albo „gdy (lub po tym, jak) przyjdziemy do Pana, ujrzymy Go”.",
+   "s": 128
+  },
+  {
+   "t": "p",
+   "x": "<b>255.</b> Imiesłów aorystu może oczywiście być użyty przydawkowo lub rzeczownikowo z rodzajnikiem (zob. §§234, 235).",
+   "s": 128
+  },
+  {
+   "t": "p",
+   "x": "Przykłady:",
+   "s": 128
+  },
+  {
+   "t": "lista",
+   "x": [
+    "(1) <g>ὁ μαθητὴς ὁ ἀκούσας ταῦτα ἐν τῷ ἱερῷ ἦλθεν εἰς τὸν οἶκον</g>, „uczeń, który usłyszał (lub: który był usłyszał) to w świątyni, poszedł do domu”. Natomiast <g>ὁ μαθητὴς ἀκούσας ταῦτα ἐν τῷ ἱερῷ ἦλθεν εἰς τὸν οἶκον</g> znaczyłoby „uczeń, gdy usłyszał to w świątyni, poszedł do domu”.",
+    "(2) <g>ὁ ἀκούσας ταῦτα ἀπῆλθεν</g>, „ten, kto (lub: człowiek, który) usłyszał to, odszedł”. Natomiast <g>ἀκούσας ταῦτα ἀπῆλθεν</g> znaczyłoby „usłyszawszy to odszedł” albo „gdy to usłyszał, odszedł”. W pierwszym zdaniu <g>ὁ ἀκούσας</g> mówi, o <i>jakim</i> człowieku mowa, podczas gdy <g>ἀκούσας</g> bez rodzajnika dodaje tylko szczegół o osobie, która jest określona w jakiś inny sposób lub w ogóle nie jest określona.",
+    "(3) <g>εἶδον τοὺς εἰπόντας ταῦτα</g>, „widziałem tych, którzy powiedzieli to”."
+   ],
+   "s": 128
+  },
+  {
+   "t": "p",
+   "x": "Uczeń powinien porównać z tymi przykładami odpowiednie przykłady podane dla imiesłowu czasu teraźniejszego.",
+   "s": 128
+  },
+  {
+   "t": "nagl",
+   "x": "256. Przeczenia"
+  },
+  {
+   "t": "p",
+   "x": "<g>οὐ</g> jest przeczeniem trybu oznajmującego, <g>μή</g> — przeczeniem pozostałych trybów, w tym bezokolicznika i imiesłowu.",
+   "s": 129
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>ὁ μὴ πιστεύων οὐ σῴζεται</g>, „niewierzący nie jest zbawiany” albo „kto nie wierzy, nie jest zbawiany”. Tu <g>μή</g> neguje imiesłów <g>πιστεύων</g>, a <g>οὐ</g> neguje tryb oznajmujący <g>σῴζεται</g>.",
+   "s": 129
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Tryb",
+    "Przeczenie"
+   ],
+   "w": [
+    [
+     "oznajmujący",
+     "<g>οὐ</g>"
+    ],
+    [
+     "pozostałe tryby, bezokolicznik, imiesłów",
+     "<g>μή</g>"
+    ]
+   ],
+   "opis": "Przeczenia (tabela dodana przez redakcję).",
+   "s": 129
+  },
+  {
+   "t": "nagl",
+   "x": "257. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 129
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>λαβόντες ταῦτα παρὰ τῶν πιστευόντων εἰς τὸν κύριον ἐξήλθομεν εἰς τὴν ἔρημον.</g>",
+    "2. <g>πισταί εἰσιν αἱ δεξάμεναι τοὺς διωκομένους ὑπὸ τοῦ ἄρχοντος.</g>",
+    "3. <g>εἴδομεν αὐτοὺς καὶ μένοντας ἐν τῷ οἴκῳ καὶ ἐξελθόντας ἐξ αὐτοῦ.</g>",
+    "4. <g>οἱ ἰδόντες τὸν κύριον ἦλθον πρὸς τοὺς ἀγαγόντας τὸν μαθητὴν ἐκ τοῦ ἱεροῦ.</g>",
+    "5. <g>ταῦτα εἴπομεν περὶ τοῦ σώσαντος ἡμᾶς.</g>",
+    "6. <g>οὗτοί εἰσιν οἱ κηρύξαντες τὸ εὐαγγέλιον, ἀλλ' ἐκεῖνοί εἰσιν οἱ διώξαντες τοὺς πιστεύοντας.</g>",
+    "7. <g>προσενεγκόντες τῷ κυρίῳ τὸν διωκόμενον ὑπὸ τοῦ ἄρχοντος τοῦ πονηροῦ ἀπήλθετε εἰς ἄλλον τόπον.</g>",
+    "8. <g>προσῆλθον τῷ κυρίῳ ἐλθόντι εἰς τὸ ἱερόν.</g>",
+    "9. <g>ἐπίστευσας εἰς αὐτὸν εἰπόντα ταῦτα.</g>",
+    "10. <g>ταῦτα εἶπον ἐξελθὼν ἐκ τῆς ἐκκλησίας.</g>",
+    "11. <g>ὁ μὴ ἰδὼν τὸν κύριον οὐκ ἐπίστευσεν εἰς αὐτόν.</g>",
+    "12. <g>ταῦτα εἶπεν ὁ κύριος ἔτι ὢν ἐν τῇ ὁδῷ τοῖς ἐξελθοῦσιν ἐκ τοῦ οἴκου καὶ πορευομένοις μετ' αὐτοῦ.</g>",
+    "13. <g>ἀκούσαντες τὰ λεγόμενα ὑπὸ τοῦ κυρίου ἐπίστευσαν εἰς αὐτόν.</g>",
+    "14. <g>εἴδομεν τοὺς γενομένους μαθητὰς τοῦ κυρίου καὶ ἔτι μένοντας ἐν τῇ ἐλπίδι αὐτῶν τῇ πρώτῃ.</g>",
+    "15. <g>τὰ τέκνα τὰ λαβόντα ταῦτα ἀπὸ τῶν ἀκουσάντων τοῦ κυρίου εἶδον αὐτὸν ἔτι ὄντα ἐν τῷ οἴκῳ.</g>",
+    "16. <g>ἰδοῦσαι αὗται τὸν κηρύξαντα τὸ εὐαγγέλιον ἐκεῖνο ἦλθον πρὸς αὐτὸν ἐρχόμενον εἰς τὸν οἶκον.</g>",
+    "17. <g>οἱ ἄγγελοι οἱ πεσόντες ἐκ τοῦ οὐρανοῦ πονηροὶ ἦσαν.</g>",
+    "18. <g>ἰδόντες τοὺς ἔτι ὄντας ἐν τῷ ἱερῷ ἐκήρυξαν αὐτοῖς τὴν βασιλείαν τοῦ θεοῦ.</g>",
+    "19. <g>ταῦτα ἀπεκρίθη τοῖς προσενεγκοῦσιν αὐτῷ τὰ τέκνα.</g>",
+    "20. <g>ἀπήλθομεν μὴ ἰδόντες τὸν διδάξαντα ἡμᾶς.</g>"
+   ],
+   "s": 129
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 130
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. Those who have not seen the apostle do not know him.",
+    "2. I did not see him who had believed on the Lord.",
+    "3. I saw him after he had believed on the Lord, but ye saw him while he was still in the kingdom of the Evil One.",
+    "4. Having heard these things we believed on Him who had died in behalf of us.",
+    "5. We came to those who were going in the way.",
+    "6. We shall see the apostle after we have gone into this house.",
+    "7. Those men said to those who had gone into the house that the Lord is good.",
+    "8. While we were saying these things we were going into our house.",
+    "9. When they had received these gifts from the ones who had brought them, they came together into the church.",
+    "10. These are the women who received the one who had taught them.",
+    "11. When these men had seen the Lord, they were brought to the rulers.",
+    "12. The disciples who had come into the church were baptized by the apostles who had seen the Lord.",
+    "13. The blind man who had received this man was with those who were persecuting him.",
+    "14. The demons that were being cast out said this to him who was casting them out.",
+    "15. As we were going through the desert, we taught those who were with us.",
+    "16. We saw the servant when he had believed on the Lord and was still in the house."
+   ],
+   "s": 130
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jaki znak charakteryzuje imiesłów aorystu pierwszego?",
+   "opcje": [
+    "<g>σα</g>",
+    "<g>θε</g>",
+    "<g>σο/ε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy imiesłów aorystu ma augment?",
+   "opcje": [
+    "nie — augment tylko w trybie oznajmującym",
+    "tak",
+    "tylko w stronie medialnej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest imiesłów aorystu czynny (mian. lp m.) od <g>λύω</g>?",
+   "opcje": [
+    "<g>λύσας</g>",
+    "<g>ἐλύσας</g>",
+    "<g>λύων</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest imiesłów aorystu czynny (mian. lp m.) od <g>ἀκούω</g>?",
+   "opcje": [
+    "<g>ἀκούσας</g>",
+    "<g>ἠκούσας</g>",
+    "<g>ἀκούων</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest dopełniacz lp m. od <g>λύσας</g>?",
+   "opcje": [
+    "<g>λύσαντος</g>",
+    "<g>λύσοντος</g>",
+    "<g>λυσάσης</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest mianownik lp r. żeńskiego od <g>λύσας</g>?",
+   "opcje": [
+    "<g>λύσασα</g>",
+    "<g>λύουσα</g>",
+    "<g>λύσας</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest dopełniacz lp r. żeńskiego od <g>λύσας</g>?",
+   "opcje": [
+    "<g>λυσάσης</g>",
+    "<g>λύσασης</g>",
+    "<g>λύσαντος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest mianownik lm m. od <g>λύσας</g>?",
+   "opcje": [
+    "<g>λύσαντες</g>",
+    "<g>λύσοντες</g>",
+    "<g>λύσαι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest mianownik lp r. nijakiego od <g>λύσας</g>?",
+   "opcje": [
+    "<g>λῦσαν</g>",
+    "<g>λῦον</g>",
+    "<g>λύσας</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest imiesłów aorystu medialny (mian. lp m.) od <g>λύω</g>?",
+   "opcje": [
+    "<g>λυσάμενος</g>",
+    "<g>λυσάμενον</g>",
+    "<g>λύσας</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest mianownik lm r. żeńskiego od <g>λυσάμενος</g>?",
+   "opcje": [
+    "<g>λυσάμεναι</g>",
+    "<g>λυσάμενοι</g>",
+    "<g>λυσάμενα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest imiesłów aorystu 2 czynny od <g>βλέπω</g>/<g>ὁράω</g>?",
+   "opcje": [
+    "<g>ἰδών</g>",
+    "<g>εἰδών</g>",
+    "<g>ὄψας</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest imiesłów aorystu 2 czynny od <g>λέγω</g>?",
+   "opcje": [
+    "<g>εἰπών</g>",
+    "<g>εἶπων</g>",
+    "<g>λέξας</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest imiesłów aorystu 2 czynny od <g>ἔρχομαι</g>?",
+   "opcje": [
+    "<g>ἐλθών</g>",
+    "<g>ἦλθων</g>",
+    "<g>ἐρχόμενος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest imiesłów aorystu 2 czynny od <g>ἄγω</g>?",
+   "opcje": [
+    "<g>ἀγαγών</g>",
+    "<g>ἤγαγων</g>",
+    "<g>ἄξας</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest dopełniacz lp r. żeńskiego od <g>ἰδών</g>?",
+   "opcje": [
+    "<g>ἰδούσης</g>",
+    "<g>ἰδοῦσης</g>",
+    "<g>ἰδόντος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest akcent w mianowniku lp m. imiesłowu aorystu 2?",
+   "opcje": [
+    "na ultimie",
+    "recesywny",
+    "na penultimie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza imiesłów aorystu względem czasownika głównego?",
+   "opcje": [
+    "czynność wcześniejszą",
+    "czynność równoczesną",
+    "czynność późniejszą"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak najlepiej przetłumaczyć <g>εἰπὼν ταῦτα ἀπῆλθεν</g>?",
+   "opcje": [
+    "po tym, jak to powiedział, odszedł",
+    "odszedł, gdy to mówił",
+    "odejdzie mówiąc to"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὁ ἀκούσας</g>?",
+   "opcje": [
+    "ten, kto usłyszał",
+    "ten, kto słucha",
+    "ten, kto usłyszy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>οἱ ἰδόντες</g>?",
+   "opcje": [
+    "ci, którzy zobaczyli",
+    "ci, którzy widzą",
+    "ci, którzy zobaczą"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie przeczenie ma tryb oznajmujący?",
+   "opcje": [
+    "<g>οὐ</g>",
+    "<g>μή</g>",
+    "<g>οὐδέ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie przeczenie ma imiesłów?",
+   "opcje": [
+    "<g>μή</g>",
+    "<g>οὐ</g>",
+    "<g>οὐκέτι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὁ μὴ πιστεύων</g>?",
+   "opcje": [
+    "ten, kto nie wierzy",
+    "ten, kto uwierzył",
+    "wierzący"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀπέθανον</g>?",
+   "opcje": [
+    "umarłem",
+    "odpowiedziałem",
+    "odszedłem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀπεκρίθην</g>?",
+   "opcje": [
+    "odpowiedziałem",
+    "umarłem",
+    "zostałem odesłany"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.1) Zapisz po grecku: „Those who have not seen the apostle do not know him.”",
+   "odp": [
+    "οἱ μὴ ἰδόντες τὸν ἀπόστολον οὐ γινώσκουσιν αὐτόν",
+    "οἱ μὴ ἰδόντες τὸν ἀπόστολον οὐ γινώσκουσι αὐτόν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „having heard” (mian. lp m.).",
+   "odp": [
+    "ἀκούσας"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „having come” (mian. lp m.).",
+   "odp": [
+    "ἐλθών"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „having said” (mian. lp m.).",
+   "odp": [
+    "εἰπών"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj imiesłowy aorystu do czasowników.",
+   "pary": [
+    [
+     "<g>ἀγαγών</g>",
+     "<g>ἄγω</g>"
+    ],
+    [
+     "<g>εἰπών</g>",
+     "<g>λέγω</g>"
+    ],
+    [
+     "<g>ἐλθών</g>",
+     "<g>ἔρχομαι</g>"
+    ],
+    [
+     "<g>ἐνεγκών</g>",
+     "<g>φέρω</g>"
+    ],
+    [
+     "<g>ἰδών</g>",
+     "<g>βλέπω / ὁράω</g>"
+    ],
+    [
+     "<g>ἀποθανών</g>",
+     "<g>ἀποθνῄσκω</g>"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy imiesłowu λύσας.",
+   "pary": [
+    [
+     "<g>λύσασα</g>",
+     "mian. lp r. żeński"
+    ],
+    [
+     "<g>λύσαντος</g>",
+     "dop. lp r. męski"
+    ],
+    [
+     "<g>λυσάσης</g>",
+     "dop. lp r. żeński"
+    ],
+    [
+     "<g>λύσαντες</g>",
+     "mian. lm r. męski"
+    ],
+    [
+     "<g>λυσασῶν</g>",
+     "dop. lm r. żeński"
+    ],
+    [
+     "<g>λῦσαν</g>",
+     "mian. lp r. nijaki"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἀγαγών</g>",
+   "przyprowadziwszy; imiesłów aor. 2 czynny od ἄγω"
+  ],
+  [
+   "<g>ἀπέθανον</g>",
+   "umarłem; aor. 2 od ἀποθνῄσκω"
+  ],
+  [
+   "<g>ἀπεκρίθην</g>",
+   "odpowiedziałem; aor. oznajmujący, w formie bierny, od ἀποκρίνομαι"
+  ],
+  [
+   "<g>εἰπών</g>",
+   "powiedziawszy; imiesłów aor. 2 czynny od λέγω"
+  ],
+  [
+   "<g>ἐλθών</g>",
+   "przyszedłszy; imiesłów aor. 2 od ἔρχομαι"
+  ],
+  [
+   "<g>ἐνεγκών</g>",
+   "przyniósłszy; imiesłów aor. 2 czynny od φέρω (aor. 1 ἤνεγκα jest w oznajmującym częstszy)"
+  ],
+  [
+   "<g>ἰδών</g>",
+   "ujrzawszy; imiesłów aor. 2 czynny od βλέπω (lub ὁράω)"
+  ]
+ ]
+}

@@ -1,0 +1,648 @@
+{
+ "id": "B02",
+ "par": "Lekcja V",
+ "tytul": "Deklinacja pierwsza",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson V, s. 29–32",
+ "strony": [
+  39,
+  40,
+  41,
+  42
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "46. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἀλήθεια, ἡ</g>",
+     "prawda"
+    ],
+    [
+     "<g>βασιλεία, ἡ</g>",
+     "królestwo"
+    ],
+    [
+     "<g>γραφή, ἡ</g>",
+     "pismo, Pismo"
+    ],
+    [
+     "<g>δόξα, ἡ</g>",
+     "chwała"
+    ],
+    [
+     "<g>εἰρήνη, ἡ</g>",
+     "pokój"
+    ],
+    [
+     "<g>ἐκκλησία, ἡ</g>",
+     "Kościół, zgromadzenie"
+    ],
+    [
+     "<g>ἐντολή, ἡ</g>",
+     "przykazanie"
+    ],
+    [
+     "<g>ζωή, ἡ</g>",
+     "życie"
+    ],
+    [
+     "<g>ἡμέρα, ἡ</g>",
+     "dzień"
+    ],
+    [
+     "<g>καρδία, ἡ</g>",
+     "serce"
+    ],
+    [
+     "<g>παραβολή, ἡ</g>",
+     "przypowieść"
+    ],
+    [
+     "<g>φωνή, ἡ</g>",
+     "głos"
+    ],
+    [
+     "<g>ψυχή, ἡ</g>",
+     "dusza, życie"
+    ],
+    [
+     "<g>ὥρα, ἡ</g>",
+     "godzina"
+    ]
+   ],
+   "opis": "Słownictwo lekcji V (s. 29).",
+   "s": 39
+  },
+  {
+   "t": "p",
+   "x": "<b>47.</b> Wszystkie rzeczowniki pierwszej deklinacji kończące się na <g>α</g> lub <g>η</g> są rodzaju żeńskiego.",
+   "s": 39
+  },
+  {
+   "t": "p",
+   "x": "<b>48.</b> Odmiana <g>ὥρα</g>, <g>ἡ</g>, „godzina”, jest następująca:",
+   "s": 39
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "N. V.",
+     "<g>ὥρα</g>",
+     "<g>ὧραι</g>"
+    ],
+    [
+     "G.",
+     "<g>ὥρας</g>",
+     "<g>ὡρῶν</g>"
+    ],
+    [
+     "D.",
+     "<g>ὥρᾳ</g>",
+     "<g>ὥραις</g>"
+    ],
+    [
+     "A.",
+     "<g>ὥραν</g>",
+     "<g>ὥρας</g>"
+    ]
+   ],
+   "opis": "Paradygmat: ὥρα (s. 29).",
+   "s": 39
+  },
+  {
+   "t": "p",
+   "x": "<b>49.</b> Tematem <g>ὥρα</g> jest <g>ὡρα-</g>, a pierwszą deklinację nazywa się czasem deklinacją <g>α</g>, ponieważ jej tematy kończą się na <g>α</g>. Ponieważ jednak końcowa samogłoska tematu wchodzi w różne połączenia z końcówkami, wygodniej jest początkującemu uważać <g>ὡρ-</g> za temat, a <g>-α</g>, <g>-ας</g> itd. za końcówki. Należy zauważyć, że <g>α</g> jest charakterystyczne dla tej deklinacji, jak <g>ο</g> dla deklinacji drugiej.",
+   "s": 40
+  },
+  {
+   "t": "p",
+   "x": "<b>50.</b> Należy zauważyć, że <g>α</g> w mianowniku, dopełniaczu i bierniku liczby pojedynczej oraz w bierniku liczby mnogiej jest długie.",
+   "s": 40
+  },
+  {
+   "t": "p",
+   "x": "<b>51.</b> Dopełniacz liczby mnogiej jest wyjątkiem od reguły akcentu rzeczownika. Reguła akcentu rzeczownika wymagałaby, aby akcent pozostawał na tej samej sylabie co w mianowniku liczby pojedynczej. Ale rzeczowniki pierwszej deklinacji mają w dopełniaczu liczby mnogiej cyrkumfleks na ultimie, bez względu na to, gdzie stał akcent w mianowniku liczby pojedynczej.",
+   "s": 40
+  },
+  {
+   "t": "p",
+   "x": "<b>52.</b> Odmiana <g>βασιλεία</g>, <g>ἡ</g>, „królestwo”, jest dokładnie taka jak <g>ὥρα</g>, bo i tu w mianowniku liczby pojedynczej jest długa akcentowana penult, po której w ultimie następuje długie <g>α</g>.",
+   "s": 40
+  },
+  {
+   "t": "p",
+   "x": "<b>53.</b> Odmiana <g>ἀλήθεια</g>, <g>ἡ</g>, „prawda”, jest następująca:",
+   "s": 40
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "N. V.",
+     "<g>ἀλήθεια</g>",
+     "<g>ἀλήθειαι</g>"
+    ],
+    [
+     "G.",
+     "<g>ἀληθείας</g>",
+     "<g>ἀληθειῶν</g>"
+    ],
+    [
+     "D.",
+     "<g>ἀληθείᾳ</g>",
+     "<g>ἀληθείαις</g>"
+    ],
+    [
+     "A.",
+     "<g>ἀλήθειαν</g>",
+     "<g>ἀληθείας</g>"
+    ]
+   ],
+   "opis": "Paradygmat: ἀλήθεια (s. 30).",
+   "s": 40
+  },
+  {
+   "t": "p",
+   "x": "Ten rzeczownik ma krótkie <g>α</g> w ultimie w mianowniku liczby pojedynczej, a gdy w pierwszej deklinacji <g>α</g> jest w mianowniku liczby pojedynczej krótkie, jest krótkie także w bierniku liczby pojedynczej. W bierniku liczby mnogiej <g>α</g> jest długie we wszystkich rzeczownikach pierwszej deklinacji. Akcent stosuje się do reguły rzeczownika wszędzie z wyjątkiem dopełniacza liczby mnogiej (zob. §51).",
+   "s": 40
+  },
+  {
+   "t": "p",
+   "x": "<b>54.</b> Odmiana <g>δόξα</g>, <g>ἡ</g>, „chwała”, jest następująca:",
+   "s": 41
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "N. V.",
+     "<g>δόξα</g>",
+     "<g>δόξαι</g>"
+    ],
+    [
+     "G.",
+     "<g>δόξης</g>",
+     "<g>δοξῶν</g>"
+    ],
+    [
+     "D.",
+     "<g>δόξῃ</g>",
+     "<g>δόξαις</g>"
+    ],
+    [
+     "A.",
+     "<g>δόξαν</g>",
+     "<g>δόξας</g>"
+    ]
+   ],
+   "opis": "Paradygmat: δόξα (s. 31).",
+   "s": 41
+  },
+  {
+   "t": "p",
+   "x": "<b>55.</b> Długie <g>α</g> w mianowniku liczby pojedynczej rzeczowników pierwszej deklinacji zamienia się na <g>η</g> w dopełniaczu i celowniku liczby pojedynczej, z wyjątkiem sytuacji, gdy poprzedza je <g>ε</g>, <g>ι</g> lub <g>ρ</g>.",
+   "s": 41
+  },
+  {
+   "t": "p",
+   "x": "<b>56.</b> Odmiana <g>γραφή</g>, <g>ἡ</g>, „pismo, Pismo”, jest następująca:",
+   "s": 41
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "N. V.",
+     "<g>γραφή</g>",
+     "<g>γραφαί</g>"
+    ],
+    [
+     "G.",
+     "<g>γραφῆς</g>",
+     "<g>γραφῶν</g>"
+    ],
+    [
+     "D.",
+     "<g>γραφῇ</g>",
+     "<g>γραφαῖς</g>"
+    ],
+    [
+     "A.",
+     "<g>γραφήν</g>",
+     "<g>γραφάς</g>"
+    ]
+   ],
+   "opis": "Paradygmat: γραφή (s. 31).",
+   "s": 41
+  },
+  {
+   "t": "p",
+   "x": "<b>57.</b> Gdy rzeczownik pierwszej deklinacji kończy się w mianowniku liczby pojedynczej na <g>η</g>, <g>η</g> zachowuje się w całej liczbie pojedynczej. Ale liczby mnogie wszystkich rzeczowników pierwszej deklinacji są jednakowe.",
+   "s": 41
+  },
+  {
+   "t": "p",
+   "x": "<b>58.</b> W pierwszej deklinacji (dokładnie tak samo jak w drugiej, zob. §40), gdy ultima jest w ogóle akcentowana, ma cyrkumfleks w dopełniaczach i celownikach obu liczb, w pozostałych przypadkach — akut.",
+   "s": 41
+  },
+  {
+   "t": "nagl",
+   "x": "59. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 41
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>ψυχὴ βλέπει ζωήν.</g>",
+    "2. <g>βασιλεία γινώσκει ἀλήθειαν.</g>",
+    "3. <g>ἄνθρωπος γράφει ἐντολὰς καὶ νόμους.</g>",
+    "4. <g>ἀπόστολοι λαμβάνουσι δούλους καὶ δῶρα καὶ ἐκκλησίας.</g>",
+    "5. <g>ἀπόστολοι καὶ ἐκκλησίαι βλέπουσι ζωὴν καὶ θάνατον.</g>",
+    "6. <g>υἱὸς δούλου λέγει παραβολὴν ἐκκλησίᾳ.</g>",
+    "7. <g>παραβολὴν λέγομεν καὶ ἐντολὴν καὶ νόμον.</g>",
+    "8. <g>βασιλείας γινώσκετε καὶ ἐκκλησίας.</g>",
+    "9. <g>ἐκκλησίαν διδάσκει ἀπόστολος καὶ βασιλείαν δοῦλος.</g>",
+    "10. <g>νόμον καὶ παραβολὴν γράφει ἄνθρωπος ἐκκλησίᾳ.</g>",
+    "11. <g>καρδίαι ἀνθρώπων ἔχουσι ζωὴν καὶ εἰρήνην.</g>",
+    "12. <g>φωνὴ ἀποστόλων διδάσκει ψυχὰς δούλων.</g>",
+    "13. <g>ὥρα ἔχει δόξαν.</g>",
+    "14. <g>φωναὶ ἐκκλησιῶν διδάσκουσι βασιλείας καὶ ἀνθρώπους.</g>",
+    "15. <g>βλέπεις δῶρα καὶ δόξαν.</g>",
+    "16. <g>γράφει ἐκκλησίᾳ λόγον ζωῆς.</g>",
+    "17. <g>λέγει καρδίαις ἀνθρώπων παραβολὴν καὶ νόμον.</g>",
+    "18. <g>γράφει ἐκκλησίᾳ υἱὸς ἀποστόλου.</g>"
+   ],
+   "s": 41
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 42
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. A kingdom takes glory.",
+    "2. Churches are saying parables to hearts of men.",
+    "3. A heart of a man is teaching an apostle, and a voice of an apostle is teaching a servant.",
+    "4. We have writings of apostles.",
+    "5. Churches have peace and glory.",
+    "6. A day sees life and death.",
+    "7. Apostles take temples and kingdoms.",
+    "8. We see houses and temples and churches.",
+    "9. A servant says a parable to hearts of men.",
+    "10. We know voices of churches and words of truth.",
+    "11. A voice of an apostle says a parable to souls of men."
+   ],
+   "s": 42
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jakiego rodzaju są rzeczowniki pierwszej deklinacji na <g>-α</g> lub <g>-η</g>?",
+   "opcje": [
+    "żeńskiego",
+    "męskiego",
+    "nijakiego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego pierwszą deklinację nazywa się czasem deklinacją <g>α</g>?",
+   "opcje": [
+    "bo jej tematy kończą się na <g>α</g>",
+    "bo wszystkie rzeczowniki zaczynają się na <g>α</g>",
+    "bo ma tylko jedną formę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które <g>α</g> jest długie w rzeczowniku <g>ὥρα</g>?",
+   "opcje": [
+    "w mianowniku, dopełniaczu i bierniku lp oraz w bierniku lm",
+    "tylko w mianowniku lp",
+    "nigdzie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki akcent mają rzeczowniki pierwszej deklinacji w dopełniaczu liczby mnogiej?",
+   "opcje": [
+    "cyrkumfleks na ultimie",
+    "akut na penulcie",
+    "akut na antepenulcie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest dopełniacz liczby mnogiej od <g>ὥρα</g>?",
+   "opcje": [
+    "<g>ὡρῶν</g>",
+    "<g>ὥρων</g>",
+    "<g>ὥρῶν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest dopełniacz liczby mnogiej od <g>γραφή</g>?",
+   "opcje": [
+    "<g>γραφῶν</g>",
+    "<g>γράφων</g>",
+    "<g>γραφών</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest celownik liczby pojedynczej od <g>ἀλήθεια</g>?",
+   "opcje": [
+    "<g>ἀληθείᾳ</g>",
+    "<g>ἀληθείῃ</g>",
+    "<g>ἀληθεία</g>"
+   ],
+   "ok": 0,
+   "wyj": "Po ε, ι, ρ długie α zostaje; do celownika dodaje się iota (podpisana)."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest dopełniacz liczby pojedynczej od <g>δόξα</g>?",
+   "opcje": [
+    "<g>δόξης</g>",
+    "<g>δόξας</g>",
+    "<g>δόξου</g>"
+   ],
+   "ok": 0,
+   "wyj": "Po ξ (nie po ε, ι, ρ) długie α zamienia się na η."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest biernik liczby pojedynczej od <g>γραφή</g>?",
+   "opcje": [
+    "<g>γραφήν</g>",
+    "<g>γραφάν</g>",
+    "<g>γράφην</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest mianownik liczby mnogiej od <g>ψυχή</g>?",
+   "opcje": [
+    "<g>ψυχαί</g>",
+    "<g>ψυχοί</g>",
+    "<g>ψυχαῖς</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W którym przypadku liczby mnogiej wszystkie rzeczowniki pierwszej deklinacji mają to samo <g>α</g> długie?",
+   "opcje": [
+    "w bierniku",
+    "w mianowniku",
+    "w celowniku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy <g>βασιλεία</g> odmienia się jak <g>ὥρα</g>?",
+   "opcje": [
+    "tak — dokładnie",
+    "nie, jak <g>δόξα</g>",
+    "nie, jak <g>γραφή</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakiej reguły akcentu nie spełnia dopełniacz liczby mnogiej pierwszej deklinacji?",
+   "opcje": [
+    "reguły akcentu rzeczownika (akcent pozostaje na tej samej sylabie)",
+    "reguły 6",
+    "reguły akcentu czasownika"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ψυχὴ βλέπει ζωήν</g>?",
+   "opcje": [
+    "dusza widzi życie",
+    "życie widzi duszę",
+    "dusze widzą życie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>φωναὶ ἐκκλησιῶν</g>?",
+   "opcje": [
+    "głosy kościołów",
+    "głos kościoła",
+    "kościoły mówią"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.1) Zapisz po grecku: „A kingdom takes glory.”",
+   "odp": [
+    "βασιλεία λαμβάνει δόξαν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.4) Zapisz po grecku: „We have writings of apostles.”",
+   "odp": [
+    "ἔχομεν γραφὰς ἀποστόλων"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.5) Zapisz po grecku: „Churches have peace and glory.”",
+   "odp": [
+    "ἐκκλησίαι ἔχουσι εἰρήνην καὶ δόξαν",
+    "ἐκκλησίαι ἔχουσιν εἰρήνην καὶ δόξαν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.6) Zapisz po grecku: „A day sees life and death.”",
+   "odp": [
+    "ἡμέρα βλέπει ζωὴν καὶ θάνατον"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.8) Zapisz po grecku: „We see houses and temples and churches.”",
+   "odp": [
+    "βλέπομεν οἴκους καὶ ἱερὰ καὶ ἐκκλησίας"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj rzeczowniki do znaczeń.",
+   "pary": [
+    [
+     "<g>ἀλήθεια</g>",
+     "prawda"
+    ],
+    [
+     "<g>βασιλεία</g>",
+     "królestwo"
+    ],
+    [
+     "<g>γραφή</g>",
+     "pismo"
+    ],
+    [
+     "<g>δόξα</g>",
+     "chwała"
+    ],
+    [
+     "<g>εἰρήνη</g>",
+     "pokój"
+    ],
+    [
+     "<g>ἐκκλησία</g>",
+     "Kościół"
+    ],
+    [
+     "<g>ἐντολή</g>",
+     "przykazanie"
+    ],
+    [
+     "<g>ζωή</g>",
+     "życie"
+    ],
+    [
+     "<g>ἡμέρα</g>",
+     "dzień"
+    ],
+    [
+     "<g>καρδία</g>",
+     "serce"
+    ],
+    [
+     "<g>παραβολή</g>",
+     "przypowieść"
+    ],
+    [
+     "<g>φωνή</g>",
+     "głos"
+    ],
+    [
+     "<g>ψυχή</g>",
+     "dusza"
+    ],
+    [
+     "<g>ὥρα</g>",
+     "godzina"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἀλήθεια, ἡ</g>",
+   "prawda"
+  ],
+  [
+   "<g>βασιλεία, ἡ</g>",
+   "królestwo"
+  ],
+  [
+   "<g>γραφή, ἡ</g>",
+   "pismo, Pismo"
+  ],
+  [
+   "<g>δόξα, ἡ</g>",
+   "chwała"
+  ],
+  [
+   "<g>εἰρήνη, ἡ</g>",
+   "pokój"
+  ],
+  [
+   "<g>ἐκκλησία, ἡ</g>",
+   "Kościół, zgromadzenie"
+  ],
+  [
+   "<g>ἐντολή, ἡ</g>",
+   "przykazanie"
+  ],
+  [
+   "<g>ζωή, ἡ</g>",
+   "życie"
+  ],
+  [
+   "<g>ἡμέρα, ἡ</g>",
+   "dzień"
+  ],
+  [
+   "<g>καρδία, ἡ</g>",
+   "serce"
+  ],
+  [
+   "<g>παραβολή, ἡ</g>",
+   "przypowieść"
+  ],
+  [
+   "<g>φωνή, ἡ</g>",
+   "głos"
+  ],
+  [
+   "<g>ψυχή, ἡ</g>",
+   "dusza, życie"
+  ],
+  [
+   "<g>ὥρα, ἡ</g>",
+   "godzina"
+  ]
+ ]
+}

@@ -1,0 +1,837 @@
+{
+ "id": "D04",
+ "par": "Lekcja XVI",
+ "tytul": "Aoryst bierny oznajmujący. Futurum bierne oznajmujące",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XVI, s. 92–96",
+ "strony": [
+  102,
+  103,
+  104,
+  105,
+  106
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "196. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἀναλαμβάνω</g>",
+     "biorę w górę"
+    ],
+    [
+     "<g>ἐβλήθην, aor. bier. od βάλλω</g>",
+     "zostałem rzucony"
+    ],
+    [
+     "<g>ἐγενήθην, aor. (bier. w formie) od γίνομαι</g>",
+     "stałem się"
+    ],
+    [
+     "<g>ἐγνώσθην, aor. bier. od γινώσκω</g>",
+     "zostałem poznany"
+    ],
+    [
+     "<g>ἐδιδάχθην, aor. bier. od διδάσκω</g>",
+     "zostałem nauczony"
+    ],
+    [
+     "<g>ἐκηρύχθην, aor. bier. od κηρύσσω</g>",
+     "zostałem ogłoszony"
+    ],
+    [
+     "<g>ἐλήμφθην, aor. bier. od λαμβάνω</g>",
+     "zostałem wzięty"
+    ],
+    [
+     "<g>ἐπορεύθην, aor. (bier. w formie) od πορεύομαι</g>",
+     "poszedłem"
+    ],
+    [
+     "<g>ἠγέρθην, aor. bier. od ἐγείρω</g>",
+     "zostałem podniesiony"
+    ],
+    [
+     "<g>ἠκούσθην, aor. bier. od ἀκούω</g>",
+     "zostałem usłyszany"
+    ],
+    [
+     "<g>ἠνέχθην, aor. bier. od φέρω</g>",
+     "zostałem przyniesiony"
+    ],
+    [
+     "<g>ἤχθην, aor. bier. od ἄγω</g>",
+     "zostałem przyprowadzony"
+    ],
+    [
+     "<g>ὤφθην, aor. bier. od βλέπω (także od ὁράω)</g>",
+     "zostałem zobaczony, ukazałem się"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XVI (s. 92).",
+   "s": 102
+  },
+  {
+   "t": "p",
+   "x": "<b>197.</b> Aoryst bierny oznajmujący i futurum bierne oznajmujące tworzy się na temacie aorystu biernego, który występuje na szóstym miejscu wśród części głównych. Czwartą i piątą z części głównych poznamy w późniejszej lekcji.",
+   "s": 102
+  },
+  {
+   "t": "p",
+   "x": "<b>198.</b> Temat aorystu biernego tworzy się przez dodanie <g>θε</g> do tematu czasownika. To <g>θε</g> jest we wszystkich formach oznajmującego wydłużone na <g>θη</g>. Tak więc temat aorystu biernego od <g>λύω</g> występuje jako <g>λυθη-</g>.",
+   "s": 102
+  },
+  {
+   "t": "p",
+   "x": "<b>199.</b> Ponieważ aoryst jest czasem wtórnym, augment, tworzony dokładnie tak jak w imperfectum (zob. §§124–126), jest dołączany do tematu czasu, a wtórne końcówki osobowe są dodawane. Są to końcówki osobowe strony <i>czynnej</i> (zob. §127) i są takie jak te, które są używane w imperfectum czynnym oznajmującym, z tą różnicą, że w trzeciej osobie liczby mnogiej wybiera się alternatywną końcówkę <g>-σαν</g> zamiast <g>-ν</g>. W aoryście biernym oznajmującym końcówki osobowe dodaje się bezpośrednio do tematu czasu, bez żadnej samogłoski zmiennej.",
+   "s": 102
+  },
+  {
+   "t": "p",
+   "x": "<b>200.</b> Futurum bierne oznajmujące tworzy się przez dodanie <g>-σο</g>/<g>ε</g> do tematu aorystu biernego (z jego <g>θε</g> wydłużonym na <g>θη</g>), który jednak, ponieważ futurum jest czasem pierwotnym, a nie wtórnym, nie ma w futurum augmentu. Do tego tematu futurum biernego, <g>λυθησο</g>/<g>ε</g>, dodaje się pierwotne końcówki medialne i futurum bierne odmienia się dokładnie jak futurum medialne, z tą różnicą, że temat to <g>λυθησο</g>/<g>ε</g> zamiast <g>λυσο</g>/<g>ε</g>.",
+   "s": 103
+  },
+  {
+   "t": "p",
+   "x": "<b>201.</b> Aoryst bierny oznajmujący od <g>λύω</g> jest następujący:",
+   "s": 103
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>ἐλύθην</g> — zostałem rozwiązany",
+     "<g>ἐλύθημεν</g> — zostaliśmy rozwiązani"
+    ],
+    [
+     "2.",
+     "<g>ἐλύθης</g> — zostałeś rozwiązany",
+     "<g>ἐλύθητε</g> — zostaliście rozwiązani"
+    ],
+    [
+     "3.",
+     "<g>ἐλύθη</g> — został rozwiązany",
+     "<g>ἐλύθησαν</g> — zostali rozwiązani"
+    ]
+   ],
+   "opis": "Paradygmat: aoryst bierny od λύω (s. 93).",
+   "s": 103
+  },
+  {
+   "t": "p",
+   "x": "<b>202.</b> Futurum bierne oznajmujące od <g>λύω</g> jest następujące:",
+   "s": 103
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>λυθήσομαι</g> — zostanę rozwiązany",
+     "<g>λυθησόμεθα</g> — zostaniemy rozwiązani"
+    ],
+    [
+     "2.",
+     "<g>λυθήσῃ</g> — zostaniesz rozwiązany",
+     "<g>λυθήσεσθε</g> — zostaniecie rozwiązani"
+    ],
+    [
+     "3.",
+     "<g>λυθήσεται</g> — zostanie rozwiązany",
+     "<g>λυθήσονται</g> — zostaną rozwiązani"
+    ]
+   ],
+   "opis": "Paradygmat: futurum bierne od λύω (s. 93).",
+   "s": 103
+  },
+  {
+   "t": "p",
+   "x": "<b>203.</b> Użycia dotychczas poznanych części czasownika można podsumować następująco:",
+   "s": 104
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Czas",
+    "Strona",
+    "Forma",
+    "Znaczenie"
+   ],
+   "w": [
+    [
+     "Czas teraźniejszy",
+     "czynna",
+     "<g>λύω</g>",
+     "rozwiązuję / rozwiązuję właśnie"
+    ],
+    [
+     "",
+     "medialna",
+     "<g>λύομαι</g>",
+     "rozwiązuję dla siebie / rozwiązuję właśnie dla siebie"
+    ],
+    [
+     "",
+     "bierna",
+     "<g>λύομαι</g>",
+     "jestem rozwiązywany"
+    ],
+    [
+     "Imperfectum",
+     "czynna",
+     "<g>ἔλυον</g>",
+     "rozwiązywałem"
+    ],
+    [
+     "",
+     "medialna",
+     "<g>ἐλυόμην</g>",
+     "rozwiązywałem dla siebie"
+    ],
+    [
+     "",
+     "bierna",
+     "<g>ἐλυόμην</g>",
+     "byłem rozwiązywany"
+    ],
+    [
+     "Futurum",
+     "czynna",
+     "<g>λύσω</g>",
+     "rozwiążę"
+    ],
+    [
+     "",
+     "medialna",
+     "<g>λύσομαι</g>",
+     "rozwiążę dla siebie"
+    ],
+    [
+     "",
+     "bierna",
+     "<g>λυθήσομαι</g>",
+     "zostanę rozwiązany"
+    ],
+    [
+     "Aoryst",
+     "czynna",
+     "<g>ἔλυσα</g>",
+     "rozwiązałem"
+    ],
+    [
+     "",
+     "medialna",
+     "<g>ἐλυσάμην</g>",
+     "rozwiązałem dla siebie"
+    ],
+    [
+     "",
+     "bierna",
+     "<g>ἐλύθην</g>",
+     "zostałem rozwiązany"
+    ]
+   ],
+   "opis": "Zestawienie z §203 (s. 94).",
+   "s": 104
+  },
+  {
+   "t": "nagl",
+   "x": "Tworzenie tematów aorystu biernego czasowników o temacie kończącym się na spółgłoskę"
+  },
+  {
+   "t": "p",
+   "x": "<b>204.</b> Przed <g>θ</g> przyrostka aorystu biernego końcowe <g>π</g> lub <g>β</g> tematu czasownika zmienia się na <g>φ</g>, końcowe <g>κ</g> lub <g>γ</g> zmienia się na <g>χ</g>, a końcowe <g>τ</g>, <g>δ</g> lub <g>θ</g> zmienia się na <g>σ</g>. Zmiany w przypadku <g>π</g>, <g>β</g>, <g>κ</g>, <g>γ</g> można zapamiętać, jeśli zauważy się, że <g>θ</g> jest równoważne <i>th</i> i że zmiany polegają na dodaniu <i>h</i> do poprzedzających liter, aby dostosować je do <i>th</i>. Tak więc przed <i>th</i> <i>p</i> albo <i>b</i> stają się <i>ph</i>, a <i>k</i> albo <i>g</i> stają się <i>ch</i>.",
+   "s": 104
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: aoryst bierny od <g>πέμπω</g> to <g>ἐπέμφθην</g>, od <g>ἄγω</g> — <g>ἤχθην</g>, od <g>πείθω</g> — <g>ἐπείσθην</g>.",
+   "s": 104
+  },
+  {
+   "t": "p",
+   "x": "<b>205.</b> Jednakże, podobnie jak inne części główne, aoryst bierny czasownika greckiego nie może być z żadną pewnością utworzony na podstawie reguł ogólnych, lecz musi być odnotowany dla każdego czasownika osobno.",
+   "s": 104
+  },
+  {
+   "t": "nagl",
+   "x": "206. Aoryst bierny drugi"
+  },
+  {
+   "t": "p",
+   "x": "Niektóre czasowniki mają <i>aoryst bierny drugi</i> zamiast aorystu biernego pierwszego. Ten aoryst bierny drugi odmienia się w oznajmującym dokładnie jak aoryst bierny pierwszy. Ale nie ma <g>θ</g> w temacie czasu.",
+   "s": 105
+  },
+  {
+   "t": "p",
+   "x": "Przykład: aoryst bierny drugi oznajmujący od <g>γράφω</g> to <g>ἐγράφην</g>, <g>ἐγράφης</g>, <g>ἐγράφη</g>, <g>ἐγράφημεν</g>, <g>ἐγράφητε</g>, <g>ἐγράφησαν</g>.",
+   "s": 105
+  },
+  {
+   "t": "nagl",
+   "x": "Aoryst i futurum czasowników deponentnych"
+  },
+  {
+   "t": "p",
+   "x": "<b>207.</b> Niektóre czasowniki deponentne mają formy bierne, a nie medialne.",
+   "s": 105
+  },
+  {
+   "t": "p",
+   "x": "Przykład: aoryst od <g>ἀποκρίνομαι</g>, „odpowiadam”, to <g>ἀπεκρίθην</g>, „odpowiedziałem”.¹",
+   "s": 105
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Ale czasem <g>ἀποκρίνομαι</g> ma formy medialne.",
+   "s": 105
+  },
+  {
+   "t": "p",
+   "x": "<b>208.</b> Niektóre czasowniki deponentne mają zarówno formy medialne, jak i bierne.",
+   "s": 105
+  },
+  {
+   "t": "p",
+   "x": "Przykład: aoryst od <g>γίνομαι</g>, „stawam się”, to albo <g>ἐγενόμην</g>, „stałem się”, albo <g>ἐγενήθην</g>, „stałem się”. <g>ἐγενόμην</g> i <g>ἐγενήθην</g> znaczą dokładnie to samo, przy czym zarówno formy medialne, jak i bierne mają znaczenie czynne.",
+   "s": 105
+  },
+  {
+   "t": "nagl",
+   "x": "209. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 105
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>ἐπιστεύσαμεν εἰς τὸν κύριον καὶ ἐγνώσθημεν ὑπ' αὐτοῦ.</g>",
+    "2. <g>ταῦτα ἐγράφη ἐν τοῖς βιβλίοις.</g>",
+    "3. <g>ἐδιδάξατε τὰ τέκνα, ἐδιδάχθητε δὲ καὶ αὐτοὶ ὑπὸ τοῦ κυρίου.</g>",
+    "4. <g>ἐλήμφθησαν οἱ πιστοὶ εἰς τὸν οὐρανόν, ἐξεβλήθησαν δὲ ἐξ αὐτοῦ οἱ ἄγγελοι οἱ πονηροί.</g>",
+    "5. <g>ἐγερθήσονται οἱ νεκροὶ τῷ λόγῳ τοῦ κυρίου.</g>",
+    "6. <g>οὗτοι οἱ τυφλοὶ συνήχθησαν εἰς τὴν ἐκκλησίαν.</g>",
+    "7. <g>ἐξεβλήθη τὰ δαιμόνια· ὁ γὰρ κύριος ἐξέβαλεν αὐτά.</g>",
+    "8. <g>πέμπονται μὲν καὶ νῦν οἱ μαθηταί, ἐπέμφθησαν δὲ τότε οἱ ἀπόστολοι καὶ πεμφθήσονται ἐν ἐκείνῃ τῇ ἡμέρᾳ καὶ οἱ ἄγγελοι.</g>",
+    "9. <g>εἰσῆλθες εἰς τὴν ἐκκλησίαν καὶ ἐβαπτίσθης.</g>",
+    "10. <g>ἐπιστεύθη ἐν κόσμῳ,¹ ἀνελήμφθη ἐν δόξῃ.</g>",
+    "11. <g>οἱ ἁμαρτωλοὶ ἐσώθησαν ἐν ἐκείνῃ τῇ ὥρᾳ καὶ ἐγενήθησαν μαθηταὶ τοῦ κυρίου.</g>",
+    "12. <g>ἐπορεύθημεν εἰς ἕτερον τόπον· οὐ γὰρ δέξονται ἡμᾶς οὗτοι.</g>",
+    "13. <g>ἐδοξάσθη ὁ θεὸς ὑπὸ τοῦ υἱοῦ, ἐδόξασε δὲ αὐτόν.</g>",
+    "14. <g>τὸ εὐαγγέλιον ἐκηρύχθη ἐν ταῖς ἡμέραις ἐκείναις, κηρυχθήσεται δὲ καὶ νῦν.</g>",
+    "15. <g>ἑτοιμασθήσεται ἡμῖν τόπος ἐν οὐρανῷ κατὰ τὴν ἐπαγγελίαν τοῦ κυρίου.</g>",
+    "16. <g>τὰ τέκνα προσηνέχθησαν τῷ κυρίῳ.</g>",
+    "17. <g>εἶδον οὗτοι τὸ πρόσωπον τοῦ κυρίου καὶ ἤκουσαν τῆς φωνῆς αὐτοῦ.</g>",
+    "18. <g>ἐν τῷ μικρῷ οἴκῳ ἀκουσθήσεται ἡ φωνὴ τοῦ ἀποστόλου.</g>",
+    "19. <g>πρῶτός εἰμι τῶν ἁμαρτωλῶν, ἐσώθην δὲ καὶ ἐγώ.</g>",
+    "20. <g>ὀψόμεθα μὲν τοὺς ἀγγέλους, ὀφθησόμεθα δὲ καὶ ὑπ' αὐτῶν.</g>"
+   ],
+   "s": 105
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Rodzajnik jest często pomijany przy <g>κόσμος</g>. Zob. §311.",
+   "s": 105
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 106
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. This is the Church of God, but the sinners were brought into it.",
+    "2. This man was cast out on account of the gospel.",
+    "3. I was sent to the sinners, but you were being sent to your brothers.",
+    "4. Thou didst not receive the gospel, but the others received it and were saved.",
+    "5. These words have been written by the apostles.",
+    "6. The servants will come into the house, but the sons were baptized in that hour.",
+    "7. Ye will see the Lord in heaven, but the apostles were taught by Him.",
+    "8. The disciples brought the blind men to the Lord, but the children were led by others.",
+    "9. The gifts were being received from the servants, but the law was proclaimed to the world.",
+    "10. A place was prepared for the brethren.",
+    "11. We went to the sea, but our sons will go into the temple.",
+    "12. After these things, they were taken up into glory.",
+    "13. The Son of Man was raised up from the dead² and was glorified.",
+    "14. The promises of God were heard in the world."
+   ],
+   "s": 106
+  },
+  {
+   "t": "przyp",
+   "x": "² <g>ἐκ νεκρῶν</g>, „z martwych”.",
+   "s": 106
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Co dodaje się do tematu czasownika, by utworzyć temat aorystu biernego?",
+   "opcje": [
+    "<g>θε (→ θη)</g>",
+    "<g>σα</g>",
+    "<g>σο/ε</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest temat aorystu biernego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λυθη-</g>",
+    "<g>λυσ-</g>",
+    "<g>λυθ-</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie końcówki ma aoryst bierny?",
+   "opcje": [
+    "wtórne czynne (3. lm: -σαν)",
+    "wtórne medialne",
+    "pierwotne medialne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy aoryst bierny ma samogłoskę zmienną?",
+   "opcje": [
+    "nie — końcówki dodaje się wprost",
+    "tak, ο/ε",
+    "tak, α"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy aoryst bierny ma augment?",
+   "opcje": [
+    "tak",
+    "nie",
+    "tylko w 3. os."
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy futurum bierne ma augment?",
+   "opcje": [
+    "nie — futurum jest czasem pierwotnym",
+    "tak",
+    "tylko w lm"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak tworzy się futurum bierne?",
+   "opcje": [
+    "temat aorystu biernego (θη) + σο/ε + końcówki medialne pierwotne",
+    "temat aorystu + σα",
+    "temat czasu teraźniejszego + θη"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 1. os. lp aorystu biernego od <g>λύω</g>?",
+   "opcje": [
+    "<g>ἐλύθην</g>",
+    "<g>ἐλυσάμην</g>",
+    "<g>ἔλυσα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lm aorystu biernego od <g>λύω</g>?",
+   "opcje": [
+    "<g>ἐλύθησαν</g>",
+    "<g>ἐλύθη</g>",
+    "<g>ἐλύθην</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 2. os. lp aorystu biernego od <g>λύω</g>?",
+   "opcje": [
+    "<g>ἐλύθης</g>",
+    "<g>ἐλύθητε</g>",
+    "<g>ἐλύσω</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lp futurum biernego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λυθήσεται</g>",
+    "<g>λύσεται</g>",
+    "<g>λυθήσονται</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 1. os. lm futurum biernego od <g>λύω</g>?",
+   "opcje": [
+    "<g>λυθησόμεθα</g>",
+    "<g>λυθήσομαι</g>",
+    "<g>λυσόμεθα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐλύθην</g>?",
+   "opcje": [
+    "zostałem rozwiązany",
+    "rozwiązałem dla siebie",
+    "rozwiązywałem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>λυθήσομαι</g>?",
+   "opcje": [
+    "zostanę rozwiązany",
+    "rozwiążę dla siebie",
+    "jestem rozwiązywany"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z π, β przed θ aorystu biernego?",
+   "opcje": [
+    "zmieniają się na φ",
+    "zmieniają się na ψ",
+    "wypadają"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z κ, γ przed θ aorystu biernego?",
+   "opcje": [
+    "zmieniają się na χ",
+    "zmieniają się na ξ",
+    "wypadają"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z τ, δ, θ przed θ aorystu biernego?",
+   "opcje": [
+    "zmieniają się na σ",
+    "zmieniają się na φ",
+    "wypadają"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest aoryst bierny od <g>πέμπω</g>?",
+   "opcje": [
+    "<g>ἐπέμφθην</g>",
+    "<g>ἐπέμπθην</g>",
+    "<g>ἐπέμψθην</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest aoryst bierny od <g>ἄγω</g>?",
+   "opcje": [
+    "<g>ἤχθην</g>",
+    "<g>ἤγθην</g>",
+    "<g>ἤξθην</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest aoryst bierny od <g>πείθω</g>?",
+   "opcje": [
+    "<g>ἐπείσθην</g>",
+    "<g>ἐπείθθην</g>",
+    "<g>ἐπείθην</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym różni się aoryst bierny drugi od pierwszego?",
+   "opcje": [
+    "nie ma θ w temacie czasu",
+    "ma dodatkowe σ",
+    "ma augment inny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest aoryst bierny drugi od <g>γράφω</g> (1. os. lp)?",
+   "opcje": [
+    "<g>ἐγράφην</g>",
+    "<g>ἐγράφθην</g>",
+    "<g>ἐγράψην</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest aoryst od <g>ἀποκρίνομαι</g>?",
+   "opcje": [
+    "<g>ἀπεκρίθην</g>",
+    "<g>ἀπεκρινάμην</g>",
+    "<g>ἀπέκρινα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐγενήθην</g>?",
+   "opcje": [
+    "stałem się",
+    "zostałem stworzony",
+    "byłem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐγένετο</g> i <g>ἐγενήθη</g>?",
+   "opcje": [
+    "to samo — 'stał się' (znaczenie czynne)",
+    "pierwsze czynne, drugie bierne",
+    "pierwsze przyszłe"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.1) Zapisz po grecku: „The sinners were brought into it (the Church).”",
+   "odp": [
+    "οἱ ἁμαρτωλοὶ ἤχθησαν εἰς αὐτήν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.5) Zapisz po grecku: „These words have been written by the apostles.”",
+   "odp": [
+    "οὗτοι οἱ λόγοι ἐγράφησαν ὑπὸ τῶν ἀποστόλων"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.10) Zapisz po grecku: „A place was prepared for the brethren.”",
+   "odp": [
+    "τόπος ἡτοιμάσθη τοῖς ἀδελφοῖς",
+    "ἡτοιμάσθη τόπος τοῖς ἀδελφοῖς"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „we were taught”.",
+   "odp": [
+    "ἐδιδάχθημεν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „they were raised”.",
+   "odp": [
+    "ἠγέρθησαν"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy aorystu biernego od λύω.",
+   "pary": [
+    [
+     "<g>ἐλύθην</g>",
+     "1. lp"
+    ],
+    [
+     "<g>ἐλύθης</g>",
+     "2. lp"
+    ],
+    [
+     "<g>ἐλύθη</g>",
+     "3. lp"
+    ],
+    [
+     "<g>ἐλύθημεν</g>",
+     "1. lm"
+    ],
+    [
+     "<g>ἐλύθητε</g>",
+     "2. lm"
+    ],
+    [
+     "<g>ἐλύθησαν</g>",
+     "3. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy futurum biernego od λύω.",
+   "pary": [
+    [
+     "<g>λυθήσομαι</g>",
+     "1. lp"
+    ],
+    [
+     "<g>λυθήσῃ</g>",
+     "2. lp"
+    ],
+    [
+     "<g>λυθήσεται</g>",
+     "3. lp"
+    ],
+    [
+     "<g>λυθησόμεθα</g>",
+     "1. lm"
+    ],
+    [
+     "<g>λυθήσεσθε</g>",
+     "2. lm"
+    ],
+    [
+     "<g>λυθήσονται</g>",
+     "3. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj czasowniki do aorystu biernego.",
+   "pary": [
+    [
+     "<g>βάλλω</g>",
+     "<g>ἐβλήθην</g>"
+    ],
+    [
+     "<g>γινώσκω</g>",
+     "<g>ἐγνώσθην</g>"
+    ],
+    [
+     "<g>διδάσκω</g>",
+     "<g>ἐδιδάχθην</g>"
+    ],
+    [
+     "<g>κηρύσσω</g>",
+     "<g>ἐκηρύχθην</g>"
+    ],
+    [
+     "<g>λαμβάνω</g>",
+     "<g>ἐλήμφθην</g>"
+    ],
+    [
+     "<g>ἐγείρω</g>",
+     "<g>ἠγέρθην</g>"
+    ],
+    [
+     "<g>ἀκούω</g>",
+     "<g>ἠκούσθην</g>"
+    ],
+    [
+     "<g>φέρω</g>",
+     "<g>ἠνέχθην</g>"
+    ],
+    [
+     "<g>ἄγω</g>",
+     "<g>ἤχθην</g>"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἀναλαμβάνω</g>",
+   "biorę w górę"
+  ],
+  [
+   "<g>ἐβλήθην, aor. bier. od βάλλω</g>",
+   "zostałem rzucony"
+  ],
+  [
+   "<g>ἐγενήθην, aor. (bier. w formie) od γίνομαι</g>",
+   "stałem się"
+  ],
+  [
+   "<g>ἐγνώσθην, aor. bier. od γινώσκω</g>",
+   "zostałem poznany"
+  ],
+  [
+   "<g>ἐδιδάχθην, aor. bier. od διδάσκω</g>",
+   "zostałem nauczony"
+  ],
+  [
+   "<g>ἐκηρύχθην, aor. bier. od κηρύσσω</g>",
+   "zostałem ogłoszony"
+  ],
+  [
+   "<g>ἐλήμφθην, aor. bier. od λαμβάνω</g>",
+   "zostałem wzięty"
+  ],
+  [
+   "<g>ἐπορεύθην, aor. (bier. w formie) od πορεύομαι</g>",
+   "poszedłem"
+  ],
+  [
+   "<g>ἠγέρθην, aor. bier. od ἐγείρω</g>",
+   "zostałem podniesiony"
+  ],
+  [
+   "<g>ἠκούσθην, aor. bier. od ἀκούω</g>",
+   "zostałem usłyszany"
+  ],
+  [
+   "<g>ἠνέχθην, aor. bier. od φέρω</g>",
+   "zostałem przyniesiony"
+  ],
+  [
+   "<g>ἤχθην, aor. bier. od ἄγω</g>",
+   "zostałem przyprowadzony"
+  ],
+  [
+   "<g>ὤφθην, aor. bier. od βλέπω (także od ὁράω)</g>",
+   "zostałem zobaczony, ukazałem się"
+  ]
+ ]
+}

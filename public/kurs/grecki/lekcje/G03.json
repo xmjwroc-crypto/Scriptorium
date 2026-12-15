@@ -1,0 +1,1311 @@
+{
+ "id": "G03",
+ "par": "Lekcja XXX",
+ "tytul": "Stopniowanie przymiotników. Deklinacja μείζων. Dopełniacz porównania i użycie ἤ. Przysłówki. Dopełniacz z przysłówkami miejsca, dopełniacz czasu, dopełniacz bezokolicznika z rodzajnikiem wyrażający cel. Celownik zakresu. Biernik określający. Celownik czasu. Przymiotniki dzierżawcze. μή jako spójnik. ἵνα z trybem łączącym. μή z trybem oznajmującym w pytaniach oczekujących odpowiedzi przeczącej",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson XXX, s. 192–199",
+ "strony": [
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  208,
+  209
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "455. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἐμός, ή, όν, przym. dzierżawczy</g>",
+     "mój, należący do mnie"
+    ],
+    [
+     "<g>ἔμπροσθεν, przysł.</g>",
+     "przed, w obecności (z dop.)"
+    ],
+    [
+     "<g>ἐνώπιον, przysł.</g>",
+     "przed, na oczach, w obecności (z dop.)"
+    ],
+    [
+     "<g>ἔξω, przysł.</g>",
+     "na zewnątrz, poza (z dop.)"
+    ],
+    [
+     "<g>ἐχθρός, ὁ</g>",
+     "nieprzyjaciel"
+    ],
+    [
+     "<g>ἤ, spójnik</g>",
+     "niż (znaczenie „albo” zostało już podane)"
+    ],
+    [
+     "<g>ἡμέτερος, α, ον, przym. dzierżawczy</g>",
+     "nasz, należący do nas"
+    ],
+    [
+     "<g>ἴδιος, α, ον</g>",
+     "własny, należący do samego siebie"
+    ],
+    [
+     "<g>ἱκανός, ή, όν</g>",
+     "wystarczający, godny, znaczny"
+    ],
+    [
+     "<g>ἰσχυρότερος, α, ον, stopień wyższy od ἰσχυρός, ά, όν</g>",
+     "silniejszy"
+    ],
+    [
+     "<g>καλῶς, przysł.</g>",
+     "dobrze"
+    ],
+    [
+     "<g>κρείσσων, ον, stopień wyższy od ἀγαθός</g>",
+     "lepszy"
+    ],
+    [
+     "<g>μᾶλλον, przysł.</g>",
+     "bardziej, raczej"
+    ],
+    [
+     "<g>μείζων, ον, stopień wyższy od μέγας</g>",
+     "większy"
+    ],
+    [
+     "<g>μή, spójnik (przysłówkowe użycie μή = „nie” zostało już podane)</g>",
+     "aby nie, żeby nie"
+    ],
+    [
+     "<g>μήποτε</g>",
+     "aby przypadkiem nie"
+    ],
+    [
+     "<g>ὅπως</g>",
+     "aby (z trybem łączącym; używane bardzo podobnie jak ἵνα)"
+    ],
+    [
+     "<g>πάλιν, przysł.</g>",
+     "znowu"
+    ],
+    [
+     "<g>πλείων, ον, stopień wyższy od πολύς</g>",
+     "więcej"
+    ],
+    [
+     "<g>σάββατον, τό (lm τὰ σάββατα, z nieregularnym celownikiem τοῖς σάββασι(ν), bywa często używane w sensie liczby pojedynczej)</g>",
+     "szabat"
+    ],
+    [
+     "<g>σός, ή, όν, przym. dzierżawczy</g>",
+     "twój, należący do ciebie"
+    ],
+    [
+     "<g>ὑμέτερος, α, ον, przym. dzierżawczy</g>",
+     "wasz, należący do was"
+    ]
+   ],
+   "opis": "Słownictwo lekcji XXX (s. 192–193).",
+   "s": 202
+  },
+  {
+   "t": "nagl",
+   "x": "Stopniowanie przymiotników"
+  },
+  {
+   "t": "p",
+   "x": "<b>456.</b> Stopień wyższy przymiotników kończy się czasem na <g>-τερος, α, ον</g> (odmieniany jak zwykły przymiotnik drugiej i pierwszej deklinacji), a czasem na <g>-ιων, -ιων, -ιον</g> (odmieniany według trzeciej deklinacji we wszystkich trzech rodzajach).",
+   "s": 203
+  },
+  {
+   "t": "p",
+   "x": "<b>457.</b> Stopień najwyższy kończy się na <g>-τατος, η, ον</g> lub <g>-ιστος, η, ον</g>. Ale w Nowym Testamencie stopień najwyższy jest raczej rzadki.",
+   "s": 203
+  },
+  {
+   "t": "p",
+   "x": "<b>458.</b> Pewna liczba przymiotników ma nieregularne formy stopnia wyższego i najwyższego. Można ich się uczyć ze słownika, w miarę jak występują.",
+   "s": 203
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>μικρός</g>, „mały”; <g>ἐλάσσων</g>, „mniejszy”; <g>ἐλάχιστος</g>, „najmniejszy”.",
+   "s": 203
+  },
+  {
+   "t": "p",
+   "x": "<b>459.</b> Deklinacja <g>μείζων, ον</g>, „większy”, stopnia wyższego od <g>μέγας</g>, jest następująca:",
+   "s": 203
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "lp m. ż.",
+    "lp n.",
+    "lm m. ż.",
+    "lm n."
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>μείζων</g>",
+     "<g>μεῖζον</g>",
+     "<g>μείζονες</g>",
+     "<g>μείζονα</g>"
+    ],
+    [
+     "G.",
+     "<g>μείζονος</g>",
+     "<g>μείζονος</g>",
+     "<g>μειζόνων</g>",
+     "<g>μειζόνων</g>"
+    ],
+    [
+     "D.",
+     "<g>μείζονι</g>",
+     "<g>μείζονι</g>",
+     "<g>μείζοσι(ν)</g>",
+     "<g>μείζοσι(ν)</g>"
+    ],
+    [
+     "A.",
+     "<g>μείζονα</g>",
+     "<g>μεῖζον</g>",
+     "<g>μείζονας</g>",
+     "<g>μείζονα</g>"
+    ]
+   ],
+   "opis": "Deklinacja μείζων (s. 193).",
+   "s": 203
+  },
+  {
+   "t": "p",
+   "x": "<b>460.</b> <g>σώφρων</g>, „mądry”, <g>ἄφρων</g>, „głupi”, <g>ἐλάσσων</g>, „mniejszy”, <g>πλείων</g>, „więcej”, <g>κρείσσων</g>, „lepszy” itd. odmieniają się podobnie.",
+   "s": 203
+  },
+  {
+   "t": "p",
+   "x": "<b>461.</b> Skrócona forma <g>μείζω</g> może stać zamiast <g>μείζονα</g> w bierniku liczby pojedynczej rodzaju męskiego i żeńskiego oraz w mianowniku i bierniku liczby mnogiej rodzaju nijakiego, a skrócona forma <g>μείζους</g> w mianowniku i bierniku liczby mnogiej rodzaju męskiego i żeńskiego.",
+   "s": 204
+  },
+  {
+   "t": "nagl",
+   "x": "462. Dopełniacz porównania i użycie ἤ „niż”"
+  },
+  {
+   "t": "p",
+   "x": "Tam, gdzie angielski używa „than” po wyrazie w stopniu wyższym, grecki używa albo (1) dopełniacza porównania, albo (2) <g>ἤ</g> z następującym po nim tym samym przypadkiem, jaki stoi w drugim członie porównania.",
+   "s": 204
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>μείζονα τούτων ποιήσει</g>, „większe rzeczy niż te uczyni”. (2) <g>ἠγάπησαν οἱ ἄνθρωποι μᾶλλον τὸ σκότος ἢ τὸ φῶς</g>, „ludzie umiłowali ciemność bardziej niż światło”. Tu <g>φῶς</g> jest biernikiem. Znaczenie: „ludzie umiłowali ciemność bardziej, niż umiłowali światło”.",
+   "s": 204
+  },
+  {
+   "t": "nagl",
+   "x": "Przysłówki"
+  },
+  {
+   "t": "p",
+   "x": "<b>463.</b> Wiele przysłówków tworzy się od przymiotników przez zastąpienie końcowego <g>ν</g> dopełniacza liczby mnogiej rodzaju męskiego i nijakiego przez <g>ς</g>.",
+   "s": 204
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>καλός</g>, „dobry”; dopełniacz liczby mnogiej <g>καλῶν</g>; przysłówek <g>καλῶς</g>, „dobrze”.",
+   "s": 204
+  },
+  {
+   "t": "p",
+   "x": "<b>464.</b> Stopień wyższy przysłówków jest jak biernik liczby pojedynczej rodzaju nijakiego stopnia wyższego odpowiedniego przymiotnika, a stopień najwyższy przysłówków jest jak biernik liczby mnogiej rodzaju nijakiego stopnia najwyższego odpowiedniego przymiotnika.",
+   "s": 204
+  },
+  {
+   "t": "p",
+   "x": "<b>465.</b> Wiele przysłówków ma jednak różnorodne formy, których należy się uczyć przez obserwację.",
+   "s": 204
+  },
+  {
+   "t": "nagl",
+   "x": "466. Dopełniacz z przysłówkami miejsca"
+  },
+  {
+   "t": "p",
+   "x": "Przysłówki miejsca łączą się z dopełniaczem.",
+   "s": 204
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>ἔξω</g>, „na zewnątrz”; <g>ἔξω τῆς πόλεως</g>, „poza miastem”; <g>ἐγγὺς τῆς πόλεως</g>, „blisko miasta”.",
+   "s": 204
+  },
+  {
+   "t": "nagl",
+   "x": "467. Dopełniacz czasu w ciągu którego"
+  },
+  {
+   "t": "p",
+   "x": "Dopełniacz bywa niekiedy użyty do wyrażenia <i>czasu, w ciągu którego</i>.",
+   "s": 205
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>παρέλαβε τὸ παιδίον καὶ τὴν μητέρα αὐτοῦ νυκτός</g>, „wziął dziecko i jego matkę w nocy”.",
+   "s": 205
+  },
+  {
+   "t": "nagl",
+   "x": "468. Dopełniacz bezokolicznika z rodzajnikiem wyrażający cel"
+  },
+  {
+   "t": "p",
+   "x": "Dopełniacz bezokolicznika z rodzajnikiem, bez żadnego przyimka, bywa niekiedy użyty do wyrażenia celu.",
+   "s": 205
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>ἦλθεν πρὸς τὸν προφήτην τοῦ βαπτισθῆναι ὑπ' αὐτοῦ</g>, „przyszedł do proroka, aby być przez niego ochrzczonym”. Pamiętamy, że bezokolicznik z rodzajnikiem służy w większości wypadków w tych samych konstrukcjach, w których może być użyty zwykły rzeczownik z rodzajnikiem. To użycie dopełniacza do wyrażenia celu nie byłoby jednak możliwe przy zwykłym rzeczowniku.",
+   "s": 205
+  },
+  {
+   "t": "nagl",
+   "x": "469. Celownik zakresu"
+  },
+  {
+   "t": "p",
+   "x": "Celownik wskazuje zakres, w jakim coś istnieje lub jest prawdziwe.",
+   "s": 205
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>γινωσκόμενος τῷ προσώπῳ</g>, „znany z twarzy” (tzn. znany, o ile chodzi o twarz); <g>καθαρὸς τῇ καρδίᾳ</g>, „czysty sercem” (tzn. czysty, o ile chodzi o serce); <g>ἀνὴρ ὀνόματι Ἰάκωβος</g>, „człowiek imieniem Jakub” (tzn. człowiek, który jest Jakubem, o ile chodzi o imię).",
+   "s": 205
+  },
+  {
+   "t": "nagl",
+   "x": "470. Biernik określający"
+  },
+  {
+   "t": "p",
+   "x": "Biernik określający ma w znacznej mierze to samo znaczenie co celownik zakresu, ale używany jest rzadziej.",
+   "s": 205
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>τὸν ἀριθμὸν ὡς πεντακισχίλιοι</g>, „około pięciu tysięcy co do liczby”.",
+   "s": 205
+  },
+  {
+   "t": "nagl",
+   "x": "Celownik czasu"
+  },
+  {
+   "t": "p",
+   "x": "<b>471.</b> Celownik bywa niekiedy użyty do wyrażenia <i>czasu, kiedy</i>.",
+   "s": 206
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>ἐθεράπευσε τῷ σαββάτῳ</g>, „uzdrowił w szabat”.",
+   "s": 206
+  },
+  {
+   "t": "p",
+   "x": "<b>472.</b> Zwykle jednak czas, kiedy, wyraża się wyrażeniami przyimkowymi. Tak „w szabat” mogłoby być <g>ἐν τῷ σαββάτῳ</g>.",
+   "s": 206
+  },
+  {
+   "t": "nagl",
+   "x": "Przymiotniki dzierżawcze"
+  },
+  {
+   "t": "p",
+   "x": "<b>473.</b> Przymiotniki dzierżawcze <g>ἐμός</g>, „mój”, <g>σός</g>, „twój”, <g>ἡμέτερος</g>, „nasz”, <g>ὑμέτερος</g>, „wasz”, bywają czasem używane zamiast dopełniacza zaimków osobowych, gdy pożądany jest nacisk. Te przymiotniki dzierżawcze odmieniają się jak zwykłe przymiotniki drugiej i pierwszej deklinacji. Mogą stać w pozycji przydawkowej z rodzajnikiem.",
+   "s": 206
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: <g>ὁ ἐμὸς λόγος</g>, „należące-do-mnie słowo” (tzn. moje słowo); <g>ἡ χαρὰ ἡ ἐμή</g>, „moja radość”; <g>τὸ θέλημα τὸ ἐμόν</g>, „moja wola”; <g>τὰ ἐμὰ πάντα σά ἐστιν</g>, „wszystkie należące-do-mnie rzeczy są twoje” (tzn. wszystko moje jest twoje); <g>ὁ ἡμέτερος λόγος</g>, „nasze słowo”; <g>ὁ ὑμέτερος λόγος</g>, „wasze słowo”.",
+   "s": 206
+  },
+  {
+   "t": "p",
+   "x": "<b>474.</b> To użycie jest stosunkowo rzadkie. Zwykłym sposobem powiedzenia „moje słowo” nie jest <g>ὁ ἐμὸς λόγος</g> ani <g>ὁ λόγος ὁ ἐμός</g>, lecz <g>ὁ λόγος μου</g> („słowo moje”).",
+   "s": 206
+  },
+  {
+   "t": "nagl",
+   "x": "μή użyte jako spójnik"
+  },
+  {
+   "t": "p",
+   "x": "<b>475.</b> Po wyrazach oznaczających bojaźń następuje <g>μή</g>, „aby nie”, z trybem łączącym. <g>μή</g> nie jest tu przysłówkiem, jak wtedy, gdy znaczy „nie”, lecz spójnikiem.",
+   "s": 206
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>φοβοῦμαι μὴ ἔλθῃ</g>, „boję się, że przyjdzie”.",
+   "s": 206
+  },
+  {
+   "t": "p",
+   "x": "<b>476.</b> Przeczące zdania celowe mogą być też wprowadzane przez samo <g>μή</g> zamiast przez <g>ἵνα μή</g>.",
+   "s": 206
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>τοῦτο ποιεῖτε μὴ εἰσέλθητε εἰς κρίσιν</g>, „czyńcie to, abyście nie weszli w sąd”.",
+   "s": 206
+  },
+  {
+   "t": "nagl",
+   "x": "477. ἵνα z trybem łączącym w rozmaitych użyciach"
+  },
+  {
+   "t": "p",
+   "x": "Oprócz użycia, w którym wyraża cel, <g>ἵνα</g> z trybem łączącym bywa bardzo często używane po wyrazach zachęcania, życzenia, starania się i na rozmaite sposoby, które trudno łatwo sklasyfikować.",
+   "s": 207
+  },
+  {
+   "t": "p",
+   "x": "Przykłady: (1) <g>εἰπὲ τῷ λίθῳ τούτῳ ἵνα γένηται ἄρτος</g>, „powiedz temu kamieniowi, aby stał się chlebem”. (2) <g>αὕτη ἐστὶν ἡ ἐντολὴ ἡ ἐμὴ ἵνα ἀγαπᾶτε ἀλλήλους</g>, „to jest moje przykazanie, abyście miłowali jedni drugich”.",
+   "s": 207
+  },
+  {
+   "t": "nagl",
+   "x": "Pytania oczekujące odpowiedzi przeczącej"
+  },
+  {
+   "t": "p",
+   "x": "<b>478.</b> Pytania oczekujące odpowiedzi przeczącej wyraża się przez <g>μή</g> z trybem oznajmującym.",
+   "s": 207
+  },
+  {
+   "t": "p",
+   "x": "<b>479.</b> Ta reguła jest ważnym wyjątkiem od ogólnej reguły użycia <g>οὐ</g> i <g>μή</g> (zob. §256). Pytania oczekujące odpowiedzi <i>twierdzącej</i> mają <g>οὐ</g> z trybem oznajmującym.",
+   "s": 207
+  },
+  {
+   "t": "p",
+   "x": "Przykład: <g>μὴ ἰσχυρότεροι αὐτοῦ ἐσμεν;</g> „czyżbyśmy byli silniejsi od niego?” Oczekiwana odpowiedź to „Nie, oczywiście, że nie”. Porównaj <g>οὐκ ἰσχυρότεροι ἐσμεν αὐτοῦ;</g> „czyż nie jesteśmy silniejsi od niego?” Oczekiwana odpowiedź to tu „Tak, z pewnością jesteśmy”.",
+   "s": 207
+  },
+  {
+   "t": "nagl",
+   "x": "480. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 207
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>παρακαλῶ δὲ ὑμᾶς ἵνα τὸ αὐτὸ λέγητε πάντες.</g>",
+    "2. <g>ὅσα ἐὰν θέλητε ἵνα ποιῶσιν ὑμῖν οἱ ἄνθρωποι, οὕτως καὶ ὑμεῖς ποιεῖτε· οὗτος γάρ ἐστιν ὁ νόμος καὶ οἱ προφῆται.</g>",
+    "3. <g>κέλευσον οὖν τηρηθῆναι τὸ σῶμα ὑπὸ τῶν στρατιωτῶν, μήποτε ἐλθόντες οἱ μαθηταὶ λάβωσιν αὐτὸ καὶ εἴπωσιν τῷ λαῷ ὅτι ἠγέρθη ἐκ τῶν νεκρῶν.</g>",
+    "4. <g>οὐκ ἔστι δοῦλος μείζων τοῦ πέμψαντος αὐτόν.</g>",
+    "5. <g>μείζονα ταύτης ἀγάπην οὐδεὶς ἔχει, ἵνα τις ἀποθάνῃ ὑπὲρ τῶν ἄλλων.</g>",
+    "6. <g>πάλιν ἀπέστειλεν ἄλλους δούλους πλείονας τῶν πρώτων.</g>",
+    "7. <g>εἰ δίκαιόν ἐστιν ἐνώπιον τοῦ θεοῦ ὑμῶν ἀκούειν μᾶλλον ἢ τοῦ θεοῦ, κρίνατε.</g>",
+    "8. <g>ἐγὼ δὲ λέγω ὑμῖν Ἀγαπᾶτε τοὺς ἐχθροὺς ὑμῶν καὶ προσεύχεσθε ὑπὲρ τῶν διωκόντων ὑμᾶς, ὅπως γένησθε υἱοὶ τοῦ πατρὸς ὑμῶν τοῦ ἐν οὐρανοῖς.</g>",
+    "9. <g>εἶπεν αὐτοῖς ὁ Ἰησοῦς ὅτι ἔξεστι τοῖς σάββασι καλῶς ποιεῖν.</g>",
+    "10. <g>ἔμεινεν δὲ ὁ Ἰησοῦς ἐκεῖ διὰ τὸ εἶναι τὸν τόπον ἐγγὺς τῆς πόλεως.</g>",
+    "11. <g>τότε συναχθήσονται ἔμπροσθεν αὐτοῦ πάντα τὰ ἔθνη.</g>",
+    "12. <g>μὴ ποίει τοῦτο· οὐ γὰρ ἱκανός εἰμι ἵνα εἰς τὴν οἰκίαν μου εἰσέλθῃς.</g>",
+    "13. <g>ἐλθόντες οἱ στρατιῶται νυκτὸς ἔλαβον τὸν ἄνδρα καὶ ἀγαγόντες αὐτὸν ἔξω ἀπέκτειναν.</g>",
+    "14. <g>τῇ μὲν σαρκὶ οὐκ ἐστὲ μεθ' ἡμῶν, τῇ δὲ καρδίᾳ ἐστὲ ἐγγύς.</g>",
+    "15. <g>μὴ περιπατοῦμεν κατὰ σάρκα; οὐκ ἔχομεν τὸ πνεῦμα τοῦ θεοῦ;</g>",
+    "16. <g>εἰσῆλθεν εἰς τὴν οἰκίαν τοῦ ἀρχιερέως τοῦ εἶναι ἐγγὺς τοῦ τόπου ὅπου ἦν ὁ Ἰησοῦς.</g>",
+    "17. <g>εἰς τὰ ἴδια ἦλθεν καὶ οἱ ἴδιοι αὐτὸν οὐ παρέλαβον.</g>",
+    "18. <g>ἐγὼ ἐλήλυθα ἐν τῷ ὀνόματι τοῦ πατρός μου, καὶ οὐ λαμβάνετέ με· ἐὰν ἄλλος ἔλθῃ ἐν τῷ ὀνόματι τῷ ἰδίῳ, ἐκεῖνον λήμψεσθε.</g>",
+    "19. <g>μὴ ἐποίησα τὸ ἴδιον θέλημα; οὐ μᾶλλον ἐποίησα τὸ σόν;</g>",
+    "20. <g>εἰ ἐμὲ ἐδίωξαν, καὶ ὑμᾶς διώξουσιν· εἰ τὸν λόγον μου ἐτήρησαν, καὶ τὸν ὑμέτερον τηρήσουσιν.</g>"
+   ],
+   "s": 207
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 208
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. Those who have done one work well will do also greater things.",
+    "2. He who rules his own house well does a greater thing than he who takes many cities.",
+    "3. Why do ye do these things? Are ye kings and priests? Are ye not servants?",
+    "4. Those who were in the darkness besought us that we should pity them and not cast them out.",
+    "5. Those who belong to me are in the city and those who belong to thee are outside of it, but we shall all be in the presence of God.",
+    "6. Art thou stronger than the One who made the earth and the sea and all the things that are in them?",
+    "7. Do not fear him who kills the body, but fear rather Him who has made all things.",
+    "8. When ye have seen your own brethren ye shall go also to the Gentiles.",
+    "9. We have more servants than you, but ours are not sufficient to evangelize¹ all the Gentiles.",
+    "10. Those who worship the Lord by day and by night shall be stronger than those who persecute them.",
+    "11. More are those who are with us than those who are with them.",
+    "12. Being with you in heart, not in countenance, we exhorted you that ye should do well all the things which we had commanded you.",
+    "13. The priests went out of the city, lest perchance the scribes might see them doing that which it is not lawful to do.",
+    "14. If anyone stronger than we comes against us we shall not remain in our city.",
+    "15. Jesus having healed a certain man on the sabbath, the scribes were afraid lest the people should make Him a king.",
+    "16. It is better to die in behalf of the brethren than to do what the apostles exhorted us that we should not do."
+   ],
+   "s": 208
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Jakiej konstrukcji użyto po <g>ἱκανός</g> dla wyrażenia myśli „wystarczający (lub godny), aby oni…”?",
+   "s": 208
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jakie są dwa typowe zakończenia stopnia wyższego?",
+   "opcje": [
+    "-τερος i -ιων",
+    "-τατος i -ιστος",
+    "-ως i -ης"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie są zakończenia stopnia najwyższego?",
+   "opcje": [
+    "-τατος, -ιστος",
+    "-τερος, -ιων",
+    "-ων, -ον"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy stopień najwyższy jest częsty w NT?",
+   "opcje": [
+    "raczej rzadki",
+    "bardzo częsty",
+    "nie występuje"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Stopień wyższy na -ιων odmienia się według:",
+   "opcje": [
+    "III deklinacji",
+    "II deklinacji",
+    "I deklinacji"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Stopień wyższy na -τερος odmienia się według:",
+   "opcje": [
+    "II i I deklinacji",
+    "III deklinacji",
+    "jest nieodmienny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Mianownik lp m. ż. od <g>μείζων</g>:",
+   "opcje": [
+    "<g>μείζων</g>",
+    "<g>μεῖζον</g>",
+    "<g>μείζονες</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Mianownik lp n. od <g>μείζων</g>:",
+   "opcje": [
+    "<g>μεῖζον</g>",
+    "<g>μείζων</g>",
+    "<g>μείζονα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lp od <g>μείζων</g>:",
+   "opcje": [
+    "<g>μείζονος</g>",
+    "<g>μειζόνων</g>",
+    "<g>μείζοσι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Celownik lp od <g>μείζων</g>:",
+   "opcje": [
+    "<g>μείζονι</g>",
+    "<g>μείζοσι(ν)</g>",
+    "<g>μείζονος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Biernik lp m. od <g>μείζων</g>:",
+   "opcje": [
+    "<g>μείζονα</g>",
+    "<g>μείζων</g>",
+    "<g>μείζονας</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Mianownik lm m. od <g>μείζων</g>:",
+   "opcje": [
+    "<g>μείζονες</g>",
+    "<g>μείζονα</g>",
+    "<g>μείζους</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz lm od <g>μείζων</g>:",
+   "opcje": [
+    "<g>μειζόνων</g>",
+    "<g>μείζονος</g>",
+    "<g>μείζοσι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Celownik lm od <g>μείζων</g>:",
+   "opcje": [
+    "<g>μείζοσι(ν)</g>",
+    "<g>μείζονι</g>",
+    "<g>μειζόνων</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Biernik lm m. od <g>μείζων</g>:",
+   "opcje": [
+    "<g>μείζονας</g>",
+    "<g>μείζονες</g>",
+    "<g>μείζονα</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Skrócona forma zamiast <g>μείζονα</g> (biernik lp m. ż.):",
+   "opcje": [
+    "<g>μείζω</g>",
+    "<g>μείζους</g>",
+    "<g>μείζον</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Skrócona forma w mianowniku i bierniku lm m. ż.:",
+   "opcje": [
+    "<g>μείζους</g>",
+    "<g>μείζω</g>",
+    "<g>μείζοσι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Stopień wyższy od <g>μέγας</g>:",
+   "opcje": [
+    "<g>μείζων</g>",
+    "<g>πλείων</g>",
+    "<g>κρείσσων</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Stopień wyższy od <g>πολύς</g>:",
+   "opcje": [
+    "<g>πλείων</g>",
+    "<g>μείζων</g>",
+    "<g>ἐλάσσων</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Stopień wyższy od <g>ἀγαθός</g>:",
+   "opcje": [
+    "<g>κρείσσων</g>",
+    "<g>μείζων</g>",
+    "<g>πλείων</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Stopień wyższy od <g>μικρός</g>:",
+   "opcje": [
+    "<g>ἐλάσσων</g>",
+    "<g>κρείσσων</g>",
+    "<g>μείζων</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Stopień najwyższy od <g>μικρός</g>:",
+   "opcje": [
+    "<g>ἐλάχιστος</g>",
+    "<g>μέγιστος</g>",
+    "<g>κράτιστος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἰσχυρότερος</g>?",
+   "opcje": [
+    "silniejszy",
+    "najsilniejszy",
+    "słaby"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak po stopniu wyższym wyraża się „niż”?",
+   "opcje": [
+    "dopełniaczem porównania lub ἤ z tym samym przypadkiem",
+    "tylko przez ἤ z biernikiem",
+    "tylko przez ἀπό"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>μείζονα τούτων ποιήσει</g>?",
+   "opcje": [
+    "większe rzeczy niż te uczyni",
+    "uczyni te same rzeczy",
+    "uczynił większe"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak tworzy się przysłówki od przymiotników?",
+   "opcje": [
+    "ν → ς w dop. lm m./n.",
+    "dodaje -ος",
+    "dodaje -ον"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Przysłówek od <g>καλός</g>:",
+   "opcje": [
+    "<g>καλῶς</g>",
+    "<g>καλός</g>",
+    "<g>καλόν</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Stopień wyższy przysłówka:",
+   "opcje": [
+    "jak biernik lp n. stopnia wyższego przymiotnika",
+    "jak mianownik lp m.",
+    "jak dopełniacz lm"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Stopień najwyższy przysłówka:",
+   "opcje": [
+    "jak biernik lm n. stopnia najwyższego przymiotnika",
+    "jak biernik lp n.",
+    "jak celownik lp"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Z jakim przypadkiem łączą się przysłówki miejsca?",
+   "opcje": [
+    "z dopełniaczem",
+    "z celownikiem",
+    "z biernikiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἔξω τῆς πόλεως</g>?",
+   "opcje": [
+    "poza miastem",
+    "w mieście",
+    "do miasta"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐγγὺς τῆς πόλεως</g>?",
+   "opcje": [
+    "blisko miasta",
+    "daleko od miasta",
+    "w mieście"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz czasu wyraża:",
+   "opcje": [
+    "czas, w ciągu którego",
+    "czas trwania",
+    "czas przyszły"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>νυκτός</g> (dop. czasu)?",
+   "opcje": [
+    "w nocy",
+    "przez noc",
+    "do nocy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dopełniacz bezokolicznika z rodzajnikiem (bez przyimka) wyraża:",
+   "opcje": [
+    "cel",
+    "przyczynę",
+    "czas"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἦλθεν πρὸς τὸν προφήτην τοῦ βαπτισθῆναι ὑπ' αὐτοῦ</g>?",
+   "opcje": [
+    "przyszedł do proroka, aby być przez niego ochrzczonym",
+    "ochrzcił proroka",
+    "prorok został ochrzczony"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Celownik zakresu wskazuje:",
+   "opcje": [
+    "zakres, w jakim coś istnieje lub jest prawdziwe",
+    "narzędzie",
+    "czas trwania"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>καθαρὸς τῇ καρδίᾳ</g>?",
+   "opcje": [
+    "czysty sercem",
+    "serce czyste",
+    "czystość serca"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀνὴρ ὀνόματι Ἰάκωβος</g>?",
+   "opcje": [
+    "człowiek imieniem Jakub",
+    "imię Jakuba",
+    "mąż Jakuba"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Biernik określający jest:",
+   "opcje": [
+    "bliski celownikowi zakresu, rzadszy",
+    "bliski dopełniaczowi",
+    "równy mianownikowi"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Celownik czasu wyraża:",
+   "opcje": [
+    "czas, kiedy",
+    "czas trwania",
+    "czas, w ciągu którego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐθεράπευσε τῷ σαββάτῳ</g>?",
+   "opcje": [
+    "uzdrowił w szabat",
+    "uzdrowił szabat",
+    "uzdrowił przez szabat"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Zwykle czas, kiedy, wyraża się:",
+   "opcje": [
+    "wyrażeniami przyimkowymi",
+    "celownikiem",
+    "dopełniaczem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Przymiotnik dzierżawczy od <g>ἐγώ</g>:",
+   "opcje": [
+    "<g>ἐμός</g>",
+    "<g>σός</g>",
+    "<g>ἡμέτερος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Przymiotnik dzierżawczy od <g>σύ</g>:",
+   "opcje": [
+    "<g>σός</g>",
+    "<g>ἐμός</g>",
+    "<g>ὑμέτερος</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Przymiotnik dzierżawczy od <g>ἡμεῖς</g>:",
+   "opcje": [
+    "<g>ἡμέτερος</g>",
+    "<g>ὑμέτερος</g>",
+    "<g>σός</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Przymiotnik dzierżawczy od <g>ὑμεῖς</g>:",
+   "opcje": [
+    "<g>ὑμέτερος</g>",
+    "<g>ἡμέτερος</g>",
+    "<g>ἐμός</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Zwykły sposób powiedzenia „moje słowo”:",
+   "opcje": [
+    "<g>ὁ λόγος μου</g>",
+    "<g>ὁ ἐμὸς λόγος</g>",
+    "<g>ὁ λόγος ὁ ἐμός</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>φοβοῦμαι μὴ ἔλθῃ</g>?",
+   "opcje": [
+    "boję się, że przyjdzie",
+    "nie boję się",
+    "boję się, aby nie przyszedł (zakaz)"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Po wyrazach bojaźni następuje:",
+   "opcje": [
+    "μή + tryb łączący",
+    "οὐ + tryb oznajmujący",
+    "ἵνα + bezokolicznik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Przeczący zdanie celowe można wprowadzić przez:",
+   "opcje": [
+    "samo μή",
+    "tylko ἵνα μή",
+    "οὐ"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>αὕτη ἐστὶν ἡ ἐντολὴ ἡ ἐμὴ ἵνα ἀγαπᾶτε ἀλλήλους</g>?",
+   "opcje": [
+    "to jest moje przykazanie, abyście miłowali jedni drugich",
+    "kocham was wzajemnie",
+    "przykazanie jest moje"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "ἵνα z trybem łączącym używa się także po:",
+   "opcje": [
+    "wyrazach zachęcania, życzenia, starania się",
+    "tylko po czasownikach ruchu",
+    "tylko w pytaniach"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Pytania oczekujące odpowiedzi przeczącej mają:",
+   "opcje": [
+    "μή + tryb oznajmujący",
+    "οὐ + tryb oznajmujący",
+    "μή + tryb rozkazujący"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Pytania oczekujące odpowiedzi twierdzącej mają:",
+   "opcje": [
+    "οὐ + tryb oznajmujący",
+    "μή + tryb oznajmujący",
+    "ἵνα + tryb łączący"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>μὴ ἰσχυρότεροι αὐτοῦ ἐσμεν;</g>?",
+   "opcje": [
+    "czyżbyśmy byli silniejsi od niego?",
+    "czy nie jesteśmy silniejsi?",
+    "jesteśmy silniejsi od niego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>οὐκ ἰσχυρότεροι ἐσμεν αὐτοῦ;</g>?",
+   "opcje": [
+    "czyż nie jesteśmy silniejsi od niego?",
+    "czyżbyśmy byli słabsi?",
+    "nie jesteśmy silni"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἐχθρός</g>?",
+   "opcje": [
+    "nieprzyjaciel",
+    "przyjaciel",
+    "sąsiad"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>πάλιν</g>?",
+   "opcje": [
+    "znowu",
+    "wcześniej",
+    "nigdy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ὅπως</g>?",
+   "opcje": [
+    "aby (z trybem łączącym)",
+    "kiedy",
+    "jak"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>μήποτε</g>?",
+   "opcje": [
+    "aby przypadkiem nie",
+    "kiedyś",
+    "zawsze"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>σάββατον</g>?",
+   "opcje": [
+    "szabat",
+    "tydzień",
+    "dzień"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἴδιος</g>?",
+   "opcje": [
+    "własny",
+    "obcy",
+    "wspólny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἱκανός</g>?",
+   "opcje": [
+    "wystarczający, godny",
+    "słaby",
+    "obcy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἔμπροσθεν</g>?",
+   "opcje": [
+    "przed, w obecności",
+    "za",
+    "obok"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „dobrze” (przysłówek od καλός).",
+   "odp": [
+    "καλῶς"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „większy” (mianownik lp m., stopień wyższy od μέγας).",
+   "odp": [
+    "μείζων"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „znowu”.",
+   "odp": [
+    "πάλιν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Zapisz po grecku: „mój” (przymiotnik dzierżawczy, m.).",
+   "odp": [
+    "ἐμός"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj stopnie wyższe.",
+   "pary": [
+    [
+     "<g>μείζων</g>",
+     "<g>μέγας</g>"
+    ],
+    [
+     "<g>πλείων</g>",
+     "<g>πολύς</g>"
+    ],
+    [
+     "<g>κρείσσων</g>",
+     "<g>ἀγαθός</g>"
+    ],
+    [
+     "<g>ἐλάσσων</g>",
+     "<g>μικρός</g>"
+    ],
+    [
+     "<g>ἰσχυρότερος</g>",
+     "<g>ἰσχυρός</g>"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj przymiotniki dzierżawcze.",
+   "pary": [
+    [
+     "<g>ἐμός</g>",
+     "mój"
+    ],
+    [
+     "<g>σός</g>",
+     "twój"
+    ],
+    [
+     "<g>ἡμέτερος</g>",
+     "nasz"
+    ],
+    [
+     "<g>ὑμέτερος</g>",
+     "wasz"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy od μείζων.",
+   "pary": [
+    [
+     "<g>μείζονος</g>",
+     "dopełniacz lp"
+    ],
+    [
+     "<g>μείζονι</g>",
+     "celownik lp"
+    ],
+    [
+     "<g>μείζονες</g>",
+     "mianownik lm m."
+    ],
+    [
+     "<g>μειζόνων</g>",
+     "dopełniacz lm"
+    ],
+    [
+     "<g>μείζοσι(ν)</g>",
+     "celownik lm"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἐμός, ή, όν, przym. dzierżawczy</g>",
+   "mój, należący do mnie"
+  ],
+  [
+   "<g>ἔμπροσθεν, przysł.</g>",
+   "przed, w obecności (z dop.)"
+  ],
+  [
+   "<g>ἐνώπιον, przysł.</g>",
+   "przed, na oczach, w obecności (z dop.)"
+  ],
+  [
+   "<g>ἔξω, przysł.</g>",
+   "na zewnątrz, poza (z dop.)"
+  ],
+  [
+   "<g>ἐχθρός, ὁ</g>",
+   "nieprzyjaciel"
+  ],
+  [
+   "<g>ἤ, spójnik</g>",
+   "niż (znaczenie „albo” zostało już podane)"
+  ],
+  [
+   "<g>ἡμέτερος, α, ον, przym. dzierżawczy</g>",
+   "nasz, należący do nas"
+  ],
+  [
+   "<g>ἴδιος, α, ον</g>",
+   "własny, należący do samego siebie"
+  ],
+  [
+   "<g>ἱκανός, ή, όν</g>",
+   "wystarczający, godny, znaczny"
+  ],
+  [
+   "<g>ἰσχυρότερος, α, ον, stopień wyższy od ἰσχυρός, ά, όν</g>",
+   "silniejszy"
+  ],
+  [
+   "<g>καλῶς, przysł.</g>",
+   "dobrze"
+  ],
+  [
+   "<g>κρείσσων, ον, stopień wyższy od ἀγαθός</g>",
+   "lepszy"
+  ],
+  [
+   "<g>μᾶλλον, przysł.</g>",
+   "bardziej, raczej"
+  ],
+  [
+   "<g>μείζων, ον, stopień wyższy od μέγας</g>",
+   "większy"
+  ],
+  [
+   "<g>μή, spójnik (przysłówkowe użycie μή = „nie” zostało już podane)</g>",
+   "aby nie, żeby nie"
+  ],
+  [
+   "<g>μήποτε</g>",
+   "aby przypadkiem nie"
+  ],
+  [
+   "<g>ὅπως</g>",
+   "aby (z trybem łączącym; używane bardzo podobnie jak ἵνα)"
+  ],
+  [
+   "<g>πάλιν, przysł.</g>",
+   "znowu"
+  ],
+  [
+   "<g>πλείων, ον, stopień wyższy od πολύς</g>",
+   "więcej"
+  ],
+  [
+   "<g>σάββατον, τό (lm τὰ σάββατα, z nieregularnym celownikiem τοῖς σάββασι(ν), bywa często używane w sensie liczby pojedynczej)</g>",
+   "szabat"
+  ],
+  [
+   "<g>σός, ή, όν, przym. dzierżawczy</g>",
+   "twój, należący do ciebie"
+  ],
+  [
+   "<g>ὑμέτερος, α, ον, przym. dzierżawczy</g>",
+   "wasz, należący do was"
+  ]
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "id": "A04",
+ "par": "Lekcja III",
+ "tytul": "Czas teraźniejszy strony czynnej trybu oznajmującego",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson III, s. 20–22",
+ "strony": [
+  30,
+  31,
+  32
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "16. Słownictwo"
+  },
+  {
+   "t": "p",
+   "x": "(Słowniczków należy uczyć się po paradygmatach i objaśniających częściach lekcji, ale przed ćwiczeniami.)",
+   "s": 30
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>βλέπω</g>",
+     "widzę"
+    ],
+    [
+     "<g>γινώσκω</g>",
+     "znam, wiem"
+    ],
+    [
+     "<g>γράφω</g>",
+     "piszę"
+    ],
+    [
+     "<g>διδάσκω</g>",
+     "uczę"
+    ],
+    [
+     "<g>λαμβάνω</g>",
+     "biorę"
+    ],
+    [
+     "<g>λέγω</g>",
+     "mówię"
+    ],
+    [
+     "<g>λύω</g>",
+     "rozwiązuję, niszczę"
+    ],
+    [
+     "<g>ἔχω</g>",
+     "mam"
+    ]
+   ],
+   "opis": "Słownictwo lekcji III (s. 20). W oryginale: <i>I see, I know, I write, I teach, I take, I say, I loose / I destroy, I have</i>.",
+   "s": 30
+  },
+  {
+   "t": "p",
+   "x": "<b>17.</b> Czasownik grecki ma czas, stronę i tryb, tak jak czasownik w innych językach. Czas teraźniejszy (w trybie oznajmującym) odnosi się do czasu teraźniejszego; strona czynna przedstawia podmiot jako działający, a nie doznający działania; tryb oznajmujący coś stwierdza, w odróżnieniu na przykład od rozkazu albo życzenia.",
+   "s": 30
+  },
+  {
+   "t": "p",
+   "x": "<b>18.</b> Czas teraźniejszy trybu oznajmującego strony czynnej czasownika <g>λύω</g>, <i>rozwiązuję</i>, jest następujący:",
+   "s": 30
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>λύω</g> — rozwiązuję / rozwiązuję właśnie",
+     "<g>λύομεν</g> — rozwiązujemy / rozwiązujemy właśnie"
+    ],
+    [
+     "2.",
+     "<g>λύεις</g> — rozwiązujesz / rozwiązujesz właśnie",
+     "<g>λύετε</g> — rozwiązujecie / rozwiązujecie właśnie"
+    ],
+    [
+     "3.",
+     "<g>λύει</g> — rozwiązuje / rozwiązuje właśnie",
+     "<g>λύουσι</g> — rozwiązują / rozwiązują właśnie"
+    ]
+   ],
+   "opis": "Paradygmat: czas teraźniejszy czynny oznajmujący czasownika λύω (s. 20).",
+   "s": 30
+  },
+  {
+   "t": "p",
+   "x": "<b>19.</b> Zauważmy, że rozróżnienia między pierwszą osobą (osoba mówiąca), drugą osobą (osoba, do której się mówi), trzecią osobą (osoba, o której się mówi) oraz między liczbą pojedynczą i mnogą, które w angielskim wyraża się w większości przypadków zaimkami podmiotowymi, w greckim są wyrażane przez końcówki. Tak więc do przetłumaczenia na grecki <i>we loose</i> („rozwiązujemy”) nie jest potrzebny żaden zaimek; <i>we</i> jest dostatecznie wskazane przez końcówkę <g>-ομεν</g>.",
+   "s": 31
+  },
+  {
+   "t": "p",
+   "x": "<b>20.</b> Część czasownika, która pozostaje stała w całej odmianie i do której dodaje się różne końcówki, nazywa się <i>tematem</i> (<i>stem</i>). Tak więc temat czasu teraźniejszego od <g>λύω</g> to <g>λυ-</g>. Temat czasu teraźniejszego czasownika można otrzymać, odrzucając końcowe <g>ω</g> z formy podanej w słowniczku. Tak więc temat czasu teraźniejszego od <g>λέγω</g>, <i>mówię</i>, to <g>λεγ-</g>. Odmianę czasu teraźniejszego strony czynnej trybu oznajmującego dowolnego czasownika ze słowniczka można otrzymać, podstawiając temat czasu teraźniejszego tego czasownika w miejsce <g>λυ-</g> i dodając końcówki <g>-ω</g>, <g>-εις</g>, <g>-ει</g>, <g>-ομεν</g>, <g>-ετε</g>, <g>-ουσι</g>, jak podano wyżej.",
+   "s": 31
+  },
+  {
+   "t": "p",
+   "x": "Pierwotne końcówki osobowe, które naturalnie stałyby w czasach zwanych <i>pierwotnymi</i> (<i>primary tenses</i>)¹, były, jak się zdaje, początkowo następujące:",
+   "s": 31
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "1.",
+     "<g>-μι</g>",
+     "<g>-μεν</g>"
+    ],
+    [
+     "2.",
+     "<g>-σι</g>",
+     "<g>-τε</g>"
+    ],
+    [
+     "3.",
+     "<g>-τι</g>",
+     "<g>-ντι</g>"
+    ]
+   ],
+   "opis": "Pierwotne końcówki osobowe (s. 21).",
+   "s": 31
+  },
+  {
+   "t": "p",
+   "x": "Między tematem a tymi końcówkami osobowymi umieszczano <i>samogłoskę zmienną</i> (<i>variable vowel</i>), która przed <g>μ</g> i <g>ν</g> była <g>ο</g>, a przed innymi literami <g>ε</g>. Ale w czasie teraźniejszym strony czynnej, przynajmniej w liczbie pojedynczej, ten schemat nie jest przeprowadzony, i początkującemu zaleca się na razie po prostu uważać <g>-ω</g>, <g>-εις</g>, <g>-ει</g>, <g>-ομεν</g>, <g>-ετε</g>, <g>-ουσι</g> za końcówki, które przez dodanie do tematu wskazują poszczególne osoby i liczby.",
+   "s": 31
+  },
+  {
+   "t": "przyp",
+   "x": "¹ Czasy pierwotne to teraźniejszy, przyszły i dokonany (perfectum); czasy wtórne to niedokonany (imperfectum), aoryst i zaprzeszły.",
+   "s": 31
+  },
+  {
+   "t": "p",
+   "x": "<b>21.</b> W czasie teraźniejszym w greckim nie ma rozróżnienia między <i>I loose</i> („rozwiązuję”), które po prostu przedstawia czynność jako zachodzącą w czasie teraźniejszym, a <i>I am loosing</i> („rozwiązuję właśnie”), które zwraca uwagę na trwanie czynności. Obie te myśli należy więc łączyć z formą grecką <g>λύω</g>. Rozróżnienie między nimi stanie się niezmiernie ważne, gdy przejdziemy do czasu przeszłego; tam bowiem grecki dokonuje tego rozróżnienia nawet ostrzej niż angielski.",
+   "s": 31
+  },
+  {
+   "t": "p",
+   "x": "<b>22.</b> Drugą osobę, <i>you loose</i> lub <i>you are loosing</i>, można w angielskim oczywiście rozumieć jako liczbę pojedynczą albo mnogą, i uczeń może ją tłumaczyć albo przez <g>λύεις</g>, albo przez <g>λύετε</g>, chyba że kontekst wyraźnie pokazuje, o którą chodzi. Gdy w ćwiczeniach ma być wskazane, czy chodzi o liczbę pojedynczą, czy mnogą, użyte zostaną archaiczne formy <i>thou loosest</i> itd. i <i>ye loose</i> itd.",
+   "s": 32
+  },
+  {
+   "t": "nagl",
+   "x": "23. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "(Wszystkie ćwiczenia z angielskiego na grecki należy pisać.)",
+   "s": 32
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Formy greckie do rozpoznania:",
+   "s": 32
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>βλέπεις</g>, <g>γινώσκεις</g>, <g>λαμβάνεις</g>.",
+    "2. <g>γράφει</g>, <g>ἔχει</g>, <g>λέγει</g>.",
+    "3. <g>λύει</g>, <g>διδάσκει</g>, <g>βλέπει</g>.",
+    "4. <g>λαμβάνομεν</g>, <g>ἔχομεν</g>, <g>γινώσκομεν</g>.",
+    "5. <g>βλέπετε</g>, <g>λέγετε</g>, <g>γράφετε</g>.",
+    "6. <g>διδάσκουσι</g>, <g>λαμβάνουσι</g>, <g>λύουσι</g>.",
+    "7. <g>γινώσκετε</g>, <g>γινώσκεις</g>, <g>γινώσκομεν</g>.",
+    "8. <g>βλέπομεν</g>, <g>διδάσκουσι</g>, <g>λέγει</g>.",
+    "9. <g>ἔχεις</g>, <g>βλέπουσι</g>, <g>λαμβάνομεν</g>."
+   ],
+   "s": 32
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania do przetłumaczenia na grecki:",
+   "s": 32
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. We are knowing, we see, we are seeing.",
+    "2. They are loosing, they loose, he looses.",
+    "3. He is loosing, ye have, thou knowest.",
+    "4. I am taking, we know, they say.",
+    "5. He has, we are writing, they see."
+   ],
+   "s": 32
+  },
+  {
+   "t": "przyp",
+   "x": "[Nauczyciel powinien kontynuować takie ćwiczenia ustnie, dopóki uczeń nie nauczy się szybko rozpoznawać greckich wyrazów zarówno wzrokiem, jak i słuchem, i szybko tłumaczyć angielskie zdania na grecki.]",
+   "s": 32
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Co wyraża strona czynna?",
+   "opcje": [
+    "podmiot jako działający",
+    "podmiot jako doznający działania",
+    "życzenie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co robi tryb oznajmujący?",
+   "opcje": [
+    "coś stwierdza (w odróżnieniu od rozkazu lub życzenia)",
+    "wyraża rozkaz",
+    "wyraża życzenie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak otrzymać temat czasu teraźniejszego czasownika?",
+   "opcje": [
+    "odrzucić końcowe <g>-ω</g> z formy słownikowej",
+    "dodać <g>-ω</g>",
+    "odrzucić pierwszą literę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest temat czasu teraźniejszego czasownika <g>λέγω</g>?",
+   "opcje": [
+    "<g>λεγ-</g>",
+    "<g>λε-</g>",
+    "<g>λέγω-</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie końcówki osobowe ma czas teraźniejszy czynny (liczba pojedyncza, 1–3)?",
+   "opcje": [
+    "<g>-ω, -εις, -ει</g>",
+    "<g>-ομεν, -ετε, -ουσι</g>",
+    "<g>-μι, -σι, -τι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie końcówki ma czas teraźniejszy czynny (liczba mnoga, 1–3)?",
+   "opcje": [
+    "<g>-ομεν, -ετε, -ουσι</g>",
+    "<g>-ω, -εις, -ει</g>",
+    "<g>-μεν, -τε, -ντι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy w czasie teraźniejszym greckim jest różnica między „rozwiązuję” a „rozwiązuję właśnie”?",
+   "opcje": [
+    "nie — obie myśli łączą się z jedną formą <g>λύω</g>",
+    "tak — dwie osobne formy",
+    "tak — przez inny temat"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak przetłumaczyć „we loose” na grecki?",
+   "opcje": [
+    "<g>λύομεν</g>",
+    "<g>λύω</g>",
+    "<g>λύετε</g>"
+   ],
+   "ok": 0,
+   "wyj": "Zaimek jest niepotrzebny; osobę i liczbę wskazuje końcówka."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co to jest „samogłoska zmienna” w pierwotnym schemacie końcówek?",
+   "opcje": [
+    "samogłoska między tematem a końcówką: <g>ο</g> przed <g>μ</g> i <g>ν</g>, <g>ε</g> przed innymi",
+    "samogłoska tematu",
+    "samogłoska początkowa"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.1) Zapisz po grecku: „We see”.",
+   "odp": [
+    "βλέπομεν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.1) Zapisz po grecku: „We are knowing / we know”.",
+   "odp": [
+    "γινώσκομεν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.2) Zapisz po grecku: „They loose”.",
+   "odp": [
+    "λύουσι",
+    "λύουσιν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.2) Zapisz po grecku: „He looses”.",
+   "odp": [
+    "λύει"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.3) Zapisz po grecku: „Ye have”.",
+   "odp": [
+    "ἔχετε"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.3) Zapisz po grecku: „Thou knowest”.",
+   "odp": [
+    "γινώσκεις"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.4) Zapisz po grecku: „I am taking”.",
+   "odp": [
+    "λαμβάνω"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.4) Zapisz po grecku: „They say”.",
+   "odp": [
+    "λέγουσι",
+    "λέγουσιν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.5) Zapisz po grecku: „He has”.",
+   "odp": [
+    "ἔχει"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.5) Zapisz po grecku: „We are writing”.",
+   "odp": [
+    "γράφομεν"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.5) Zapisz po grecku: „They see”.",
+   "odp": [
+    "βλέπουσι",
+    "βλέπουσιν"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy do tłumaczeń.",
+   "pary": [
+    [
+     "<g>γράφεις</g>",
+     "piszesz"
+    ],
+    [
+     "<g>λέγετε</g>",
+     "mówicie"
+    ],
+    [
+     "<g>ἔχομεν</g>",
+     "mamy"
+    ],
+    [
+     "<g>διδάσκουσι</g>",
+     "uczą"
+    ],
+    [
+     "<g>λαμβάνει</g>",
+     "bierze"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj czasowniki do ich znaczeń.",
+   "pary": [
+    [
+     "<g>βλέπω</g>",
+     "widzę"
+    ],
+    [
+     "<g>γινώσκω</g>",
+     "znam, wiem"
+    ],
+    [
+     "<g>γράφω</g>",
+     "piszę"
+    ],
+    [
+     "<g>διδάσκω</g>",
+     "uczę"
+    ],
+    [
+     "<g>λαμβάνω</g>",
+     "biorę"
+    ],
+    [
+     "<g>λέγω</g>",
+     "mówię"
+    ],
+    [
+     "<g>λύω</g>",
+     "rozwiązuję, niszczę"
+    ],
+    [
+     "<g>ἔχω</g>",
+     "mam"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>βλέπω</g>",
+   "widzę"
+  ],
+  [
+   "<g>γινώσκω</g>",
+   "znam, wiem"
+  ],
+  [
+   "<g>γράφω</g>",
+   "piszę"
+  ],
+  [
+   "<g>διδάσκω</g>",
+   "uczę"
+  ],
+  [
+   "<g>λαμβάνω</g>",
+   "biorę"
+  ],
+  [
+   "<g>λέγω</g>",
+   "mówię"
+  ],
+  [
+   "<g>λύω</g>",
+   "rozwiązuję, niszczę"
+  ],
+  [
+   "<g>ἔχω</g>",
+   "mam"
+  ]
+ ]
+}

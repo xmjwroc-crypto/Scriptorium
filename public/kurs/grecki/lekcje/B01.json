@@ -1,0 +1,832 @@
+{
+ "id": "B01",
+ "par": "Lekcja IV",
+ "tytul": "Deklinacja druga. Szyk wyrazów. Ruchome ν",
+ "zrodlo": "J. G. Machen, New Testament Greek for Beginners (1923), Lesson IV, s. 23–28",
+ "strony": [
+  33,
+  34,
+  35,
+  36,
+  37,
+  38
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "24. Słownictwo"
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Grecki",
+    "Polski"
+   ],
+   "w": [
+    [
+     "<g>ἀδελφός, ὁ</g>",
+     "brat"
+    ],
+    [
+     "<g>ἄνθρωπος, ὁ</g>",
+     "człowiek"
+    ],
+    [
+     "<g>ἀπόστολος, ὁ</g>",
+     "apostoł"
+    ],
+    [
+     "<g>δοῦλος, ὁ</g>",
+     "niewolnik, sługa"
+    ],
+    [
+     "<g>δῶρον, τό</g>",
+     "dar"
+    ],
+    [
+     "<g>θάνατος, ὁ</g>",
+     "śmierć"
+    ],
+    [
+     "<g>ἱερόν, τό</g>",
+     "świątynia"
+    ],
+    [
+     "<g>καί, spój.</g>",
+     "i"
+    ],
+    [
+     "<g>λόγος, ὁ</g>",
+     "słowo"
+    ],
+    [
+     "<g>νόμος, ὁ</g>",
+     "prawo"
+    ],
+    [
+     "<g>οἶκος, ὁ</g>",
+     "dom"
+    ],
+    [
+     "<g>υἱός, ὁ</g>",
+     "syn"
+    ]
+   ],
+   "opis": "Słownictwo lekcji IV (s. 23).",
+   "s": 33
+  },
+  {
+   "t": "p",
+   "x": "<b>25.</b> W greckim są trzy deklinacje. Deklinację drugą podaje się przed pierwszą dla wygody, ponieważ jest łatwiejsza i ma więcej pospolitych rzeczowników.",
+   "s": 33
+  },
+  {
+   "t": "p",
+   "x": "<b>26.</b> W greckim nie ma rodzajnika nieokreślonego, więc <g>ἀδελφός</g> znaczy „brat” albo „jakiś brat” (zwykle to drugie). Grecki ma natomiast rodzajnik określony, a tam, gdzie greckiego rodzajnika nie ma, nie należy wstawiać rodzajnika określonego do przekładu. Tak więc <g>ἀδελφός</g> nie znaczy „ten brat”. W liczbie mnogiej polszczyzna, podobnie jak greka, nie ma rodzajnika nieokreślonego; <g>ἀνθρώποι</g> znaczy więc po prostu „ludzie”, ale nie „ci ludzie”.",
+   "s": 33
+  },
+  {
+   "t": "p",
+   "x": "<b>27.</b> Rzeczownik w greckim ma rodzaj, liczbę i przypadek.",
+   "s": 33
+  },
+  {
+   "t": "p",
+   "x": "<b>28.</b> Są trzy rodzaje: męski, żeński i nijaki. Rodzaju rzeczowników trzeba się często uczyć przez obserwację poszczególnych rzeczowników. Ale prawie wszystkie rzeczowniki drugiej deklinacji na <g>-ος</g> są rodzaju męskiego, a wszystkie rzeczowniki drugiej deklinacji na <g>-ον</g> są rodzaju nijakiego. Rodzaj wskazuje się w słowniczku rodzajnikiem postawionym po rzeczowniku. Rodzajnik męski <g>ὁ</g> oznacza rodzaj męski, żeński <g>ἡ</g> — żeński, a nijaki <g>τό</g> — nijaki.",
+   "s": 33
+  },
+  {
+   "t": "p",
+   "x": "<b>29.</b> Są dwie liczby: pojedyncza i mnoga. Czasowniki zgadzają się ze swoim podmiotem w liczbie.",
+   "s": 34
+  },
+  {
+   "t": "p",
+   "x": "<b>30.</b> Jest pięć przypadków: mianownik, dopełniacz, celownik, biernik i wołacz.",
+   "s": 34
+  },
+  {
+   "t": "p",
+   "x": "<b>31.</b> Odmiana rzeczownika <g>ἄνθρωπος</g>, <g>ὁ</g>, „człowiek”, jest następująca:",
+   "s": 34
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "Mianownik (N.)",
+     "<g>ἄνθρωπος</g> — człowiek",
+     "<g>ἄνθρωποι</g> — ludzie"
+    ],
+    [
+     "Dopełniacz (G.)",
+     "<g>ἀνθρώπου</g> — człowieka",
+     "<g>ἀνθρώπων</g> — ludzi"
+    ],
+    [
+     "Celownik (D.)",
+     "<g>ἀνθρώπῳ</g> — człowiekowi",
+     "<g>ἀνθρώποις</g> — ludziom"
+    ],
+    [
+     "Biernik (A.)",
+     "<g>ἄνθρωπον</g> — człowieka",
+     "<g>ἀνθρώπους</g> — ludzi"
+    ],
+    [
+     "Wołacz (V.)",
+     "<g>ἄνθρωπε</g> — człowieku!",
+     "<g>ἄνθρωποι</g> (jak mianownik)"
+    ]
+   ],
+   "opis": "Paradygmat: ἄνθρωπος (s. 24). Polskie odpowiedniki dodane dla orientacji.",
+   "s": 34
+  },
+  {
+   "t": "p",
+   "x": "<b>32.</b> Uczeń powinien uważnie obserwować, jak zasady akcentu stosują się do tego rzeczownika i do wszystkich innych. Przy ćwiczeniach ustnych i odpytywaniu należy starannie kłaść nacisk wymowy na sylaby, na których stoi akcent.",
+   "s": 34
+  },
+  {
+   "t": "p",
+   "x": "<b>33.</b> Tematem rzeczownika nazywa się tę część rzeczownika, która pozostaje stała, gdy dodaje się różne końcówki. Tematem <g>ἄνθρωπος</g> jest <g>ἀνθρωπο-</g>, a wszystkie inne rzeczowniki drugiej deklinacji, jak <g>ἄνθρωπος</g>, mają tematy kończące się na <g>ο</g>. Dlatego deklinację drugą nazywa się czasem deklinacją <g>ο</g>. Ale to końcowe <g>ο</g> tematu tak bardzo się zaciera, gdy końcówki łączą się z nim, że wygodniej jest uważać <g>ἀνθρωπ-</g> za temat, a <g>-ος</g>, <g>-ον</g> itd. za końcówki. Należy jednak w każdym razie zauważyć, że <g>ο</g> (z jego długim odpowiednikiem <g>ω</g>) jest samogłoską charakterystyczną w ostatniej sylabie rzeczowników drugiej deklinacji.",
+   "s": 34
+  },
+  {
+   "t": "p",
+   "x": "<b>34.</b> Podmiot zdania stawia się w mianowniku. Tak więc <g>ἀπόστολος γινώσκει</g> znaczy „apostoł zna”. Dopełnienie czasownika przechodniego stawia się w bierniku. Tak więc <g>βλέπω λόγον</g> znaczy „widzę słowo”.",
+   "s": 35
+  },
+  {
+   "t": "p",
+   "x": "<b>35.</b> Dopełniacz wyraża przynależność. Tak więc <g>λόγοι ἀποστόλων</g> znaczy „słowa apostołów”. Ale dopełniacz ma wiele innych ważnych zastosowań, których trzeba się nauczyć przez obserwację. Funkcje łacińskiego ablatiwu są w greckim rozdzielone między dopełniacz i celownik.",
+   "s": 35
+  },
+  {
+   "t": "p",
+   "x": "<b>36.</b> Celownik jest przypadkiem dopełnienia dalszego. Tak więc <g>λέγω λόγον ἀποστόλοις</g> znaczy „mówię słowo apostołom”. Ale celownik ma wiele innych ważnych zastosowań, których trzeba się nauczyć przez obserwację.",
+   "s": 35
+  },
+  {
+   "t": "p",
+   "x": "<b>37.</b> Wołacz jest przypadkiem bezpośredniego zwrotu. Tak więc <g>ἀδελφέ, βλέπομεν</g> znaczy „bracie, widzimy”. W liczbie mnogiej wołacz we wszystkich deklinacjach ma formę taką jak mianownik. Wołacz liczby mnogiej można więc pomijać przy powtarzaniu paradygmatów.",
+   "s": 35
+  },
+  {
+   "t": "p",
+   "x": "<b>38.</b> Naucz się odmiany <g>λόγος</g>, <g>ὁ</g>, „słowo”, i <g>δοῦλος</g>, <g>ὁ</g>, „sługa”, w §557 (Paradygmaty). Rzeczowniki te różnią się od <g>ἄνθρωπος</g> tylko tym, że akcent w mianowniku liczby pojedynczej jest inny, a zatem zastosowanie ogólnych reguł akcentu wypada inaczej.",
+   "s": 35
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "λόγος (lp)",
+    "λόγος (lm)",
+    "δοῦλος (lp)",
+    "δοῦλος (lm)"
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>λόγος</g>",
+     "<g>λόγοι</g>",
+     "<g>δοῦλος</g>",
+     "<g>δοῦλοι</g>"
+    ],
+    [
+     "G.",
+     "<g>λόγου</g>",
+     "<g>λόγων</g>",
+     "<g>δούλου</g>",
+     "<g>δούλων</g>"
+    ],
+    [
+     "D.",
+     "<g>λόγῳ</g>",
+     "<g>λόγοις</g>",
+     "<g>δούλῳ</g>",
+     "<g>δούλοις</g>"
+    ],
+    [
+     "A.",
+     "<g>λόγον</g>",
+     "<g>λόγους</g>",
+     "<g>δοῦλον</g>",
+     "<g>δούλους</g>"
+    ],
+    [
+     "V.",
+     "<g>λόγε</g>",
+     "<g>λόγοι</g>",
+     "<g>δοῦλε</g>",
+     "<g>δοῦλοι</g>"
+    ]
+   ],
+   "opis": "Odmiana λόγος i δοῦλος (Paradygmaty §557, s. 226).",
+   "s": 35
+  },
+  {
+   "t": "p",
+   "x": "<b>39.</b> Odmiana <g>υἱός</g>, <g>ὁ</g>, „syn”, jest następująca:",
+   "s": 35
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "N.",
+     "<g>υἱός</g>",
+     "<g>υἱοί</g>"
+    ],
+    [
+     "G.",
+     "<g>υἱοῦ</g>",
+     "<g>υἱῶν</g>"
+    ],
+    [
+     "D.",
+     "<g>υἱῷ</g>",
+     "<g>υἱοῖς</g>"
+    ],
+    [
+     "A.",
+     "<g>υἱόν</g>",
+     "<g>υἱούς</g>"
+    ],
+    [
+     "V.",
+     "<g>υἱέ</g>",
+     "<g>υἱοί</g>"
+    ]
+   ],
+   "opis": "Paradygmat: υἱός (s. 25).",
+   "s": 35
+  },
+  {
+   "t": "p",
+   "x": "<b>40.</b> Tutaj reguła akcentu rzeczownika każe, aby akcent stał na ultimie we wszystkich przypadkach, ponieważ stał tam w mianowniku liczby pojedynczej. Ale który to ma być akcent? Ogólne reguły akcentu rozstrzygają to tam, gdzie ultima jest krótka; bo oczywiście na sylabie krótkiej może stać tylko akut, nie cyrkumfleks. Ale tam, gdzie ultima jest długa, ogólne reguły dopuszczają albo akut, albo cyrkumfleks. Potrzebna jest więc reguła szczególna. Brzmi ona:",
+   "s": 36
+  },
+  {
+   "t": "uwaga",
+   "x": "<b>W drugiej deklinacji, gdy ultima jest w ogóle akcentowana, ma cyrkumfleks w dopełniaczu i celowniku obu liczb, w pozostałych przypadkach — akut.</b>",
+   "s": 36
+  },
+  {
+   "t": "p",
+   "x": "Wyjaśnienie: „w pozostałych” odnosi się naprawdę tylko do biernika liczby mnogiej, bo w mianowniku i wołaczu liczby pojedynczej i mnogiej oraz w bierniku liczby pojedynczej ogólne reguły akcentu zabroniłyby cyrkumfleksu, ultima jest w tych przypadkach krótka.",
+   "s": 36
+  },
+  {
+   "t": "p",
+   "x": "<b>41.</b> Odmiana <g>δῶρον</g>, <g>τό</g>, „dar”, jest następująca:",
+   "s": 36
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przypadek",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "N. V.",
+     "<g>δῶρον</g>",
+     "<g>δῶρα</g>"
+    ],
+    [
+     "G.",
+     "<g>δώρου</g>",
+     "<g>δώρων</g>"
+    ],
+    [
+     "D.",
+     "<g>δώρῳ</g>",
+     "<g>δώροις</g>"
+    ],
+    [
+     "A.",
+     "<g>δῶρον</g>",
+     "<g>δῶρα</g>"
+    ]
+   ],
+   "opis": "Paradygmat: δῶρον (s. 26).",
+   "s": 36
+  },
+  {
+   "t": "p",
+   "x": "<b>42.</b> Zauważymy, że <g>δῶρον</g> jest rzeczownikiem nijakim. We wszystkich rzeczownikach nijakich wszystkich deklinacji wołacz i biernik obu liczb są takie jak mianownik, a mianownik, wołacz i biernik liczby mnogiej kończą się zawsze na krótkie <g>α</g>.",
+   "s": 36
+  },
+  {
+   "t": "nagl",
+   "x": "43. Szyk wyrazów"
+  },
+  {
+   "t": "p",
+   "x": "Zwykły szyk zdania w greckim jest podobny do angielskiego — podmiot, orzeczenie, dopełnienie. Nie ma szczególnej tendencji, jak w łacinie, do stawiania czasownika na końcu. Ale grecki może zmieniać szyk dla podkreślenia albo ze względów brzmieniowych znacznie swobodniej niż angielski. Tak więc zdanie „apostoł mówi słowo” brzmi w greckim zwykle <g>ἀπόστολος λέγει λόγον</g>. Ale <g>λέγει ἀπόστολος λόγον</g> i <g>λόγον λέγει ἀπόστολος</g> są oba zupełnie możliwe. Przekład musi być określany przez obserwację końcówek, nie przez obserwację szyku.",
+   "s": 37
+  },
+  {
+   "t": "nagl",
+   "x": "44. Ruchome ν"
+  },
+  {
+   "t": "p",
+   "x": "Gdy końcówka <g>-ουσι</g> trzeciej osoby liczby mnogiej czasownika stoi przed samogłoską albo na końcu zdania, dodaje się do niej <g>ν</g>, zwane <i>ruchomym ν</i>. Tak więc <g>βλέπουσιν ἀποστόλους</g>. Czasem ruchome <g>ν</g> dodaje się nawet przed wyrazem zaczynającym się od spółgłoski. Tak więc <g>λύουσι δούλους</g> albo <g>λύουσιν δούλους</g> jest poprawne. Nie należy sądzić, że to ruchome <g>ν</g> występuje na końcu każdej formy czasownika kończącej się samogłoską, gdy następny wyraz zaczyna się od samogłoski. Przeciwnie, występuje tylko w bardzo niewielu formach, których trzeba się uczyć w miarę ich pojawiania się.",
+   "s": 37
+  },
+  {
+   "t": "nagl",
+   "x": "45. Ćwiczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>I.</b> Zdania greckie do przetłumaczenia:",
+   "s": 37
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. <g>ἀδελφὸς βλέπει ἄνθρωπον.</g>",
+    "2. <g>δοῦλος γράφει λόγους.</g>",
+    "3. <g>ἀπόστολοι διδάσκουσιν ἄνθρωπον.</g>",
+    "4. <g>ἀπόστολοι λύουσι δούλους.</g>",
+    "5. <g>δοῦλος λαμβάνει δῶρα.</g>",
+    "6. <g>λαμβάνουσιν υἱοὶ οἴκους.</g>",
+    "7. <g>δούλους καὶ οἴκους λαμβάνουσιν ἀδελφοί.</g>",
+    "8. <g>βλέπομεν ἱερὰ καὶ ἀποστόλους.</g>",
+    "9. <g>δούλους βλέπετε καὶ ἀδελφούς.</g>",
+    "10. <g>γράφεις λόγον ἀποστόλῳ.</g>",
+    "11. <g>διδάσκει ἄνθρωπον.</g>",
+    "12. <g>ἀδελφὸς λέγει λόγον ἀποστόλῳ.</g>",
+    "13. <g>ἀδελφὸς ἀποστόλων γινώσκει νόμον.</g>",
+    "14. <g>δοῦλοι γινώσκουσι νόμον καὶ λαμβάνουσι δῶρα.</g>",
+    "15. <g>γινώσκουσιν ἄνθρωποι θάνατον.</g>",
+    "16. <g>λαμβάνομεν δῶρα καὶ ἔχομεν ἀδελφούς.</g>",
+    "17. <g>ἀποστόλοις καὶ δούλοις λέγομεν λόγους θανάτου.</g>",
+    "18. <g>ἀδελφοὶ καὶ δοῦλοι γινώσκουσιν καὶ βλέπουσιν ἱερὰ καὶ δῶρα.</g>",
+    "19. <g>γράφει ἀπόστολος νόμον καὶ λέγει λόγους υἱοῖς δούλου.</g>",
+    "20. <g>υἱοὶ ἀποστόλων λέγουσι λόγους καὶ λύουσι δούλους.</g>"
+   ],
+   "s": 37
+  },
+  {
+   "t": "p",
+   "x": "<b>II.</b> Zdania angielskie do przetłumaczenia na grecki:",
+   "s": 38
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. A servant is writing a law.",
+    "2. A son sees words.",
+    "3. Brothers are loosing servants.",
+    "4. Sons take gifts.",
+    "5. An apostle sees a servant and a gift.",
+    "6. Servants and sons are saying a word to a brother.",
+    "7. We see gifts and servants.",
+    "8. Men see words and gifts of a brother and houses of apostles and sons.",
+    "9. Words and laws we write to brethren; a word of death we say to a servant.",
+    "10. A son is seeing temples and houses.",
+    "11. Ye know death.",
+    "12. Thou takest an apostle's gift (= a gift of an apostle).",
+    "13. Thou art writing a brother's word to a servant.",
+    "14. I loose servants and say words to sons and brothers.",
+    "15. A son sees death.",
+    "16. They know laws and teach servants of an apostle."
+   ],
+   "s": 38
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia z pytaniami wyboru, wpisywania i dopasowania oraz fiszki powyżej — dodane przez redakcję."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Ile deklinacji jest w greckim?",
+   "opcje": [
+    "trzy",
+    "dwie",
+    "pięć"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Którą deklinację podaje się pierwszą i dlaczego?",
+   "opcje": [
+    "drugą — bo jest łatwiejsza i ma więcej pospolitych rzeczowników",
+    "pierwszą — bo jest najstarsza",
+    "trzecią — bo jest najkrótsza"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀδελφός</g> (bez rodzajnika)?",
+   "opcje": [
+    "brat / jakiś brat",
+    "ten brat",
+    "bracia"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Ile jest przypadków w greckim?",
+   "opcje": [
+    "pięć",
+    "trzy",
+    "siedem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakiego rodzaju są prawie wszystkie rzeczowniki drugiej deklinacji na <g>-ος</g>?",
+   "opcje": [
+    "męskiego",
+    "żeńskiego",
+    "nijakiego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakiego rodzaju są rzeczowniki drugiej deklinacji na <g>-ον</g>?",
+   "opcje": [
+    "nijakiego",
+    "męskiego",
+    "żeńskiego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak w słowniczku oznacza się rodzaj rzeczownika?",
+   "opcje": [
+    "rodzajnikiem po rzeczowniku",
+    "końcówką czasownika",
+    "kolorem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W jakim przypadku stoi podmiot zdania?",
+   "opcje": [
+    "w mianowniku",
+    "w bierniku",
+    "w celowniku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W jakim przypadku stoi dopełnienie czasownika przechodniego?",
+   "opcje": [
+    "w bierniku",
+    "w dopełniaczu",
+    "w wołaczu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który przypadek wyraża przynależność?",
+   "opcje": [
+    "dopełniacz",
+    "celownik",
+    "biernik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który przypadek jest przypadkiem dopełnienia dalszego (do kogo?)?",
+   "opcje": [
+    "celownik",
+    "dopełniacz",
+    "wołacz"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który przypadek jest przypadkiem bezpośredniego zwrotu?",
+   "opcje": [
+    "wołacz",
+    "mianownik",
+    "biernik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest celownik liczby pojedynczej od <g>ἄνθρωπος</g>?",
+   "opcje": [
+    "<g>ἀνθρώπῳ</g>",
+    "<g>ἀνθρώπου</g>",
+    "<g>ἀνθρώπον</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest biernik liczby mnogiej od <g>ἄνθρωπος</g>?",
+   "opcje": [
+    "<g>ἀνθρώπους</g>",
+    "<g>ἀνθρώποις</g>",
+    "<g>ἄνθρωποι</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest wołacz liczby pojedynczej od <g>ἀδελφός</g>?",
+   "opcje": [
+    "<g>ἀδελφέ</g>",
+    "<g>ἀδελφόν</g>",
+    "<g>ἀδελφοῦ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest dopełniacz liczby pojedynczej od <g>υἱός</g>?",
+   "opcje": [
+    "<g>υἱοῦ</g>",
+    "<g>υἱόν</g>",
+    "<g>υἱῷ</g>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest dopełniacz liczby mnogiej od <g>δοῦλος</g>?",
+   "opcje": [
+    "<g>δούλων</g>",
+    "<g>δοῦλων</g>",
+    "<g>δούλους</g>"
+   ],
+   "ok": 0,
+   "wyj": "Akcent zostaje na penulcie, ale gdy ultima jest długa, penult może mieć tylko akut (reguła 3b): <g>δούλων</g>."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest zasadnicze znaczenie <g>δῶρον</g>?",
+   "opcje": [
+    "dar",
+    "dom",
+    "dzień"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co jest prawdą o rzeczownikach nijakich?",
+   "opcje": [
+    "wołacz i biernik są takie jak mianownik, a mianownik lm kończy się na krótkie <g>α</g>",
+    "nie mają liczby mnogiej",
+    "wołacz różni się od mianownika"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które zdanie ma zwykły szyk (podmiot – orzeczenie – dopełnienie)?",
+   "opcje": [
+    "<g>ἀπόστολος λέγει λόγον</g>",
+    "<g>λόγον λέγει ἀπόστολος</g>",
+    "<g>λέγει ἀπόστολος λόγον</g>"
+   ],
+   "ok": 0,
+   "wyj": "Pozostałe szyki też są możliwe, ale zwykły szyk jest jak w angielskim."
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Gdzie dodaje się ruchome <g>ν</g>?",
+   "opcje": [
+    "do końcówki <g>-ουσι</g> przed samogłoską lub na końcu zdania",
+    "do każdej formy czasownika",
+    "do rzeczowników"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>ἀπόστολος γινώσκει</g>?",
+   "opcje": [
+    "apostoł zna",
+    "znam apostoła",
+    "apostołowie znają"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>λόγοι ἀποστόλων</g>?",
+   "opcje": [
+    "słowa apostołów",
+    "słowo apostoła",
+    "apostołowie mówią"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <g>λέγω λόγον ἀποστόλοις</g>?",
+   "opcje": [
+    "mówię słowo apostołom",
+    "widzę słowa apostołów",
+    "apostołowie mówią słowo"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.1) Zapisz po grecku: „A servant is writing a law.”",
+   "odp": [
+    "δοῦλος γράφει νόμον"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.2) Zapisz po grecku: „A son sees words.”",
+   "odp": [
+    "υἱὸς βλέπει λόγους"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.4) Zapisz po grecku: „Sons take gifts.”",
+   "odp": [
+    "υἱοὶ λαμβάνουσι δῶρα",
+    "υἱοὶ λαμβάνουσιν δῶρα"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.7) Zapisz po grecku: „We see gifts and servants.”",
+   "odp": [
+    "βλέπομεν δῶρα καὶ δούλους"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.11) Zapisz po grecku: „Ye know death.”",
+   "odp": [
+    "γινώσκετε θάνατον"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "(Ćw. II.15) Zapisz po grecku: „A son sees death.”",
+   "odp": [
+    "υἱὸς βλέπει θάνατον"
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj rzeczowniki do znaczeń.",
+   "pary": [
+    [
+     "<g>ἀδελφός</g>",
+     "brat"
+    ],
+    [
+     "<g>ἄνθρωπος</g>",
+     "człowiek"
+    ],
+    [
+     "<g>ἀπόστολος</g>",
+     "apostoł"
+    ],
+    [
+     "<g>δοῦλος</g>",
+     "sługa"
+    ],
+    [
+     "<g>δῶρον</g>",
+     "dar"
+    ],
+    [
+     "<g>θάνατος</g>",
+     "śmierć"
+    ],
+    [
+     "<g>ἱερόν</g>",
+     "świątynia"
+    ],
+    [
+     "<g>λόγος</g>",
+     "słowo"
+    ],
+    [
+     "<g>νόμος</g>",
+     "prawo"
+    ],
+    [
+     "<g>οἶκος</g>",
+     "dom"
+    ],
+    [
+     "<g>υἱός</g>",
+     "syn"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formy do przypadków.",
+   "pary": [
+    [
+     "<g>ἀνθρώπου</g>",
+     "dopełniacz lp"
+    ],
+    [
+     "<g>ἀνθρώπῳ</g>",
+     "celownik lp"
+    ],
+    [
+     "<g>ἄνθρωπον</g>",
+     "biernik lp"
+    ],
+    [
+     "<g>ἄνθρωπε</g>",
+     "wołacz lp"
+    ],
+    [
+     "<g>ἀνθρώπους</g>",
+     "biernik lm"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<g>ἀδελφός, ὁ</g>",
+   "brat"
+  ],
+  [
+   "<g>ἄνθρωπος, ὁ</g>",
+   "człowiek"
+  ],
+  [
+   "<g>ἀπόστολος, ὁ</g>",
+   "apostoł"
+  ],
+  [
+   "<g>δοῦλος, ὁ</g>",
+   "niewolnik, sługa"
+  ],
+  [
+   "<g>δῶρον, τό</g>",
+   "dar"
+  ],
+  [
+   "<g>θάνατος, ὁ</g>",
+   "śmierć"
+  ],
+  [
+   "<g>ἱερόν, τό</g>",
+   "świątynia"
+  ],
+  [
+   "<g>καί, spój.</g>",
+   "i"
+  ],
+  [
+   "<g>λόγος, ὁ</g>",
+   "słowo"
+  ],
+  [
+   "<g>νόμος, ὁ</g>",
+   "prawo"
+  ],
+  [
+   "<g>οἶκος, ὁ</g>",
+   "dom"
+  ],
+  [
+   "<g>υἱός, ὁ</g>",
+   "syn"
+  ]
+ ]
+}
