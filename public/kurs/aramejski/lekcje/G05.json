@@ -1,0 +1,363 @@
+{
+ "id": "G05",
+ "par": "§§ 120–125",
+ "tytul": "Zdanie czasownikowe i nominalne",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 120–125, s. 115–118",
+ "strony": [
+  135,
+  136,
+  137,
+  138
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "Rozdział IV. Zdanie proste (§§ 120–128)"
+  },
+  {
+   "t": "nagl",
+   "x": "120. Rodzaje zdań"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Zdania dzielą się na zdania czasownikowe i zdania nominalne.",
+   "s": 135
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Pozornie na granicy obu rodzajów stoją zdania, w których orzeczeniem jest przymiotnik czasownikowy (imiesłów) albo rzeczownik <h>אִיתַי</h>. Ale i tu trzeba przeprowadzić rozróżnienie: tam, gdzie imiesłów występuje jako czysta forma czasownikowa (= <i>verbum finitum</i>) i gdzie <h>אִיתַי</h> przyjęło prawdziwe znaczenie czasownikowe, mamy zdanie czasownikowe, w pozostałych wypadkach zdanie nominalne (zob. § 97).",
+   "s": 135
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Także pod względem znaczenia zdanie czasownikowe i nominalne są pierwotnie bardzo różne (zob. §§ 121 i 123). Nie sposób jednak nie zauważyć, że w biblijnym aramejskim to rozróżnienie już mocno zanikło albo zanika.",
+   "s": 135
+  },
+  {
+   "t": "nagl",
+   "x": "121. Zdanie czasownikowe"
+  },
+  {
+   "t": "p",
+   "x": "Pierwszą i nieodzowną część zdania czasownikowego stanowi <i>verbum finitum</i>. Dzieje się tak dalece, że sam czasownik w formie osobowej może stanowić całe zdanie. Podmiot jest wówczas niejawnie zawarty w zaimku, który mieści się w formie czasownikowej (np. <h>חֲזַיְתָ</h> „widziałeś”). Jeśli podmiot bliżej określa następujący po czasowniku rzeczownik, należy to uważać za eksplikację ukrytego w czasowniku podmiotu, np. <h>עֲנוֹ כַשְׂדָּיֵא</h> „odpowiedzieli Chaldejczycy”.",
+   "s": 135
+  },
+  {
+   "t": "p",
+   "x": "W zdaniu czasownikowym główną rzeczą jest czynność wyrażona przez czasownik, a jego treść stanowi więc przeprowadzenie jakiejś czynności.",
+   "s": 136
+  },
+  {
+   "t": "nagl",
+   "x": "122. Podmiot nieokreślony"
+  },
+  {
+   "t": "p",
+   "x": "Jeśli podmiot nie ma albo nie może być wyrażony, aramejski używa 3. osoby liczby mnogiej. W takim wypadku używamy naszego nieokreślonego „ktoś” albo strony biernej. Np. Dan 4,22: <h>לָךְ יְטַעֲמוּן</h> (verb. fin.) i <h>לָךְ מְצַבְּעִין</h> (imiesłów) „będą ci dawać (trawę) na pokarm i będziesz zraszany”.",
+   "s": 136
+  },
+  {
+   "t": "nagl",
+   "x": "123. Zdanie nominalne"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Zdanie nominalne zaczyna się od podmiotu, który stanowi główne pojęcie tego rodzaju zdania. Orzeczenie zawiera wówczas jakiś opis podmiotu, a całe zdanie wyraża więc stan. Podmiot jest zwykle określony, orzeczenie zaś nieokreślone, jeśli składa się z prostego rzeczownika (por. § 124a).",
+   "s": 136
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Wzmianki zasługuje to, że podmiot zdania nominalnego składa się czasem ze złożenia przyimka i rzeczownika. Np. Dan 2,42: <h>מִן־קְצָת מַלְכוּתָא תֶּהֱוֵה תַקִּיפָה וּמִנַּהּ תֶּהֱוֵה תְבִירָה</h> „część królestwa będzie mocna, a inna będzie krucha”.",
+   "s": 136
+  },
+  {
+   "t": "nagl",
+   "x": "124. Orzeczenie zdania nominalnego"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Jako orzeczenie zdania nominalnego może stać prosty rzeczownik (przymiotnik, imiesłów, rzeczownik samodzielny), np. Dan 4,9: <h>עָפְיֵהּ שַׁפִּיר</h> „jego liście było piękne”; Dan 4,15: <h>אַנְתָּה כָהֵל</h> „ty jesteś zdolny”; Dan 4,34: <h>אָרְחָתֵהּ דִּין</h> „jego drogi są słuszne” (dosł. „sąd, prawo”).",
+   "s": 136
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Albo złożenie przyimka i rzeczownika, np. Dan 4,28: <h>מִלְּתָא בְּפֻם מַלְכָּא</h> „(jeszcze) słowo było w ustach króla”; Dan 5,14: <h>רוּחַ אֱלָהִין בָּךְ</h> „duch Boży (mieszka) w tobie”.",
+   "s": 137
+  },
+  {
+   "t": "p",
+   "x": "<b>Uwaga.</b> Jako szczególny rodzaj takiego złożenia trzeba wymienić wypadki, w których orzeczeniem jest bezokolicznik wprowadzony przez <h>לְ</h>, np. Dan 2,18: <h>וְרַחֲמִין לְמִבְעָא</h> „i o miłosierdzie należy prosić”; Dan 5,15: „a jego wykładnię należy mi oznajmić”.",
+   "s": 137
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Albo wreszcie pełne zdanie, które samo jest znów a) zdaniem czasownikowym albo b) zdaniem nominalnym. Np. a) <h>דָּתָא נְפְקַת</h> „edykt został wydany” (Dan 2,13); <h>כְּתָבָא אֶקְרָא</h> „pismo przeczytam” (Dan 5,17); b) <h>הוּא צַלְמָא רֵאשֵׁהּ דִּי־דַהֲבָא טָב</h> „ten właśnie posąg, jego głowa była z czystego złota” (Dan 2,32).",
+   "s": 137
+  },
+  {
+   "t": "p",
+   "x": "<b>Uwaga 1.</b> Zwykle w zdaniu orzekającym odsyła się do podmiotu, by stosunek był wyraźny (np. Ezr 6,10; 7,24); odesłanie to jest niezbędne, gdy orzeczenie w zdaniu nominalnym jest zdaniem (Dan 2,29; 5,18), a niemożliwe, gdy w orzekającym zdaniu czasownikowym to samo pojęcie jest podmiotem, co w całym zdaniu nominalnym. Odesłanie może też zostać pominięte, gdy podmiot zdania nominalnego jest dopełnieniem czasownika w orzekającym zdaniu czasownikowym; por. jednak Ezr 5,12: <h>בֵּיתָה דְנָה סַתְרֵהּ</h> „ten dom, on zburzył go”. <b>Uwaga 2.</b> Zdanie nominalne, którego orzeczenie tworzy pełne zdanie, nazywa się złożonym zdaniem nominalnym.",
+   "s": 137
+  },
+  {
+   "t": "nagl",
+   "x": "125. Połączenie podmiotu i orzeczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Jeśli orzeczeniem zdania nominalnego jest rzeczownik, może być po prostu postawiony za podmiotem bez żadnego łącznika, np. Dan 3,33: <h>מַלְכוּתֵהּ מַלְכוּת עָלַם</h> „jego królestwo jest królestwem wiecznym”.",
+   "s": 137
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Czasem jednak między oba rzeczowniki, które pozostają do siebie w stosunku podmiotu i orzeczenia, wchodzi zaimek osobowy 3. osoby, który zastępuje nasz czasownik „być” i kładzie na podmiot pewien nacisk, np. Dan 2,47: <h>אֱלָהֲכוֹן הוּא אֱלָהּ אֱלָהִין</h> „wasz Bóg, On jest Bogiem bogów”.",
+   "s": 138
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Ten zaimek osobowy 3. osoby może stać także tam, gdzie podmiot stanowi zaimek 1. albo 2. osoby, np. Ezr 5,11: <h>אֲנַחְנָא הִמּוֹ עַבְדוֹהִי דִי־אֱלָהּ שְׁמַיָּא וְאַרְעָא</h> „my jesteśmy sługami Boga nieba i ziemi”.",
+   "s": 138
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Na jakie dwa rodzaje dzielą się zdania?",
+   "opcje": [
+    "czasownikowe i nominalne",
+    "pytające i oznajmujące",
+    "proste i złożone",
+    "główne i poboczne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co stanowi nieodzowną część zdania czasownikowego?",
+   "opcje": [
+    "verbum finitum",
+    "rzeczownik",
+    "przyimek",
+    "zaimek"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>עֲנוֹ כַשְׂדָּיֵא</h>?",
+   "opcje": [
+    "odpowiedzieli Chaldejczycy",
+    "Chaldejczyk odpowiedział",
+    "zapytali Chaldejczycy",
+    "Chaldejczycy milczeli"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czego używa aramejski, gdy podmiot nie ma być wyrażony?",
+   "opcje": [
+    "3. os. liczby mnogiej",
+    "3. os. liczby pojedynczej",
+    "2. os.",
+    "bezokolicznika"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak to tłumaczymy po polsku?",
+   "opcje": [
+    "„ktoś”, „mówi się” albo stroną bierną",
+    "czasem przyszłym",
+    "trybem rozkazującym",
+    "rzeczownikiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Od czego zaczyna się zdanie nominalne?",
+   "opcje": [
+    "od podmiotu",
+    "od orzeczenia",
+    "od czasownika",
+    "od przyimka"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki stan wyraża zdanie nominalne?",
+   "opcje": [
+    "stan (opis podmiotu)",
+    "czynność",
+    "życzenie",
+    "pytanie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy podmiot zdania nominalnego jest zwykle określony?",
+   "opcje": [
+    "tak",
+    "nie",
+    "tylko w lm",
+    "tylko w pytaniach"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>עָפְיֵהּ שַׁפִּיר</h> (Dan 4,9)?",
+   "opcje": [
+    "jego liście było piękne",
+    "jego liście opadło",
+    "jego drzewo",
+    "jego owoc"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אַנְתָּה כָהֵל</h> (Dan 4,15)?",
+   "opcje": [
+    "ty jesteś zdolny",
+    "ja jestem zdolny",
+    "oni są zdolni",
+    "nie jesteś zdolny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אָרְחָתֵהּ דִּין</h> (Dan 4,34)?",
+   "opcje": [
+    "jego drogi są słuszne",
+    "jego drogi są długie",
+    "jego sąd",
+    "jego dom"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>רוּחַ אֱלָהִין בָּךְ</h> (Dan 5,14)?",
+   "opcje": [
+    "duch Boży (mieszka) w tobie",
+    "twój duch",
+    "bogowie są w tobie",
+    "duch wiatru"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>דָּתָא נְפְקַת</h> (Dan 2,13)?",
+   "opcje": [
+    "edykt został wydany",
+    "edykt został zniesiony",
+    "dom wyszedł",
+    "król wyszedł"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>מַלְכוּתֵהּ מַלְכוּת עָלַם</h> (Dan 3,33)?",
+   "opcje": [
+    "jego królestwo jest królestwem wiecznym",
+    "jego królestwo minie",
+    "król wieczny",
+    "królestwa ziemi"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza zaimek <h>הוּא</h> w <h>אֱלָהֲכוֹן הוּא אֱלָהּ אֱלָהִין</h>?",
+   "opcje": [
+    "zastępuje czasownik „być” i podkreśla podmiot",
+    "oznacza „ten”",
+    "oznacza „on” jako dopełnienie",
+    "jest zbędny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אֲנַחְנָא הִמּוֹ עַבְדוֹהִי</h> (Ezr 5,11)?",
+   "opcje": [
+    "my jesteśmy jego sługami",
+    "oni są jego sługami",
+    "wy jesteście jego sługami",
+    "ja jestem sługą"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co to jest złożone zdanie nominalne?",
+   "opcje": [
+    "zdanie nominalne, którego orzeczenie jest pełnym zdaniem",
+    "zdanie z dwoma podmiotami",
+    "zdanie bez orzeczenia",
+    "zdanie pytające"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj przykład do rodzaju zdania.",
+   "pary": [
+    [
+     "<h>עֲנוֹ כַשְׂדָּיֵא</h>",
+     "zdanie czasownikowe"
+    ],
+    [
+     "<h>עָפְיֵהּ שַׁפִּיר</h>",
+     "zdanie nominalne (orzeczenie — przymiotnik)"
+    ],
+    [
+     "<h>רוּחַ אֱלָהִין בָּךְ</h>",
+     "zdanie nominalne (orzeczenie — przyimek + rzeczownik)"
+    ],
+    [
+     "<h>דָּתָא נְפְקַת</h>",
+     "zdanie czasownikowe (jako orzeczenie)"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Dokończ łacińską nazwę: verbum …",
+   "odp": [
+    "finitum"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "zdanie czasownikowe",
+   "zaczyna się od czasownika; podmiot ukryty w formie"
+  ],
+  [
+   "zdanie nominalne",
+   "podmiot + orzeczenie (rzeczownik, przyimek+rzeczownik, zdanie)"
+  ],
+  [
+   "podmiot nieokreślony",
+   "3. os. lm: „ktoś, mówi się”"
+  ],
+  [
+   "<h>הוּא</h> jako łącznik",
+   "zastępuje „być” i podkreśla podmiot: <h>אֱלָהֲכוֹן הוּא אֱלָהּ אֱלָהִין</h>"
+  ]
+ ]
+}

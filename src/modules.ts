@@ -302,3 +302,5 @@ export async function migrateUserData(db: Database, oldPath: string, onProgress:
   }
   return result;
 }
+
+export const pickScrmodFolder = () => invoke<{ path: string; size: number }[]>("pick_scrmod_folder");

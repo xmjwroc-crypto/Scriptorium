@@ -1,0 +1,194 @@
+{
+ "id": "G09",
+ "par": "§§ 137–141",
+ "tytul": "Zdania względne i ich użycie",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 137–141, s. 126–130",
+ "strony": [
+  146,
+  147,
+  148,
+  149,
+  150
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "137–139. Zdania względne"
+  },
+  {
+   "t": "p",
+   "x": "Zdanie względne w ścisłym znaczeniu wprowadza <h>דִּי</h> po rzeczowniku. Rozróżnia się zdanie względne <b>pełne</b> (z własnym orzeczeniem) i <b>niepełne</b> (bez orzeczenia).",
+   "s": 146
+  },
+  {
+   "t": "p",
+   "x": "Pełne: <h>דָּנִיֵּאל דִּי שְׁמֵהּ בֵּלְטְשַׁאצַּר</h> „Daniel, którego imię (jest) Beltszassar” (Dan 4,5); <h>צַלְמָא דִּי הֲקִים מַלְכָּא</h> „posąg, który ustawił król” (Dan 3,3).",
+   "s": 147
+  },
+  {
+   "t": "p",
+   "x": "Niepełne: <h>קִרְיָה דִּי שָׁמְרָיִן</h> „miasto Samaria” (Ezr 4,10); <h>הֵיכְלָא דִּי בִירוּשְׁלֶם</h> „świątynia w Jerozolimie” (Ezr 5,14); <h>מָאנַיָּא דִּי דַהֲבָה וְכַסְפָּא</h> „naczynia złote i srebrne” (Ezr 5,14); <h>מָאנַיָּא דִּי בֵית־אֱלָהָא</h> „naczynia domu Bożego”.",
+   "s": 148
+  },
+  {
+   "t": "nagl",
+   "x": "140. Użycie zdania niepełnego"
+  },
+  {
+   "t": "p",
+   "x": "Zdanie niepełne służy do określenia materiału, przynależności, miejsca: <h>רֵאשֵׁהּ דִּי דַהֲבָא</h> „jego głowa ze złota” (Dan 2,38); <h>נִדְבָּכִין דִּי־אֶבֶן גְּלָל</h> „warstwy z kamieni ciosanych” (Ezr 6,4); <h>אֶצְבְּעָן דִּי יַד־אֱנָשׁ</h> „palce ręki ludzkiej” (Dan 5,5).",
+   "s": 149
+  },
+  {
+   "t": "nagl",
+   "x": "141. Uprzedzenie rzeczownika"
+  },
+  {
+   "t": "p",
+   "x": "Rzeczownik określany może być poprzedzony przez zaimek przyrostkowy, do którego odnosi się następujące potem <h>דִּי</h> z rzeczownikiem: <h>אֱלָהֵהּ דִּי־דָנִיֵּאל</h> „Bóg Daniela” (Dan 6,27); <h>עַבְדוֹהִי דִי־אֱלָהּ שְׁמַיָּא וְאַרְעָא</h> „słudzy Boga nieba i ziemi” (Ezr 5,11).",
+   "s": 150
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jakie zdania względne rozróżniamy?",
+   "opcje": [
+    "pełne i niepełne",
+    "główne i poboczne",
+    "proste i złożone",
+    "pytające i oznajmujące"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>צַלְמָא דִּי הֲקִים מַלְכָּא</h> (Dan 3,3)?",
+   "opcje": [
+    "posąg, który ustawił król",
+    "posąg króla",
+    "król, który stoi",
+    "dom króla"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>דָּנִיֵּאל דִּי שְׁמֵהּ בֵּלְטְשַׁאצַּר</h> (Dan 4,5)?",
+   "opcje": [
+    "Daniel, którego imię jest Beltszassar",
+    "Daniel, który zabił Beltszassara",
+    "Beltszassar, syn Daniela",
+    "Daniel i król"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy <h>קִרְיָה דִּי שָׁמְרָיִן</h> jest zdaniem pełnym?",
+   "opcje": [
+    "nie, niepełnym",
+    "tak",
+    "to pytanie",
+    "to wołacz"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>רֵאשֵׁהּ דִּי דַהֲבָא</h> (Dan 2,38)?",
+   "opcje": [
+    "jego głowa ze złota",
+    "jego głowa jest ciężka",
+    "złota głowa króla",
+    "jego korona"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אֶצְבְּעָן דִּי יַד־אֱנָשׁ</h> (Dan 5,5)?",
+   "opcje": [
+    "palce ręki ludzkiej",
+    "palce króla",
+    "ręka Boga",
+    "dłoń anioła"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אֱלָהֵהּ דִּי־דָנִיֵּאל</h> (Dan 6,27)?",
+   "opcje": [
+    "Bóg Daniela",
+    "Daniel jest Bogiem",
+    "bóg króla",
+    "jego bogowie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>עַבְדוֹהִי דִי־אֱלָהּ שְׁמַיָּא וְאַרְעָא</h> (Ezr 5,11)?",
+   "opcje": [
+    "słudzy Boga nieba i ziemi",
+    "król nieba",
+    "sługa króla",
+    "bogowie ziemi"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>הֵיכְלָא דִּי בִירוּשְׁלֶם</h>?",
+   "opcje": [
+    "świątynia w Jerozolimie",
+    "dom króla",
+    "mury miasta",
+    "ołtarz"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj.",
+   "pary": [
+    [
+     "<h>צַלְמָא דִּי הֲקִים מַלְכָּא</h>",
+     "zdanie względne pełne"
+    ],
+    [
+     "<h>הֵיכְלָא דִּי בִירוּשְׁלֶם</h>",
+     "zdanie względne niepełne"
+    ],
+    [
+     "<h>רֵאשֵׁהּ דִּי דַהֲבָא</h>",
+     "materiał (niepełne)"
+    ],
+    [
+     "<h>אֱלָהֵהּ דִּי־דָנִיֵּאל</h>",
+     "uprzedzenie rzeczownika"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "zdanie względne pełne",
+   "z własnym orzeczeniem: <h>צַלְמָא דִּי הֲקִים מַלְכָּא</h>"
+  ],
+  [
+   "zdanie względne niepełne",
+   "bez orzeczenia: <h>הֵיכְלָא דִּי בִירוּשְׁלֶם</h>"
+  ],
+  [
+   "<h>אֱלָהֵהּ דִּי־דָנִיֵּאל</h>",
+   "Bóg Daniela (uprzedzenie rzeczownika)"
+  ]
+ ]
+}

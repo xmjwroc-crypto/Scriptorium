@@ -1,0 +1,381 @@
+{
+ "id": "C02",
+ "par": "§§ 43–46",
+ "tytul": "Imperfectum: temat prosty, Pa''il, tematy kauzatywne i zwrotne",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 43–46, s. 42–44",
+ "strony": [
+  62,
+  63,
+  64
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "43. Imperfectum tematu prostego"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Zgodnie z pierwotnym tworzeniem z <i>u</i>, <i>a</i> i <i>i</i> aramejski ma jeszcze <b>trzy różne formy imperfectum</b>. Pierwotne <i>a</i> pod przedrostkiem jest wprawdzie wszędzie osłabione do <i>i</i>, z wyjątkiem czasowników gardłowych; w drugiej sylabie natomiast występują trzy samogłoski <i>u</i>, <i>a</i> i <i>e</i> (resp. <i>i</i>), ale nie wolno jednej samogłoski przypisywać znaczeniu przechodniemu, nieprzechodniemu ani nawet formie perfectum z <i>a</i> lub z <i>e</i> (resp. <i>i</i>).",
+   "s": 62
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Przykłady z <i>u</i>: <h>יֵאכֻל</h>, <h>יִסְגֻּד</h>;",
+    "z <i>a</i>: <h>יִשְׁלַט</h>, <h>יִלְבַּשׁ</h>;",
+    "z <i>e</i>: tylko <h>יִפֵּל</h> i 2. os. <h>תִּנְתֵּן</h>; por. z <i>i</i>: <h>יִתֵּב</h>."
+   ],
+   "s": 62
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Przedrostki i afformatywy imperfectum podano w § 37. Przed afformatywami, które wszystkie zaczynają się od samogłoski, poprzedzająca samogłoska się ulatnia. Poświadczone formy są następujące (w nawiasach klamrowych formy niepoświadczone):",
+   "s": 63
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "3. os. m.",
+     "<h>יִכְתֻּב</h>",
+     "<h>יִכְתְּבוּן</h>"
+    ],
+    [
+     "3. os. ż.",
+     "<h>תִּכְתֻּב</h>",
+     "<h>יִכְתְּבָן</h>"
+    ],
+    [
+     "2. os. m.",
+     "<h>תִּכְתֻּב</h>",
+     "<h>תִּכְתְּבוּן</h>"
+    ],
+    [
+     "1. os.",
+     "[<h>אֶכְתֻּב</h>] (np. <h>אִנְדַּע</h>)",
+     "<h>נִכְתֻּב</h>"
+    ]
+   ],
+   "opis": "Imperfectum tematu prostego (§ 43b). Zob. też Tablicę paradygmatów II.",
+   "s": 63
+  },
+  {
+   "t": "nagl",
+   "x": "44. Imperfectum tematu wzmocnionego Pa''il"
+  },
+  {
+   "t": "p",
+   "x": "W imperfectum tematu wzmocnionego Pa''il przedrostki, ponieważ stoją w sylabie otwartej, dołączają się tylko z szewą; jedynie przedrostek 1. os. lp <h>א</h> otrzymuje z konieczności samogłoskę chatef, mianowicie chatef-patach (zob. § 18a). Samogłoski pozostają poza tym takie same jak w perfectum, i tu także w drugiej sylabie waha się między <i>i</i> a <i>e</i> (por. jednak <h>תְּקָרֵב</h> w Ezr 7,17), a tak jak w <i>Pe'al</i> samogłoska <i>i</i> lub <i>e</i> ulatnia się przed afformatywami. Zob. Tablicę paradygmatów III.",
+   "s": 63
+  },
+  {
+   "t": "nagl",
+   "x": "45. Imperfectum tematów kauzatywnych"
+  },
+  {
+   "t": "p",
+   "x": "Dokładnie taką samą odmianę mają imperfecta tematów kauzatywnych <i>Haph'el</i> i <i>Šaph'el</i>, ponieważ i tu druga samogłoska (<i>i</i> albo <i>e</i>) jest, jak w <i>Pa''il</i>, krótka. Należy jednak zauważyć, że synkopa ה po przedrostkach zachodzi tylko rzadko, i dlatego przedrostki brzmią tu całkiem bez samogłoski (resp. א z chatefem), np. 3. os. lp <h>יְהַשְׁפֵּל</h>, 1. os. lp <h>אֲהוֹדַע</h>, 2. os. lm <h>תְּהוֹדְעוּן</h>; z synkopą <h>תַּטְלֵל</h>. Zob. Tablicę paradygmatów III.",
+   "s": 63
+  },
+  {
+   "t": "nagl",
+   "x": "46. Imperfectum tematów zwrotnych"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> <i>Hithpe'el</i> ma w imperfectum te same samogłoski co w perfectum, czyli <h>יִתְכְּתֵב</h>, lecz także z <i>i</i>, np. <h>תִּשְׁתְּבֵק</h>. Po przedrostkach zawsze nastąpiła synkopa ה i dlatego jego samogłoska została przerzucona na przedrostek (w 1. os. lp pod א zmieniła się zapewne w segol, lecz forma nie jest poświadczona). W formach z afformatywami i wywołanym przez nie ulotnieniem poprzedzającej samogłoski pod pierwszą rdzenną wraca pierwotna samogłoska <i>a</i>: z <i>jithkathabhūn</i> powstaje forma w zapisie <h>יִתְכַּתְּבוּן</h>; por. też 2. os. lm <h>תִּתְעֲבְדוּן</h> (Dan 2,5).",
+   "s": 63
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Także w imperfectum <i>Hithpa''al</i> nie następuje zmiana składu samogłosek; przedrostki i afformatywy dołączają się jak w <i>Hithpe'el</i>, a imperfectum <i>Hithpa''al</i> różni się w formach z afformatywami od imperfectum <i>Hithpe'el</i> tylko dageszem forte w drugiej rdzennej, względnie wydłużeniem poprzedzającej samogłoski do ā, które zastępuje niemożliwe wzmocnienie. Zob. też formę <h>יִשְׁתַּנּוֹן</h> od czasownika słabego i imiesłowy <h>מִתְעָרְבִין</h>, <h>מִתְכַּנְּשִׁין</h>.",
+   "s": 64
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Spośród pozostałych tematów zwrotnych tylko <i>Hištaph'al</i> jest reprezentowany przez imperfectum, które ma zupełnie regularną formę, mianowicie 3. os. lm m. <h>יִשְׁתַּכְלְלוּן</h> (Ezr 4,13.16). O jussivie zob. § 32b i Tablicę paradygmatów III.",
+   "s": 64
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Ile różnych form imperfectum ma temat prosty (Pe'al)?",
+   "opcje": [
+    "trzy (z u, a i e/i w drugiej sylabie)",
+    "jedną",
+    "dwie",
+    "cztery"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy samogłoska drugiej sylaby w imperfectum Pe'al zależy od przechodniości?",
+   "opcje": [
+    "nie",
+    "tak, u = przechodnie",
+    "tak, a = przechodnie",
+    "tak, e = przechodnie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z pierwotnym a pod przedrostkiem imperfectum?",
+   "opcje": [
+    "osłabia się do i (z wyjątkiem czasowników gardłowych)",
+    "wydłuża się do ā",
+    "wypada",
+    "przechodzi w u"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z samogłoską poprzedzającą afformatyw w imperfectum?",
+   "opcje": [
+    "ulatnia się",
+    "wydłuża się",
+    "zamienia się w o",
+    "podwaja się"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi 3. os. lm m. imperfectum Pe'al (paradygmat)?",
+   "opcje": [
+    "<h>יִכְתְּבוּן</h>",
+    "<h>יִכְתֻּב</h>",
+    "<h>יִכְתְּבָן</h>",
+    "<h>תִּכְתְּבוּן</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi 3. os. lm ż. imperfectum Pe'al?",
+   "opcje": [
+    "<h>יִכְתְּבָן</h>",
+    "<h>יִכְתְּבוּן</h>",
+    "<h>תִּכְתְּבוּן</h>",
+    "<h>נִכְתֻּב</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi 2. os. lm imperfectum Pe'al?",
+   "opcje": [
+    "<h>תִּכְתְּבוּן</h>",
+    "<h>יִכְתְּבוּן</h>",
+    "<h>תִּכְתֻּב</h>",
+    "<h>נִכְתֻּב</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi 1. os. lm imperfectum Pe'al?",
+   "opcje": [
+    "<h>נִכְתֻּב</h>",
+    "<h>אֶכְתֻּב</h>",
+    "<h>תִּכְתֻּב</h>",
+    "<h>יִכְתֻּב</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką samogłoskę ma przedrostek 1. os. lp w imperfectum Pa''il?",
+   "opcje": [
+    "chatef (chatef-patach)",
+    "zwykłe a",
+    "szewę",
+    "cholem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego przedrostki imperfectum Pa''il dołączają się tylko z szewą?",
+   "opcje": [
+    "bo stoją w sylabie otwartej",
+    "bo są krótkie",
+    "bo mają akcent",
+    "bo są gardłowe"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak odmieniają się Haph'el i Šaph'el w imperfectum?",
+   "opcje": [
+    "tak samo jak Pa''il",
+    "tak samo jak Pe'al",
+    "z wydłużonym a",
+    "z przedrostkiem hit-"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak często zachodzi synkopa ה po przedrostkach w Haph'el?",
+   "opcje": [
+    "rzadko",
+    "zawsze",
+    "nigdy",
+    "tylko w 1. os."
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z ה po przedrostkach w imperfectum Hithpe'el?",
+   "opcje": [
+    "zawsze wypada (synkopa)",
+    "zostaje zawsze",
+    "zamienia się w ת",
+    "przechodzi w א"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co wraca w Hithpe'el przed afformatywami pod pierwszą rdzenną?",
+   "opcje": [
+    "pierwotne a",
+    "o",
+    "u",
+    "szewa tylko"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym różni się imperfectum Hithpa''al od Hithpe'el w formach z afformatywami?",
+   "opcje": [
+    "dageszem forte w drugiej rdzennej (lub wydłużeniem zastępczym)",
+    "przedrostkiem",
+    "samogłoską pierwszej rdzennej",
+    "niczym"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który z tematów zwrotnych poza Hithpe'el i Hithpa''al ma w ogóle imperfectum?",
+   "opcje": [
+    "Hištaph'al",
+    "Hithpa'lel",
+    "Hithpō'al",
+    "Hoph'al"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest forma Hištaph'al imperfectum 3. os. lm m. (Ezr 4,13.16)?",
+   "opcje": [
+    "<h>יִשְׁתַּכְלְלוּן</h>",
+    "<h>יִתְכְּתֵב</h>",
+    "<h>תִּתְעֲבְדוּן</h>",
+    "<h>יְהַשְׁפֵּל</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę imperfectum do opisu.",
+   "pary": [
+    [
+     "<h>יִכְתֻּב</h>",
+     "3. os. lp m., Pe'al"
+    ],
+    [
+     "<h>תִּכְתֻּב</h>",
+     "3. os. lp ż. lub 2. os. lp m., Pe'al"
+    ],
+    [
+     "<h>נִכְתֻּב</h>",
+     "1. os. lm, Pe'al"
+    ],
+    [
+     "<h>יִכְתְּבוּן</h>",
+     "3. os. lm m., Pe'al"
+    ],
+    [
+     "<h>תִּכְתְּבוּן</h>",
+     "2. os. lm, Pe'al"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do tematu.",
+   "pary": [
+    [
+     "<h>יְהַשְׁפֵּל</h>",
+     "Haph'el"
+    ],
+    [
+     "<h>תִּתְעֲבְדוּן</h>",
+     "Hithpe'el"
+    ],
+    [
+     "<h>יִשְׁתַּכְלְלוּן</h>",
+     "Hištaph'al"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jak nazywa się wypadnięcie ה po przedrostkach w imperfectum Hithpe'el? (jeden wyraz)",
+   "odp": [
+    "synkopa",
+    "synkope"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "imperfectum Pe'al",
+   "trzy formy: u, a, e/i w drugiej sylabie"
+  ],
+  [
+   "<h>יִכְתֻּב</h>",
+   "3. os. lp m. imperfectum Pe'al"
+  ],
+  [
+   "<h>יִכְתְּבוּן</h>",
+   "3. os. lm m."
+  ],
+  [
+   "<h>תִּכְתְּבוּן</h>",
+   "2. os. lm"
+  ],
+  [
+   "<h>יְהַשְׁפֵּל</h>",
+   "3. os. lp Haph'el (przedrostek bez samogłoski)"
+  ],
+  [
+   "<h>תִּתְעֲבְדוּן</h>",
+   "2. os. lm Hithpe'el (Dan 2,5)"
+  ],
+  [
+   "<h>יִשְׁתַּכְלְלוּן</h>",
+   "3. os. lm Hištaph'al (Ezr 4,13.16)"
+  ]
+ ]
+}

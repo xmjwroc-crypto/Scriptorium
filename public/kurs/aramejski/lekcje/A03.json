@@ -1,0 +1,483 @@
+{
+ "id": "A03",
+ "par": "§§ 7–11",
+ "tytul": "Spółgłoski, samogłoski, sylaba, aspiracja, przestawka",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 7–11, s. 11–14",
+ "strony": [
+  31,
+  32,
+  33,
+  34
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "7. Dźwięki spółgłoskowe"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Spółgłoski dzielą się według obszaru artykulacji, tzn. według tego, w której części jamy gardłowej lub ustnej powstaje dźwięk, na <b>gardłowe</b> (Kehllaute), <b>podniebienne</b> (Gaumenlaute), <b>zębowe i językowe</b> (Zahn- und Zungenlaute) oraz <b>wargowe</b> (Lippenlaute).",
+   "s": 31
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Dalej rozróżnia się <b>zwarte</b> (wybuchowe, momentalne) i <b>trące</b> (szczelinowe, spiranty, ciągłe), zależnie od tego, czy powstają przy przełamaniu mocnego zwarcia, które powstało przez zetknięcie lub zaciśnięcie dwóch narządów, czy przez tarcie powietrza z szpary głosowej o zwężenie powstałe przez wzajemne zbliżenie narządów.",
+   "s": 31
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Spółgłoski zwarte dzielą się z kolei na <b>miękkie</b> (mediae), <b>twarde</b> (tenues) i <b>emfatyczne</b>.",
+   "s": 31
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Poniższa tabela daje przegląd spółgłosek według obszaru artykulacji, trwania (zwarte czy trące) i stopnia energii, z jaką przełamuje się zwarcie lub zachodzi tarcie:",
+   "s": 31
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "Gardłowe",
+    "Podniebienne",
+    "Zębowe i językowe",
+    "Wargowe"
+   ],
+   "w": [
+    [
+     "miękkie: zwarte",
+     "<h>א</h>",
+     "<h>ג</h>",
+     "<h>ד</h>",
+     "<h>ב</h>"
+    ],
+    [
+     "miękkie: trące",
+     "<h>ה</h>",
+     "<h>י</h>",
+     "<h>ז</h>",
+     "<h>ו</h>"
+    ],
+    [
+     "twarde: zwarte",
+     "<h>ע</h>",
+     "<h>כ</h>",
+     "<h>ת</h>",
+     "<h>פ</h>"
+    ],
+    [
+     "twarde: trące",
+     "<h>ח</h>",
+     "—",
+     "<h>ס</h> (<h>שׂ</h>)",
+     "—"
+    ],
+    [
+     "emfatyczne: zwarte",
+     "—",
+     "<h>ק</h>",
+     "<h>ט</h>",
+     "brak"
+    ],
+    [
+     "emfatyczne: trące",
+     "—",
+     "—",
+     "<h>צ</h>",
+     "brak"
+    ],
+    [
+     "ciekłe (liquidae)",
+     "<h>ר</h> (zob. skan)",
+     "—",
+     "<h>ר ל נ</h>",
+     "<h>מ</h>"
+    ]
+   ],
+   "opis": "Podział spółgłosek (§ 7d). Dokładne ułożenie w kolumnach zob. skan.",
+   "s": 32
+  },
+  {
+   "t": "skan",
+   "x": "Układ tabeli z § 7d (s. 12 oryginału) należy sprawdzić na skanie.",
+   "s": 32
+  },
+  {
+   "t": "nagl",
+   "x": "8. Dźwięki samogłoskowe"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Samogłoski otrzymują swoją barwę przez szczególne ułożenie jamy ustnej przy wymowie. Obok trzech czystych samogłosek podstawowych <i>a</i>, <i>i</i> i <i>u</i> aramejski ma także dwie samogłoski mieszane <i>e</i> i <i>o</i>, z których pierwsza stoi niejako pośrodku między <i>a</i> i <i>i</i>, a druga między <i>a</i> i <i>u</i>. Stąd wyjaśnia się, jak w wielu przypadkach z dyftongów <i>ai</i> i <i>au</i> mogły powstać samogłoski <i>ē</i> i <i>ō</i>.",
+   "s": 32
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Akcent wyrazowy lub zdaniowy ma mały wpływ na samogłoski, chociaż wokalizm tekstów aramejskich jest ogólnie traktowany według hebrajskich reguł akcentuacji. Jedynym ważnym wyjątkiem byłoby <i>ē</i> (cere), gdyby wszędzie, gdzie występuje, trzeba je było uważać za długie. Prawdopodobnie jednak w wielu przypadkach używa się go jako krótkiego <i>e</i>, które nie jest segolem.",
+   "s": 32
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Przez połączenie <i>i</i> z następującym <h>ו</h> aramejski tworzy rodzaj dyftongu <i>iw</i>, ponieważ dla naszego ucha po <i>ī</i> pobrzmiewa <i>u</i> (np. Ezr 5,2; Dan 3,28).",
+   "s": 33
+  },
+  {
+   "t": "nagl",
+   "x": "9. Połączenia dźwięków (sylaba)"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Każde połączenie dźwięków (sylaba) musi zawierać co najmniej jedną spółgłoskę i jedną samogłoskę i może zaczynać się tylko od jednej spółgłoski. Jeśli sylaba kończy się samogłoską, nazywa się <b>otwartą</b>; <b>zamkniętą</b>, jeśli kończy się jedną (albo dwiema) spółgłoskami.",
+   "s": 33
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Sylaby otwarte są z reguły długie; krótka samogłoska w sylabie otwartej nie jest jednak niemożliwa. Chroni ją wtedy akcent wyrazowy, albo wirtualne wzmocnienie następnej spółgłoski (np. Dan 5,11 i Ezr 4,12).",
+   "s": 33
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Sylaby zamknięte nie są też we wszystkich przypadkach krótkie. Nawet bez wpływu akcentu (przynajmniej według akcentuacji masoreckiej; por. § 72c) w zamkniętej przedostatniej sylabie zachowała się samogłoska długa, np. <h>גבורתא</h> (Dan 2,20), <h>עבידתא</h> (Dan 2,49), <h>מדינתא</h> (Ezr 5,8) i inne.",
+   "s": 33
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Jeśli sylaba zaczyna się dwiema spółgłoskami, pierwsza spółgłoska tworzy z następującą po niej szewą mobile sylabę poboczną lub „przedrostkową” (<i>Vorschlagssilbe</i>); jeśli sylaba kończy się dwiema spółgłoskami, ostatnia, która pierwotnie miała pełną samogłoskę, uchodzi za spółgłoskę „następczą” (<i>Nachschlagskonsonant</i>).",
+   "s": 33
+  },
+  {
+   "t": "nagl",
+   "x": "10. Zmiany spółgłosek: aspiracja"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Jeśli się zdarzy, że jedna ze spółgłosek <h>בגדכפת</h> następuje bezpośrednio po samogłosce albo po szewie mobile lub medium, to jest <b>aspirowana</b> i zapisuje się ją wtedy bez dageszu lene (por. § 3b).",
+   "s": 34
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Aby uniknąć nieładnego powtórzenia tego samego aspirowanego dźwięku, aspirację można jednak znieść mimo ścisłego związku z poprzedzającym wyrazem zakończonym samogłoską, np. Ezr 5,17 i Dan 5,11. Tylko pozorny wyjątek stanowi nieaspirowana wymowa końcowego ת w Dan 5,27 (por. § 18f).",
+   "s": 34
+  },
+  {
+   "t": "nagl",
+   "x": "11. Przestawka (transpozycja)"
+  },
+  {
+   "t": "p",
+   "x": "Jeśli w zwykłych formach czasownikowych tematów zwrotnych ת znajdzie się na końcu sylaby bezpośrednio przed głoską syczącą zaczynającą następną sylabę, to dla ułatwienia wymowy obie spółgłoski zamieniają się miejscami. Tak np. zamiast <i>tithšebik</i> mamy w Dan 2,44 <h>תשתבק</h>. Zob. też:",
+   "s": 34
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Forma w tekście",
+    "Odpowiada formie wyjściowej",
+    "Miejsce"
+   ],
+   "w": [
+    [
+     "<h>משתבשין</h>",
+     "<i>mithšabbešin</i>",
+     "Dan 5,9"
+    ],
+    [
+     "<h>משתדר</h>",
+     "<i>mithšaddar</i>",
+     "Dan 6,15"
+    ],
+    [
+     "<h>ישתוה</h>",
+     "<i>jithšawwe</i>",
+     "Dan 2,29"
+    ],
+    [
+     "<h>השתכח</h>",
+     "<i>hithšekach</i>",
+     "Dan 2,35"
+    ],
+    [
+     "<h>ישתמעון</h>",
+     "<i>jithšame'ūn</i>",
+     "Dan 7,27"
+    ],
+    [
+     "<h>ישתנא</h>",
+     "<i>jithšanne</i>",
+     "Dan 2,9"
+    ],
+    [
+     "<h>משתרין</h>",
+     "<i>mithšārajin</i>",
+     "Dan 5,6"
+    ],
+    [
+     "<h>אשתדור</h>",
+     "<i>'ethšaddūr</i>",
+     "Ezr 4,15.19"
+    ]
+   ],
+   "opis": "Przestawka ת i głoski syczącej (§ 11).",
+   "s": 34
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jak dzielą się spółgłoski według obszaru artykulacji?",
+   "opcje": [
+    "gardłowe, podniebienne, zębowe i językowe, wargowe",
+    "zwarte, trące, ciekłe",
+    "miękkie, twarde, emfatyczne",
+    "otwarte i zamknięte"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Spółgłoski zwarte dzielą się na:",
+   "opcje": [
+    "miękkie, twarde i emfatyczne",
+    "gardłowe i wargowe",
+    "otwarte i zamknięte",
+    "długie i krótkie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które dwie samogłoski są w aramejskim samogłoskami mieszanymi?",
+   "opcje": [
+    "e i o",
+    "a i i",
+    "u i a",
+    "i i u"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które trzy są czystymi samogłoskami podstawowymi?",
+   "opcje": [
+    "a, i, u",
+    "e, o, a",
+    "e, i, u",
+    "o, u, a"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Z jakich dyftongów mogły w wielu przypadkach powstać ē i ō?",
+   "opcje": [
+    "ai i au",
+    "iw i uw",
+    "aw i ij",
+    "ia i ua"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co tworzy połączenie i z następnym <h>ו</h>?",
+   "opcje": [
+    "rodzaj dyftongu iw",
+    "samogłoskę długą ē",
+    "dyftong au",
+    "zwarcie krtaniowe"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Ile samogłosek musi mieć każda sylaba?",
+   "opcje": [
+    "co najmniej jedną (i co najmniej jedną spółgłoskę)",
+    "dwie",
+    "zero lub jedną",
+    "tyle, ile spółgłosek"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Sylaba otwarta to taka, która:",
+   "opcje": [
+    "kończy się samogłoską",
+    "kończy się spółgłoską",
+    "ma dwie samogłoski",
+    "ma akcent"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Sylaba zamknięta to taka, która:",
+   "opcje": [
+    "kończy się jedną (albo dwiema) spółgłoskami",
+    "kończy się samogłoską",
+    "nie ma spółgłosek",
+    "zaczyna się od samogłoski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Od ilu spółgłosek może zaczynać się sylaba?",
+   "opcje": [
+    "od jednej",
+    "od dwóch",
+    "od trzech",
+    "bez ograniczeń"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co jest zwykle prawdziwe o sylabach otwartych?",
+   "opcje": [
+    "są z reguły długie",
+    "są zawsze krótkie",
+    "nigdy nie mają samogłoski",
+    "są zawsze akcentowane"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest los begadkephath po samogłosce lub szewie mobile/medium?",
+   "opcje": [
+    "ulegają aspiracji i są pisane bez dageszu lene",
+    "podwajają się",
+    "zmieniają się w gardłowe",
+    "wypadają"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza przestawka (transpozycja) w formach zwrotnych?",
+   "opcje": [
+    "ת i głoska sycząca zamieniają się miejscami",
+    "ת wypada",
+    "głoska sycząca się podwaja",
+    "ת przechodzi w ד"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest w Dan 2,44 forma, powstała z <i>tithšebik</i>?",
+   "opcje": [
+    "<h>תשתבק</h>",
+    "<h>תתשבק</h>",
+    "<h>שתתבק</h>",
+    "<h>תבשתק</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do oryginalnego brzmienia przed przestawką.",
+   "pary": [
+    [
+     "<h>משתדר</h>",
+     "mithšaddar"
+    ],
+    [
+     "<h>ישתוה</h>",
+     "jithšawwe"
+    ],
+    [
+     "<h>השתכח</h>",
+     "hithšekach"
+    ],
+    [
+     "<h>ישתנא</h>",
+     "jithšanne"
+    ],
+    [
+     "<h>משתרין</h>",
+     "mithšārajin"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj termin do opisu.",
+   "pary": [
+    [
+     "otwarta sylaba",
+     "kończy się samogłoską"
+    ],
+    [
+     "zamknięta sylaba",
+     "kończy się spółgłoską"
+    ],
+    [
+     "aspiracja",
+     "spirantyzacja begadkephath po samogłosce"
+    ],
+    [
+     "transpozycja",
+     "zamiana miejsc ת i głoski syczącej"
+    ],
+    [
+     "Vorschlagssilbe",
+     "spółgłoska + szewa mobile na początku"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Które dwie samogłoski nazywa się w aramejskim „mieszanymi”? Wpisz je po przecinku, np. „x,y”.",
+   "odp": [
+    "e,o",
+    "e, o",
+    "e i o",
+    "o,e",
+    "o, e",
+    "o i e"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "Kehllaute (gardłowe)",
+   "<h>א ה ע ח</h>"
+  ],
+  [
+   "Gaumenlaute (podniebienne)",
+   "<h>ג י כ ק</h>"
+  ],
+  [
+   "Zahn- und Zungenlaute",
+   "<h>ד ז ת ס ש ט צ</h>"
+  ],
+  [
+   "Lippenlaute (wargowe)",
+   "<h>ב ו פ מ</h>"
+  ],
+  [
+   "Mischvokale",
+   "e i o (pośrednie między a–i oraz a–u)"
+  ],
+  [
+   "Sylaba otwarta / zamknięta",
+   "kończy się samogłoską / spółgłoską"
+  ],
+  [
+   "Przestawka (§ 11)",
+   "ת ↔ głoska sycząca w formach zwrotnych"
+  ],
+  [
+   "Aspiracja (§ 10)",
+   "begadkephath po samogłosce — bez dageszu lene"
+  ]
+ ]
+}

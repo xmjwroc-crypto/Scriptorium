@@ -1,0 +1,569 @@
+{
+ "id": "B03",
+ "par": "§§ 36–38",
+ "tytul": "Odmiana: końcówki perfectum, przedrostki i końcówki imperfectum, imperativ",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 36–38, s. 36–39",
+ "strony": [
+  56,
+  57,
+  58,
+  59
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "36. Odmiana perfectum"
+  },
+  {
+   "t": "p",
+   "x": "Perfectum ma następujące afformatywy (końcówki):",
+   "s": 56
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> <b>III os. lp rodzaju męskiego</b> zostaje jako forma podstawowa, od której dopiero wywodzą się pozostałe, <b>bez żadnego afformatywu</b>. <b>III os. lp rodzaju żeńskiego</b> otrzymuje końcówkę żeńską <b>-at</b> (<h>־ַת</h>). Raz w Dan 7,8 występuje <h>־ָה</h>, co wydaje się czysto dowolne.",
+   "s": 56
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> <b>II os. lp rodzaju męskiego</b> dodaje do formy podstawowej afformatyw <h>תְּ</h> albo <h>תָּ</h>, skrócony z samodzielnego zaimka II osoby <h>אַנְתָּה</h>. Dla II os. lp rodzaju żeńskiego biblijny aramejski nie zawiera przykładu, tak samo jak brak samodzielnego zaimka dla tej osoby.",
+   "s": 57
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Dla <b>I os. lp</b> końcówka fleksyjna brzmi obecnie <b>-et</b> (<h>־ֵת</h>). Możliwe, że powstała ona przez to, że odrzucone <i>i</i> dawnej końcówki <i>-ti</i> spowodowało przegłos poprzedzającego <i>a</i>, i tak z <i>-a + ti</i> powstało w końcu <i>et</i>.",
+   "s": 57
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> <b>III os. lm rodzaju męskiego</b> dodaje afformatyw <b>-ū</b> (<h>־וּ</h>) do formy liczby pojedynczej. <b>III os. lm rodzaju żeńskiego</b> brzmi w <i>ketiw</i> jak forma męska; tylko <i>qere</i> ma tu osobną formę z końcówką fleksyjną <h>־ָה</h> (<i>-ā</i>).",
+   "s": 57
+  },
+  {
+   "t": "p",
+   "x": "<b>e.</b> <b>II os. lm rodzaju męskiego</b> tworzy się przez dodanie końcówki <b>-tūn</b> (<h>תּוּן</h>), która jest oczywiście skróceniem samodzielnego zaimka <h>אַנְתּוּן</h> („wy” m.). <b>II os. lm rodzaju żeńskiego</b> nie jest poświadczona.",
+   "s": 57
+  },
+  {
+   "t": "p",
+   "x": "<b>f.</b> <b>I os. lm</b> oznacza się afformatywem <b>-nā</b> (<h>־נָא</h>), czyli resztą odpowiedniego zaimka samodzielnego <h>אֲנַחְנָא</h>.",
+   "s": 57
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Afformatyw perfectum"
+   ],
+   "w": [
+    [
+     "III os. lp m.",
+     "— (forma podstawowa)"
+    ],
+    [
+     "III os. lp ż.",
+     "-at"
+    ],
+    [
+     "II os. lp m.",
+     "-t (<h>תְּ</h> / <h>תָּ</h>)"
+    ],
+    [
+     "II os. lp ż.",
+     "nie poświadczona"
+    ],
+    [
+     "I os. lp",
+     "-et"
+    ],
+    [
+     "III os. lm m.",
+     "-ū"
+    ],
+    [
+     "III os. lm ż.",
+     "w ketiw jak m.; w qere -ā"
+    ],
+    [
+     "II os. lm m.",
+     "-tūn"
+    ],
+    [
+     "II os. lm ż.",
+     "nie poświadczona"
+    ],
+    [
+     "I os. lm",
+     "-nā"
+    ]
+   ],
+   "opis": "Afformatywy perfectum (§ 36). Zestawienie sporządzone przez redakcję na podstawie § 36a–f.",
+   "s": 57
+  },
+  {
+   "t": "nagl",
+   "x": "37. Odmiana imperfectum"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Imperfectum używa zarówno <b>prefiksów</b> (przedrostków), jak i afformatywów. Przedrostki służą do rozróżnienia osoby, a ponadto w 3. os. lp do rozróżnienia rodzaju, a w 1. os. do rozróżnienia liczby; afformatywy natomiast służą do rozróżnienia rodzaju i liczby.",
+   "s": 57
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Przedrostki są następujące:",
+   "s": 58
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Osoba",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "III os., rodzaj męski",
+     "<h>י־</h>",
+     "<h>י־</h>"
+    ],
+    [
+     "III os., rodzaj żeński",
+     "<h>ת־</h>",
+     "<h>י־</h>"
+    ],
+    [
+     "II os., rodzaj męski i żeński",
+     "<h>ת־</h>",
+     "<h>ת־</h>"
+    ],
+    [
+     "I os.",
+     "<h>א־</h>",
+     "<h>נ־</h>"
+    ]
+   ],
+   "opis": "Przedrostki imperfectum (§ 37b).",
+   "s": 58
+  },
+  {
+   "t": "uwaga",
+   "x": "1. Samogłoski, którymi należy wymawiać te przedrostki, zmieniają się zależnie od charakteru tematu czasownika, do którego są dodane.",
+   "s": 58
+  },
+  {
+   "t": "uwaga",
+   "x": "2. Przy czasowniku <h>הֲוָה</h> przedrostek III os. lp rodzaju męskiego i lm (męskiej i żeńskiej) brzmi <h>ל</h> zamiast <h>י</h>. Zob. § 65a.",
+   "s": 58
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> <b>Afformatywy.</b> W liczbie pojedynczej pozostaje już tylko odróżnienie rodzaju męskiego od żeńskiego, ponieważ przedrostki w pozostałych przypadkach dokładnie rozróżniły formy, a odróżnianie 3. os. rodzaju żeńskiego od 2. os. rodzaju męskiego uznano za zbędne. Ale nawet dla tego jedynego pozostałego przypadku brak w biblijnych tekstach aramejskich przykładu. Prawdopodobnie afformatywem rodzaju żeńskiego 2. os. było <b>-īn</b> (<h>־ִין</h>).",
+   "s": 58
+  },
+  {
+   "t": "p",
+   "x": "W liczbie mnogiej 1. os. pozostaje bez afformatywu, ponieważ przedrostek nie pozostawia wątpliwości co do formy. Natomiast w 3. i 2. os. trzeba określić liczbę i rodzaj. Dla rodzaju męskiego obu osób używa się afformatywu <b>-ūn</b> (<h>־וּן</h>), a dla rodzaju żeńskiego 3. os. afformatywu <b>-ān</b> (<h>־ָן</h>). Bez wątpienia ten sam afformatyw -ān oznaczał także 2. os. rodzaju żeńskiego; w Biblii brak jednak dla tej formy przykładu.",
+   "s": 58
+  },
+  {
+   "t": "nagl",
+   "x": "38. Odmiana imperativu"
+  },
+  {
+   "t": "p",
+   "x": "Imperativ nie ma w ogóle przedrostków; nie potrzebuje oznaczenia osoby, ponieważ może chodzić tylko o 2. osobę. Afformatywy to afformatywy imperfectum <b>skrócone o <i>nun</i></b>; tylko dla rodzaju żeńskiego liczby mnogiej brak przykładu. Zgodnie z tym:",
+   "s": 59
+  },
+  {
+   "t": "lista",
+   "x": [
+    "liczba pojedyncza rodzaju męskiego zostaje bez jakiegokolwiek afformatywu;",
+    "liczba mnoga otrzymuje <b>-ū</b> (<h>־וּ</h>);",
+    "liczba pojedyncza rodzaju żeńskiego ma końcówkę <b>-ī</b> (<h>־ִי</h>);",
+    "liczba mnoga rodzaju żeńskiego — prawdopodobnie <b>-ā</b> (<h>־ָה</h>)."
+   ],
+   "s": 59
+  },
+  {
+   "t": "p",
+   "x": "O końcówce rodzaju żeńskiego liczby mnogiej w imperatywie por. Dalman, <i>Grammatik des jüdisch-palästinischen Aramäisch</i>, 1894, s. 221 i 224.",
+   "s": 59
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jaką końcówkę ma III os. lp rodzaju męskiego w perfectum?",
+   "opcje": [
+    "żadnej (forma podstawowa)",
+    "-at",
+    "-ū",
+    "-nā"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką końcówkę ma III os. lp rodzaju żeńskiego w perfectum?",
+   "opcje": [
+    "-at",
+    "-t",
+    "-et",
+    "-tūn"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką końcówkę ma II os. lp rodzaju męskiego w perfectum?",
+   "opcje": [
+    "-t (תְּ / תָּ)",
+    "-at",
+    "-nā",
+    "-ū"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką końcówkę ma I os. lp w perfectum?",
+   "opcje": [
+    "-et",
+    "-nā",
+    "-tūn",
+    "-ū"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką końcówkę ma III os. lm rodzaju męskiego w perfectum?",
+   "opcje": [
+    "-ū",
+    "-at",
+    "-tūn",
+    "-nā"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką końcówkę ma II os. lm rodzaju męskiego w perfectum?",
+   "opcje": [
+    "-tūn",
+    "-ū",
+    "-nā",
+    "-ān"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką końcówkę ma I os. lm w perfectum?",
+   "opcje": [
+    "-nā",
+    "-tūn",
+    "-ū",
+    "-et"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Z jakiego zaimka skróciła się końcówka II os. lp m. w perfectum?",
+   "opcje": [
+    "<h>אַנְתָּה</h>",
+    "<h>אֲנָה</h>",
+    "<h>הוּא</h>",
+    "<h>אֲנַחְנָא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Z jakiego zaimka pochodzi końcówka I os. lm w perfectum?",
+   "opcje": [
+    "<h>אֲנַחְנָא</h>",
+    "<h>אַנְתּוּן</h>",
+    "<h>אִנּוּן</h>",
+    "<h>הוּא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy biblijny aramejski ma przykład II os. lp rodzaju żeńskiego w perfectum?",
+   "opcje": [
+    "nie",
+    "tak",
+    "tylko w Danielu",
+    "tylko w Ezdraszu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi III os. lm rodzaju żeńskiego w ketiw perfectum?",
+   "opcje": [
+    "jak forma męska",
+    "z końcówką -tūn",
+    "z końcówką -nā",
+    "z przedrostkiem י"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym imperfectum oznacza osobę?",
+   "opcje": [
+    "przedrostkami",
+    "afformatywami tylko",
+    "samogłoską długą",
+    "akcentem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym imperfectum różnicuje rodzaj i liczbę?",
+   "opcje": [
+    "afformatywami (oraz w 3. os. lp przedrostkami)",
+    "tylko przedrostkami",
+    "tylko akcentem",
+    "tylko ketiw/qere"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki przedrostek ma III os. rodzaju męskiego w imperfectum?",
+   "opcje": [
+    "<h>י־</h>",
+    "<h>ת־</h>",
+    "<h>א־</h>",
+    "<h>נ־</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki przedrostek ma III os. lp rodzaju żeńskiego w imperfectum?",
+   "opcje": [
+    "<h>ת־</h>",
+    "<h>י־</h>",
+    "<h>א־</h>",
+    "<h>נ־</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki przedrostek ma I os. lp w imperfectum?",
+   "opcje": [
+    "<h>א־</h>",
+    "<h>נ־</h>",
+    "<h>י־</h>",
+    "<h>ת־</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki przedrostek ma I os. lm w imperfectum?",
+   "opcje": [
+    "<h>נ־</h>",
+    "<h>א־</h>",
+    "<h>י־</h>",
+    "<h>ת־</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki afformatyw ma III i II os. lm rodzaju męskiego w imperfectum?",
+   "opcje": [
+    "-ūn",
+    "-ān",
+    "-īn",
+    "-nā"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki afformatyw ma III os. lm rodzaju żeńskiego w imperfectum?",
+   "opcje": [
+    "-ān",
+    "-ūn",
+    "-īn",
+    "-ū"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Przy czasowniku <h>הֲוָה</h> przedrostek III os. lp m. brzmi:",
+   "opcje": [
+    "<h>ל</h>",
+    "<h>י</h>",
+    "<h>ת</h>",
+    "<h>א</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy imperativ ma przedrostki?",
+   "opcje": [
+    "nie",
+    "tak, ת־",
+    "tak, י־",
+    "tylko w liczbie mnogiej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki afformatyw ma imperativ liczby mnogiej?",
+   "opcje": [
+    "-ū",
+    "-ūn",
+    "-ān",
+    "-īn"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki afformatyw ma imperativ lp rodzaju żeńskiego?",
+   "opcje": [
+    "-ī",
+    "-ū",
+    "-ā",
+    "-at"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym są afformatywy imperativu względem imperfectum?",
+   "opcje": [
+    "skrócone o nun",
+    "takie same",
+    "dłuższe o nun",
+    "zupełnie inne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj osobę do końcówki perfectum.",
+   "pary": [
+    [
+     "III lp ż.",
+     "-at"
+    ],
+    [
+     "II lp m.",
+     "-t"
+    ],
+    [
+     "I lp",
+     "-et"
+    ],
+    [
+     "III lm m.",
+     "-ū"
+    ],
+    [
+     "II lm m.",
+     "-tūn"
+    ],
+    [
+     "I lm",
+     "-nā"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj przedrostek imperfectum do osoby.",
+   "pary": [
+    [
+     "<h>י־</h>",
+     "III os. m. (lp), III os. lm"
+    ],
+    [
+     "<h>ת־</h>",
+     "III os. lp ż. oraz II os."
+    ],
+    [
+     "<h>א־</h>",
+     "I os. lp"
+    ],
+    [
+     "<h>נ־</h>",
+     "I os. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Wpisz końcówkę I os. lm perfectum (łacińskimi literami, np. „-xx”).",
+   "odp": [
+    "-nā",
+    "nā",
+    "-na",
+    "na"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "perfectum: III lp m.",
+   "bez końcówki (forma podstawowa)"
+  ],
+  [
+   "perfectum: III lp ż.",
+   "-at"
+  ],
+  [
+   "perfectum: II lp m.",
+   "-t (תְּ/תָּ) ← אַנְתָּה"
+  ],
+  [
+   "perfectum: I lp",
+   "-et"
+  ],
+  [
+   "perfectum: III lm m.",
+   "-ū"
+  ],
+  [
+   "perfectum: II lm m.",
+   "-tūn ← <h>אַנְתּוּן</h>"
+  ],
+  [
+   "perfectum: I lm",
+   "-nā ← <h>אֲנַחְנָא</h>"
+  ],
+  [
+   "imperfectum: przedrostki",
+   "י (III m.), ת (III ż., II), א (I lp), נ (I lm)"
+  ],
+  [
+   "imperfectum: afformatywy lm",
+   "-ūn (m. III, II), -ān (ż. III)"
+  ],
+  [
+   "imperativ",
+   "afformatywy imperfectum bez nun: -ū (lm), -ī (lp ż.)"
+  ]
+ ]
+}

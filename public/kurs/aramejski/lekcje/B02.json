@@ -1,0 +1,539 @@
+{
+ "id": "B02",
+ "par": "§§ 29–35",
+ "tytul": "Tematy czasownika: nazwy, tworzenie, znaczenie, odmiana",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 29–35, s. 30–36",
+ "strony": [
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "29. Forma podstawowa i nazywanie tematów czasownika"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Biblijny aramejski nie zna czasowników czteroradykalnych i dąży do tego, by także czasowniki tylko dwuradykalne w wielu formach sztucznymi środkami podnieść do trzech rdzennych spółgłosek i tak sprowadzić je do zwykłego poziomu. Dla wszystkich czasowników formą podstawową jest <b>3. os. lp rodzaju męskiego tematu prostego</b>. Dlatego w gramatyce i słowniku podaje się je w tej formie; tylko czasowniki „wklęsłe”, średniosamogłoskowe, zapisuje się z ו lub י spoczynkowym między dwiema rdzennymi spółgłoskami.",
+   "s": 50
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Do nazywania różnych tematów, które wywodzą się od czasownika, czyli od tematu prostego, używa się formy, jaką czasownik <h>פְּעַל</h> miałby w danym temacie. Jako paradygmat poleca się jednak używać czasownika <h>כְּתַב</h>, ponieważ jego rdzenne spółgłoski pozwalają wszędzie oznaczyć aspirację lub jej brak.",
+   "s": 50
+  },
+  {
+   "t": "uwaga",
+   "x": "Czasownik <h>פְּעַל</h> nie występuje w biblijnym aramejskim; mimo to zwyczajowo nazywa się od niego poszczególne tematy czasownikowe. Ten sposób oznaczania został przejęty od gramatyków hebrajskich, którzy używali czasownika <h>פָּעַל</h> „czynić” jako paradygmatu.",
+   "s": 50
+  },
+  {
+   "t": "nagl",
+   "x": "30. Tematy wewnętrznego i zewnętrznego tworzenia"
+  },
+  {
+   "t": "p",
+   "x": "Różne tematy dzielą się na dwie klasy: tematy <b>tworzenia wewnętrznego</b> i tematy <b>tworzenia zewnętrznego</b>.",
+   "s": 50
+  },
+  {
+   "t": "p",
+   "x": "<b>a. Tematy tworzenia wewnętrznego</b>:",
+   "s": 50
+  },
+  {
+   "t": "p",
+   "x": "<b>I. Temat prosty</b> (<i>Pe'al</i>). W aramejskim występuje w trzech formach: jako <i>Pĕ'al</i> (<h>כְּתַב</h> „pisać”), <i>Pĕ'el</i> (<h>קְרֵב</h> „zbliżać się”) i <i>Pĕ'il</i> (<h>סְגִד</h> „padać na ziemię”).",
+   "s": 51
+  },
+  {
+   "t": "p",
+   "x": "<b>II. Tematy wzmocnione:</b> a) zwykła forma powstaje przez wzmocnienie drugiej rdzennej spółgłoski i brzmi <i>Pa''il</i> albo <i>Pa''el</i> (<h>קַטֵּל</h> i <h>קַטִּל</h>); b) przy czasownikach średniosamogłoskowych powtarza się trzecia rdzenna spółgłoska; powstaje wtedy temat <i>Pa'lel</i>, zachowany tylko w imiesłowie <h>מְרוֹמֵם</h>; c) zamiast wzmocnienia drugiej rdzennej nastąpiło w pierwszej sylabie wydłużenie samogłoski: powstały tak temat <i>Pō'al</i> daje się wykazać tylko w jednym imiesłowie <h>מְסוֹבְלִין</h> (Ezr 6,3).",
+   "s": 51
+  },
+  {
+   "t": "p",
+   "x": "<b>b. Tematy tworzenia zewnętrznego</b> dzielą się na tematy <b>kauzatywne</b> i <b>zwrotne</b>.",
+   "s": 51
+  },
+  {
+   "t": "p",
+   "x": "<b>A. Tematy kauzatywne</b> powstają przez dodanie przedrostka ה (raz napisane א) albo שׁ.",
+   "s": 51
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. Przez przedrostek ה powstają: a) czynny temat kauzatywny <i>Haph'el</i> <h>הַנְפֵּק</h> („wyniósł”) oraz b) bierny temat kauzatywny <i>Hoph'al</i> <h>הָנְחַת</h> („został zrzucony”).",
+    "2. Przez przedrostek <h>שׁ</h> powstaje temat kauzatywny <i>Šaph'el</i>, por. liczbę mnogą perfectum <h>שַׁכְלִלוּ</h> („dokończyli”)."
+   ],
+   "s": 51
+  },
+  {
+   "t": "p",
+   "x": "<b>B. Tematy zwrotne</b> powstają przez dodanie sylaby <h>הִתְ</h> do pozostałych tematów:",
+   "s": 51
+  },
+  {
+   "t": "lista",
+   "x": [
+    "a) <i>Hithpe'el</i> — zwrotny od <i>Pe'al</i>; por. 3. os. lm perfectum <h>הִתְרְחִצוּ</h> („zaufali”).",
+    "b) <i>Hithpa''al</i> — zwrotny wzmocniony do <i>Pa''el</i>; por. 3. os. lm perfectum <h>הִתְנַדְּבוּ</h> („okazali ochotę”).",
+    "c) <i>Hithpa'lel</i> — zwrotny wzmocniony do <i>Pa'lel</i>; por. 2. os. lp rodzaju męskiego perfectum <h>הִתְרוֹמַמְתָּ</h> („wyniosłeś się”).",
+    "d) <i>Hithpō'al</i> (resp. <i>Ethpō'al</i>) — zwrotny od <i>Pō'al</i>; por. <h>אֶשְׁתּוֹמַם</h> (Dan 4,16, z א zamiast oczekiwanego ה) = „osłupiał z przerażenia”.",
+    "e) <i>Hištaph'al</i> — zwrotny kauzatywny do <i>Šaph'el</i>; por. 3. os. lm imperfectum <h>יִשְׁתַּכְלְלוּן</h> („zostaną dokończone”). O przestawce ת i שׁ zob. § 11."
+   ],
+   "s": 52
+  },
+  {
+   "t": "uwaga",
+   "x": "1. Temat zwrotny kauzatywny do <i>Haph'el</i>, który przy asymilacji wstecznej ה do ת brzmiałby <i>Hittaph'al</i> resp. <i>'Ittaph'al</i>, nie jest w biblijnym aramejskim poświadczony, chyba że niektóre formy czasowników średniosamogłoskowych da się wyjaśnić jako <i>Hittaph'al</i> (zob. § 61). Brak ten tym mniej dziwi, że właśnie od <i>Haph'el</i> zachował się wyraźnie strona bierna i dlatego nie odczuwa się braku tematu zwrotnego, który zastępuje stronę bierną.",
+   "s": 52
+  },
+  {
+   "t": "uwaga",
+   "x": "2. Temat kauzatywny tworzony przez שׁ nazywa się <i>Šaph'el</i>, a nie <i>Šaph'il</i>, mimo że formy liczby mnogiej, jedyne poświadczone, mają <i>i</i>; to samo jednak dotyczy <i>Haph'el</i>, gdzie liczba mnoga ma <i>i</i>, a liczba pojedyncza <i>e</i> (por. <h>הַנְפֵּק</h> i liczba mnoga <h>הַנְפִּקוּ</h>).",
+   "s": 52
+  },
+  {
+   "t": "uwaga",
+   "x": "3. Występujący tylko sporadycznie <i>Pō'al</i> zaliczono tu do tematów wzmocnionych, tak samo jak należący do niego <i>Hithpō'al</i>, mimo że zwykle wyróżnia się go jako osobny temat celowy. Uzasadnieniem tego ujęcia jest to, że temat celowy oznacza tylko szczególny odcień wzmocnienia znaczenia czasownika tematu prostego.",
+   "s": 53
+  },
+  {
+   "t": "nagl",
+   "x": "31. Znaczenie tematów"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Tematy wzmocnione oznaczają intensywniejsze wykonywanie czynności wyrażonej przez czasownik prosty, względnie intensywne zajmowanie się tym, co wiąże się z pojęciem wyrażonym przez słowo bazowe. Stąd wyjaśnia się ich znaczenie kauzatywne, iteratywne, deklaratywne i denominatywne. Np. <h>בַּטֵּל</h> „powstrzymywać, odwodzić” od <h>בְּטֵל</h> „przestać”; <h>קַטֵּל</h> „zabijać wielu”; <h>רבי</h> „czynić wielkim, uznawać za wielkiego i przez to czynić, wywyższać”; <h>מַלֵּל</h> „mówić” (prawdopodobnie denominatywne od <h>מִלָּה</h>); por. też <h>חַטָּאָה</h> (bezokolicznik) „oczyszczać z grzechu”.",
+   "s": 53
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Tematy kauzatywne oznaczają wywoływanie czynności lub stanu czasownika prostego, i to wywoływanie może dokonywać się na samym podmiocie albo na obcym dopełnieniu. Wewnętrznie przechodnie są np. <h>הֵימִן</h> = „okazywać stałość, okazywać zaufanie”; <h>הִצְלַח</h> „doznawać pomyślności, powodzić się”; zewnętrznie przechodnie natomiast: <h>הוֹתֵב</h> „kazać mieszkać”; <h>הוֹדַע</h> „dać znać”; <h>הוֹבֵד</h> „zniszczyć, wytracić” itd.",
+   "s": 53
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Tematy zwrotne mają pierwotnie znaczenie zwrotne, które jednak często przeszło w znaczenie właściwie bierne. Tak te tematy często zastępują stronę bierną tych tematów tworzenia wewnętrznego, do których należą. Por. <h>עֲבַד</h> „czynić” z <h>הִתְעֲבַד</h> „być wykonanym”; <h>עֲרַב</h> „mieszać” z <h>הִתְעָרַב</h> „mieszać się, być zmieszanym”; <h>שַׁכְלֵל</h> „kończyć” z <h>הִשְׁתַּכְלֵל</h> „być ukończonym”.",
+   "s": 53
+  },
+  {
+   "t": "nagl",
+   "x": "32. Szczególne cechy czasownika"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Od <i>Pe'al</i> aramejski może tworzyć stronę bierną, która we wszystkich czasownikach z wyjątkiem czasowników ל״א, czyli z א jako trzecią rdzenną zgadza się z imiesłowem biernym i dla istniejących form przyjęła wszędzie czasownikowe końcówki fleksyjne. To tzw. <i>Pe'il</i>, por. <h>קְרִי</h>, <h>יְהִיב</h> (podczas gdy imiesłów bierny od ostatniego czasownika brzmiał <h>קְרָא</h>).",
+   "s": 54
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Aramejski ma tylko <b>jeden bezokolicznik</b>, który jednak zmienia swoją formę we wszystkich tematach pochodnych, gdy po nim następuje podporządkowany mu rzeczownik. Wszystkie tematy niezwrotne mają <b>dwa imiesłowy</b>: jeden dla strony czynnej i jeden dla biernej. Z <i>jussivu</i> zachowało się tylko kilka śladów, które pokazują, że różnił się od zwykłego imperfectum odpadnięciem <i>nun</i> w 3. os. lm rodzaju męskiego (por. § 52a i § 64l). Natomiast aramejski prawie wszędzie przed przyrostkiem zachował formy <i>imperfectum energicum</i> (wyjątki zob. § 52a).",
+   "s": 54
+  },
+  {
+   "t": "nagl",
+   "x": "33. Przegląd systemu tematów czasownika"
+  },
+  {
+   "t": "p",
+   "x": "Dla przeglądu całego systemu tematów czasownika, ich sposobu tworzenia i przynależności poszczególnych tematów do siebie służy tabela na następnej stronie oryginału.",
+   "s": 54
+  },
+  {
+   "t": "skan",
+   "x": "Tabela tematów czasownika (s. 35 oryginału) jest wydrukowana pionowo i została zostawiona w skanie. Układ: temat prosty (Pĕ'al, Hithpĕ'el); tematy wzmocnione (Pa''il, Pa'lel, Pō'al i ich zwrotne Hithpa''al, Hithpa'lel, Hithpō'al); kauzatywne (Haph'el, Hoph'al, Šaph'el) i ich zwrotne (Hittaph'al, Hištaph'al).",
+   "s": 55
+  },
+  {
+   "t": "nagl",
+   "x": "34. Odmiana tematów czasownika"
+  },
+  {
+   "t": "p",
+   "x": "Odmiana tematów czasownika zmienia ich formę zależnie od osoby lub osób, które wykonują czynność wyrażoną przez temat czasownika albo mają wyrażoną przez niego cechę, i zależnie od tego, czy czynność jest dokonana, a stan stał się, czy czynność jest jeszcze niedokonana, a stan dopiero się staje.",
+   "s": 55
+  },
+  {
+   "t": "p",
+   "x": "Zgodnie z tym formy czasownikowe różnią się według osoby, rodzaju, liczby podmiotu i według stadium czynności (<b>perfectum</b> albo <b>imperfectum</b>). Poza tym odmiana tworzy jeszcze osobne formy, by <b>rozkazywać</b> (<i>imperativus</i>), by wyrazić, że czynność dłuższy lub krótszy czas jest przez kogoś wykonywana albo że stan komuś przysługuje (<i>participium</i>), albo by oznaczyć czynność jako taką lub stan jako taki (<i>infinitivus</i>).",
+   "s": 56
+  },
+  {
+   "t": "uwaga",
+   "x": "Nazw perfectum i imperfectum nie należy rozumieć w ich konwencjonalnym znaczeniu, lecz według ich etymologii. Trzeba przy tym pamiętać, że aramejski nie uwzględnia podziału czasu przy formach perfectum i imperfectum. Perfectum może oznaczać czynność dokonaną w przeszłości, teraźniejszości lub przyszłości, tak jak imperfectum może odnosić się do przeszłości, teraźniejszości i przyszłości.",
+   "s": 56
+  },
+  {
+   "t": "nagl",
+   "x": "35. Oznaczanie podmiotu"
+  },
+  {
+   "t": "p",
+   "x": "Oznaczenie podmiotu według osoby, rodzaju i liczby dokonuje się w perfectum przez dodanie elementów fleksyjnych na końcu tematu, w imperfectum przez dodanie takich elementów z przodu i z tyłu. Por. Tablicę paradygmatów I. O łączeniu czasownika z przyrostkami zaimkowymi zob. §§ 50–54.",
+   "s": 56
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Co jest formą podstawową czasownika aramejskiego?",
+   "opcje": [
+    "3. os. lp rodzaju męskiego tematu prostego",
+    "bezokolicznik",
+    "2. os. lp rozkazującego",
+    "imiesłów czynny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakim paradygmatem posługuje się Marti przy nazywaniu tematów?",
+   "opcje": [
+    "<h>כְּתַב</h> (nazywanie według <h>פְּעַל</h>)",
+    "<h>פָּעַל</h> (tylko)",
+    "<h>הָיָה</h>",
+    "<h>אֲמַר</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy czasownik <h>פְּעַל</h> występuje w biblijnym aramejskim?",
+   "opcje": [
+    "nie",
+    "tak, w Danielu",
+    "tak, w Ezdraszu",
+    "tylko w imiesłowie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Na jakie dwie klasy dzielą się tematy czasownika?",
+   "opcje": [
+    "tworzenia wewnętrznego i zewnętrznego",
+    "czynne i bierne",
+    "silne i słabe",
+    "proste i złożone"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Ile form ma temat prosty?",
+   "opcje": [
+    "trzy (Pe'al, Pe'el, Pe'il)",
+    "jedną",
+    "dwie",
+    "pięć"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak powstaje zwykły temat wzmocniony (Pa''el)?",
+   "opcje": [
+    "przez wzmocnienie drugiej rdzennej",
+    "przez przedrostek ה",
+    "przez przedrostek הת",
+    "przez wydłużenie trzeciej rdzennej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak powstaje temat Haph'el?",
+   "opcje": [
+    "przez przedrostek ה",
+    "przez przedrostek שׁ",
+    "przez wzmocnienie drugiej rdzennej",
+    "przez przedrostek הת"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki przedrostek tworzy temat Šaph'el?",
+   "opcje": [
+    "<h>שׁ</h>",
+    "<h>ה</h>",
+    "<h>הת</h>",
+    "<h>א</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest Hoph'al?",
+   "opcje": [
+    "bierny temat kauzatywny",
+    "czynny temat kauzatywny",
+    "temat zwrotny",
+    "temat wzmocniony"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest Hithpe'el?",
+   "opcje": [
+    "zwrotny od Pe'al",
+    "kauzatywny",
+    "wzmocniony",
+    "bierny kauzatywny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak powstają tematy zwrotne?",
+   "opcje": [
+    "przez dodanie sylaby <h>הִתְ</h>",
+    "przez przedrostek <h>שׁ</h>",
+    "przez wzmocnienie",
+    "przez wydłużenie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które tematy są poświadczone tylko w pojedynczym imiesłowie?",
+   "opcje": [
+    "Pa'lel i Pō'al",
+    "Pe'al i Pa''el",
+    "Haph'el i Hoph'al",
+    "wszystkie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co mogą oznaczać tematy wzmocnione?",
+   "opcje": [
+    "intensywniejsze wykonywanie czynności; także kauzatyw, iteratyw, deklaratyw, denominatyw",
+    "tylko stronę bierną",
+    "tylko zwrot",
+    "tylko przeszłość"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznaczają tematy kauzatywne?",
+   "opcje": [
+    "wywoływanie czynności lub stanu czasownika prostego",
+    "zwrotność",
+    "tylko intensywność",
+    "stronę bierną tematu prostego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co pierwotnie oznaczają tematy zwrotne?",
+   "opcje": [
+    "znaczenie zwrotne, często przechodzące w bierne",
+    "tylko stronę czynną",
+    "kauzatyw",
+    "intensywność"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co to jest Pe'il?",
+   "opcje": [
+    "strona bierna tematu prostego (zgodna z imiesłowem biernym)",
+    "temat zwrotny",
+    "temat kauzatywny",
+    "forma bezokolicznika"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Ile bezokoliczników ma aramejski?",
+   "opcje": [
+    "jeden",
+    "dwa",
+    "trzy",
+    "żadnego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Ile imiesłowów mają tematy niezwrotne?",
+   "opcje": [
+    "dwa (czynny i bierny)",
+    "jeden",
+    "trzy",
+    "żadnego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co zachowało się z jussivu?",
+   "opcje": [
+    "tylko nieliczne ślady (odpadnięcie nun w 3. os. lm m.)",
+    "wszystkie formy",
+    "nic",
+    "tylko liczba pojedyncza"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznaczają nazwy perfectum i imperfectum według Martiego?",
+   "opcje": [
+    "wskazują stadium czynności (dokonana/niedokonana), a nie czas",
+    "przeszłość i przyszłość",
+    "stronę czynną i bierną",
+    "liczbę pojedynczą i mnogą"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak oznacza się podmiot w perfectum?",
+   "opcje": [
+    "przez elementy na końcu tematu",
+    "przez elementy na początku",
+    "przez elementy z przodu i z tyłu",
+    "przez partykułę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak oznacza się podmiot w imperfectum?",
+   "opcje": [
+    "przez elementy z przodu i z tyłu",
+    "tylko na końcu",
+    "tylko na początku",
+    "przez zmianę samogłoski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj temat do opisu.",
+   "pary": [
+    [
+     "Pe'al",
+     "temat prosty"
+    ],
+    [
+     "Pa''el",
+     "wzmocniony przez podwojenie drugiej rdzennej"
+    ],
+    [
+     "Haph'el",
+     "czynny kauzatywny z ה"
+    ],
+    [
+     "Hoph'al",
+     "bierny kauzatywny"
+    ],
+    [
+     "Šaph'el",
+     "kauzatywny z שׁ"
+    ],
+    [
+     "Hithpe'el",
+     "zwrotny od Pe'al"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do tematu.",
+   "pary": [
+    [
+     "<h>כְּתַב</h>",
+     "Pe'al"
+    ],
+    [
+     "<h>קְרֵב</h>",
+     "Pe'el"
+    ],
+    [
+     "<h>סְגִד</h>",
+     "Pe'il"
+    ],
+    [
+     "<h>הַנְפֵּק</h>",
+     "Haph'el"
+    ],
+    [
+     "<h>הָנְחַת</h>",
+     "Hoph'al"
+    ],
+    [
+     "<h>שַׁכְלִלוּ</h>",
+     "Šaph'el"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Wpisz nazwę (łacińską) strony czasownika, którą aramejski tworzy od Pe'al i która jest zgodna z imiesłowem biernym: jak nazywa się ten temat? (np. „Pe'il”)",
+   "odp": [
+    "Pe'il",
+    "Peil",
+    "Pe’il",
+    "Pĕ'il",
+    "Peʿil",
+    "Peʿîl"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "Pe'al / Pe'el / Pe'il",
+   "temat prosty (3 formy): <h>כְּתַב</h>, <h>קְרֵב</h>, <h>סְגִד</h>"
+  ],
+  [
+   "Pa''el",
+   "temat wzmocniony (podwojenie 2. rdzennej)"
+  ],
+  [
+   "Haph'el / Hoph'al",
+   "kauzatyw czynny / bierny (przedrostek ה)"
+  ],
+  [
+   "Šaph'el",
+   "kauzatyw z przedrostkiem שׁ"
+  ],
+  [
+   "Hithpe'el, Hithpa''al, Hithpa'lel, Hithpō'al",
+   "tematy zwrotne (הִתְ-)"
+  ],
+  [
+   "Hištaph'al",
+   "zwrotny kauzatywny do Šaph'el"
+  ],
+  [
+   "perfectum / imperfectum",
+   "czynność dokonana / niedokonana — nie czas"
+  ],
+  [
+   "jussivus",
+   "tylko ślady; odpada nun w 3. os. lm m."
+  ]
+ ]
+}

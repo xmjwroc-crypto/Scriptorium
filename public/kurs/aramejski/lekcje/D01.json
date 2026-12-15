@@ -1,0 +1,375 @@
+{
+ "id": "D01",
+ "par": "§§ 55–58",
+ "tytul": "Czasowniki z gardłowymi i ר; klasy czasowników słabych; פ״נ",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 55–58, s. 51–54",
+ "strony": [
+  71,
+  72,
+  73,
+  74
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "55. Czasowniki z gardłowymi i ר"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Czasowniki, które mają wśród rdzennych spółgłosek gardłową albo <i>rēš</i> (ר), należą do czasowników mocnych. Większość osobliwości ich fleksji jest zrozumiała z § 18f. Dlatego wymienione zostaną tylko formy rzucające się w oczy, których zrozumienie nie nasuwa się od razu.",
+   "s": 71
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> W 3. os. lp ż. perfectum czasowników z ר na trzecim miejscu wypadło <i>a</i> końcówki <i>at</i>; z <i>-ret</i> powstało wtedy <i>eret</i>. Tak od <h>אֲמַר</h> Pe'al ma formę żeńską <h>אֲמֶרֶת</h> (Dan 5,10), a od <h>גְּזַר</h> w Hithpe'el <h>הִתְגְּזֶרֶת</h> (Dan 2,34.45).",
+   "s": 72
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Ponieważ imperfectum Haph'el czasownika <h>חסן</h> tworzy się z <i>a</i> (<h>יַחְסְנוּן</h>), a aramejski nie zna dla przedrostka Haph'el odmiennej samogłoski w perfectum i imperfectum, w formie perfectum z segol <h>הֶחֱסִנוּ</h> można widzieć prawdopodobnie hebraizm.",
+   "s": 72
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Szczególnej wzmianki wymagają jeszcze formy czasownika <h>שׁכח</h>. Gdyby bezokolicznik nie brzmiał <h>לְהַשְׁכָּחָה</h> (Dan 6,5), można by pokusić się o wyjaśnienie tych form jako Pe'al mimo przedrostka ה. Bezokolicznik temu jednak przeczy; mamy więc do czynienia z tematem sprawczym i zwrotnym od Pe'al. Formy są następujące:",
+   "s": 72
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Temat i forma",
+    "Hebrajski zapis"
+   ],
+   "w": [
+    [
+     "Haph'el perf. 1 lp",
+     "<h>הַשְׁכַּחַת</h>"
+    ],
+    [
+     "Haph'el perf. 3 lm m.",
+     "<h>הַשְׁכַּחוּ</h>"
+    ],
+    [
+     "Haph'el perf. 1 lm",
+     "<h>הַשְׁכַּחְנָא</h>"
+    ],
+    [
+     "Haph'el imperf. 2 lp m.",
+     "<h>תְּהַשְׁכַּח</h>"
+    ],
+    [
+     "Haph'el imperf. 1 lm",
+     "<h>נְהַשְׁכַּח</h>"
+    ],
+    [
+     "Haph'el bezokolicznik",
+     "<h>הַשְׁכָּחָה</h>"
+    ],
+    [
+     "Hithpe'el perf. 3 lp m. („został znaleziony”)",
+     "<h>הִשְׁתְּכַח</h>"
+    ],
+    [
+     "Hithpe'el perf. 3 lp ż.",
+     "<h>הִשְׁתְּכַחַת</h>"
+    ],
+    [
+     "Hithpe'el perf. 2 lp m. (Dan 5,27)",
+     "<h>השתכחת</h>"
+    ]
+   ],
+   "opis": "Formy czasownika שכח (§ 55d). Por. też Tablica paradygmatów IV.",
+   "s": 72
+  },
+  {
+   "t": "nagl",
+   "x": "56. Czasowniki słabe"
+  },
+  {
+   "t": "p",
+   "x": "Czasowniki słabe to takie, które mają wśród trzech rdzennych jedną lub więcej spółgłosek zbyt słabych, by utrzymać się w pewnych formach. Dzielą się na trzy klasy:",
+   "s": 73
+  },
+  {
+   "t": "lista",
+   "x": [
+    "I. czasowniki ze słabą rdzenną na pierwszym miejscu;",
+    "II. czasowniki ze słabą rdzenną na drugim miejscu;",
+    "III. czasowniki ze słabą rdzenną na trzecim miejscu."
+   ],
+   "s": 73
+  },
+  {
+   "t": "p",
+   "x": "Czasowniki, które mają słabe rdzenne na 1. i 3. albo na 2. i 3. miejscu, łączą osobliwości odpowiednich klas czasowników pojedynczo słabych. Jako <b>klasę IV</b> należy natomiast traktować czasowniki z jednakową drugą i trzecią rdzenną, tzw. czasowniki ע״ע.",
+   "s": 73
+  },
+  {
+   "t": "nagl",
+   "x": "57. Klasa I: czasowniki ze słabą spółgłoską początkową"
+  },
+  {
+   "t": "p",
+   "x": "W grę wchodzą: czasowniki פ״נ, które stoją najbliżej czasownika mocnego, dalej czasowniki פ״ו i פ״י oraz wreszcie czasowniki פ״א. Por. Tablica paradygmatów V.",
+   "s": 73
+  },
+  {
+   "t": "nagl",
+   "x": "58. Czasowniki פ״נ"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Słabość pierwszej rdzennej <i>nun</i> przejawia się najpierw w tym, że w imperativie Pe'al wypada ona całkowicie. Ponieważ miałaby stać bez samogłoski, jest zbyt słaba, by utrzymać się w trybie rozkazującym, który już ze względu na swoje znaczenie i charakter dąży do zwięzłości. Tak imperativ od <h>נשׂא</h> („unieść”) brzmi <h>שֵׂא</h>, a od <h>נפק</h> („wyjść”) — <h>פקו</h> (zapis bez samogłosek).",
+   "s": 73
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Po drugie <i>nun</i> asymiluje się do następnej rdzennej, gdy ma tylko szewę spoczywającą, tzn. gdy miałaby stać na końcu sylaby zamkniętej (§ 12b). Dzieje się tak:",
+   "s": 74
+  },
+  {
+   "t": "lista",
+   "x": [
+    "w imperfectum Pe'al, np. <h>יִפֵּל</h>, <h>תִּפְּלוּן</h> za <i>jinpel</i>, <i>tinpelūn</i> (por. też <h>יִתְּנִנַּהּ</h> za <i>jintĕninnah</i>);",
+    "w Haph'el: w imperfectum, imperativie, bezokoliczniku i imiesłowie, np. imperfectum <h>תַּחֵת</h> za <i>tanchet</i>; imperativ <h>אַתְרוּ</h> za <i>'antarū</i>; bezokolicznik <h>לְהַצָּלָה</h> za <i>lĕhansālā</i>; imiesłowy <h>מַצֵּל</h> i <h>מְהַחֲתִין</h> za <i>manṣil</i> i <i>mĕhanchăṯīn</i>."
+   ],
+   "s": 74
+  },
+  {
+   "t": "uwaga",
+   "x": "Uwaga. W imperativie Haph'el czasownika <h>נחת</h> wypadło nawet samo <i>nun</i>, tak że forma brzmi <h>אחת</h> (za <i>'anchet</i>, zapis bez samogłosek; por. § 15f).",
+   "s": 74
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Wyjątek stanowią wszystkie pozostałe, niewymienione formy czasowników פ״נ, mianowicie Haph'el od <h>נזק</h> i od <h>נפק</h> (np. <h>הַנְפֵּקוּ</h>), Hoph'al od <h>נחת</h> (<h>הָנְחַת</h>) oraz wszystkie formy czasownika <h>נתן</h> („dać”), które nie są połączone z przyrostkiem zaimkowym: np. <h>יִנְתֵּן</h>, <h>תִּנְתֵּן</h>, <h>יִנְתְּנוּן</h>, bezokolicznik <h>לְמִנְתַּן</h>. Przed przyrostkiem <i>nun</i> się asymiluje (<h>יִתְּנִנַּהּ</h>).",
+   "s": 74
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Do jakiej grupy czasowników należą czasowniki z gardłowymi i ר?",
+   "opcje": [
+    "do czasowników mocnych",
+    "do czasowników słabych klasy I",
+    "do czasowników słabych klasy III",
+    "do czasowników ע״ע"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co się dzieje z końcówką żeńską at w 3. os. lp ż. perfectum czasowników z ר na trzecim miejscu?",
+   "opcje": [
+    "z -ret powstaje eret",
+    "wypada całe",
+    "zostaje at bez zmian",
+    "przechodzi w ā"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi 3. os. lp ż. perfectum Pe'al od אֲמַר (Dan 5,10)?",
+   "opcje": [
+    "<h>אֲמֶרֶת</h>",
+    "<h>אֲמָרַת</h>",
+    "<h>אָמְרָה</h>",
+    "<h>אֲמַרַת</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi bezokolicznik Haph'el od שׁכח (Dan 6,5)?",
+   "opcje": [
+    "<h>לְהַשְׁכָּחָה</h>",
+    "<h>לְמִשְׁכַּח</h>",
+    "<h>הִשְׁתְּכַח</h>",
+    "<h>לְהַכְתָּבָה</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>הִשְׁתְּכַח</h>?",
+   "opcje": [
+    "został znaleziony",
+    "znalazł",
+    "znajdzie",
+    "szukaj"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Na jakie trzy klasy dzielą się czasowniki słabe?",
+   "opcje": [
+    "słaba rdzenna na 1., 2. albo 3. miejscu",
+    "perfectum, imperfectum, imperativ",
+    "Pe'al, Pa''il, Haph'el",
+    "z gardłową, ר lub א"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co to są czasowniki ע״ע?",
+   "opcje": [
+    "czasowniki z jednakową drugą i trzecią rdzenną (klasa IV)",
+    "czasowniki z gardłową",
+    "czasowniki z א na końcu",
+    "czasowniki z ו w środku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który czasownik jest typowym przedstawicielem czasowników פ״נ?",
+   "opcje": [
+    "<h>נפק</h>",
+    "<h>קום</h>",
+    "<h>בנה</h>",
+    "<h>אמר</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z nun w imperativie Pe'al czasowników פ״נ?",
+   "opcje": [
+    "wypada całkowicie",
+    "asymiluje się do następnej rdzennej",
+    "staje się jod",
+    "przechodzi w ל"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi imperativ Pe'al od נשׂא („unieść”)?",
+   "opcje": [
+    "<h>שֵׂא</h>",
+    "<h>נְשָׂא</h>",
+    "<h>יִשָּׂא</h>",
+    "<h>מִשָּׂא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z nun w imperfectum Pe'al, gdy miałoby stać w sylabie zamkniętej bez samogłoski?",
+   "opcje": [
+    "asymiluje się do następnej rdzennej",
+    "wypada bez śladu",
+    "zostaje i dostaje samogłoskę",
+    "zmienia się w ה"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Która forma jest imperfectum Pe'al od נפל (z asymilacją nun)?",
+   "opcje": [
+    "<h>יִפֵּל</h>",
+    "<h>יִנְפֵּל</h>",
+    "<h>יִנְפְּלוּ</h>",
+    "<h>נִפֵּל</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W którym temacie czasownik נתן zachowuje nun (poza przyrostkami)?",
+   "opcje": [
+    "we wszystkich formach bez przyrostka zaimkowego",
+    "tylko w perfectum",
+    "nigdy",
+    "tylko w imiesłowie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z nun czasownika נתן przed przyrostkiem zaimkowym?",
+   "opcje": [
+    "asymiluje się (np. <h>יִתְּנִנַּהּ</h>)",
+    "zostaje bez zmian",
+    "wypada",
+    "zmienia się w ל"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do opisu.",
+   "pary": [
+    [
+     "<h>שֵׂא</h>",
+     "imperativ Pe'al od נשׂא"
+    ],
+    [
+     "<h>אַתְרוּ</h>",
+     "imperativ Haph'el pl. od נתר"
+    ],
+    [
+     "<h>לְהַצָּלָה</h>",
+     "bezokolicznik Haph'el od נצל"
+    ],
+    [
+     "<h>יִנְתֵּן</h>",
+     "imperfectum od נתן bez przyrostka"
+    ],
+    [
+     "<h>הִשְׁתְּכַח</h>",
+     "Hithpe'el od שכח"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jaki jest numer klasy czasowników ע״ע (cyframi arabskimi)?",
+   "odp": [
+    "4",
+    "IV",
+    "iv"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "czasowniki z gardłowymi i ר",
+   "należą do czasowników mocnych (§ 18f)"
+  ],
+  [
+   "3 lp ż. perf. od czasownika z ר",
+   "<h>אֲמֶרֶת</h> — z -ret powstaje -eret"
+  ],
+  [
+   "trzy klasy czasowników słabych",
+   "I — słaba 1. rdzenna; II — słaba 2.; III — słaba 3.; IV — ע״ע"
+  ],
+  [
+   "imperativ פ״נ Pe'al",
+   "nun wypada: <h>שֵׂא</h>"
+  ],
+  [
+   "פ״נ w imperfectum Pe'al",
+   "nun asymiluje się: <h>יִפֵּל</h>"
+  ],
+  [
+   "Haph'el פ״נ",
+   "nun asymiluje się: <h>תַּחֵת</h>, <h>אַתְרוּ</h>, <h>לְהַצָּלָה</h>"
+  ],
+  [
+   "נתן",
+   "bez przyrostka zachowuje nun: <h>יִנְתֵּן</h>; z przyrostkiem: <h>יִתְּנִנַּהּ</h>"
+  ]
+ ]
+}

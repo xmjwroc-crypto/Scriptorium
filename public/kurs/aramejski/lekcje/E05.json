@@ -1,0 +1,439 @@
+{
+ "id": "E05",
+ "par": "§§ 76–79",
+ "tytul": "Rzeczowniki o osobliwej fleksji; rzeczowniki najkrótsze i jednosamogłoskowe",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 76–79, s. 82–85",
+ "strony": [
+  102,
+  103,
+  104,
+  105
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "76. Rzeczowniki o osobliwej fleksji"
+  },
+  {
+   "t": "p",
+   "x": "Osobliwą fleksję mają następujące rzeczowniki:",
+   "s": 102
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> <h>אַב</h> „ojciec” tworzy liczbę mnogą przez powiększenie o ה i przyjęcie końcówki żeńskiej. Wyraz zachował się w naszych tekstach tylko w formach z przyrostkami: <h>אֲבוּהִי</h> „jego ojciec”, <h>אֲבוּךְ</h> „twój ojciec”, <h>אֲבִי</h> „mój ojciec”, <h>אֲבָהָתָךְ</h> „twoi ojcowie”, <h>אֲבָהָתִי</h> „moi ojcowie” i <h>אֲבָהָתָנָא</h> „nasi ojcowie”.",
+   "s": 102
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> <h>אָח</h> „brat” występuje tylko w formie <h>אֲחָיִךְ</h> „twoi rodacy” (z podwojeniem ח).",
+   "s": 103
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> <h>בַּיִת</h> „dom” w liczbie pojedynczej jest regularne: konstrukt <h>בֵּית</h>, stan absolutny <h>בַּיִת</h>, stan określony <h>בַּיְתָא</h>, z przyrostkiem <h>בַּיְתֵהּ</h>, ale także <h>בֵּיתִי</h> (jeśli nie jest to hebraizm, to prawdopodobnie wpływ <i>i</i>; tradycja nie jest jednak jednolita: Baer–Delitzsch czyta <h>בַּיְתִי</h> w Dan 4,1). Osobliwa liczba mnoga z <h>־ֶ</h> występuje w <h>בָּתֵּיכוֹן</h> (<i>bātēkhōn</i>) „wasze domy”.",
+   "s": 103
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> <h>בַּר</h> „syn”: konstrukt <h>בַּר</h>, z przyrostkiem <h>בְּרֵהּ</h>; liczba mnoga: konstrukt <h>בְּנֵי</h>, z przyrostkiem <h>בְּנוֹהִי</h>.",
+   "s": 103
+  },
+  {
+   "t": "p",
+   "x": "<b>e.</b> <h>יָד</h> „ręka”: konstrukt <h>יַד</h>, stan określony <h>יְדָא</h>, z przyrostkami <h>יְדֵהּ</h>, <h>יְדָךְ</h>, <h>יְדְהוֹן</h> (Ezr 5,8); liczba podwójna: <h>יְדַיִן</h>, z przyrostkiem <h>יְדַי</h>.",
+   "s": 103
+  },
+  {
+   "t": "p",
+   "x": "<b>f.</b> <h>פֻּם</h> „usta” (<i>u</i> wskutek wpływu <i>mem</i>, por. <h>שֻׁם</h>): konstrukt <h>פֻּם</h>.",
+   "s": 103
+  },
+  {
+   "t": "p",
+   "x": "<b>g.</b> <h>רֵאשׁ</h> „głowa”: konstrukt <h>רֵאשׁ</h> (powstałe z <i>rajš</i>), stan określony <h>רֵאשָׁא</h>, z przyrostkami <h>רֵאשֵׁהּ</h>, <h>רֵאשָׁךְ</h>, <h>רֵאשִׁי</h>; liczba mnoga stanu absolutnego <h>רֵאשִׁין</h> (zob. skan).",
+   "s": 103
+  },
+  {
+   "t": "p",
+   "x": "<b>h.</b> <h>שֻׁם</h> „imię” (w odniesieniu do <i>u</i> zob. przy <h>פֻּם</h>): konstrukt <h>שֻׁם</h>, z przyrostkiem <h>שְׁמֵהּ</h>; liczba mnoga (powiększona o ה, por. <h>אַב</h>) w konstrukcie <h>שְׁמָהָת</h>, z przyrostkiem <h>שְׁמָהָתְהוֹן</h>.",
+   "s": 103
+  },
+  {
+   "t": "p",
+   "x": "<b>i.</b> <h>שְׁמַיָּא</h> „niebo” występuje tylko w tej formie stanu określonego; nie jest to raczej liczba mnoga stanu określonego, bo od <i>šamaj</i> należałoby oczekiwać końcówki <i>ājē</i>. Jest to więc zapewne liczba pojedyncza z podwojeniem <i>jod</i>, która mogła być odczuwana jako liczba mnoga. Być może także <i>dagesz</i> w <h>עֲוָיָתָךְ</h> (Dan 4,24) należy ocenić podobnie.",
+   "s": 103
+  },
+  {
+   "t": "nagl",
+   "x": "B. Budowa rzeczowników"
+  },
+  {
+   "t": "nagl",
+   "x": "77. Rzeczowniki najkrótszej budowy"
+  },
+  {
+   "t": "p",
+   "x": "Rzeczowniki, które mają mniej niż trzy spółgłoski, występują tylko w niewielkiej liczbie. Należą do nich: <h>אַב</h> „ojciec”, <h>אָח</h> „brat”, <h>אָע</h> „drewno”, <h>בַּר</h> „syn”, <h>פֻּם</h> „usta”, <h>שֻׁם</h> „imię”, a także rzeczowniki żeńskie <h>יָד</h> „ręka” i <h>שְׁנָה</h> „rok”. O fleksji tych rzeczowników zob. § 76.",
+   "s": 104
+  },
+  {
+   "t": "nagl",
+   "x": "78. Przegląd"
+  },
+  {
+   "t": "p",
+   "x": "Rzeczowniki wywodzące się od trójspółgłoskowego tematu bez zewnętrznego powiększenia dzielą się znów na kilka klas, zależnie od tego, czy mają tylko jedną samogłoskę, czy dwie krótkie, czy jedną krótką i jedną długą, czy wreszcie podwojenie drugiej rdzennej.",
+   "s": 104
+  },
+  {
+   "t": "nagl",
+   "x": "79. Rzeczowniki jednosamogłoskowe"
+  },
+  {
+   "t": "p",
+   "x": "Rzeczowniki jednosamogłoskowe mają jako pierwotną samogłoskę <i>a</i>, <i>i</i> albo <i>u</i>. Według powszechnie używanego jako paradygmat pierwiastka <h>קטל</h> nazywa się podstawową formę tych rzeczowników formami <i>qatl</i>, <i>qitl</i> albo <i>qutl</i>. Ponieważ rzeczowniki tego tworzenia stoją bardzo blisko rzeczowników z dwiema krótkimi samogłoskami (§ 80), jedna forma takiego rzeczownika wywodzi się często z jednego, a druga z drugiego sposobu tworzenia. Tak liczby mnogie (por. § 71e) i często także stan absolutny liczby pojedynczej wywodzą się od formy dwusamogłoskowej, podczas gdy stan określony trzyma się jednosamogłoskowej. Jednosamogłoskowe są więc np. <h>כַּסְפָּא</h> „srebro” (forma podstawowa <i>kasp</i>), <h>צַלְמָא</h> „obraz” (<i>salm</i>), <h>מַלְכָּא</h> „król” i z segol <h>מֶלֶךְ</h> „król” (<i>malk</i>); z przejściem <i>a</i> w <i>i</i> <h>שִׁמְשָׁא</h> „słońce” (<i>šamš</i>), <h>עִשְׂבָּא</h> „zioło” (<i>ʿišb</i>); <h>תָּקְפָּא</h> „siła” (<i>tuqp</i>).",
+   "s": 104
+  },
+  {
+   "t": "p",
+   "x": "Rodzaj żeński: <h>מַלְכָּה</h> „królowa” (podstawowa forma <i>malk</i> + <i>ā</i>), <h>צִדְקָה</h> „sprawiedliwość” (<i>ṣidq</i> + <i>ā</i>), <h>חָכְמָה</h> „mądrość” (<i>chukm</i> + <i>ā</i>). Natomiast <h>כְּסַף</h> „srebro”, <h>סְפַר</h> „księga”, <h>צְלֵם</h> „obraz”, <h>קְשֹׁט</h> „prawda” itd. należą do rzeczowników dwusamogłoskowych (§ 80).",
+   "s": 105
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "W jakiej formie zachował się w tekście rzeczownik <h>אַב</h> „ojciec”?",
+   "opcje": [
+    "tylko w formach z przyrostkami",
+    "tylko w stanie określonym",
+    "tylko w konstrukcie",
+    "tylko w liczbie podwójnej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אֲבָהָתָךְ</h>?",
+   "opcje": [
+    "twoi ojcowie",
+    "twój ojciec",
+    "mój ojciec",
+    "nasz ojciec"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אֲבָהָתָנָא</h>?",
+   "opcje": [
+    "nasi ojcowie",
+    "moi ojcowie",
+    "jego ojciec",
+    "twoi ojcowie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi stan określony od <h>בַּיִת</h>?",
+   "opcje": [
+    "<h>בַּיְתָא</h>",
+    "<h>בֵּית</h>",
+    "<h>בַּיְתֵהּ</h>",
+    "<h>בָּתֵּיכוֹן</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>בָּתֵּיכוֹן</h>?",
+   "opcje": [
+    "wasze domy",
+    "twój dom",
+    "ich dom",
+    "moje domy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi konstrukt liczby mnogiej od <h>בַּר</h> „syn”?",
+   "opcje": [
+    "<h>בְּנֵי</h>",
+    "<h>בְּנוֹהִי</h>",
+    "<h>בְּרֵהּ</h>",
+    "<h>בַּר</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi „jego syn”?",
+   "opcje": [
+    "<h>בְּרֵהּ</h>",
+    "<h>בְּנוֹהִי</h>",
+    "<h>בְּנֵי</h>",
+    "<h>בַּר</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi liczba podwójna od <h>יָד</h> „ręka”?",
+   "opcje": [
+    "<h>יְדַיִן</h>",
+    "<h>יְדָא</h>",
+    "<h>יְדֵהּ</h>",
+    "<h>יַד</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi stan określony od <h>יָד</h>?",
+   "opcje": [
+    "<h>יְדָא</h>",
+    "<h>יְדַיִן</h>",
+    "<h>יְדֵהּ</h>",
+    "<h>יַד</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>שְׁמַיָּא</h>?",
+   "opcje": [
+    "niebo",
+    "imię",
+    "głowa",
+    "słońce"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>רֵאשׁ</h>?",
+   "opcje": [
+    "głowa",
+    "imię",
+    "niebo",
+    "usta"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>פֻּם</h>?",
+   "opcje": [
+    "usta",
+    "głowa",
+    "imię",
+    "ręka"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>שֻׁם</h>?",
+   "opcje": [
+    "imię",
+    "usta",
+    "niebo",
+    "rok"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi liczba mnoga konstrukt od <h>שֻׁם</h> (powiększona o ה)?",
+   "opcje": [
+    "<h>שְׁמָהָת</h>",
+    "<h>שְׁמֵהּ</h>",
+    "<h>שְׁמַיָּא</h>",
+    "<h>שֻׁם</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który rzeczownik należy do najkrótszych (mniej niż trzy spółgłoski)?",
+   "opcje": [
+    "<h>אַב</h>",
+    "<h>מֶלֶךְ</h>",
+    "<h>כַּסְפָּא</h>",
+    "<h>שִׁמְשָׁא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się podstawowa forma jednosamogłoskowa z a?",
+   "opcje": [
+    "qatl",
+    "qitl",
+    "qutl",
+    "qatal"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>כַּסְפָּא</h>?",
+   "opcje": [
+    "srebro",
+    "obraz",
+    "król",
+    "słońce"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>צַלְמָא</h>?",
+   "opcje": [
+    "obraz",
+    "srebro",
+    "słońce",
+    "zioło"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>שִׁמְשָׁא</h>?",
+   "opcje": [
+    "słońce",
+    "zioło",
+    "siła",
+    "król"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>עִשְׂבָּא</h>?",
+   "opcje": [
+    "zioło",
+    "słońce",
+    "siła",
+    "srebro"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>תָּקְפָּא</h>?",
+   "opcje": [
+    "siła",
+    "zioło",
+    "obraz",
+    "król"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>מַלְכָּה</h>?",
+   "opcje": [
+    "królowa",
+    "król",
+    "królestwo",
+    "kraj"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>צִדְקָה</h>?",
+   "opcje": [
+    "sprawiedliwość",
+    "mądrość",
+    "królowa",
+    "prawda"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>חָכְמָה</h>?",
+   "opcje": [
+    "mądrość",
+    "sprawiedliwość",
+    "królowa",
+    "siła"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do znaczenia.",
+   "pary": [
+    [
+     "<h>שְׁמַיָּא</h>",
+     "niebo"
+    ],
+    [
+     "<h>בַּיְתָא</h>",
+     "dom (stan określony)"
+    ],
+    [
+     "<h>מַלְכָּה</h>",
+     "królowa"
+    ],
+    [
+     "<h>שִׁמְשָׁא</h>",
+     "słońce"
+    ],
+    [
+     "<h>צִדְקָה</h>",
+     "sprawiedliwość"
+    ],
+    [
+     "<h>חָכְמָה</h>",
+     "mądrość"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Uzupełnij wzór: qatl, qitl, … (forma jednosamogłoskowa z u; wpisz łącznie z q).",
+   "odp": [
+    "qutl",
+    "kutl"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<h>אַב</h> „ojciec”",
+   "tylko z przyrostkami; lm: <h>אֲבָהָתָךְ</h>"
+  ],
+  [
+   "<h>בַּיִת</h> „dom”",
+   "konstrukt <h>בֵּית</h>, emph. <h>בַּיְתָא</h>, lm z przyr. <h>בָּתֵּיכוֹן</h>"
+  ],
+  [
+   "<h>בַּר</h> „syn”",
+   "konstrukt lm <h>בְּנֵי</h>, z przyr. <h>בְּנוֹהִי</h>"
+  ],
+  [
+   "<h>יָד</h> „ręka”",
+   "emph. <h>יְדָא</h>, dual <h>יְדַיִן</h>"
+  ],
+  [
+   "<h>שְׁמַיָּא</h>",
+   "niebo — tylko ta forma"
+  ],
+  [
+   "formy jednosamogłoskowe",
+   "qatl, qitl, qutl: <h>מַלְכָּא</h>, <h>כַּסְפָּא</h>"
+  ]
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "id": "G01",
+ "par": "§§ 99–102",
+ "tytul": "Użycie perfectum, imperfectum i imiesłowów",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 99–102, s. 100–104",
+ "strony": [
+  120,
+  121,
+  122,
+  123,
+  124,
+  125
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "III. Uwagi o składni (§§ 99–141)"
+  },
+  {
+   "t": "nagl",
+   "x": "Rozdział I. Użycie form czasownikowych (§§ 99–102)"
+  },
+  {
+   "t": "nagl",
+   "x": "99. Znaczenie form czasownikowych"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> O różnych czasach w aramejskim, podobnie jak w ogóle w językach semickich, nie można mówić, ponieważ fleksja czasowników abstrahuje od jakiegokolwiek uwzględnienia podziału czasu na przeszły, teraźniejszy i przyszły. Perfectum wyraża czynność zakończoną albo myślaną jako zakończona, imperfectum natomiast czynność niezakończoną — czy to dlatego, że jest jeszcze w toku, czy dlatego, że jeszcze się w ogóle nie zaczęła.",
+   "s": 121
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Tam, gdzie jakąś czynność albo cechę trzeba przedstawić jako stale właściwą podmiotowi, język radzi sobie tak, że używa rzeczownika jako orzeczenia. Takim rzeczownikiem jest w aramejskim szczególnie chętnie imiesłów. W połączeniu z zaimkiem osobowym samodzielnym tworzy niemal nowy rodzaj fleksji czasownikowej, np. <h>יָדַע אֲנָה</h> „wiem” (Dan 2,8; por. Ezr 4,16).",
+   "s": 121
+  },
+  {
+   "t": "nagl",
+   "x": "100. Użycie perfectum"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Perfectum jest więc zwykłą formą czasownikową: 1. do opowiadania o wydarzeniach przeszłych i 2. do stwierdzenia czynności zakończonej w przeszłości lub w chwili obecnej albo przedstawionej jako dokonana w przyszłości.",
+   "s": 121
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> W pierwszym wypadku perfectum odpowiada naszemu czasowi przeszłemu prostemu; w pozostałych trzeba je oddać czasem zaprzeszłym, teraźniejszym albo przyszłym dokonanym. Por. przykłady: Dan 2,10 (perfectum) — żaden wielki król nie żądał takiej rzeczy od żadnego maga; Dan 3,3: <h>צַלְמָא דִּי הֲקִים נְבוּכַדְנֶצַּר מַלְכָּא</h> „posąg, który ustawił król Nebukadnesar” (czas zaprzeszły); Ezr 4,14: <h>הוֹדַעְנָא לְמַלְכָּא</h> „oznajmiamy królowi” (czyli: „niniejszym oznajmiliśmy królowi”, czas teraźniejszy); Dan 6,6 — powód do oskarżenia nie znajdzie się, „chyba że znajdziemy go w jego religii” (futurum exactum); por. też Dan 7,27: <h>יְהִיבַת</h> „i zostanie dane”.",
+   "s": 122
+  },
+  {
+   "t": "nagl",
+   "x": "101. Użycie imperfectum"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Imperfectum, zależnie od tego, czy wyrażona przez nie czynność przypada na przyszłość, czy na przeszłość, należy tłumaczyć czasem przyszłym (ewentualnie teraźniejszym) albo imperfectum. W tym ostatnim wypadku czynność jest jednak zawsze ujmowana jako niedokończona względem otoczenia.",
+   "s": 122
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Najczęściej imperfectum występuje oczywiście tam, gdzie chodzi o wydarzenie, które dopiero nastąpi w przyszłości, np. Dan 7,17: <h>אַרְבְּעָה מַלְכִין יְקוּמוּן מִן־אַרְעָא</h> „czterech królów powstanie na ziemi” (futurum); Dan 3,29: nie ma innego Boga, który „mógłby kiedykolwiek” wybawić tak jak ten (futurum albo praesens).",
+   "s": 122
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Często imperfectum służy do oznaczania czynności, która może uchodzić za niezakończoną tylko w stosunku do swego otoczenia, w rzeczywistości zaś należy tak samo do przeszłości, a więc jest zakończona, jak czynność główna, której towarzyszące okoliczności poboczne wyrażone są przez imperfectum. Pierwotne znaczenie niezakończoności zaznacza się wtedy zwykle tym, że imperfectum przyjęło pojęcie trwania albo powtarzania (imperfectum duratywne, iteratywne). Przykłady: Dan 4,2: widziałem sen i wizja mnie przeraziła; Dan 4,30: „został wypędzony spośród ludzi i jadł trawę jak woły” (imperfectum duratywne); Dan 4,9: „w jego cieniu zwykły odpoczywać dzikie zwierzęta, a w jego gałęziach gnieździły się ptaki powietrzne” (imperfectum iteratywne).",
+   "s": 123
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Szczególnej wzmianki wymaga połączenie imperfectum z <h>אֱדַיִן</h> (resp. <h>בֵּאדַיִן</h>) Dan 6,20, które zupełnie odpowiada hebrajskiemu połączeniu imperfectum z <i>ʾaz</i>: „Wtedy król wstał” (<h>יְקוּם</h>).",
+   "s": 123
+  },
+  {
+   "t": "p",
+   "x": "<b>e.</b> Z pierwotnego znaczenia imperfectum łatwo tłumaczy się też jego użycie jako jussivu, który tylko w niewielu wypadkach otrzymał szczególne formy (por. § 32). Por. np. Dan 4,11: <h>תִּגַּד</h>; 4,12: <h>יִצְטַבַּע</h>; 4,13: <h>יִשְׁנוֹן</h>.",
+   "s": 123
+  },
+  {
+   "t": "nagl",
+   "x": "102. Użycie imiesłowów"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Imiesłowy są tak często używane jako orzeczenie, że użycie to można uznać wprost za osobliwość aramejskiego. Ponieważ imiesłowy, jak wszystkie rzeczowniki, są obojętne wobec rozróżnienia zakończonego i niezakończonego, właściwego formom perfectum i imperfectum, używa się ich szczególnie tam, gdzie my stawiamy czas teraźniejszy, który też tego rozróżnienia nie zna. Np. Dan 2,21 n.: Bóg „zmienia czasy, obala królów (<h>מְהַעְדֵּה</h>) i ustanawia królów (<h>מְהָקֵים</h>)” — przy czym <h>מְהַשְׁנֵא</h> „zmienia”.",
+   "s": 124
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Ta obojętność pozwala ponadto imiesłowowi zastępować zarówno perfectum, jak imperfectum. Bez dostrzegalnej różnicy znaczenia często występująca formuła wprowadzająca mowę brzmi w liczbie pojedynczej zawsze z podwójnym imiesłowem <h>עָנֵה וְאָמַר</h>, w liczbie mnogiej natomiast <h>עֲנוֹ וְאָמְרִין</h> (perfectum i imiesłów), z jednym wyjątkiem, który znów ma dwa imiesłowy (Dan 3,24). Być może jednak wszędzie należy czytać perfectum <h>עֲנָה</h> i <h>עֲנוֹ</h>.",
+   "s": 124
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Z imperfectum natomiast imiesłów się przeplata, np. Dan 4,22: „będziesz wypędzony spośród ludzi (<h>לָךְ טָרְדִין</h>) i będziesz mieszkał (<h>לֶהֱוֵא מְדֹרָךְ</h>) ze zwierzętami polnymi”.",
+   "s": 124
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Jeśli trzeba podkreślić pojęcie perfectum albo imperfectum, imiesłów łączy się z formą perfectum albo imperfectum od <h>הֲוָה</h> „być”, np. Dan 5,19: „wszystkie narody drżały i bały się przed nim” (<h>הוו זאעין ודחלין</h>); „zabijał, kogo chciał, i darowywał życie, komu chciał” (<h>הֲוָה קָטֵל</h>…). Dan 6,3: „satrapowie będą im składać sprawozdanie (<h>לֶהֱוֹן יָהֲבִין</h>), a królowi nie będzie szkody (<h>לָא־לֶהֱוֵא נְזִק</h>)”. Dan 2,43: „nie będą się trzymać razem” (<h>לָא־לֶהֱוֹן דָּבְקִין</h>).",
+   "s": 124
+  },
+  {
+   "t": "p",
+   "x": "<b>e.</b> Wreszcie imiesłów może mieć sens naszego „być w trakcie, mieć zamiar”, np. Dan 2,13: „mędrców mieli zabić” (<h>וְחַכִּימַיָּא מִתְקַטְּלִין</h>) — dosł. „mędrcy byli zabijani, byli w trakcie zabijania”.",
+   "s": 125
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Co wyraża perfectum?",
+   "opcje": [
+    "czynność zakończoną lub myślaną jako zakończona",
+    "czynność w toku",
+    "czynność przyszłą",
+    "rozkaz"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co wyraża imperfectum?",
+   "opcje": [
+    "czynność niezakończoną",
+    "czynność zakończoną",
+    "stan trwały",
+    "zaprzeczenie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy aramejska fleksja czasownika zna podział na przeszłość, teraźniejszość i przyszłość?",
+   "opcje": [
+    "nie",
+    "tak",
+    "tylko w imperfectum",
+    "tylko w perfectum"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym język wyraża czynność jako stale właściwą podmiotowi?",
+   "opcje": [
+    "rzeczownikiem w roli orzeczenia, zwłaszcza imiesłowem",
+    "przedrostkiem",
+    "imperfectum",
+    "bezokolicznikiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>יָדַע אֲנָה</h> (Dan 2,8)?",
+   "opcje": [
+    "wiem",
+    "wiedziałem",
+    "będę wiedzieć",
+    "nie wiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak tłumaczy się perfectum w opowiadaniu o przeszłości?",
+   "opcje": [
+    "czasem przeszłym prostym",
+    "czasem przyszłym",
+    "trybem rozkazującym",
+    "bezokolicznikiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>הוֹדַעְנָא לְמַלְכָּא</h> (Ezr 4,14)?",
+   "opcje": [
+    "niniejszym oznajmiamy królowi",
+    "oznajmimy królowi",
+    "oznajmiliśmy królowi wczoraj",
+    "nie oznajmiamy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak tłumaczy się imperfectum odnoszące się do wydarzenia przyszłego?",
+   "opcje": [
+    "czasem przyszłym",
+    "czasem przeszłym",
+    "imperatywem",
+    "bezokolicznikiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אַרְבְּעָה מַלְכִין יְקוּמוּן מִן־אַרְעָא</h> (Dan 7,17)?",
+   "opcje": [
+    "czterech królów powstanie na ziemi",
+    "czterej królowie powstali",
+    "czterech królów zginęło",
+    "cztery ziemie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza imperfectum iteratywne?",
+   "opcje": [
+    "czynność powtarzającą się (np. zwierzęta odpoczywały pod drzewem)",
+    "czynność jednorazową",
+    "czynność przyszłą",
+    "czynność zakończoną"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Z jaką partykułą łączy się imperfectum jak hebrajskie z ʾaz (Dan 6,20)?",
+   "opcje": [
+    "<h>אֱדַיִן</h> / <h>בֵּאדַיִן</h>",
+    "<h>דִּי</h>",
+    "<h>לָא</h>",
+    "<h>הֵן</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak imiesłowy są używane w aramejskim?",
+   "opcje": [
+    "bardzo często jako orzeczenie",
+    "tylko jako przydawki",
+    "tylko w liczbie mnogiej",
+    "wcale"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego imiesłów może zastępować i perfectum, i imperfectum?",
+   "opcje": [
+    "bo jak każdy rzeczownik jest obojętny wobec zakończenia/niezakończenia",
+    "bo ma obie formy",
+    "bo jest czasownikiem",
+    "bo jest dualis"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi formuła wprowadzająca mowę w lp?",
+   "opcje": [
+    "<h>עָנֵה וְאָמַר</h>",
+    "<h>עֲנוֹ וְאָמְרִין</h>",
+    "<h>אָמַר וְעָנֵה</h>",
+    "<h>וַאֲמַר עֲנָה</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi formuła wprowadzająca mowę w lm?",
+   "opcje": [
+    "<h>עֲנוֹ וְאָמְרִין</h>",
+    "<h>עָנֵה וְאָמַר</h>",
+    "<h>עֲנוֹ וְאָמְרוּ</h>",
+    "<h>עָנִין וְאָמְרִין</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czego używa się, by podkreślić pojęcie perfectum lub imperfectum przy imiesłowie?",
+   "opcje": [
+    "formy od <h>הֲוָה</h>",
+    "dodatkowego לא",
+    "przedrostka מ",
+    "formy od <h>יְהֵא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy imiesłów w Dan 2,13 <h>מִתְקַטְּלִין</h>?",
+   "opcje": [
+    "w trakcie zabijania, mieli być zabici",
+    "zabici",
+    "zabijający",
+    "zabiją"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do zastosowania.",
+   "pary": [
+    [
+     "<h>יְקוּמוּן</h>",
+     "imperfectum — futurum"
+    ],
+    [
+     "<h>מְהָקֵים</h>",
+     "imiesłów — czas teraźniejszy"
+    ],
+    [
+     "<h>עֲנוֹ וְאָמְרִין</h>",
+     "formuła wprowadzająca mowę, lm"
+    ],
+    [
+     "<h>הֲוָה קָטֵל</h>",
+     "imiesłów z formą od הֲוָה"
+    ],
+    [
+     "<h>הוֹדַעְנָא</h>",
+     "perfectum performatywne („niniejszym oznajmiamy”)"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Wpisz, jaką formą (po polsku, jedno słowo: „imiesłów”) wyraża się najczęściej orzeczenie trwałe?",
+   "odp": [
+    "imiesłów",
+    "imiesłowem",
+    "imiesłowy",
+    "imieslow"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "perfectum",
+   "czynność zakończona lub myślana jako zakończona"
+  ],
+  [
+   "imperfectum",
+   "czynność niezakończona (przyszła, duratywna, iteratywna); też jussiv"
+  ],
+  [
+   "imiesłów jako orzeczenie",
+   "bardzo częste; zastępuje perfectum i imperfectum"
+  ],
+  [
+   "<h>עָנֵה וְאָמַר</h>",
+   "formuła wprowadzająca mowę (lp); lm <h>עֲנוֹ וְאָמְרִין</h>"
+  ],
+  [
+   "imiesłów + הֲוָה",
+   "podkreślenie pojęcia perfectum / imperfectum"
+  ]
+ ]
+}

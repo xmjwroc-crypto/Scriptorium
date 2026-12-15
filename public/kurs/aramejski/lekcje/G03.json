@@ -1,0 +1,348 @@
+{
+ "id": "G03",
+ "par": "§§ 111–114",
+ "tytul": "Łączenie rzeczowników: apozycja i kwalifikacja",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 111–114, s. 110–112",
+ "strony": [
+  130,
+  131,
+  132
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "Rozdział III. Łączenie rzeczowników (§§ 111–119)"
+  },
+  {
+   "t": "nagl",
+   "x": "111. Uwagi ogólne"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> W aramejskim <i>status emphaticus</i> (§ 70b) zastępuje używane w hebrajskim i arabskim połączenie rzeczownika z rodzajnikiem (zob. § 28) oraz wyrażone przez nie określenie.",
+   "s": 130
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Jeśli określoności trzeba nadać szczególny nacisk, aramejski stawia przed rzeczownikiem, który ma być określony, ten sam uprzedzający zaimek osobowy albo wskazujący, np. Dan 2,32: <h>הוּא צַלְמָא</h> „ten właśnie obraz”; Dan 3,7: <h>בַּהּ זִמְנָא</h> „w tym właśnie czasie”; Ezr 5,4: <h>דְּנָה בִנְיָנָה</h> „właśnie tę budowlę”; Dan 2,44: <h>כָּל־אִלֵּין מַלְכְוָתָא</h> „właśnie wszystkie te królestwa”. Czasem przyimek, który jest połączony z uprzedzającym zaimkiem osobowym z przyrostkiem, powtarza się przed rzeczownikiem, np. Dan 5,30: <h>בַּהּ בְּלֵילְיָא</h> „w tę właśnie następną noc” (por. Rdz 26,24).",
+   "s": 130
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Także poza tym aramejski nie zna prawdziwych złożeń (<i>composita</i>), jeśli nie zaliczyć do nich połączenia rzeczownika albo imiesłowu z zaprzeczeniem <h>לָא</h> (zob. § 93a).",
+   "s": 130
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Natomiast dwa pozostałe rodzaje łączenia rzeczowników: <b>współrzędność</b> (przyłożenie) i <b>podrzędność</b> (zależność), są aramejskiemu dobrze znane. Przy współrzędności trzeba znów odróżnić dwa przypadki: apozycję i kwalifikację.",
+   "s": 130
+  },
+  {
+   "t": "nagl",
+   "x": "112. Apozycja"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Apozycja rzeczownika wprowadzonego przez przyimek nie powtarza przyimka.",
+   "s": 130
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Rzeczownik <h>כֹּל</h> „całość” nigdy nie ma swojego bliższego określenia w apozycji, lecz zawsze w podporządkowaniu sobie, albo sam następuje jako apozycja we współrzędności, por. Ezr 5,7: <h>שְׁלָמָא כֹלָּא</h> „wszelki pokój”.",
+   "s": 131
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> O współrzędności liczebników zob. § 90b. Trzeba dodać, że zamiast współrzędności występuje także podporządkowanie, por. <h>תְּלָתֵהוֹן</h> „ich trzech” (Dan 3,23).",
+   "s": 131
+  },
+  {
+   "t": "nagl",
+   "x": "113. Kwalifikacja"
+  },
+  {
+   "t": "p",
+   "x": "Kwalifikacja może składać się z przymiotnika, ze złożenia przyimka i rzeczownika albo ze zdania względnego (§§ 138 i 139).",
+   "s": 131
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Przymiotnik kwalifikujący zgadza się z rzeczownikiem, do którego należy, nie tylko w rodzaju i liczbie, lecz także w określoności (§ 70). Np. <h>חֵיוְתָא רְבִיעָיְתָא</h> „czwarte zwierzę” (Dan 7,19); <h>חֵיוָן רַבְרְבָן</h> „wielkie zwierzęta” (Dan 7,3); <h>מִלַּיָּא רַבְרְבָתָא</h> „wielkie słowa” (Dan 7,11).",
+   "s": 131
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Ze swego zwykłego miejsca bezpośrednio za kwalifikowanym rzeczownikiem może zostać wyparty tylko przez wtrącony rzeczownik podporządkowany temu rzeczownikowi albo przez złożenie przyimka i rzeczownika, np. <h>בֵּית־אֱלָהָא דְנָה</h> „ten dom Boży” (Ezr 6,16); <h>מֶלֶךְ לְיִשְׂרָאֵל רַב</h> „wielki król Izraela” (Ezr 5,11).",
+   "s": 131
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> O rzekomym wyjątku, który chciano przyjąć dla zaimka wskazującego stojącego czasem przed rzeczownikiem, zob. § 111b.",
+   "s": 131
+  },
+  {
+   "t": "nagl",
+   "x": "114. Kwalifikacja przez przyimek i rzeczownik"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Kwalifikacja utworzona przez złożenie przyimka i rzeczownika wymaga w tłumaczeniu na niemiecki (i polski), gdy nie da się jej oddać dopełniaczem lub przymiotnikiem (np. Ezr 5,11 <h>מֶלֶךְ לְיִשְׂרָאֵל רַב</h> „wielki król izraelski”), jakiegoś uzupełnienia, które wyraża związek kwalifikacji z rzeczownikiem; np. Dan 2,35: „stali się jak plewa, którą wiatr rozwiewa z letnich klepisk”; Dan 4,29: „trawę, jak ją jedzą woły, dadzą ci na pokarm”; Ezr 6,9: „na całopalenia dla Boga niebios”.",
+   "s": 132
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Szczególnej wzmianki wymaga użycie tej kwalifikacji przy datowaniu, np. Dan 7,1: <h>בִּשְׁנַת חֲדָה לְבֵלְאשַׁצַּר מֶלֶךְ בָּבֶל</h> „w pierwszym roku Belszaccara, króla Babilonu” (por. Ezr 6,3); dalej Ezr 6,15: „trzeciego dnia miesiąca Adar i szóstego roku panowania króla Dariusza”.",
+   "s": 132
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Jeśli kwalifikacja złożona z przyimka i rzeczownika stoi w ścisłym związku z poprzedzającym rzeczownikiem, tę ścisłą przynależność można wyrazić przez to, że kwalifikowany rzeczownik stoi w <i>status constructus</i>. Np. Dan 7,27: <h>מַלְכְוָת תְּחוֹת כָּל־שְׁמַיָּא</h> „królestwa pod całym niebem”.",
+   "s": 132
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Czym aramejski zastępuje rodzajnik hebrajski i arabski?",
+   "opcje": [
+    "status emphaticus",
+    "status constructus",
+    "status absolutus",
+    "przedrostkiem ה"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nadać określoności szczególny nacisk?",
+   "opcje": [
+    "postawić przed rzeczownikiem uprzedzający zaimek osobowy/wskazujący",
+    "powtórzyć rzeczownik",
+    "użyć status absolutus",
+    "użyć imperativu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>הוּא צַלְמָא</h> (Dan 2,32)?",
+   "opcje": [
+    "ten właśnie obraz",
+    "tylko obraz",
+    "jego obraz",
+    "nie ma obrazu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>בַּהּ זִמְנָא</h> (Dan 3,7)?",
+   "opcje": [
+    "w tym właśnie czasie",
+    "w innym czasie",
+    "po czasie",
+    "bez czasu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>כָּל־אִלֵּין מַלְכְוָתָא</h> (Dan 2,44)?",
+   "opcje": [
+    "właśnie wszystkie te królestwa",
+    "żadne królestwo",
+    "jedno królestwo",
+    "król"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy aramejski zna prawdziwe composita?",
+   "opcje": [
+    "nie (poza połączeniem z zaprzeczeniem לא)",
+    "tak, wiele",
+    "tylko w liczbie mnogiej",
+    "tylko w imperfectum"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie dwa rodzaje łączenia rzeczowników zna aramejski poza podrzędnością?",
+   "opcje": [
+    "apozycję i kwalifikację (współrzędność)",
+    "tylko apozycję",
+    "tylko kwalifikację",
+    "żadne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy apozycja rzeczownika z przyimkiem powtarza przyimek?",
+   "opcje": [
+    "nie",
+    "tak, zawsze",
+    "tylko przy כל",
+    "tylko w liczbie mnogiej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>שְׁלָמָא כֹלָּא</h> (Ezr 5,7)?",
+   "opcje": [
+    "wszelki pokój",
+    "pokój i wojna",
+    "żaden pokój",
+    "mały pokój"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Z czego może składać się kwalifikacja?",
+   "opcje": [
+    "z przymiotnika, złożenia przyimka i rzeczownika albo zdania względnego",
+    "tylko z przymiotnika",
+    "tylko ze zdania względnego",
+    "tylko z przyimka"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W czym przymiotnik kwalifikujący zgadza się z rzeczownikiem?",
+   "opcje": [
+    "w rodzaju, liczbie i określoności",
+    "tylko w rodzaju",
+    "tylko w liczbie",
+    "w niczym"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>חֵיוְתָא רְבִיעָיְתָא</h> (Dan 7,19)?",
+   "opcje": [
+    "czwarte zwierzę",
+    "wielkie zwierzę",
+    "trzecie zwierzę",
+    "zwierzęta"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>חֵיוָן רַבְרְבָן</h> (Dan 7,3)?",
+   "opcje": [
+    "wielkie zwierzęta",
+    "czwarte zwierzę",
+    "małe zwierzęta",
+    "zwierzę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>מֶלֶךְ לְיִשְׂרָאֵל רַב</h> (Ezr 5,11)?",
+   "opcje": [
+    "wielki król Izraela",
+    "król Judy",
+    "mały król",
+    "królowie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>בֵּית־אֱלָהָא דְנָה</h> (Ezr 6,16)?",
+   "opcje": [
+    "ten dom Boży",
+    "dom bogów",
+    "nowy dom",
+    "mój dom"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak rozumie się <h>בִּשְׁנַת חֲדָה</h> w datowaniu (Dan 7,1)?",
+   "opcje": [
+    "w pierwszym roku",
+    "w jednym roku",
+    "przez rok",
+    "po roku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>מַלְכְוָת תְּחוֹת כָּל־שְׁמַיָּא</h> (Dan 7,27)?",
+   "opcje": [
+    "królestwa pod całym niebem",
+    "królestwo nieba",
+    "niebo pod królestwem",
+    "wszystkie królestwa"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj frazę do znaczenia.",
+   "pary": [
+    [
+     "<h>הוּא צַלְמָא</h>",
+     "ten właśnie obraz"
+    ],
+    [
+     "<h>בַּהּ זִמְנָא</h>",
+     "w tym właśnie czasie"
+    ],
+    [
+     "<h>חֵיוָן רַבְרְבָן</h>",
+     "wielkie zwierzęta"
+    ],
+    [
+     "<h>חֵיוְתָא רְבִיעָיְתָא</h>",
+     "czwarte zwierzę"
+    ],
+    [
+     "<h>שְׁלָמָא כֹלָּא</h>",
+     "wszelki pokój"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jaką łacińską nazwę nosi stan określony rzeczownika? (dokończ: status …)",
+   "odp": [
+    "emphaticus"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "określoność",
+   "status emphaticus; nacisk: uprzedzający zaimek (<h>הוּא צַלְמָא</h>)"
+  ],
+  [
+   "apozycja",
+   "nie powtarza przyimka; כל w podporządkowaniu"
+  ],
+  [
+   "kwalifikacja",
+   "zgodność w rodzaju, liczbie i określoności"
+  ],
+  [
+   "złożenie przyimek + rzeczownik",
+   "np. <h>מֶלֶךְ לְיִשְׂרָאֵל רַב</h>"
+  ]
+ ]
+}

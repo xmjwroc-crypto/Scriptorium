@@ -1,0 +1,424 @@
+{
+ "id": "E04",
+ "par": "§ 75",
+ "tytul": "Rzeczownik z przyrostkami zaimkowymi",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 75, s. 80–82",
+ "strony": [
+  100,
+  101,
+  102
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "75. Rzeczownik z przyrostkami zaimkowymi"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> O formach zaimków osobowych sufiksalnych zob. § 24b. Zmiana, jaką przyrostki zaimkowe wykazują w stosunku do tych form, jest skutkiem zlania się, które przyrostki zawierają z końcówkami rzeczownika. Tylko dzięki temu powstaje pozór, że przyrostki przy liczbie mnogiej brzmią inaczej niż przy liczbie pojedynczej. Por. Tablica paradygmatów XII.",
+   "s": 100
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Formą rzeczownika, która przyjmuje przyrostki, jest forma łączona, ponieważ przyrostki zaimkowe mają znaczenie drugiego rzeczownika zależnego od poprzedniego. Ponieważ przyrostki dołączają się bezpośrednio do formy wyrazu, wykazuje ona nieznaczne różnice wobec zwykłej formy łączonej. Zachowuje ją się przez odrzucenie <h>־ָא</h> ze stanu określonego. Tylko przed przyrostkami 3. i 2. os. lm wychodzi znów na wierzch <i>a</i> żeńskiej formy łączonej <i>at</i>. Mielibyśmy więc wszędzie spółgłoskowe zakończenie przed przyrostkiem: u m. lp ostatnią rdzenną tematu, u ż. lp <h>ת</h>, w lm m. <i>aj</i> (<h>־ַי</h>), a w lm ż. <h>־ָת</h>; ale końcówkę m. lm trzeba rozumieć jako dyftong <i>ai</i>, a więc samogłoskowo, a przed przyrostkami 3. i 2. os. lm przechodzi ona wprost w <i>ē</i>.",
+   "s": 100
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Przy formach kończących się samogłoską przyrostki zaimkowe pozostały niezmienione; tylko przyrostek 1. os. lp <h>־ִי</h> nie mógł już dołączyć się do samogłoski jako samogłoska; przy końcówce <i>aj</i> zadziałał jednak tak daleko, że końcówka formy zachowała dyftong <i>aj</i>. Poza tym końcówka uległa przy dołączaniu przyrostków następującym zmianom.",
+   "s": 101
+  },
+  {
+   "t": "lista",
+   "x": [
+    "Przed przyrostkiem 3. os. m. lp w miejsce <i>aj</i> wystąpiło <i>ō</i> (<h>וֹ</h>); przed przyrostkami 3. i 2. os. lm <i>aj</i> skontrahowało się w <i>ē</i> (<h>ֵי</h>); przed wszystkimi pozostałymi י zupełnie zanikło w wymowie i zachowało się tylko w piśmie, tak że z <i>aj</i> pozostała tylko głoska <i>a</i>: jako <i>patach</i> przed przyrostkiem 3. os. lp ż. i jako <i>qames</i> przed przyrostkami 2. os. m. lp i 1. os. lm."
+   ],
+   "s": 101
+  },
+  {
+   "t": "p",
+   "x": "Samogłoskowo zakończona liczba mnoga męska z przyrostkami brzmi więc:",
+   "s": 101
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przyrostek",
+    "Liczba mnoga m. z przyrostkiem",
+    "Znaczenie"
+   ],
+   "w": [
+    [
+     "3. os. m. lp",
+     "<h>רַעְיוֹנוֹהִי</h>",
+     "jego myśli"
+    ],
+    [
+     "3. os. ż. lp",
+     "<h>רַגְלַיהּ</h>",
+     "jej stopy"
+    ],
+    [
+     "2. os. m. lp",
+     "<h>רַעְיוֹנָךְ</h>",
+     "twoje myśli"
+    ],
+    [
+     "1. os. lp",
+     "<h>רַעְיוֹנַי</h>",
+     "moje myśli"
+    ],
+    [
+     "3. os. m. lm",
+     "<h>יוֹמֵיהוֹן</h>",
+     "ich dni"
+    ],
+    [
+     "2. os. m. lm",
+     "<h>יוֹמֵיכוֹן</h>",
+     "wasze dni"
+    ],
+    [
+     "1. os. lm",
+     "—",
+     "forma zob. skan"
+    ]
+   ],
+   "opis": "Liczba mnoga m. z przyrostkami (§ 75c).",
+   "s": 101
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Do spółgłoskowo zakończonych form rzeczownikowych w lp m. i ż. oraz w lm ż. mógł przyłączyć się bez dalszych zmian tylko samogłoskowy przyrostek 1. os. lp; podobnie dały się dołączyć przyrostki 2. i 3. osoby; pozostałe przyrostki natomiast zachowały połączenie przez samogłoskę <i>a</i>. W 1. os. lm i w 2. m. lp pojawia się ona jako <h>ָ</h> (<i>qames</i>), w ż. 3. os. lp jako patach; w m. 3. os. lp zaś, przy dołączeniu <i>hi</i>, zmienia się w <i>ē</i>, tak że jako przyrostek 3. os. m. lp występuje <h>־ֵהּ</h> (por. § 50).",
+   "s": 101
+  },
+  {
+   "t": "p",
+   "x": "Formy, które powstają przez połączenie przyrostków z m. lp, z ż. lp i z lm ż., są następujące (na przykładzie <h>יוֹם</h> „dzień” i <h>חֵיוָא</h> „zwierzę”):",
+   "s": 101
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przyrostek",
+    "M. lp",
+    "Ż. lp"
+   ],
+   "w": [
+    [
+     "3. os. m. lp",
+     "<h>יוֹמֵהּ</h>",
+     "<h>חֵיוָתֵהּ</h>"
+    ],
+    [
+     "3. os. ż. lp",
+     "<h>יוֹמַהּ</h>",
+     "<h>חֵיוָתַהּ</h>"
+    ],
+    [
+     "2. os. m. lp",
+     "<h>יוֹמָךְ</h>",
+     "<h>חֵיוָתָךְ</h>"
+    ],
+    [
+     "1. os. lp",
+     "<h>יוֹמִי</h>",
+     "<h>חֵיוָתִי</h>"
+    ],
+    [
+     "3. os. m. lm",
+     "<h>יוֹמְהוֹן</h>",
+     "<h>חֵיוָתְהוֹן</h>"
+    ],
+    [
+     "3. os. ż. lm",
+     "<h>יוֹמְהֵן</h>",
+     "<h>חֵיוָתְהֵן</h>"
+    ],
+    [
+     "2. os. m. lm",
+     "<h>יוֹמְכוֹן</h>",
+     "<h>חֵיוָתְכוֹן</h>"
+    ],
+    [
+     "1. os. lm",
+     "<h>יוֹמָנָא</h>",
+     "<h>חֵיוָתָנָא</h>"
+    ]
+   ],
+   "opis": "Rzeczownik z przyrostkami: lp m. i ż. (§ 75d). Pełne zestawienie zob. skan.",
+   "s": 101
+  },
+  {
+   "t": "uwaga",
+   "x": "Uwaga 1. Przyrostek 3. os. ż. lm jest według Kere zapisywany z י, <h>־הֵין</h>, choć י ma tu tylko oznaczać ṣere jako litera samogłoskowa. Uwaga 2. Czy י, występujące w Kethibh przy przyrostkach w lm m. (<h>־ֵהּ</h>, <h>־ֵיךְ</h>, <h>־ָא</h>), wraca do dawnej wymowy dyftongicznej, nie da się tu rozstrzygnąć.",
+   "s": 102
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Którą formę rzeczownika bierze przyrostek zaimkowy?",
+   "opcje": [
+    "formę łączoną",
+    "formę absolutną",
+    "stan określony",
+    "liczbę podwójną"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego przyrostki dołączają się do formy łączonej?",
+   "opcje": [
+    "bo mają znaczenie drugiego, zależnego rzeczownika",
+    "bo są przyimkami",
+    "bo skracają wyraz",
+    "bo są czasownikowe"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z końcówką -ā stanu określonego przed przyrostkiem?",
+   "opcje": [
+    "odpada",
+    "pozostaje",
+    "zmienia się w ē",
+    "podwaja się"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Gdzie wychodzi znów na wierzch a końcówki żeńskiej -at?",
+   "opcje": [
+    "przed przyrostkami 3. i 2. os. lm",
+    "przed przyrostkami lp",
+    "przed 1. os. lp",
+    "nigdzie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi „jego myśli” (lm m. + 3. os. m. lp)?",
+   "opcje": [
+    "<h>רַעְיוֹנוֹהִי</h>",
+    "<h>רַעְיוֹנָךְ</h>",
+    "<h>רַעְיוֹנַי</h>",
+    "<h>רַעְיוֹנָא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi „twoje myśli” (lm m. + 2. os. m. lp)?",
+   "opcje": [
+    "<h>רַעְיוֹנָךְ</h>",
+    "<h>רַעְיוֹנוֹהִי</h>",
+    "<h>רַעְיוֹנַי</h>",
+    "<h>רַעְיוֹנֵיהוֹן</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi „moje myśli” (lm m. + 1. os. lp)?",
+   "opcje": [
+    "<h>רַעְיוֹנַי</h>",
+    "<h>רַעְיוֹנָךְ</h>",
+    "<h>רַעְיוֹנוֹהִי</h>",
+    "<h>רַעְיוֹנָא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi „ich dni” (lm m. + 3. os. m. lm)?",
+   "opcje": [
+    "<h>יוֹמֵיהוֹן</h>",
+    "<h>יוֹמְהוֹן</h>",
+    "<h>יוֹמֵיכוֹן</h>",
+    "<h>יוֹמֵהּ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi „wasze dni”?",
+   "opcje": [
+    "<h>יוֹמֵיכוֹן</h>",
+    "<h>יוֹמְכוֹן</h>",
+    "<h>יוֹמֵיהוֹן</h>",
+    "<h>יוֹמָנָא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi „jej stopy” (lm m. + 3. os. ż. lp)?",
+   "opcje": [
+    "<h>רַגְלַיהּ</h>",
+    "<h>רַגְלוֹהִי</h>",
+    "<h>רַגְלָךְ</h>",
+    "<h>רַגְלֵי</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi „jego dzień” (lp m. + 3. os. m. lp)?",
+   "opcje": [
+    "<h>יוֹמֵהּ</h>",
+    "<h>יוֹמַהּ</h>",
+    "<h>יוֹמָךְ</h>",
+    "<h>יוֹמִי</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi „twój dzień” (lp m. + 2. os. m. lp)?",
+   "opcje": [
+    "<h>יוֹמָךְ</h>",
+    "<h>יוֹמֵהּ</h>",
+    "<h>יוֹמִי</h>",
+    "<h>יוֹמְכוֹן</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi „mój dzień” (lp m. + 1. os. lp)?",
+   "opcje": [
+    "<h>יוֹמִי</h>",
+    "<h>יוֹמָךְ</h>",
+    "<h>יוֹמֵהּ</h>",
+    "<h>יוֹמָנָא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi „ich dzień” (lp m. + 3. os. m. lm)?",
+   "opcje": [
+    "<h>יוֹמְהוֹן</h>",
+    "<h>יוֹמֵיהוֹן</h>",
+    "<h>יוֹמְכוֹן</h>",
+    "<h>יוֹמֵהּ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi „jego zwierzę” (lp ż. + 3. os. m. lp)?",
+   "opcje": [
+    "<h>חֵיוָתֵהּ</h>",
+    "<h>חֵיוָתַהּ</h>",
+    "<h>חֵיוָתָךְ</h>",
+    "<h>חֵיוָתִי</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi „nasze zwierzę” (lp ż. + 1. os. lm)?",
+   "opcje": [
+    "<h>חֵיוָתָנָא</h>",
+    "<h>חֵיוָתָךְ</h>",
+    "<h>חֵיוָתְכוֹן</h>",
+    "<h>חֵיוָתִי</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z dyftongiem aj przed przyrostkiem 3. os. m. lp?",
+   "opcje": [
+    "przechodzi w ō",
+    "przechodzi w ē",
+    "zostaje",
+    "wypada"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z dyftongiem aj przed przyrostkami 3. i 2. os. lm?",
+   "opcje": [
+    "kontrahuje się w ē",
+    "przechodzi w ō",
+    "przechodzi w ā",
+    "zostaje"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do znaczenia.",
+   "pary": [
+    [
+     "<h>רַעְיוֹנוֹהִי</h>",
+     "jego myśli"
+    ],
+    [
+     "<h>רַגְלַיהּ</h>",
+     "jej stopy"
+    ],
+    [
+     "<h>יוֹמֵיהוֹן</h>",
+     "ich dni"
+    ],
+    [
+     "<h>יוֹמֵיכוֹן</h>",
+     "wasze dni"
+    ],
+    [
+     "<h>חֵיוָתִי</h>",
+     "moje zwierzę"
+    ],
+    [
+     "<h>יוֹמָךְ</h>",
+     "twój dzień"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Którą tablicę paradygmatów wymienia Marti przy przyrostkach rzeczownika? (liczba rzymska)",
+   "odp": [
+    "XII",
+    "xii",
+    "12"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "przyrostek + rzeczownik",
+   "dołącza się do formy łączonej (bez -ā stanu określonego)"
+  ],
+  [
+   "lm m. + 3 lp m.",
+   "<h>רַעְיוֹנוֹהִי</h> (aj → ō)"
+  ],
+  [
+   "lm m. + 3/2 lm",
+   "<h>יוֹמֵיהוֹן</h>, <h>יוֹמֵיכוֹן</h> (aj → ē)"
+  ],
+  [
+   "lp m. + przyrostki",
+   "<h>יוֹמֵהּ</h>, <h>יוֹמָךְ</h>, <h>יוֹמִי</h>"
+  ],
+  [
+   "lp ż. + przyrostki",
+   "<h>חֵיוָתֵהּ</h>, <h>חֵיוָתָנָא</h>"
+  ]
+ ]
+}

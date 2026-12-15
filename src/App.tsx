@@ -15,7 +15,8 @@ import { UpdateBanner } from "./Updater";
 import { sanitizeHtml } from "./sanitize";
 import { PSA_BW, gToMt, mtSegments, segWhere } from "./psalms";
 import Splash from "./Splash";
-import { finishMigration, getDbPath, installDictPackage, installPackage, migrateUserData, pendingMigration, pickDictPackage, pickPackage, removeTranslation } from "./modules";
+import { finishMigration, getDbPath, installDictPackage, installPackage, migrateUserData, pendingMigration, pickDictPackage, pickPackage, pickScrmodFolder, removeTranslation } from "./modules";
+import MultiImport from "./MultiImport";
 import { GREEK_MAP, HEBREW_MAP, toScript } from "./translit";
 import { cssFamily, loadSettings, saveSettings, ZOOM_MAX, ZOOM_MIN, type Script, type Settings } from "./settings";
 import "./App.css";
@@ -1008,6 +1009,16 @@ function AppInner() {
     );
   }
 
+  const [multiOpen, setMultiOpen] = useState(false);
+  const [multiFiles, setMultiFiles] = useState<{ path: string; size: number }[]>([]);
+  async function startMulti() {
+    if (pkgBusy) return;
+    const f = await pickScrmodFolder();
+    if (!f.length) return;
+    setMultiFiles(f);
+    setMultiOpen(true);
+  }
+
   async function installPackageFlow() {
     const db = dbRef.current;
     if (!db || pkgBusy) return;
@@ -1457,6 +1468,19 @@ function AppInner() {
           </>
         )}
 
+        {multiOpen && (
+          <MultiImport files={multiFiles}
+            installedCodes={translations.map((t) => t.code)}
+            install={async (path, cb) => {
+              const db = dbRef.current;
+              if (!db) throw new Error("Brak bazy danych");
+              return installPackage(db, path, cb);
+            }}
+            onClose={() => setMultiOpen(false)}
+            onDone={async () => { const db = dbRef.current; if (db) await loadCatalog(db); }}
+          />
+        )}
+
         {ribbonOpen && ribbonTab === "pkg" && (
           <div className="belt belt-pkg">
             <div className="bgroup">
@@ -1464,6 +1488,10 @@ function AppInner() {
                 <button className="bigbtn" onClick={installPackageFlow} disabled={pkgBusy}>
                   <Ico n="package" size={22} />
                   <span className="biglabel">Zainstaluj paczkę…</span>
+                </button>
+                <button className="bigbtn" onClick={startMulti} disabled={pkgBusy}>
+                  <Ico n="package" size={22} />
+                  <span className="biglabel">{"Zainstaluj wiele paczek\u2026"}</span>
                 </button>
               </div>
               <div className="bcaption">plik .scrmod</div>

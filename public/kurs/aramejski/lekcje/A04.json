@@ -1,0 +1,503 @@
+{
+ "id": "A04",
+ "par": "§§ 12–16",
+ "tytul": "Asymilacja, wymiana spółgłosek, ו i י jako samogłoski, zanik i przyrost spółgłosek",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 12–16, s. 14–20",
+ "strony": [
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "12. Asymilacja"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> <b>Niezupełną</b> nazywa się asymilację, gdy jedna spółgłoska nie staje się taka sama jak inna, lecz tylko jej pokrewna. Ulega jej ת, które po zamianie miejsc z ז i צ (§ 11) upodabnia się też co do dźwięczności lub twardości do stojącej przed nim spółgłoski. Przykłady: <h>הזדמנתון</h> z <i>hithzammintūn</i> (Dan 2,9, <i>qere</i>) = <i>hizdammintūn</i> oraz <h>יצטבע</h> (Dan 4,12) = <i>jiṣṭabbaʿ</i> z <i>jithṣabbaʿ</i>.",
+   "s": 34
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> <b>Zupełna</b> jest natomiast asymilacja, gdy jedna spółgłoska przechodzi w następną i tworzy z nią wzmocniony dźwięk. Asymilacji tej podlega głównie נ z szewą quiescens, lecz język postępuje tu niekonsekwentnie, a raczej skłania się do zaniechania tej asymilacji. Z asymilacją stoją więc następujące przykłady:",
+   "s": 35
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Forma",
+    "Odpowiada formie wyjściowej",
+    "Miejsce"
+   ],
+   "w": [
+    [
+     "<h>יפל</h>",
+     "<i>jinpel</i>",
+     "Dan 3,6"
+    ],
+    [
+     "<h>תחת</h>",
+     "<i>tanḥēt</i>",
+     "Ezr 6,5"
+    ],
+    [
+     "<h>יתננה</h>",
+     "<i>jintĕninnah</i>",
+     "Dan 4,14"
+    ],
+    [
+     "<h>אתרו</h>",
+     "<i>ʾantarū</i>",
+     "Dan 4,11"
+    ],
+    [
+     "<h>מתנן</h>",
+     "<i>mantĕnān</i>",
+     "Dan 2,6"
+    ],
+    [
+     "<h>מצד</h>",
+     "<i>minṣad</i>",
+     "Dan 6,5"
+    ]
+   ],
+   "opis": "Asymilacja נ (§ 12b).",
+   "s": 35
+  },
+  {
+   "t": "p",
+   "x": "Tyle samo przykładów jest <b>bez</b> asymilacji (Ezr 4,13; Dan 5,20; 5,2; Ezr 7,20; Dan 2,46; 2,29; 2,8; Ezr 6,9), a przyimek <h>מן</h> zwykle nie jest asymilowany. Podobnie pierwotne ו w formach typu <i>jiwkul</i> / <i>tiwkul</i> (Dan 3,29; 5,16) i w <i>jiwtib</i> (Dan 7,26) uległo asymilacji do następnej spółgłoski.",
+   "s": 35
+  },
+  {
+   "t": "nagl",
+   "x": "13. Wymiana spółgłosek"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> ו w nagłosie wyrazu zawsze zmieniło się w י, np. <h>יתב</h> w porównaniu z Haph. <h>הותב</h>. Podobne przejście leży u podstaw tego, że wewnątrz wyrazu wywodzonego z rdzenia „wklęsłego” obok pierwotniejszego י pojawia się א. Wymowa א między dwiema samogłoskami niewiele różniła się od wymowy י. Stąd wyjaśnia się zarówno wahanie ortografii w tych przypadkach, jak i przejście י w א oraz א w י.",
+   "s": 35
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Przykłady: 1) imiesłowy od rdzeni wklęsłych: <h>דארין</h> (<i>qere</i> <h>דיירין</h>) Dan 2,38; <h>קאם</h> Dan 2,31; <h>קאמיא</h> Dan 7,16; por. także bezokolicznik <h>לקימה</h> Dan 6,8. 2) Inne formy: <h>כשדאין</h> Dan 3,8 i obok niego <h>כשדיא</h> (<i>qere</i>) Dan 2,5; <h>עליא</h> (<i>qere</i>) obok <h>עלאה</h> (<i>ketiw</i>) Dan 3,26; <i>qere</i> <h>יהודיין</h> obok <h>יהודאין</h> (<i>ketiw</i>) Dan 2,12. א przeszło w י w <h>היתי</h> (Dan 5,13, od czasownika <h>אתה</h>), a odwrotnie na początku wyrazu י w א w <h>איתי</h> (Dan 2,10), które odpowiada hebr. <h>יש</h>.",
+   "s": 36
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Ponadto w pojedynczych przykładach zamiast zwykłego ה występuje א (por. § 4a), np. <h>אתגזרת</h> (Dan 2,45), <h>אתעקרו</h> (Dan 7,8), <h>אשתני</h> (Dan 3,19), <h>אקימה</h> (Dan 3,1), <h>אתרו</h> (Dan 4,11), <h>אחת</h> (Ezr 5,15).",
+   "s": 36
+  },
+  {
+   "t": "nagl",
+   "x": "14. Przejście w samogłoskę"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> W samogłoskę przechodzą tylko spółgłoski ו i י, bo א i ה, gdzie występują jako czyste litery spoczynkowe, rozpływają się w już istniejącej samogłosce i utraciły swoje znaczenie. Tak spójnik ו (<i>wĕ</i> = „i”) w nagłosie przed pozostałymi wargowymi ב, פ i מ oraz przed spółgłoską zaopatrzoną w szewę przechodzi w ו (<i>ū</i>), np. <h>וביתה</h> (Dan 3,29), <h>ופרס</h> (Dan 5,28), <h>ולקדישי</h> (Dan 7,25). Jeżeli jednak spółgłoska z szewą jest י, to ו rozpływa się w samogłosce <i>i</i>, a י zostaje spółgłoską (np. Dan 2,37). Przed gardłową ו zachowuje pierwotną samogłoskę, lecz w barwie odpowiadającej chatefowi gardłowej (np. Dan 3,26; 3,28).",
+   "s": 36
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> W środku i na końcu wyrazu bezsamogłoskowe ו i י rozpływają się w poprzedzającej homogenicznej samogłosce: <i>uw</i> przechodzi w <i>ū</i> (np. <h>הוספת</h> Dan 4,33), a <i>ij</i> w <i>ī</i> (np. <h>גלי</h> Dan 2,19). Jeśli poprzedza je krótkie <i>a</i>, łączą się z nim w dyftong <i>au</i> lub <i>ai</i>. <i>au</i> zawsze ściąga się w <i>ō</i>, a <i>ai</i> bywa zachowane, w większości przypadków jednak także ściąga się w <i>ē</i> (np. <h>הודע</h> Dan 2,15). Nieściągnięte formy: Dan 2,43; 2,31; 4,27 i Ezr 5,3 (zob. skan).",
+   "s": 37
+  },
+  {
+   "t": "p",
+   "x": "Wszędzie po <i>ai</i> następna spółgłoska jest traktowana jako aspirowana, dlatego begadkephath pisze się wtedy bez dageszu.",
+   "s": 37
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Do pierwotnego <i>ai</i>, w którym <i>i</i> powstało z pierwotnego א (§ 13a i b), wraca być może także <i>ē</i> w imperfectach itd. od czasowników prim. א oraz w rzeczowniku <h>ראש</h> („głowa”), por. formy czasownikowe w Jer 10,11 oraz Dan 3,19; 4,30; 6,24; 2,45; 2,7. Obok <h>ראש</h> stoją <h>רוה</h> („jego wygląd”, Dan 2,31) i <h>גוה</h> („pycha”, Dan 4,34), które odpowiadają hebr. <h>גאוה</h>.",
+   "s": 37
+  },
+  {
+   "t": "nagl",
+   "x": "15. Całkowite zanikanie spółgłosek"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Całkowitemu zanikowi podlegają niekiedy miękkie gardłowe <h>א</h> i <h>ה</h>, dalej obie miękkie spiranty <h>ו</h> i <h>י</h>, a wreszcie także mocne spółgłoski <h>נ</h>, <h>ל</h> i <h>ת</h>. W nagłosie następuje to przez <b>afereza</b>, w śródgłosie przez <b>synkopę</b>, a w wygłosie przez <b>apokopę</b>.",
+   "s": 38
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> W nagłosie odpadają: 1) <h>א</h> w liczebniku „jeden” <h>חד</h>, który w rodzaju żeńskim brzmi <h>חדה</h> (Dan 2,31; 2,9); 2) <h>י</h> w czasownikach prim. <h>י</h> w trybie rozkazującym, np. Dan 6,16 i Dan 5,17 (§ 59); 3) <h>נ</h> w czasownikach prim. <h>נ</h> w trybie rozkazującym, np. Dan 3,26 i Ezr 5,15 (§ 58).",
+   "s": 38
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> W śródgłosie wypada: 1) <h>א</h> niemal regularnie tam, gdzie następuje po mocnej samogłosce i powinno przyjąć chatef, a także tam, gdzie z mocną samogłoską ma przed sobą tylko szewę. Ortografia waha się w takich przypadkach między zachowaniem pierwotnego א a jego pominięciem (np. Dan 7,6.7; 5,26; 3,19).",
+   "s": 38
+  },
+  {
+   "t": "uwaga",
+   "x": "Jeżeli <h>אלה</h> nie jest wydłużone żadną sylabą fleksyjną ani dodaniem przyrostka, to także po przyimku zachowuje się א z chatefem, np. Dan 2,19; podobnie א w <h>אנש</h> wypada tylko po poprzedzeniu przyimkiem <h>ל</h>, nie wypada jednak, gdy poprzedza go ו.",
+   "s": 38
+  },
+  {
+   "t": "p",
+   "x": "2) <h>ה</h> wypada regularnie w formach imperfectu i imiesłowu tematów zwrotnych, tak że np. <i>jehith-</i>, <i>mehith-</i> staje się zawsze <i>jith-</i>, <i>mith-</i> (np. Ezr 4,21; Dan 3,3), podczas gdy wyraźnie pierwotnie mocniejsze ה w Haph'elu często się zachowało.",
+   "s": 39
+  },
+  {
+   "t": "p",
+   "x": "3) ו i י w odmianie czasownika między dwiema samogłoskami się nie zachowały: z <i>awū</i> powstaje najpierw przez zanik ו <i>aū</i>, a stąd <i>ō</i>; podobnie z <i>ajū</i> powstaje <i>aū</i>, a następnie <i>ō</i>. W osobliwej formie Dan 5,19 (imiesłów Haph'el od <i>chaja</i>) wypadło ה (§ 65).",
+   "s": 39
+  },
+  {
+   "t": "p",
+   "x": "4) Wypadnięcie נ w trybie rozkazującym Haph'elu czasownika <i>nechath</i> bez asymilacji do następnej spółgłoski daje formę Ezr 5,15 (por. podobne formy w Dalman, <i>Grammatik des jüdisch-palästinischen Aramäisch</i>, 1894, s. 241).",
+   "s": 39
+  },
+  {
+   "t": "p",
+   "x": "5) ל wypada w czasownikach opisanych w § 62.",
+   "s": 39
+  },
+  {
+   "t": "p",
+   "x": "6) Wypadnięciem spółgłoski można też w pewnym sensie nazwać zniesienie podwojenia spółgłoski: dzieje się tak, gdy szewa pod pierwotnie podwojoną spółgłoską stała się szewą medium lub nawet quiescens (por. Dan 3,15 oraz Ezr 7,21).",
+   "s": 39
+  },
+  {
+   "t": "p",
+   "x": "<b>Wygłos.</b> Przy rzeczownikach żeńskich odpada końcówka <i>-t</i> (ת), jeśli rzeczownik nie jest w ścisłym związku z następnym wyrazem. Dlatego forma główna, czyli stat absolutus, brzmi np. „zwierzę”, „królestwo”, „kupa śmieci”, podczas gdy forma łączona (konstrukt) ma ת.",
+   "s": 39
+  },
+  {
+   "t": "nagl",
+   "x": "16. Przyrost spółgłosek"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Przyrost spółgłosek następuje niekiedy na początku wyrazu przez <b>protezę</b> א. Język nie lubi spółgłosek bezsamogłoskowych na początku wyrazu i dodaje w takim przypadku co najmniej leciutki powiew א, por. <h>אדרע</h> („ramię”, Ezr 4,23) obok <h>דרע</h> (Dan 2,32) i <h>אשתיו</h> („pili”, Dan 5,3.4).",
+   "s": 40
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Właściwe zwiększenie liczby spółgłosek wewnątrz wyrazu następuje przez <b>wstawienie נ</b> (insercję). Wstawia się go jednak zwykle tylko tam, gdzie forma przez jakąś zmianę straciła spółgłoskę, np. w imperfectum, w bezokoliczniku Haph'el od <h>סלק</h>: <h>הנסקה</h> (Dan 6,24) oraz w dwóch formach czasownika „wejść” w Haph'elu (Dan 2,25; 4,3). Do tego zalicza się także, że w Dan 4,9 („jego owoc”) i w Ezr 6,9 „pszenica” (hebr. <i>ḥiṭṭim</i>) występuje נ. Wstawione jest być może także ה, które pojawia się w liczbie mnogiej, oraz ר w <h>כרסא</h> „tron” (Dan 5,20); natomiast wstawienia א w imiesłowach tematu prostego czasowników wklęsłych ledwie można uważać za przyrost spółgłoski.",
+   "s": 40
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Co to jest asymilacja niezupełna?",
+   "opcje": [
+    "jedna spółgłoska staje się tylko pokrewna drugiej",
+    "jedna spółgłoska wypada",
+    "dwie spółgłoski się zamieniają",
+    "dwie spółgłoski łączą się w jedną"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co to jest asymilacja zupełna?",
+   "opcje": [
+    "jedna spółgłoska przechodzi w następną i tworzy z nią wzmocniony dźwięk",
+    "jedna spółgłoska staje się dźwięczna",
+    "obie spółgłoski wypadają",
+    "samogłoska staje się długa"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Której spółgłosce podlega głównie asymilacja zupełna?",
+   "opcje": [
+    "נ z szewą quiescens",
+    "ת",
+    "מ",
+    "ר"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy aramejski konsekwentnie asymiluje נ?",
+   "opcje": [
+    "nie, raczej skłania się do zaniechania asymilacji",
+    "tak, zawsze",
+    "tylko w liczbie mnogiej",
+    "tylko przed gardłowymi"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy przyimek <h>מן</h> jest zwykle asymilowany?",
+   "opcje": [
+    "nie",
+    "tak",
+    "tylko w Ezdraszu",
+    "tylko w nagłosie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Do czego zmienia się ו w nagłosie wyrazu?",
+   "opcje": [
+    "do י",
+    "do ה",
+    "do ת",
+    "do נ"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który przykład ilustruje zmianę ו → י w nagłosie?",
+   "opcje": [
+    "<h>יתב</h> (obok Haph. <h>הותב</h>)",
+    "<h>ראש</h>",
+    "<h>מן</h>",
+    "<h>חד</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się ze spójnikiem ו („i”) przed wargowymi ב, פ, מ?",
+   "opcje": [
+    "przechodzi w ū",
+    "wypada",
+    "przechodzi w י",
+    "podwaja się"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W co ściąga się au?",
+   "opcje": [
+    "zawsze w ō",
+    "zawsze w ē",
+    "w ī",
+    "w ā"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W co ściąga się ai?",
+   "opcje": [
+    "najczęściej w ē, czasem zostaje",
+    "zawsze w ō",
+    "zawsze w ū",
+    "nigdy się nie ściąga"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Po ai następna begadkephath jest pisana:",
+   "opcje": [
+    "bez dageszu (aspirowana)",
+    "z dageszem lene",
+    "podwojona",
+    "z mappikiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza afereza?",
+   "opcje": [
+    "zanik spółgłoski w nagłosie",
+    "zanik w śródgłosie",
+    "zanik w wygłosie",
+    "wstawienie spółgłoski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza synkopa?",
+   "opcje": [
+    "zanik spółgłoski w śródgłosie",
+    "zanik w nagłosie",
+    "zanik w wygłosie",
+    "przestawka"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza apokopa?",
+   "opcje": [
+    "zanik spółgłoski w wygłosie",
+    "zanik w nagłosie",
+    "zanik w śródgłosie",
+    "proteza"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W liczebniku „jeden” <h>חד</h> odpada:",
+   "opcje": [
+    "א w nagłosie",
+    "ה w wygłosie",
+    "נ w śródgłosie",
+    "ל w śródgłosie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z ה w imperfectum i imiesłowie tematów zwrotnych?",
+   "opcje": [
+    "wypada (jehith- → jith-)",
+    "podwaja się",
+    "przechodzi w ת",
+    "zostaje zawsze"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co to jest proteza?",
+   "opcje": [
+    "dodanie א na początku wyrazu",
+    "dodanie נ w środku wyrazu",
+    "zanik końcowego ה",
+    "zamiana ו w י"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki przykład protezy podaje Marti?",
+   "opcje": [
+    "<h>אדרע</h> (Ezr 4,23) obok <h>דרע</h> (Dan 2,32)",
+    "<h>ראש</h>",
+    "<h>חד</h>",
+    "<h>מן</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co to jest insercja (wstawienie) נ?",
+   "opcje": [
+    "dodanie נ wewnątrz wyrazu, gdzie forma straciła spółgłoskę",
+    "zanik נ na końcu",
+    "asymilacja נ",
+    "przestawka נ"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj termin do opisu.",
+   "pary": [
+    [
+     "afereza",
+     "zanik w nagłosie"
+    ],
+    [
+     "synkopa",
+     "zanik w śródgłosie"
+    ],
+    [
+     "apokopa",
+     "zanik w wygłosie"
+    ],
+    [
+     "proteza",
+     "dodanie א na początku"
+    ],
+    [
+     "insercja",
+     "wstawienie נ w środku"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do jej pierwotnego brzmienia.",
+   "pary": [
+    [
+     "<h>יפל</h>",
+     "jinpel"
+    ],
+    [
+     "<h>תחת</h>",
+     "tanḥēt"
+    ],
+    [
+     "<h>יתננה</h>",
+     "jintĕninnah"
+    ],
+    [
+     "<h>אתרו</h>",
+     "ʾantarū"
+    ],
+    [
+     "<h>מתנן</h>",
+     "mantĕnān"
+    ],
+    [
+     "<h>מצד</h>",
+     "minṣad"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jak nazywa się zanik spółgłoski w wygłosie? (jeden wyraz)",
+   "odp": [
+    "apokopa",
+    "apokope"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "afereza",
+   "zanik spółgłoski w nagłosie"
+  ],
+  [
+   "synkopa",
+   "zanik spółgłoski w śródgłosie"
+  ],
+  [
+   "apokopa",
+   "zanik spółgłoski w wygłosie"
+  ],
+  [
+   "proteza",
+   "dodanie א na początku wyrazu (np. <h>אדרע</h>)"
+  ],
+  [
+   "insercja נ",
+   "wstawienie נ wewnątrz wyrazu, np. <h>הנסקה</h>"
+  ],
+  [
+   "asymilacja zupełna",
+   "נ z szewą quiescens → podwojenie następnej spółgłoski"
+  ],
+  [
+   "ו w nagłosie",
+   "zmienia się w י: <h>יתב</h> / Haph. <h>הותב</h>"
+  ],
+  [
+   "au / ai",
+   "au → ō; ai → ē (rzadziej zostaje)"
+  ]
+ ]
+}

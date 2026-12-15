@@ -1,0 +1,338 @@
+{
+ "id": "E03",
+ "par": "§§ 73–74",
+ "tytul": "Rzeczowniki na -āj, -ē i -ū",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 73–74, s. 77–79",
+ "strony": [
+  97,
+  98,
+  99
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "73. Fleksja rzeczowników na -āj"
+  },
+  {
+   "t": "p",
+   "x": "Rzeczowniki z końcówką <h>־ָי</h> (-<i>āj</i>, zob. § 87b) wykazują — poza tym, że Kere w stanie określonym m. lp i w stanie absolutnym ż. lp pisze zamiast י literę א — tylko w stanie określonym m. lm swoistą budowę. Odrzucają mianowicie samogłoskę określającą <i>ā</i> i kontrahują pozostałą końcówkę <i>ajj</i>, która musi utracić podwojenie <i>j</i>, w <i>ē</i>. Także w tym stanie określonym m. lm pisownia Kere znów odbiega od Kethibh: Kere wstawia א za י i wówczas końcówkę zapisuje z י zamiast z cichym א, jak Kethibh. Tak Kethibh pisze <h>כַּשְׂדָּיֵא</h>, a Kere <h>כַּשְׂדָּאֵי</h> („Chaldejczycy”). Dla fleksji rzeczowników na <h>־ָי</h> otrzymujemy więc następujące formy:",
+   "s": 98
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "Status absolutus",
+    "Status emphaticus"
+   ],
+   "w": [
+    [
+     "Lp m.",
+     "<h>כַּשְׂדָּי</h>",
+     "—"
+    ],
+    [
+     "Lm m.",
+     "<h>כַּשְׂדָּאִין</h>",
+     "Kethibh <h>כַּשְׂדָּיֵא</h>, Kere <h>כַּשְׂדָּאֵי</h>"
+    ],
+    [
+     "Lp ż.",
+     "—",
+     "<h>רְבִיעָיְתָא</h> (zob. skan)"
+    ],
+    [
+     "Lm ż.",
+     "—",
+     "<h>קַדְמָיָתָא</h> (zob. skan)"
+    ]
+   ],
+   "opis": "Fleksja rzeczowników na -āj (§ 73); pełną tabelę zob. skan.",
+   "s": 98
+  },
+  {
+   "t": "uwaga",
+   "x": "Status constructus, podobnie jak status absolutus liczby mnogiej żeńskiej, nie jest reprezentowany przez żaden przykład.",
+   "s": 98
+  },
+  {
+   "t": "nagl",
+   "x": "74. Fleksja rzeczowników na -ē lub -ū"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Rzeczowniki zakończone na <h>־ֵא</h> albo <h>־ֵה</h> (ze zwykłą końcówką tematów ze słabą trzecią rdzenną, § 64 i § 83c) pozwalają pierwotnej końcowej spółgłosce י albo ו zwykle znów wyjść na wierzch. Wyjątek stanowią rzeczowniki rodzaju żeńskiego na <h>וּ</h>, jak <h>רְבוּ</h> „wielkość” i <h>בְּעוּ</h> „prośba”, które idą za zwykłym tworzeniem żeńskich na <h>וּ</h> i tylko w liczbie mnogiej wykazują <h>ו</h> jako spółgłoskę; por. § 72 i formy stanu określonego <h>רְבוּתָא</h>, <h>בְּעוּתָא</h>.",
+   "s": 98
+  },
+  {
+   "t": "uwaga",
+   "x": "Uwaga. Podobnie Kere w formach z przyrostkiem 1. os. lp odrzuciło całą końcówkę <i>ē</i>, gdy czyta <h>מָרִי</h> „mój pan”, podczas gdy Kethibh zachowuje א (<h>מראי</h>; zapis bez samogłosek), jak w <h>שָׂנְאָיךְ</h> „twoi nienawidzący”.",
+   "s": 98
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Za zachowaniem ו jako spółgłoski w rzeczownikach rodzaju męskiego przemawiają jednak następujące formy: <h>חֶזְוָא</h> „widzenie” (stan określony m. lp), ponadto liczba mnoga w konstrukcie <h>חֶזְוֵי</h> i formy z afformatywami zaimkowymi <h>חֶזְוֵי</h> oraz <h>חֶזְוֵהּ</h>. Także rodzaj żeński w stanie absolutnym zachował się z nierozpuszczonym ו: <h>חֶדְוָה</h> „radość”, a ponadto oczywiście <h>חֵיוָה</h> „zwierzę” we wszystkich formach.",
+   "s": 99
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Pierwotna końcowa spółgłoska י zachowała się wszędzie tam, gdzie dołączyła się końcówka fleksyjna; w liczbie mnogiej m. stanu absolutnego zachowała nawet pierwotnie poprzedzającą ją samogłoskę <i>a</i> i przez połączenie z końcówką liczby mnogiej <i>īn</i> (tj. z <i>aj</i> + <i>īn</i>) utworzyła końcówkę <i>-ájīn</i> z akcentem na <i>a</i>. Przed pozostałymi końcówkami fleksyjnymi pierwotna samogłoska <i>a</i> uległa natomiast osłabieniu; wskutek tego czasem wychodzi na wierzch pierwotna samogłoska pierwszej sylaby. W niektórych rzeczownikach z żeńską końcówką liczby mnogiej wstawiła się spółgłoska ו. Formy rzeczowników z końcówką <i>ē</i>, czyli przede wszystkim imiesłowów, są więc następujące:",
+   "s": 99
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Liczba pojedyncza",
+    "Imiesłów czynny",
+    "Imiesłów bierny",
+    "Rzeczowniki"
+   ],
+   "w": [
+    [
+     "Rodzaj męski",
+     "<h>דָּמֵה</h>",
+     "<h>בְּנֵה</h>",
+     "<h>אַרְיֵה</h> „lew”, <h>כָּרְסֵא</h> „tron”"
+    ],
+    [
+     "Rodzaj żeński",
+     "<h>דָּמְיָה</h>",
+     "<h>שְׁנְיָא</h>",
+     "—"
+    ]
+   ],
+   "opis": "Formy rzeczowników na -ē (§ 74c). Pozostałe formy (liczba mnoga) zob. skan.",
+   "s": 99
+  },
+  {
+   "t": "skan",
+   "x": "Formy liczby mnogiej imiesłowów i rzeczowników na -ē (m. i ż.) zob. na skanie, s. 79 oryginału.",
+   "s": 99
+  },
+  {
+   "t": "p",
+   "x": "Do tych rzeczowników należy ponadto porównać formy jak <h>עֲלָן</h> „całopalenie” i <h>כְּנָוָתֵהּ</h> „jego towarzysze”.",
+   "s": 99
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się w stanie określonym m. lm rzeczowników na -āj?",
+   "opcje": [
+    "odpada ā określające, a końcówka kontrahuje się w ē",
+    "zostaje ā",
+    "dodaje się -īn",
+    "wypada końcówka"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak Kethibh pisze „Chaldejczycy” w stanie określonym lm?",
+   "opcje": [
+    "<h>כַּשְׂדָּיֵא</h>",
+    "<h>כַּשְׂדָּאֵי</h>",
+    "<h>כַּשְׂדָּאִין</h>",
+    "<h>כַּשְׂדָּי</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak Kere pisze „Chaldejczycy” w stanie określonym lm?",
+   "opcje": [
+    "<h>כַּשְׂדָּאֵי</h>",
+    "<h>כַּשְׂדָּיֵא</h>",
+    "<h>כַּשְׂדָּאִין</h>",
+    "<h>כַּשְׂדָּיָא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi liczba mnoga m. stanu absolutnego od <h>כַּשְׂדָּי</h>?",
+   "opcje": [
+    "<h>כַּשְׂדָּאִין</h>",
+    "<h>כַּשְׂדָּאֵי</h>",
+    "<h>כַּשְׂדָּיֵא</h>",
+    "<h>כַּשְׂדָּיָא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym różni się Kere od Kethibh w tych formach?",
+   "opcje": [
+    "Kere wstawia א za י",
+    "Kere opuszcza końcówkę",
+    "Kere dodaje ו",
+    "nie różni się"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy status constructus rzeczowników na -āj ma przykład w biblijnym aramejskim?",
+   "opcje": [
+    "nie",
+    "tak",
+    "tylko w liczbie mnogiej",
+    "tylko u kolektywów"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z pierwotną końcową spółgłoską י/ו w rzeczownikach na -ē?",
+   "opcje": [
+    "zwykle wychodzi znów na wierzch",
+    "zawsze wypada",
+    "zawsze przechodzi w א",
+    "zamienia się w nun"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które rzeczowniki żeńskie na -ū zachowują ו jako spółgłoskę tylko w lm?",
+   "opcje": [
+    "<h>רְבוּ</h>, <h>בְּעוּ</h>",
+    "<h>חֶדְוָה</h>",
+    "<h>חֵיוָא</h>",
+    "<h>כָּרְסֵא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>חֶזְוָא</h>?",
+   "opcje": [
+    "widzenie",
+    "radość",
+    "tron",
+    "lew"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>חֶדְוָה</h>?",
+   "opcje": [
+    "radość",
+    "widzenie",
+    "zwierzę",
+    "prośba"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אַרְיֵה</h>?",
+   "opcje": [
+    "lew",
+    "tron",
+    "pan",
+    "dom"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>כָּרְסֵא</h>?",
+   "opcje": [
+    "tron",
+    "lew",
+    "zwierzę",
+    "wielkość"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>בְּעוּ</h>?",
+   "opcje": [
+    "prośba",
+    "wielkość",
+    "radość",
+    "widzenie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak Kere czyta <h>מראי</h> (Kethibh)?",
+   "opcje": [
+    "<h>מָרִי</h> „mój pan”",
+    "<h>מָרְאִי</h>",
+    "<h>מָרֵא</h>",
+    "<h>מָרָא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do znaczenia.",
+   "pary": [
+    [
+     "<h>חֶזְוָא</h>",
+     "widzenie"
+    ],
+    [
+     "<h>חֶדְוָה</h>",
+     "radość"
+    ],
+    [
+     "<h>אַרְיֵה</h>",
+     "lew"
+    ],
+    [
+     "<h>כָּרְסֵא</h>",
+     "tron"
+    ],
+    [
+     "<h>רְבוּ</h>",
+     "wielkość"
+    ],
+    [
+     "<h>בְּעוּ</h>",
+     "prośba"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jak nazywa się odczyt tradycyjny, który odbiega od zapisu (Kethibh)? (jedno słowo: „Kere”)",
+   "odp": [
+    "Kere",
+    "Qere",
+    "Kerē",
+    "kere",
+    "qere"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "-āj: stan określony lm m.",
+   "odpada ā, kontrakcja w ē: Kethibh <h>כַּשְׂדָּיֵא</h>, Kere <h>כַּשְׂדָּאֵי</h>"
+  ],
+  [
+   "-ē / -ū",
+   "pierwotne י/ו wychodzi na wierzch przy końcówkach"
+  ],
+  [
+   "żeńskie na -ū",
+   "<h>רְבוּ</h>, <h>בְּעוּ</h>: ו jako spółgłoska tylko w lm"
+  ],
+  [
+   "rzeczowniki na -ē",
+   "<h>אַרְיֵה</h> lew, <h>כָּרְסֵא</h> tron"
+  ]
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "id": "G07",
+ "par": "§§ 130–133",
+ "tytul": "Łączenie zdań i zdanie podmiotowe",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 130–133, s. 121–123",
+ "strony": [
+  141,
+  142,
+  143
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "130. Łączenie przez <h>וְ</h>"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Zdania łączy się najczęściej przez <h>וְ</h> „i”. Łączy ono zdania równorzędne, np. <h>מַלְכָּא תְוַהּ וְקָם בִּהִתְבְּהָלָה</h> „król osłupiał i wstał w pośpiechu” (Dan 3,24).",
+   "s": 141
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Zdania warunkowe: <h>וְהֵן</h> „a jeśli” (Dan 2,6), gdzie <h>וְ</h> przeciwstawia drugą możliwość pierwszej. Także <h>שֵׂא אֵזֶל־אַחֵת הִמּוֹ</h> „weź je, idź, złóż je” (Ezr 5,15): kilka czynności następuje po sobie bez spójnika albo ze spójnikiem.",
+   "s": 141
+  },
+  {
+   "t": "nagl",
+   "x": "131. Zdania z <h>אֱדַיִן</h> i <h>בֵּאדַיִן</h>"
+  },
+  {
+   "t": "p",
+   "x": "Przysłówek <h>אֱדַיִן</h> albo <h>בֵּאדַיִן</h> „wtedy” wprowadza zdanie, które w opowiadaniu następuje po poprzednim. Pierwotnie zdania takie są zdaniami stanu (Zustandssätze), które łączy z poprzednim ścisły związek treści. Zdania tego rodzaju przedstawiają kolejne etapy opowiadania i nie wymagają łączności przez <h>וְ</h>.",
+   "s": 141
+  },
+  {
+   "t": "nagl",
+   "x": "132. Zdania względne z <h>דִּי</h>"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Partykuła <h>דִּי</h> jest pierwotnie zaimkiem względnym i „znakiem stosunku” (<i>nota relationis</i>); łączy rzeczownik z dalszym określeniem i wprowadza zdania, które są składnikiem innego zdania (§ 128b).",
+   "s": 142
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Zdania z <h>דִּי</h> mogą mieć rolę różnych członów zdania: podmiotu, orzeczenia, dopełnienia, określenia rzeczownika (zdanie względne) albo okolicznika (zdania czasowe, przyczynowe, celowe). Przegląd w §§ 133–141.",
+   "s": 142
+  },
+  {
+   "t": "nagl",
+   "x": "133. Zdanie podmiotowe"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Zdanie z <h>דִּי</h> może być podmiotem zdania nadrzędnego, zwłaszcza przy orzeczeniach bezosobowych, np. Dan 2,47: <h>מִן קְשֹׁט דִּי</h> „zaprawdę, że”.",
+   "s": 142
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Dan 3,18: <h>יְדִיעַ לֶהֱוֵא־לָךְ מַלְכָּא דִּי</h> „niech ci będzie wiadome, królu, że…” — zdanie z <h>דִּי</h> wyraża treść, o której mowa.",
+   "s": 143
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jak aramejski najczęściej łączy zdania równorzędne?",
+   "opcje": [
+    "przez <h>וְ</h>",
+    "przez <h>דִּי</h>",
+    "przez <h>אֱדַיִן</h>",
+    "bez spójnika"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>מַלְכָּא תְוַהּ וְקָם בִּהִתְבְּהָלָה</h> (Dan 3,24)?",
+   "opcje": [
+    "król osłupiał i wstał w pośpiechu",
+    "król usiadł i milczał",
+    "król wyszedł",
+    "król się roześmiał"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>וְהֵן</h> w Dan 2,6?",
+   "opcje": [
+    "a jeśli",
+    "a więc",
+    "i potem",
+    "a gdzie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אֱדַיִן</h>?",
+   "opcje": [
+    "wtedy",
+    "dlatego",
+    "ponieważ",
+    "jeśli"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym są pierwotnie zdania z <h>אֱדַיִן</h>?",
+   "opcje": [
+    "zdaniami stanu (Zustandssätze)",
+    "zdaniami warunkowymi",
+    "pytaniami",
+    "wołaczami"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest <h>דִּי</h> pierwotnie?",
+   "opcje": [
+    "zaimkiem względnym / nota relationis",
+    "przyimkiem miejsca",
+    "rzeczownikiem",
+    "czasownikiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>יְדִיעַ לֶהֱוֵא־לָךְ מַלְכָּא דִּי</h> (Dan 3,18)?",
+   "opcje": [
+    "niech ci będzie wiadome, królu, że…",
+    "król jest znany",
+    "oby król wiedział",
+    "ty jesteś królem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>מִן קְשֹׁט דִּי</h>?",
+   "opcje": [
+    "zaprawdę, że",
+    "od początku",
+    "ponieważ",
+    "ku prawdzie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie funkcje mogą pełnić zdania z <h>דִּי</h>?",
+   "opcje": [
+    "różnych członów zdania",
+    "tylko podmiotu",
+    "tylko orzeczenia",
+    "żadne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj.",
+   "pary": [
+    [
+     "<h>וְ</h>",
+     "łączy zdania równorzędne"
+    ],
+    [
+     "<h>אֱדַיִן</h>",
+     "wtedy (zdanie stanu)"
+    ],
+    [
+     "<h>דִּי</h>",
+     "nota relationis / zdanie składowe"
+    ],
+    [
+     "<h>וְהֵן</h>",
+     "a jeśli"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<h>וְ</h>",
+   "i — łączy zdania równorzędne"
+  ],
+  [
+   "<h>אֱדַיִן</h> / <h>בֵּאדַיִן</h>",
+   "wtedy"
+  ],
+  [
+   "<h>דִּי</h>",
+   "który, że, aby… (nota relationis)"
+  ],
+  [
+   "<h>וְהֵן</h>",
+   "a jeśli"
+  ]
+ ]
+}

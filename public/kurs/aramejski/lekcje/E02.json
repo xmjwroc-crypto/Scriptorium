@@ -1,0 +1,391 @@
+{
+ "id": "E02",
+ "par": "§§ 71–72",
+ "tytul": "Fleksja rzeczowników męskich i żeńskich",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 71–72, s. 74–77",
+ "strony": [
+  94,
+  95,
+  96,
+  97
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "71. Fleksja rzeczowników męskich"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> W liczbie pojedynczej rodzaju męskiego forma główna i łączona są zwykle jednakowe, ponieważ zmiana akcentu, wywołana ścisłym związkiem z następnym wyrazem, ma w aramejskim niewielki wpływ na wokalizację. Tylko jednozgłoskowe rzeczowniki od tematów ze środkową samogłoską z dyftongiem <i>ai</i> kontrahują ten <i>ai</i> w formie łączonej w <i>ē</i>: np. <h>בַּיִת</h> „dom” ma w formie łączonej <h>בֵּית</h>, podobnie <h>עַיִן</h> staje się <h>עֵין</h> itd. W połączeniu z przyrostkami ta kontrakcja nie nastąpiła: „mój dom” to <h>בַּיְתִי</h> (bez <i>chireq</i> formy głównej). Ponadto od <h>צְלֵם</h> występuje konstrukt <h>צְלֵם</h>, raz (Dan 3,19) także <h>צְלַם</h>, a od <h>טְעֵם</h> dwa razy (Ezr 6,14; 7,23) <h>טְעַם</h> obok trzykrotnego <h>טְעֵם</h>.",
+   "s": 95
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> W liczbie mnogiej (m.) forma łączona kończy się natomiast na <i>ē</i> (<h>־ֵי</h>), które (jak wskazuje końcówka przed przyrostkami zaimkowymi) powstało przez kontrakcję z <i>aj</i>. Od <h>יוֹמִין</h> forma łączona brzmi więc <h>יוֹמֵי</h>. Zupełnie tak samo kończy się forma łączona liczby podwójnej, por. <h>תְּרֵי</h> „dwa”, <h>עֵינֵי</h> „oczy”.",
+   "s": 95
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Forma określona, czyli <i>status emphaticus</i>, dodaje w liczbie pojedynczej i mnogiej samogłoskę wskazującą <i>ā</i>, którą zwykle zapisuje się z cichym א, ale także z cichym ה. W liczbie mnogiej to <i>ā</i> dołącza się do pierwotnej końcówki formy łączonej <i>ai</i>, to znaczy końcówka stanu określonego rodzaju męskiego brzmi w liczbie mnogiej <i>ajjā</i> (por. podwojenie § 5d), np. <h>יוֹמַיָּא</h>.",
+   "s": 95
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Formy rzeczownikowe przed afformatywami fleksji męskiej ulegają pewnym zmianom, jeśli forma główna nie ma w ostatniej sylabie stałej, niewypieralnej samogłoski. Obowiązują wtedy następujące reguły:",
+   "s": 95
+  },
+  {
+   "t": "p",
+   "x": "<b>e.</b> Przy rzeczownikach jednosamogłoskowych w stanie określonym liczby pojedynczej pojawia się przed końcówką <i>ā</i> forma podstawowa (poza drobnymi modyfikacjami wskutek gardłowych albo przejścia <i>a</i> w <i>i</i>); przed końcówkami liczby mnogiej natomiast wystąpiła forma, która wywodzi się od dwusamogłoskowych form pobocznych tego samego rzeczownika. Dlatego trzecia rdzenna jest wtedy aspirowana (spirantyzowana). Liczba pojedyncza wskazuje np. na formę podstawową <i>malk</i>, liczba mnoga na formę <i>malakh</i> (zob. § 79). Por.:",
+   "s": 96
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "Status absolutus",
+    "Konstrukt",
+    "Status emphaticus"
+   ],
+   "w": [
+    [
+     "Liczba pojedyncza",
+     "<h>מֶלֶךְ</h>",
+     "<h>מֶלֶךְ</h>",
+     "<h>מַלְכָּא</h>"
+    ],
+    [
+     "Liczba mnoga",
+     "<h>מַלְכִין</h>",
+     "<h>מַלְכֵי</h>",
+     "<h>מַלְכַיָּא</h>"
+    ]
+   ],
+   "opis": "Odmiana rzeczownika מלך „król” (§ 71e).",
+   "s": 96
+  },
+  {
+   "t": "p",
+   "x": "Ta nieaspiracja w stanie określonym liczby pojedynczej odpada oczywiście przy formach jednosamogłoskowych z dyftongiem <i>ai</i>, np. <h>בַּיְתָא</h> „dom”, a więc <i>baithā</i>, a nie <i>bajṭā</i>.",
+   "s": 96
+  },
+  {
+   "t": "p",
+   "x": "<b>f.</b> Formy rzeczowników od tematów ע״ע podwajają końcową spółgłoskę przed wszystkimi afformatywami, np. <h>עַם</h>, <h>עַמָּא</h>; liczba mnoga stanu określonego <h>עַמְמַיָּא</h>.",
+   "s": 96
+  },
+  {
+   "t": "p",
+   "x": "<b>g.</b> Jeśli natomiast forma rzeczownika kończy się w ostatniej sylabie krótką samogłoską, samogłoska ta ulega osłabieniu przed wszystkimi męskimi afformatywami fleksji, np. <h>עָלַם</h>, <h>עָלְמָא</h>, <h>עָלְמִין</h>, <h>עָלְמַיָּא</h>. Oczywiście w formach rzeczownikowych z dwiema krótkimi samogłoskami wychodzi wtedy na jaw pierwsza, choć chętnie zmienia się <i>a</i> w <i>i</i>, np. od <h>בְּשַׂר</h> brzmi stan określony liczby pojedynczej <h>בִּשְׂרָא</h>, od <h>זְמַן</h> — <h>זִמְנִין</h>, <h>זִמְנָא</h> i <h>זִמְנַיָּא</h>. Por. Tablica paradygmatów XI a.",
+   "s": 96
+  },
+  {
+   "t": "nagl",
+   "x": "72. Fleksja rzeczowników żeńskich"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Rodzaj żeński odróżnia także w liczbie pojedynczej formę główną i łączoną. Forma łączona nie odrzuciła mianowicie pierwotnego <i>-t</i> (<h>ת</h>) rodzaju żeńskiego, tak jak odrzuciła je forma główna. Od <h>חֵיוָא</h> „zwierzę” i <h>מַלְכוּ</h> „królestwo” forma łączona brzmi więc <h>חֵיוַת</h> i <h>מַלְכוּת</h>.",
+   "s": 96
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> W liczbie mnogiej także te dwie formy się różnią: forma główna otrzymuje końcówkę <h>־ָן</h>, a forma łączona końcówkę <h>־ָת</h> z niewypieralnym <i>ā</i> (por. hebrajski, gdzie <i>āt</i> zmętniało w <i>ōt</i>). Końcówki te dołączają się u rzeczowników żeńskich kończących się w liczbie pojedynczej na <i>ā</i> do formy niezmienionej po odrzuceniu tego <i>ā</i>, a u kończących się na <h>וּ</h> to <h>וּ</h> zmienia się w spółgłoskę <h>ו</h> (<i>waw</i>). Liczba mnoga żeńska brzmi więc: forma główna <h>חֵיוָן</h> „zwierzęta” (<h>מַלְכְוָן</h> „królestwa”), forma łączona <h>חֵיוָת</h> (<h>מַלְכְוָת</h>).",
+   "s": 97
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> <i>Status emphaticus</i> dodaje w liczbie pojedynczej i mnogiej do formy łączonej zwykłą samogłoskę określającą <i>ā</i>. W liczbie pojedynczej osłabia się przed nią krótkie patach ostatniej sylaby do szewy, resp. do zabarwionej szewy pod gardłową; w liczbie mnogiej natomiast długie <i>ā</i> pozostaje niezmienione. Por. stan określony od <h>חֵיוָא</h>, <h>מִנְחָה</h>, <h>מַלְכוּ</h>:",
+   "s": 97
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "„zwierzę”",
+    "„dar”",
+    "„królestwo”"
+   ],
+   "w": [
+    [
+     "Liczba pojedyncza",
+     "<h>חֵיוְתָא</h>",
+     "<h>מִנְחֲתָא</h>",
+     "<h>מַלְכוּתָא</h>"
+    ],
+    [
+     "Liczba mnoga",
+     "<h>חֵיוָתָא</h>",
+     "<h>מִנְחָתָא</h>",
+     "<h>מַלְכְוָתָא</h>"
+    ]
+   ],
+   "opis": "Stan określony rodzaju żeńskiego (§ 72c).",
+   "s": 97
+  },
+  {
+   "t": "p",
+   "x": "Według tego masoreckie formy stanu określonego z <i>dagesz</i> w ת, takie jak <h>מְדִינְתָּא</h>, <h>מָרְדְּתָא</h>, <h>עֲבִידְתָּא</h>, <h>גְּבוּרְתָּא</h>, są w gruncie rzeczy wątpliwe. Por. Tablica paradygmatów XI b.",
+   "s": 97
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi konstrukt od <h>בַּיִת</h> („dom”)?",
+   "opcje": [
+    "<h>בֵּית</h>",
+    "<h>בַּיְתָא</h>",
+    "<h>בָּתֵּי</h>",
+    "<h>בַּיְתִי</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z ai w jednozgłoskowych rzeczownikach z dyftongiem w formie łączonej?",
+   "opcje": [
+    "kontrahuje się w ē",
+    "pozostaje",
+    "wypada",
+    "przechodzi w ō"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy kontrakcja następuje przed przyrostkami zaimkowymi?",
+   "opcje": [
+    "nie (np. <h>בַּיְתִי</h>)",
+    "tak",
+    "tylko w liczbie mnogiej",
+    "tylko w żeńskim"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi konstrukt liczby mnogiej męskiej od <h>יוֹמִין</h>?",
+   "opcje": [
+    "<h>יוֹמֵי</h>",
+    "<h>יוֹמַיָּא</h>",
+    "<h>יוֹמִין</h>",
+    "<h>יוֹמָן</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka końcówka oznacza status emphaticus liczby pojedynczej?",
+   "opcje": [
+    "-ā (א lub ה)",
+    "-ē",
+    "-īn",
+    "-ān"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka końcówka oznacza status emphaticus liczby mnogiej męskiej?",
+   "opcje": [
+    "-ajjā (<h>־ַיָּא</h>)",
+    "-ā",
+    "-īn",
+    "-ē"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi status emphaticus liczby pojedynczej od <h>מֶלֶךְ</h>?",
+   "opcje": [
+    "<h>מַלְכָּא</h>",
+    "<h>מַלְכַיָּא</h>",
+    "<h>מַלְכִין</h>",
+    "<h>מַלְכֵי</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi status emphaticus liczby mnogiej od <h>מֶלֶךְ</h>?",
+   "opcje": [
+    "<h>מַלְכַיָּא</h>",
+    "<h>מַלְכָּא</h>",
+    "<h>מַלְכֵי</h>",
+    "<h>מַלְכִין</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi konstrukt liczby mnogiej od <h>מֶלֶךְ</h>?",
+   "opcje": [
+    "<h>מַלְכֵי</h>",
+    "<h>מַלְכִין</h>",
+    "<h>מַלְכַיָּא</h>",
+    "<h>מַלְכָּא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z końcową spółgłoską rzeczowników ע״ע przed afformatywami?",
+   "opcje": [
+    "podwaja się",
+    "wypada",
+    "przechodzi w י",
+    "zostaje bez zmian"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi status emphaticus od <h>עַם</h> („lud”)?",
+   "opcje": [
+    "<h>עַמָּא</h>",
+    "<h>עַמְמַיָּא</h>",
+    "<h>עַמִּין</h>",
+    "<h>עָמָא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi status emphaticus liczby pojedynczej od <h>בְּשַׂר</h>?",
+   "opcje": [
+    "<h>בִּשְׂרָא</h>",
+    "<h>בַּשְׂרָא</h>",
+    "<h>בְּשָׂרָא</h>",
+    "<h>בְּשַׂרָא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi status emphaticus od <h>עָלַם</h>?",
+   "opcje": [
+    "<h>עָלְמָא</h>",
+    "<h>עָלַמָא</h>",
+    "<h>עֲלָמָא</h>",
+    "<h>עָלְמִין</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co odróżnia formę łączoną rodzaju żeńskiego liczby pojedynczej od formy głównej?",
+   "opcje": [
+    "zachowane -t (ת)",
+    "przedrostek מ",
+    "podwojenie",
+    "końcówka -ān"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi konstrukt od <h>מַלְכוּ</h> („królestwo”)?",
+   "opcje": [
+    "<h>מַלְכוּת</h>",
+    "<h>מַלְכוּתָא</h>",
+    "<h>מַלְכְוָן</h>",
+    "<h>מַלְכְוָת</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest końcówka liczby mnogiej żeńskiej w formie łączonej?",
+   "opcje": [
+    "<h>־ָת</h>",
+    "<h>־ָן</h>",
+    "<h>־ִין</h>",
+    "<h>־ֵי</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi status emphaticus liczby pojedynczej od <h>חֵיוָא</h>?",
+   "opcje": [
+    "<h>חֵיוְתָא</h>",
+    "<h>חֵיוָתָא</h>",
+    "<h>חֵיוָן</h>",
+    "<h>חֵיוַת</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do opisu.",
+   "pary": [
+    [
+     "<h>בֵּית</h>",
+     "konstrukt od בַּיִת"
+    ],
+    [
+     "<h>יוֹמֵי</h>",
+     "konstrukt lm od יוֹמִין"
+    ],
+    [
+     "<h>מַלְכַיָּא</h>",
+     "status emphaticus lm m."
+    ],
+    [
+     "<h>חֵיוָן</h>",
+     "stan absolutny lm ż."
+    ],
+    [
+     "<h>חֵיוָת</h>",
+     "konstrukt lm ż."
+    ],
+    [
+     "<h>עַמָּא</h>",
+     "status emphaticus od עַם"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jaka litera hebrajska (nazwa łacińska) oznacza w formie łączonej żeńskiej zachowane pierwotne -t? Wpisz „taw”.",
+   "odp": [
+    "taw",
+    "tav",
+    "ת"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "konstrukt: ai → ē",
+   "<h>בַּיִת</h> → <h>בֵּית</h>"
+  ],
+  [
+   "liczba mnoga m. — konstrukt",
+   "<h>־ֵי</h>: <h>יוֹמֵי</h>"
+  ],
+  [
+   "status emphaticus",
+   "sg -ā: <h>מַלְכָּא</h>; pl. m. -ajjā: <h>מַלְכַיָּא</h>"
+  ],
+  [
+   "ע״ע rzeczowniki",
+   "podwojenie końcowej: <h>עַם</h> → <h>עַמָּא</h>"
+  ],
+  [
+   "rodzaj żeński — konstrukt sg",
+   "zachowane t: <h>חֵיוַת</h>, <h>מַלְכוּת</h>"
+  ],
+  [
+   "rodzaj żeński — lm",
+   "abs. -ān, konstrukt -āt, emph. -āthā"
+  ]
+ ]
+}

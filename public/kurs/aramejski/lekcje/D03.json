@@ -1,0 +1,401 @@
+{
+ "id": "D03",
+ "par": "§§ 61–63",
+ "tytul": "Czasowniki ze słabą środkową rdzenną",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 61–63, s. 57–61",
+ "strony": [
+  77,
+  78,
+  79,
+  80,
+  81
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "61. Klasa II czasowników słabych"
+  },
+  {
+   "t": "p",
+   "x": "To czasowniki ze słabą spółgłoską środkową albo z długą samogłoską zamiast drugiej rdzennej. Obie grupy zebrano tu razem, ponieważ słowniki często ujmują czasowniki ze środkową samogłoską jako pierwotne czasowniki ע״ו albo ע״י, choć ו lub י można wtedy czytać tylko jako bezokolicznik. Takie ujęcie odradza już to, że prawdziwe czasowniki ע״ו i ע״י, jak <h>הוה</h>, <h>חוה</h>, <h>שׁוה</h>, <h>חיה</h>, nie rozpuściły spółgłosek ו i י. Imiesłów Haph'el <h>מחא</h> za <h>מחיא</h> jest przypadkiem szczególnym (§ 15e).",
+   "s": 77
+  },
+  {
+   "t": "nagl",
+   "x": "62. Czasowniki הלך i סלק"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Czasowniki <h>הלך</h> („iść”) i <h>סלק</h> („wstępować”) tracą w pewnych formach środkową rdzenną. W imperfectum i bezokoliczniku Pe'al od <h>הלך</h> znika ל, tak że forma, do której dołączają się przedrostki, brzmi tylko <h>הך</h>-, a przedrostki pozostają bez pełnej samogłoski. Występujące formy: imperfectum <h>יהך</h> (Ezr 5,5; 7,13), bezokolicznik <h>למהך</h> (Ezr 7,13) (zapis bez samogłosek).",
+   "s": 77
+  },
+  {
+   "t": "uwaga",
+   "x": "Uwaga. Zapis z patach w Ezr 6,5 jest dobrze, choć nie powszechnie poświadczony; wobec <h>למהך</h>, gdzie pauza na pewno nie zadziałała, trudno go uznać. (Por. angielską wymowę słowa <i>walk</i>.)",
+   "s": 78
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> W czasowniku <h>סלק</h> natomiast zachodzi w Haph'el i Hoph'al wsteczna asymilacja ל, która powoduje podwojenie poprzedzającej spółgłoski, tak że pojawiają się formy jak od czasowników פ״נ — pozór, który wzmacnia jeszcze to, że bezokolicznik równoważy podwojenie wstawionym <i>nun</i>. Haph'el brzmi więc <h>הַסִּקוּ</h>, Hoph'al <h>הָסַּק</h>, ale bezokolicznik <h>לְהַנְסָקָה</h>.",
+   "s": 78
+  },
+  {
+   "t": "nagl",
+   "x": "63. Czasowniki ze środkową samogłoską (ע״ו, ע״י)"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Dzielą się na dwie klasy w zależności od samogłoski, którą mają w imperfectum Pe'al. Poza tym obie klasy, zarówno ta z <i>u</i> w imperfectum i imperativie Pe'al, jak i ta z <i>i</i>, odmieniają się jednakowo. Druga klasa jest w aramejskim reprezentowana tylko przez jeden czasownik.",
+   "s": 78
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Główna zasada: samogłoska stojąca między dwiema jedynymi spółgłoskami jest długa i nie daje się wyprzeć. W perfectum Pe'al jest to zawsze <i>ā</i>, a ponieważ na niej spoczywa akcent, końcówka 1. os. lp ma segol zamiast ṣere jak w czasownikach mocnych. Por. <h>קָם</h> i <h>קָמוּ</h>; <h>שָׂם</h> i <h>שָׂמוּ</h>.",
+   "s": 78
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Imperfectum Pe'al występuje tylko od czasowników tworzących je z <i>u</i>. Przed długim <i>ū</i>, który charakteryzuje tę formę, przedrostki pozostają bez pełnej samogłoski, np. <h>יְקוּם</h>, <h>תְּקוּם</h> i <h>יְקוּמוּן</h>.",
+   "s": 78
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Imperativ Pe'al brzmi odpowiednio z tą samą długą charakterystyczną samogłoską co imperfectum: <i>ū</i>, gdy imperfectum ma <i>ū</i>; a gdy występuje tylko imperativ z <i>ī</i>, jest to dowód, że czasownik tworzył też imperfectum z <i>ī</i>. Jedyne poświadczone formy imperativu to 2. os. lp ż. z <i>ū</i>: <h>קוּמִי</h> i 2. os. lm m. z <i>ī</i>: <h>שִׂימוּ</h>.",
+   "s": 79
+  },
+  {
+   "t": "p",
+   "x": "<b>e.</b> Od bezokolicznika Pe'al nie ma przykładu, a imiesłowy czynne, które brzmiały z długim <i>ā</i> tak samo jak 3. os. lp m. perfectum, stały się całkowicie rzeczownikami, por. <h>שָׂב</h> (πρεσβύτερος, „starszy, przełożony”). Na ich miejsce wystąpiła forma wtórna, która idąc za analogią czasowników mocnych wstawiła obie samogłoski <i>ā</i> i <i>e</i>, rozdzielone w Kethibh przez א, a w Kere przez י, i między którymi א należało wymawiać jak <i>jod</i> (§ 13a). Przykłady: <h>קָאֵם</h>, <h>קָאמִין</h> (zob. też § 13b).",
+   "s": 79
+  },
+  {
+   "t": "p",
+   "x": "<b>f.</b> Imiesłów bierny tworzy się regularnie z długim <i>ī</i>, por. <h>שִׂים</h> i <h>רִם</h> (Dan 5,20; być może jednak <h>רָם</h> należy czytać jako perfectum albo przyjąć intransytywne perfectum <i>rim</i>). Forma ta służy też jako Pe'īl; rodzaj żeński od <h>שִׂים</h> zapisano wprawdzie w Dan 6,18 <h>שָׂמַת</h>, ale należy go poprawić na <h>שִׂימַת</h>.",
+   "s": 79
+  },
+  {
+   "t": "p",
+   "x": "<b>g.</b> Haph'el ma długą samogłoskę <i>ī</i>, która czasem występuje jako <i>ē</i>, ale być może należałoby wszędzie poprawić ją na <i>ī</i>. Zapis z <i>ē</i> wydaje się hebraizmem. Perfectum regularnie osłabia samogłoskę przedrostka, natomiast imperfectum i imiesłów postępują pod tym względem niekonsekwentnie, podobnie jak w zachowywaniu lub porzucaniu ה. Poświadczone formy to m.in. imperfectum 3 lp m. <h>יְקִים</h> i 2 lp m. <h>תְּקִים</h> (pełna tabela: zob. skan).",
+   "s": 79
+  },
+  {
+   "t": "skan",
+   "x": "Tabela poświadczonych form Haph'el (perfectum, imperfectum, imiesłowy) znajduje się na s. 60 oryginału.",
+   "s": 80
+  },
+  {
+   "t": "uwaga",
+   "x": "Uwaga 1. W <h>יחיטו</h> („naprawiają”, Ezr 4,12) nun wypadło, a patach utrzymało się dzięki gardłowej. Uwaga 2. Tylko bezokolicznik Haph'el nie mógł się obejść bez swojej charakterystycznej samogłoski <i>ā</i> zamiast <i>ī</i>.",
+   "s": 80
+  },
+  {
+   "t": "p",
+   "x": "<b>h.</b> Hoph'al zachowuje <i>ī</i>, ale pod przedrostkowym ה stawia <i>chatef-qames</i>, który wyróżnia charakter bierny. Dalszym rozbiciem <i>ū</i> na samogłoskę nieokreśloną jest zapis z <i>chatef-segol</i>. Występuje tylko 3. os. lp ż. perfectum: <h>הֳקִימַת</h> (Dan 7,4) i <h>הֱקִימַת</h> (Dan 7,5).",
+   "s": 80
+  },
+  {
+   "t": "p",
+   "x": "<b>i.</b> Od Hithpe'el występują tylko formy imperfectum i imiesłowu. Wykształciły się dwa sposoby tworzenia: jeden zachował pierwotną samogłoskę <i>a</i> jako długie <i>ā</i>, drugi przyjął długie <i>ī</i> (dziś zwykłą samogłoskę <i>i</i> w czasownikach mocnych). Zarazem w zachowanych formach tekstu biblijnego ת sylaby przedrostkowej <i>hith-</i> (<i>jith-</i>) jest podwojone. Por. Tablica paradygmatów VI.",
+   "s": 80
+  },
+  {
+   "t": "uwaga",
+   "x": "Uwaga. Wyjaśnienie podwojenia ת dążeniem do upodobnienia tych form do Hithpe'el czasowników mocnych Marti uważa za niezadowalające. Być może podwojenie musiało nastąpić przed spółgłoską sykliwą (S), by zapobiec transpozycji, która zniekształciłaby formy, albo mamy tu pozostałości Hitthaph'al. Znaczenie by temu nie przeczyło.",
+   "s": 81
+  },
+  {
+   "t": "p",
+   "x": "<b>k.</b> Pa''il mógł powstać tylko przez wstawienie nowej trzeciej rdzennej י. Takie formy nie są stare; zachował się tylko bezokolicznik z podwojonym jod: <h>לְקַיָּמָה</h>. Imiesłów Pe'al wydaje się więc znalazł naśladowców. Ze starszego tematu intensywnego, który zastąpił Pa''il, zachował się tylko imiesłów czynny Pa'lel <h>מְרוֹמֵם</h> oraz 2. os. lp m. perfectum Hithpa'lel <h>הִתְרוֹמַמְתָּ</h>. Długie <i>ā</i>, którego tu oczekiwano, zmętniało do <i>ō</i>.",
+   "s": 81
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego Marti łączy czasowniki ze słabą środkową i z długą samogłoską w jedną klasę II?",
+   "opcje": [
+    "bo słowniki często ujmują czasowniki ze środkową samogłoską jako ע״ו/ע״י",
+    "bo mają wspólną końcówkę",
+    "bo nie tworzą imperfectum",
+    "bo wszystkie są nieregularne w Hoph'al"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka rdzenna znika w imperfectum i bezokoliczniku Pe'al od הלך?",
+   "opcje": [
+    "ל",
+    "ה",
+    "ך",
+    "żadna"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest skutek tej utraty dla przedrostków?",
+   "opcje": [
+    "pozostają bez pełnej samogłoski",
+    "wydłużają się",
+    "wypadają",
+    "podwajają się"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z ל w Haph'el i Hoph'al od סלק?",
+   "opcje": [
+    "asymiluje się wstecz i podwaja poprzednią spółgłoskę",
+    "wypada bez śladu",
+    "zmienia się w י",
+    "zostaje bez zmian"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Na jakie formy przypominają formy Haph'el od סלק?",
+   "opcje": [
+    "czasowników פ״נ",
+    "czasowników ל״ה",
+    "czasowników ע״ע",
+    "czasowników פ״א"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi bezokolicznik Haph'el od סלק?",
+   "opcje": [
+    "<h>לְהַנְסָקָה</h>",
+    "<h>לְהַסָּקָה</h>",
+    "<h>לְהֵיכָלָה</h>",
+    "<h>לְמִסַּק</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka samogłoska stoi między dwiema spółgłoskami w perfectum Pe'al czasowników ע״ו?",
+   "opcje": [
+    "zawsze ā",
+    "zawsze ī",
+    "zawsze ū",
+    "szewa"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi 3. os. lp m. perfectum Pe'al od קום?",
+   "opcje": [
+    "<h>קָם</h>",
+    "<h>קוּם</h>",
+    "<h>קִים</h>",
+    "<h>קְמָא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi 3. os. lm m. perfectum Pe'al od קום?",
+   "opcje": [
+    "<h>קָמוּ</h>",
+    "<h>קָמֵי</h>",
+    "<h>קַמּוּ</h>",
+    "<h>קֻמוּ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest 3. os. lp m. imperfectum Pe'al od קום?",
+   "opcje": [
+    "<h>יְקוּם</h>",
+    "<h>יְקִים</h>",
+    "<h>יָקוּם</h>",
+    "<h>יִקַּם</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który imperativ Pe'al jest poświadczony? (2. os. lp ż.)",
+   "opcje": [
+    "<h>קוּמִי</h>",
+    "<h>שִׂימִי</h>",
+    "<h>קֻמוּ</h>",
+    "<h>קוּם</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który imperativ Pe'al wskazuje na imperfectum z ī?",
+   "opcje": [
+    "<h>שִׂימוּ</h>",
+    "<h>קוּמִי</h>",
+    "<h>יְקוּם</h>",
+    "<h>הָקֵם</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co stało się z dawnym imiesłowem czynnym Pe'al ע״ו (jak <h>שָׂב</h>)?",
+   "opcje": [
+    "stał się rzeczownikiem",
+    "zachował czasownikowy charakter",
+    "przeszedł w perfectum",
+    "przeszedł w imperativ"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka samogłoska charakteryzuje imiesłów bierny Pe'al ע״ו?",
+   "opcje": [
+    "długie ī",
+    "długie ū",
+    "długie ā",
+    "krótkie a"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>שָׂב</h> (πρεσβύτερος)?",
+   "opcje": [
+    "starszy, przełożony",
+    "gwiazda",
+    "wyrok",
+    "król"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co ma Hoph'al pod przedrostkowym ה?",
+   "opcje": [
+    "chatef-qames (charakter bierny)",
+    "ṣere",
+    "ḥireq",
+    "patach"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie formy Hoph'al od קום są poświadczone?",
+   "opcje": [
+    "tylko 3. os. lp ż. perfectum",
+    "wszystkie osoby",
+    "tylko imperativ",
+    "tylko imiesłów"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy istnieje Pa''il ע״ו?",
+   "opcje": [
+    "tylko bezokolicznik <h>לְקַיָּמָה</h> z podwojonym jod",
+    "tak, we wszystkich formach",
+    "nie ma żadnego śladu",
+    "tylko imiesłów"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka forma jest imiesłowem czynnym Pa'lel?",
+   "opcje": [
+    "<h>מְרוֹמֵם</h>",
+    "<h>שִׂים</h>",
+    "<h>קָאֵם</h>",
+    "<h>מְהֵקִים</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do opisu.",
+   "pary": [
+    [
+     "<h>יְקוּם</h>",
+     "imperfectum Pe'al"
+    ],
+    [
+     "<h>קוּמִי</h>",
+     "imperativ 2 lp ż."
+    ],
+    [
+     "<h>שִׂים</h>",
+     "imiesłów bierny Pe'al"
+    ],
+    [
+     "<h>הֳקִימַת</h>",
+     "Hoph'al 3 lp ż. (Dan 7,4)"
+    ],
+    [
+     "<h>לְקַיָּמָה</h>",
+     "bezokolicznik Pa''il"
+    ],
+    [
+     "<h>הָסַּק</h>",
+     "Hoph'al od סלק"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jaką cyfrą oznacza się klasę czasowników ze słabą środkową rdzenną? (liczba rzymska lub arabska)",
+   "odp": [
+    "2",
+    "II",
+    "ii"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "הלך Pe'al",
+   "imperfectum i bezokolicznik tracą ל: <h>יהך</h>, <h>למהך</h>"
+  ],
+  [
+   "סלק Haph'el/Hoph'al",
+   "wsteczna asymilacja ל: <h>הַסִּקוּ</h>, <h>הָסַּק</h>; bezokolicznik <h>לְהַנְסָקָה</h>"
+  ],
+  [
+   "ע״ו perfectum Pe'al",
+   "zawsze ā: <h>קָם</h>, <h>קָמוּ</h>"
+  ],
+  [
+   "ע״ו imperfectum Pe'al",
+   "ū: <h>יְקוּם</h>, <h>יְקוּמוּן</h>"
+  ],
+  [
+   "ע״ו imperativ Pe'al",
+   "<h>קוּמִי</h>, <h>שִׂימוּ</h>"
+  ],
+  [
+   "ע״ו imiesłów bierny",
+   "ī: <h>שִׂים</h>, <h>רִם</h>"
+  ],
+  [
+   "ע״ו Haph'el",
+   "długie ī: <h>יְקִים</h>, <h>תְּקִים</h>"
+  ],
+  [
+   "ע״ו Hoph'al",
+   "ī i chatef-qames pod ה: <h>הֳקִימַת</h>"
+  ]
+ ]
+}

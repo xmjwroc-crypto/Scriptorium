@@ -1,0 +1,358 @@
+{
+ "id": "A02",
+ "par": "§§ 4–6",
+ "tytul": "Oznaczanie samogłosek, akcentuacja, znaki masoretyckie",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 4–6, s. 7–11",
+ "strony": [
+  27,
+  28,
+  29,
+  30,
+  31
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "4. Oznaczanie samogłosek"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Zanim zaczęto używać znaków samogłoskowych, w niektórych przypadkach do oznaczania samogłosek służyły spółgłoski. Były to najpierw spółgłoski <h>ו</h> i <h>י</h>, które utraciły moc spółgłoskową przez ściągnięcie dyftongów, do których należały (<i>aw</i>, <i>aj</i>), albo przez rozpłynięcie się w blisko spokrewnionej samogłosce wymówionej bezpośrednio przed nimi (<i>uw</i>, <i>ij</i>). Potem także <h>א</h> i <h>ה</h>, które tam, gdzie pierwotnie były spółgłoskami, pozostały jako znaki etymologiczne, mogły być analogicznie dodawane dla ochrony samogłosek końcowych.",
+   "s": 27
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Ten początek tłumaczy wieloznaczność tych znaków samogłoskowych: <h>ו</h> stoi za <i>ō</i> i za <i>ū</i>, <h>י</h> za <i>ē</i> i za <i>ī</i>, a <h>ה</h> i <h>א</h> mogą być znakami dla <i>ā</i> i dla <i>ē</i>. Przykłady (w zapisie spółgłoskowym): <h>הודע</h> (Dan 2,15), <h>הוספת</h> (Dan 4,33), <h>הוית</h> (Dan 4,10), <h>בידך</h> (Dan 2,38), <h>מנה</h> (Dan 5,26), <h>ענה</h> (Dan 2,5), <h>אתא</h> (Ezr 5,16), <h>גלא</h> (Dan 2,22).",
+   "s": 28
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Niedostateczność takiego oznaczania samogłosek naprawiono, systematycznie stosując specjalne znaki i punkty do zapisu wszystkich samogłosek. Punktacja tekstów aramejskich jest przy tym <b>całkowicie identyczna z hebrajską</b> i od niej wyszła.",
+   "s": 28
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Znane są dwa systemy wokalizacji. Używany w drukowanych Biblijach hebrajskich system tyberiadzki zna następujące znaki: <i>patach</i> dla <i>a</i>; <i>kamec</i> dla <i>ā</i> albo krótkiego <i>ă</i> i dla <i>o</i>; <i>chiriq</i> dla <i>i</i> i <i>ī</i>; <i>cere</i> dla <i>ē</i>; <i>segol</i> dla <i>e</i> (<i>ä</i>); <i>qibbuc</i> dla <i>u</i> i <i>ū</i>; <i>cholem</i> dla <i>ō</i>. Tam, gdzie długie <i>u</i> jest już oznaczone przez spółgłoskę <h>ו</h>, stawia się tylko punkt pośrodku, po lewej stronie <h>ו</h>.",
+   "s": 28
+  },
+  {
+   "t": "p",
+   "x": "<b>e.</b> Brak samogłoski przy spółgłosce oznacza się znakiem <i>szewa quiescens</i> (dwa pionowe punkty pod literą); tak samo oznacza się zredukowany z pierwotnie krótkiej samogłoski powiew samogłoskowy (<i>szewa mobile</i>, albo <i>medium</i>). Gdy ten ostatni zachował jeszcze barwę <i>a</i>, <i>e</i> lub <i>o</i>, odpowiednie znaki samogłosek umieszcza się po lewej stronie dwóch pionowych punktów: powstaje wtedy <b>chatef-patach</b> (krótkie <i>ă</i>), <b>chatef-segol</b> (krótkie <i>ĕ</i>) i <b>chatef-kamec</b> (krótkie <i>ŏ</i>).",
+   "s": 28
+  },
+  {
+   "t": "p",
+   "x": "<b>f.</b> Wszystkie te znaki samogłosek, z wyjątkiem punktu <i>o</i> (cholem) i punktu w <h>ו</h> (= <i>ū</i>), stoją <b>pod</b> spółgłoską, po której wymawia się oznaczana nimi samogłoska. Inaczej jest z <i>ă</i>, które wsuwa się między heterogeniczną samogłoskę długą (<i>ē</i>, <i>ī</i>, <i>ō</i> lub <i>ū</i>) a kończące wyraz ה albo ע. Ten tzw. <b>patach furtivum</b> stoi, jak w hebrajskim, pod gardłową, przed którą jest wymawiany, np. <h>ריח</h> <i>rēăch</i> (Dan 3,27), <h>שליח</h> (Ezr 5,17), <h>רוח</h> (Dan 4,5).",
+   "s": 29
+  },
+  {
+   "t": "uwaga",
+   "x": "Pod ה zaopatrzonym w mappik nie słychać dźwięku pomocniczego (patach furtivum); por. częste zakończenie przyrostka 3. os. lp rodzaju męskiego, np. Dan 2,31 i Dan 5,11.",
+   "s": 29
+  },
+  {
+   "t": "p",
+   "x": "<b>g.</b> Tzw. system babiloński jest całkowicie <b>supralinearny</b>, tzn. wszystkie znaki samogłosek stoją nad literami. Marti podaje, jakim znakom tyberiadzkim odpowiadają poszczególne znaki babilońskie (<i>a</i> lub <i>ă</i>, <i>ā</i> lub <i>o</i>, <i>i</i>, <i>ē</i>, <i>u</i>, <i>ō</i> i <i>ö</i>).",
+   "s": 29
+  },
+  {
+   "t": "skan",
+   "x": "Tabelka znaków babilońskich (§ 4g) została zostawiona w skanie.",
+   "s": 29
+  },
+  {
+   "t": "nagl",
+   "x": "5. Akcentuacja"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Akcentuacja, która chce przenieść na pismo tradycyjny akcent i sposób recytacji, stosuje tzw. <b>system prozaiczny</b>, używany we wszystkich księgach Starego Testamentu oprócz Psalmów, Przysłów i Hioba. Znaki akcentowe stoją najczęściej na sylabie akcentowanej i dlatego wyznaczają akcent wyrazowy, a z drugiej strony zastępują interpunkcję.",
+   "s": 29
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Wyrazy, które nie mają własnego akcentu — czy to dlatego, że ich znaczenie w kontekście ustępuje, czy to dlatego, że są połączone z następnym wyrazem w jedno pojęcie — łączy się z następnym wyrazem poziomą kreską <b>maqqef</b> (hebr. „łącznik”). Mogą one otrzymać co najwyżej akcent poboczny (np. Dan 2,34; 2,38; 3,6).",
+   "s": 30
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Zwykłym znakiem akcentu pobocznego jest kreska <b>metheg</b> po lewej stronie samogłoski (hebr. „uzda”). Ma ona swoje regularne miejsce w drugiej sylabie przed akcentem głównym, jeśli ta sylaba jest otwarta (np. Dan 3,18; 3,7). Jeśli ta sylaba jest zamknięta, metheg cofa się na trzecią sylabę, o ile jest otwarta (np. Dan 3,19). Za drugą sylabę przed akcentem głównym uważa się też otwartą sylabę, którą od sylaby akcentowanej oddziela tylko powiew samogłoskowy (szewa mobile albo szewa z barwą), np. Dan 3,12; 3,16; 3,14.",
+   "s": 30
+  },
+  {
+   "t": "uwaga",
+   "x": "Wątpliwe jest, czy akcentowanie ostatniej sylaby w wielu przypadkach należy uważać za hebraizm, czy trzeba akcentować po późniejszemu, po syryjsku. W niektórych przypadkach rozstrzygnięcie jest możliwe: np. <h>מלכיא</h> (Dan 2,37) nigdy chyba nie wymawiano z akcentem na końcu, lecz <i>malkāj-jā</i>; podobnie <h>מלכא</h> ledwie akcentowano na ostatniej sylabie, lecz na przedostatniej (<i>málkā</i>). Dlatego przy czytaniu tekstów aramejskich nie należy się lękliwie trzymać obecnej akcentuacji.",
+   "s": 30
+  },
+  {
+   "t": "nagl",
+   "x": "6. Znaki masoretyckie w węższym znaczeniu"
+  },
+  {
+   "t": "p",
+   "x": "Kółeczko (<i>circellus</i>) albo gwiazdka (<i>asteriscus</i>) nad literą lub wyrazem tekstu odsyła do uwag podanych pod tekstem, w których ustala się lekturę zamierzoną przez masorę. Tak np. <i>qere</i> w Dan 2,22 różni się od zapisanego <i>ketiw</i>; podobnie w Dan 5,29 i 7,10. Wartości tych uwag tekstowo-krytycznych nie należy oceniać hurtem, lecz osobno w każdym przypadku.",
+   "s": 30
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Które spółgłoski pełniły w piśmie aramejskim pierwotnie rolę znaków samogłosek (matres lectionis)?",
+   "opcje": [
+    "<h>ו י ה א</h>",
+    "<h>ב ג ד</h>",
+    "<h>ח ט ע</h>",
+    "<h>ק ר ש</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Skąd wzięły się samogłoskowe znaki <h>ו</h> i <h>י</h>?",
+   "opcje": [
+    "ze ściągnięcia dyftongów (aw, aj) lub rozpłynięcia w samogłosce (uw, ij)",
+    "z pisma greckiego",
+    "z akcentów prozaicznych",
+    "z pisma babilońskiego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co może oznaczać litera <h>ו</h> jako znak samogłoski?",
+   "opcje": [
+    "ō lub ū",
+    "ē lub ī",
+    "tylko ā",
+    "tylko e"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co może oznaczać litera <h>י</h> jako znak samogłoski?",
+   "opcje": [
+    "ē lub ī",
+    "ō lub ū",
+    "tylko ā",
+    "tylko o"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co mogą oznaczać <h>ה</h> i <h>א</h> jako znaki samogłoski?",
+   "opcje": [
+    "ā i ē",
+    "ū i ō",
+    "tylko ī",
+    "tylko ū"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest punktacja tekstów aramejskich w stosunku do hebrajskiej?",
+   "opcje": [
+    "całkowicie identyczna",
+    "zupełnie inna",
+    "tylko częściowo podobna",
+    "supralinearna"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który system wokalizacji jest używany w drukowanych Biblijach hebrajskich?",
+   "opcje": [
+    "tyberiadzki",
+    "babiloński",
+    "samarytański",
+    "grecki"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który system wokalizacji jest całkowicie supralinearny?",
+   "opcje": [
+    "babiloński",
+    "tyberiadzki",
+    "prozaiczny",
+    "masoretycki"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się znak „dwóch pionowych punktów” pod spółgłoską?",
+   "opcje": [
+    "szewa",
+    "mappik",
+    "maqqef",
+    "metheg"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co to jest chatef-patach?",
+   "opcje": [
+    "szewa z barwą krótkiego a",
+    "długie ā",
+    "akcent pobieżny",
+    "podwojenie spółgłoski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Gdzie stoją znaki samogłosek (z wyjątkiem cholem i punktu w <h>ו</h>)?",
+   "opcje": [
+    "pod spółgłoską, po której wymawia się samogłoskę",
+    "nad spółgłoską",
+    "na końcu wyrazu",
+    "po prawej stronie litery"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co to jest patach furtivum?",
+   "opcje": [
+    "ă wsuwające się między heterogeniczną samogłoskę długą a końcowe ה lub ע",
+    "podwojenie spółgłoski",
+    "znak akcentu",
+    "znak końca wersetu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W jakich księgach nie używa się systemu prozaicznego akcentów?",
+   "opcje": [
+    "w Psalmach, Przysłowiach i Hiobie",
+    "w Księdze Daniela",
+    "w Ezdraszu",
+    "w całej Torze"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co robi kreska maqqef?",
+   "opcje": [
+    "łączy wyraz z następnym w jedno pojęcie akcentowe",
+    "oznacza akcent główny",
+    "oznacza podwojenie",
+    "zastępuje samogłoskę"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza hebrajska nazwa metheg („uzda”)?",
+   "opcje": [
+    "akcent poboczny po lewej stronie samogłoski",
+    "akcent główny",
+    "koniec zdania",
+    "wskazanie wymowy gardłowej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza kółeczko (circellus) nad literą w tekście?",
+   "opcje": [
+    "odsyła do uwag masory pod tekstem (qere/ketiw)",
+    "oznacza podwojenie",
+    "oznacza samogłoskę o",
+    "oznacza początek wersetu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj termin do opisu.",
+   "pary": [
+    [
+     "patach furtivum",
+     "ă przed końcowym ה lub ע"
+    ],
+    [
+     "szewa mobile",
+     "powiew samogłoskowy"
+    ],
+    [
+     "szewa quiescens",
+     "brak samogłoski"
+    ],
+    [
+     "maqqef",
+     "kreska łącząca wyrazy"
+    ],
+    [
+     "metheg",
+     "akcent poboczny"
+    ],
+    [
+     "mappik",
+     "punkt w końcowym ה"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jak nazywa się system akcentów używany we wszystkich księgach poza Psalmami, Przysłowiami i Hiobem? (jeden wyraz)",
+   "odp": [
+    "prozaiczny",
+    "prozaiczne",
+    "prosaic",
+    "prozaiczna"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "szewa quiescens",
+   "brak samogłoski przy spółgłosce (dwa pionowe punkty)"
+  ],
+  [
+   "szewa mobile / medium",
+   "zredukowany powiew samogłoskowy"
+  ],
+  [
+   "patach furtivum",
+   "ă wsuwające się przed końcowe ה lub ע po długiej samogłosce"
+  ],
+  [
+   "mappik",
+   "punkt w końcowym <h>ה</h>: spółgłoskę wymawia się"
+  ],
+  [
+   "maqqef",
+   "łącznik: wyraz bez własnego akcentu"
+  ],
+  [
+   "metheg",
+   "znak akcentu pobocznego (po lewej samogłoski)"
+  ],
+  [
+   "system tyberiadzki",
+   "znaki samogłosek pod literami; w drukowanych Biblijach"
+  ],
+  [
+   "system babiloński",
+   "znaki samogłosek nad literami (supralinearny)"
+  ],
+  [
+   "matres lectionis",
+   "<h>ו י ה א</h> — spółgłoski jako znaki samogłosek"
+  ]
+ ]
+}

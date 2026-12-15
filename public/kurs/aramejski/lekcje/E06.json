@@ -1,0 +1,591 @@
+{
+ "id": "E06",
+ "par": "§§ 80–83",
+ "tytul": "Rzeczowniki dwusamogłoskowe i od tematów słabych",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 80–83, s. 85–88",
+ "strony": [
+  105,
+  106,
+  107,
+  108
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "80. Rzeczowniki z dwiema krótkimi samogłoskami"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Rzeczowniki z dwiema krótkimi samogłoskami wywodzą się od form <i>qatal</i>, <i>qital</i>, <i>qatil</i> i <i>qatul</i>, ale w aramejskim w zwykłej formie utraciły pierwszą samogłoskę, np. <h>דְּהַב</h> „złoto” (forma podstawowa <i>dahab</i>), <h>לְבַב</h> „serce” (<i>libab</i>), <h>נְמַר</h> „lampart” (<i>namir</i>), <h>חֲנֻכַּת</h> „poświęcenie” (<i>chanuk[kat]</i>).",
+   "s": 105
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Pierwsza samogłoska wychodzi na wierzch w formach <i>qatal</i> i <i>qital</i>, gdy wyraz przyjmuje sylaby fleksyjne i gdy nie następuje podwojenie ostatniej spółgłoski jak w ostatnim przykładzie z <i>u</i> (por. <h>שְׁמַיָּא</h> „niebo”, forma podstawowa <i>šamaj</i>, § 76i). Wtedy jednak przejście krótkiego <i>a</i> w <i>i</i> nie jest rzadkie, np. <h>דִּכְרִין</h> „barany” (<i>dakhar</i>), <h>נִשְׁמְתָךְ</h> „twój oddech” (<i>našama</i>).",
+   "s": 105
+  },
+  {
+   "t": "nagl",
+   "x": "81. Rzeczowniki z długą samogłoską po pierwszej rdzennej"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Rzeczowniki z długą samogłoską po pierwszej rdzennej i krótką <i>a</i>, <i>i</i> albo <i>u</i> po drugiej wywodzą się od form podstawowych <i>qātal</i>, <i>qātil</i> i <i>qātul</i> i występują w aramejskim — poza formą <i>qāṭil</i>, która pojawia się też często z <i>e</i> zamiast <i>i</i> — w tej pierwotnej postaci, np. <h>עָלַם</h> „odległy czas” i <h>אָשַׁף</h> „zaklinacz” (<i>qātal</i>), <h>בְּעוּ</h> „prośba” ż. (<i>bāʿuʾ</i> resp. <i>bāʿuj</i>), podobnie <h>גָּלוּתָא</h> „niewola”.",
+   "s": 105
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Według form <i>qātal</i> i <i>qātil</i> tworzone są także imiesłowy prostego tematu czasownikowego, por. <h>דָּלֵק</h> „płonący”, <h>קָטֵל</h> „zabijający”, <h>יָדַע</h> „wiedzący”.",
+   "s": 105
+  },
+  {
+   "t": "nagl",
+   "x": "82. Rzeczowniki z krótką samogłoską w pierwszej i długą w drugiej sylabie"
+  },
+  {
+   "t": "p",
+   "x": "Rzeczowniki z długą samogłoską w drugiej sylabie i krótką w pierwszej wywodzą się od form podstawowych <i>qatāl</i>, <i>qatīl</i>, <i>qatūl</i>; <i>qitāl</i>, <i>qitīl</i> itd. W aramejskim krótka samogłoska uległa osłabieniu, tak że zwykle zanikło odróżnienie, czy w pierwszej sylabie stało <i>a</i>, <i>i</i>, czy <i>u</i>. Występują następujące formy:",
+   "s": 106
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Forma podstawowa",
+    "Przykład"
+   ],
+   "w": [
+    [
+     "<i>qatāl</i> z ā",
+     "<h>שְׁלָם</h> „zbawienie”"
+    ],
+    [
+     "<i>qatāl</i> z ō",
+     "<h>נְהוֹרָא</h> „światło”"
+    ],
+    [
+     "<i>qitāl</i>",
+     "<h>אֱלָהּ</h> „Bóg”, <h>אֱנָשׁ</h> „człowiek”, <h>כְּתָב</h> „pismo”"
+    ],
+    [
+     "<i>qutāl</i>",
+     "<h>קֳדָם</h> „przed”"
+    ],
+    [
+     "<i>qatīl</i> z i",
+     "<h>שְׁבִיבָא</h> „płomień”"
+    ],
+    [
+     "<i>qatīl</i> z ē",
+     "<h>גְּזֵרָה</h> „rozstrzygnięcie”, <h>שְׁלֵוְתָךְ</h> „twój spokój”"
+    ],
+    [
+     "<i>qatūl</i>",
+     "<h>לְבוּשָׁה</h> „jego szata”, <h>אֱסוּר</h> „kajdany”"
+    ]
+   ],
+   "opis": "Rzeczowniki z długą samogłoską w drugiej sylabie (§ 82). Pointacja zob. skan.",
+   "s": 106
+  },
+  {
+   "t": "p",
+   "x": "W formie <i>qatīl</i> tworzone są liczne przymiotniki czasownikowe oraz imiesłowy bierne Pe'al; z końcówką żeńską może powstać także twór abstrakcyjny, rodzaj bezokolicznika, np. <h>עֲבִידְתָּא</h> „praca”.",
+   "s": 106
+  },
+  {
+   "t": "p",
+   "x": "Formy żeńskie tej klasy mają znaczenie podobne do bezokolicznika, por. <h>נְבוּאָה</h> „proroctwo”, <h>גְּבוּרְתָּא</h> „siła”, a także z <i>ū</i>: <h>אֶשְׁתַּדּוּר</h> „bunt”.",
+   "s": 107
+  },
+  {
+   "t": "uwaga",
+   "x": "Uwaga 1. Czy ze względu na formę <h>שִׁגְלָתֵהּ</h> należy myśleć o formie podstawowej z długim <i>i</i> w pierwszej sylabie, pozostaje bardzo wątpliwe. Jedynie wtedy oczekiwano by czystego <i>i</i>, a z drugiej strony pierwotną formą było być może <i>šingal</i>. Uwaga 2. Biblijny aramejski ma natomiast przykład formy <i>qatōl</i>, czyli z dwiema długimi samogłoskami: <h>כָּרוֹזָא</h> „herold”.",
+   "s": 106
+  },
+  {
+   "t": "uwaga",
+   "x": "Uwaga (§ 82). W niektórych formach tego tworzenia ze stałą samogłoską w drugiej sylabie wtórnie wystąpiło podwojenie drugiej rdzennej. Tak jest w <h>לִשָּׁן</h> „język” (forma podstawowa <i>qatāl</i>) i prawie regularnie u przymiotników formy podstawowej <i>qatīl</i>, która dla wsparcia stała się formą <i>qattīl</i>, np. <h>חַכִּים</h> „mądry”, <h>יַתִּיר</h> „wybitny”, <h>עַתִּיק</h> „stary”.",
+   "s": 107
+  },
+  {
+   "t": "nagl",
+   "x": "83. Twory rzeczownikowe od tematów słabych"
+  },
+  {
+   "t": "p",
+   "x": "Twory rzeczownikowe tych klas ulegają przy słabych rdzennych zmianom wywołanym słabością spółgłosek. Wzmianki zasługują następujące osobliwości:",
+   "s": 107
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> <b>1)</b> Bezsamogłoskowe <i>jod</i> wypadło na początku wyrazu w tworach form <i>qatīl</i> i <i>qatēl</i>; por. dla <i>qatīl</i>: od <h>שְׁנָה</h> „sen” występuje <h>שִׁנְתֵּהּ</h> „jego sen” za <i>jašintēh</i>; dla <i>qatēl</i>: <h>עֲטָה</h> „rada”, ż. = <i>jaʿēta</i>.",
+   "s": 107
+  },
+  {
+   "t": "p",
+   "x": "<b>2)</b> Środkowa rdzenna <i>nun</i> asymilowała się czasem do trzeciej, np. <h>עִזִּין</h> „kozy” (= <i>ʿinzīn</i>), forma podstawowa <i>qitl</i>.",
+   "s": 107
+  },
+  {
+   "t": "p",
+   "x": "W tematach ze środkową samogłoską pojawia się forma <i>qatl</i> z długim <i>ō</i>, np. <h>תּוֹר</h> „wół”, <h>יוֹם</h> „dzień”, albo z długim <i>ā</i>: <h>שָׂב</h> (πρεσβύτερος), albo z dyftongiem <i>ai</i>: <h>חַיִל</h> „siła”, <h>קַיִט</h> „lato”. Zlały się tu <i>qatl</i>, <i>qatal</i> i <i>qatil</i>. Forma podstawowa <i>qitl</i> pojawia się z długim <i>ī</i>, np. <h>דִּין</h> „sąd”, <h>עִיר</h> „strażnik”, <h>בִּינָה</h> „rozum”, a forma podstawowa <i>qutl</i> z długim <i>ū</i>: <h>טוּר</h> „góra”, <h>נוּר</h> „ogień”, <h>רוּחַ</h> „wiatr”. Por. dla formy podstawowej <i>qātil</i> § 63e.",
+   "s": 107
+  },
+  {
+   "t": "p",
+   "x": "Środkowe א zmieniło się w י i zlało się z <i>a</i> formy <i>qatl</i> w dyftong <i>ē</i>, np. <h>רֵאשׁ</h> „głowa” (powstałe z <i>raʾš</i>, <i>rajš</i>), <h>רֵו</h> „wygląd” (= <i>raʾw</i>, <i>rajw</i>), rodzaj żeński <h>גֵּוָה</h> „duma” (= <i>gaʿwa</i>, <i>gajwa</i>). W formie podstawowej <i>qatīl</i> natomiast א po prostu zanikło w wymowie, por. <h>בְּאִישָׁא</h> „zła”.",
+   "s": 107
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Od tematów ze słabą trzecią rdzenną zachowały się z jednosamogłoskowego tworzenia rzeczowniki jak <h>רְבוּ</h> „wielkość” i <h>צְבוּ</h> „wola” oraz obok nich formy powiększone o sylaby fleksyjne, w których pojawia się trzecia rdzenna, por. <h>חֶזְוָא</h> „widzenie” (forma podstawowa <i>qatl</i>), ż. <h>קִרְיָא</h> „miasto” (<i>qatl</i>), <h>עַפְיֵהּ</h> „jego liście” (<i>qutl</i>), ż. <h>חֵיוָא</h> „zwierzę” (<i>qatl</i>), <h>חֶדְוָא</h> „radość” (<i>qitl</i>). Poza tym zwykłe zlewanie (resp. zmiany) (§ 14 i 64) z poprzedzającą samogłoską nastąpiły, por. następujące przykłady:",
+   "s": 108
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Forma podstawowa",
+    "Przykład"
+   ],
+   "w": [
+    [
+     "<i>qatal</i>",
+     "<h>מְנֵא</h> „mina”"
+    ],
+    [
+     "<i>qatil</i>",
+     "<h>חֲדוֹהִי</h> „jego piersi”"
+    ],
+    [
+     "<i>qātil</i>",
+     "<h>מָרֵא</h> (konstrukt) „pan”, <h>מָרִי</h> „mój pan”"
+    ],
+    [
+     "<i>qātul</i>",
+     "<h>בָּעוּ</h> „prośba”"
+    ],
+    [
+     "<i>qatāl</i>",
+     "<h>חֲטָיךְ</h> „twój grzech”, <h>פְּתָיֵהּ</h> „jego szerokość”"
+    ]
+   ],
+   "opis": "Rzeczowniki od tematów ze słabą trzecią rdzenną (§ 83c). Pointacja zob. skan.",
+   "s": 108
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Od tematów z jednakową drugą i trzecią rdzenną podwojenie drugiej rdzennej uwidacznia się przy dołączaniu końcówek fleksyjnych. Por.:",
+   "s": 108
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Forma podstawowa",
+    "Przykład"
+   ],
+   "w": [
+    [
+     "<i>qatl</i>",
+     "<h>יַמָּא</h> „morze”; <h>עַם</h> „lud”, <h>עַמָּא</h> „lud (stan określony)”; lm zob. § 71f i 79"
+    ],
+    [
+     "<i>qitl</i>",
+     "<h>מִלָּה</h> ż. „słowo”"
+    ],
+    [
+     "<i>qutl</i>",
+     "<h>כֹּל</h> „całość”, <h>גֻּבָּא</h> (stan określony) „dół”"
+    ],
+    [
+     "<i>qatal</i> (<i>qital</i>)",
+     "<h>רַב</h> „wielki”; <h>לִבִּי</h> „moje serce”; <h>חַי</h> „żyjący”"
+    ],
+    [
+     "<i>qatāl</i>",
+     "<h>עֲנָנֵי</h> (konstrukt lm) „chmury”"
+    ],
+    [
+     "<i>qatīl</i>",
+     "<h>שְׁבִיבָא</h> „płomień”"
+    ]
+   ],
+   "opis": "Rzeczowniki od tematów ע״ע (§ 83d). Pointacja zob. skan.",
+   "s": 108
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Co stało się z pierwszą samogłoską w zwykłej formie rzeczowników z dwiema krótkimi samogłoskami?",
+   "opcje": [
+    "uległa osłabieniu (zanikła)",
+    "wydłużyła się",
+    "zamieniła się w ā",
+    "podwoiła się"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>דְּהַב</h>?",
+   "opcje": [
+    "złoto",
+    "serce",
+    "lampart",
+    "oddech"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>לְבַב</h>?",
+   "opcje": [
+    "serce",
+    "złoto",
+    "lampart",
+    "księga"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>נְמַר</h>?",
+   "opcje": [
+    "lampart",
+    "złoto",
+    "serce",
+    "baran"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>דִּכְרִין</h>?",
+   "opcje": [
+    "barany",
+    "lamparty",
+    "serca",
+    "oddechy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Kiedy wychodzi na wierzch pierwsza samogłoska rzeczowników qatal i qital?",
+   "opcje": [
+    "gdy wyraz przyjmuje sylaby fleksyjne",
+    "zawsze",
+    "nigdy",
+    "tylko w konstrukcie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>עָלַם</h>?",
+   "opcje": [
+    "odległy czas",
+    "zaklinacz",
+    "niewola",
+    "prośba"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אָשַׁף</h>?",
+   "opcje": [
+    "zaklinacz",
+    "odległy czas",
+    "niewola",
+    "herold"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>גָּלוּתָא</h>?",
+   "opcje": [
+    "niewola",
+    "zaklinacz",
+    "pismo",
+    "światło"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie formy tworzone są wg qātal i qātil?",
+   "opcje": [
+    "imiesłowy prostego tematu czasownikowego",
+    "bezokoliczniki",
+    "imperativy",
+    "liczebniki"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>קָטֵל</h> jako imiesłów czynny?",
+   "opcje": [
+    "zabijający",
+    "płonący",
+    "wiedzący",
+    "mówiący"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>דָּלֵק</h>?",
+   "opcje": [
+    "płonący",
+    "zabijający",
+    "wiedzący",
+    "chodzący"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>יָדַע</h> jako imiesłów?",
+   "opcje": [
+    "wiedzący",
+    "płonący",
+    "zabijający",
+    "mówiący"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>נְהוֹרָא</h>?",
+   "opcje": [
+    "światło",
+    "zbawienie",
+    "pismo",
+    "człowiek"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אֱנָשׁ</h>?",
+   "opcje": [
+    "człowiek",
+    "Bóg",
+    "pismo",
+    "światło"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>כְּתָב</h>?",
+   "opcje": [
+    "pismo",
+    "człowiek",
+    "Bóg",
+    "kajdany"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>קֳדָם</h>?",
+   "opcje": [
+    "przed",
+    "po",
+    "w",
+    "z"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>שְׁבִיבָא</h>?",
+   "opcje": [
+    "płomień",
+    "kajdany",
+    "szata",
+    "herold"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>כָּרוֹזָא</h>?",
+   "opcje": [
+    "herold",
+    "płomień",
+    "szata",
+    "kajdany"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>תּוֹר</h>?",
+   "opcje": [
+    "wół",
+    "dzień",
+    "góra",
+    "ogień"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>יוֹם</h>?",
+   "opcje": [
+    "dzień",
+    "wół",
+    "góra",
+    "wiatr"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>דִּין</h>?",
+   "opcje": [
+    "sąd",
+    "strażnik",
+    "rozum",
+    "wiatr"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>רוּחַ</h>?",
+   "opcje": [
+    "wiatr",
+    "ogień",
+    "góra",
+    "sąd"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>נוּר</h>?",
+   "opcje": [
+    "ogień",
+    "góra",
+    "wiatr",
+    "wół"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>טוּר</h>?",
+   "opcje": [
+    "góra",
+    "ogień",
+    "wiatr",
+    "wół"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>יַמָּא</h>?",
+   "opcje": [
+    "morze",
+    "lud",
+    "dół",
+    "wielki"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>חַכִּים</h>?",
+   "opcje": [
+    "mądry",
+    "stary",
+    "wybitny",
+    "wielki"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>עַתִּיק</h>?",
+   "opcje": [
+    "stary",
+    "mądry",
+    "wybitny",
+    "wielki"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do znaczenia.",
+   "pary": [
+    [
+     "<h>דְּהַב</h>",
+     "złoto"
+    ],
+    [
+     "<h>נְהוֹרָא</h>",
+     "światło"
+    ],
+    [
+     "<h>שְׁבִיבָא</h>",
+     "płomień"
+    ],
+    [
+     "<h>חֶזְוָא</h>",
+     "widzenie"
+    ],
+    [
+     "<h>יַמָּא</h>",
+     "morze"
+    ],
+    [
+     "<h>רוּחַ</h>",
+     "wiatr"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jak nazywa się forma podstawowa rzeczownika z długą samogłoską w pierwszej i krótką w drugiej sylabie: „qātal” — wpisz bez znaku długości, jako „qatal”.",
+   "odp": [
+    "qatal",
+    "qātal",
+    "katal"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "dwie krótkie samogłoski",
+   "pierwsza zanika: <h>דְּהַב</h>, <h>לְבַב</h>"
+  ],
+  [
+   "qātal / qātil",
+   "<h>עָלַם</h>, <h>אָשַׁף</h>; imiesłowy <h>קָטֵל</h>, <h>דָּלֵק</h>"
+  ],
+  [
+   "qatāl / qatīl / qatūl",
+   "<h>נְהוֹרָא</h>, <h>שְׁבִיבָא</h>, <h>אֱסוּר</h>"
+  ],
+  [
+   "tematy ze środkową samogłoską",
+   "<h>תּוֹר</h>, <h>דִּין</h>, <h>נוּר</h>"
+  ],
+  [
+   "ע״ע rzeczowniki",
+   "podwojenie 2. rdzennej przy końcówkach: <h>עַם</h> → <h>עַמָּא</h>"
+  ]
+ ]
+}

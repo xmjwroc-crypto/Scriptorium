@@ -1,0 +1,339 @@
+{
+ "id": "D06",
+ "par": "§§ 65–66",
+ "tytul": "Czasowniki הוה, חיה, חוה oraz ע״ע",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 65–66, s. 69–71",
+ "strony": [
+  89,
+  90,
+  91
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "65. Czasowniki הוה (הוא), חיה i חוה"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Czasownik <h>הֲוָה</h> („być”) ma fleksję zupełnie odpowiadającą czasownikom ל״ה. Jedyna różnica polega na przedrostku 3. os. lp m. oraz 3. os. m. i ż. lm imperfectum Pe'al: <h>לֶהֱוֵא</h>, <h>לֶהֱוֹן</h>. Ponieważ wykazano, że pozostałe zachodnioaramejskie dialekty u Żydów, chrześcijan i pogan używały przedrostka י także przy <h>הוה</h>, nie można przyjąć, że żywy język rzeczywiście używał ל. Musiało nastąpić celowe, późniejsze „poprawienie” tekstu; powodem zmiany było podobieństwo form do imienia <h>יהוה</h> i jego skrótu <h>יה</h>. Zmiana przyjęła formę imperfectum z przedrostkiem ל, używaną w mandejskim i w Talmudzie babilońskim, gdzie zastosowano ją nie tylko przy tym czasowniku (por. Bevan, <i>A Short Commentary of the Book of Daniel</i>, 1892, s. 35–36).",
+   "s": 89
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Od czasownika <h>חיה</h> („żyć”) występują tylko dwie formy: imperativ Pe'al m. lp <h>חֱיִי</h> oraz imiesłów Haph'el <h>מַחֵא</h>. W imperativie, po którym — wzorem <h>שֵׂא</h> („unieś”) — oczekujemy zakończenia na <i>ē</i>, wpływ miało widocznie jod będące drugą rdzenną. W imiesłowie Haph'el <h>מַחֵא</h> jod po <i>chet</i> wypadło, albo u podstaw leży czasownik ע״ע (<h>חי</h> = <i>chājaj</i>).",
+   "s": 89
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Od czasownika <h>חוה</h> („oznajmiać”) występują tylko formy Pa''il i Haph'el, i to bez dostrzegalnej różnicy w znaczeniu. Zaskakujące jest też to, że od tego czasownika nie ma formy Haph'el z synkopowanym ה, jak spotyka się je zwykle. Można więc przypuszczać, że także formy przekazane przez masoretów jako Pa''il należy czytać jako Haph'el; a więc imperfectum 1 lp <h>אֲהַחֲוֵא</h> i 1 lm <h>נְהַחֲוֵא</h>, a nie <h>אֲחַוֵּא</h> i <h>נְחַוֵּא</h>. Masoreci czytali Pa''il, gdzie to było możliwe, ponieważ w późniejszym użyciu tylko ten temat jest przyjęty w znaczeniu „oznajmiać, ogłaszać”.",
+   "s": 90
+  },
+  {
+   "t": "nagl",
+   "x": "66. Klasa IV: czasowniki z jednakową drugą i trzecią rdzenną (ע״ע)"
+  },
+  {
+   "t": "p",
+   "x": "Por. Tablica paradygmatów VIII.",
+   "s": 90
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> W pojedynczych formach tych czasowników trójspółgłoskowość jest całkowicie zachowana:",
+   "s": 90
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1) temat intensywny — niezależnie od tego, czy wybrał zwykłą formę Pa''il, czy rzadszą Pō'al — mógł występować tylko z trzema rdzennymi. Stąd Pa''il: <h>מַלֵּל</h>, <h>יְמַלֵּל</h>, <h>מְמַלֵּל</h> („mówić”); <h>קַצִּצוּ</h> („odrąbać”); <h>מְרַעַע</h> („rozbijać”) oraz Hithpō'al <h>אֶשְׁתּוֹמַם</h> („był zdruzgotany”, od <h>שׁמם</h>);",
+    "2) trójspółgłoskowy jest też Haph'el od <h>טלל</h> („odpoczywać w cieniu”);",
+    "3) Kethibh ma też dla Pe'al dwie formy w pełni trójspółgłoskowe: 3. os. lp ż. perfectum <h>עללת</h> (Dan 5,10) i imiesłów czynny w lm <h>עללין</h> (Dan 5,8) (zapis bez samogłosek)."
+   ],
+   "s": 90
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Zwykle jednak występują tylko dwie rdzenne. Niemniej, gdy do formy muszą dołączyć sylaby tworzące, jedna z dwóch rdzennych zostaje podwojona; jeśli były do wyboru obie, pierwszeństwo dano podwojeniu pierwszej, a więc nie starano się, by podwajać zawsze drugą.",
+   "s": 90
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Podwojenia nie widać w 3. os. lp m. perfectum <h>על</h> („wszedł”); bez niego zostało też <h>דָּקוּ</h> w Dan 2,35. Forma z qamec wskazuje na czasownik ze środkową samogłoską; zanim się to jednak przyjmie, można czytać <h>דַּקּוּ</h> od <h>דקק</h> („być zmiażdżonym, rozsypać się”).",
+   "s": 90
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Pierwsza rdzenna jest podwojona albo zamiast podwojenia nastąpiło wydłużenie samogłoski (por. § 18c) w imperfectum i bezokoliczniku Pe'al oraz w całym Haph'el. Por. Pe'al imperfectum 3. os. lp ż. <h>תרע</h> (wydłużenie <i>u</i> do <i>ō</i> może być hebraizmem). Przykłady Haph'el (zapis bez samogłosek): perfectum 3. os. lp ż. <h>הדקת</h>, 3. os. lm m. <h>הדקו</h>; imperfectum 3. os. lp ż. <h>תדק</h>; imiesłów czynny m. <h>מהדק</h>, ż. <h>מהדקה</h>; bezokolicznik <h>להעלה</h> (por. § 18c); imperativ z przyrostkiem <h>העלני</h> (por. § 50b uw. 2). Hoph'al: perfectum 3. os. lp m. <h>העל</h>; liczba mnoga <h>העלו</h> z podwojeniem drugiej rdzennej nie wymaga przypuszczenia wydłużenia zastępczego. Zamiast podwojenia nastąpiło wstawienie <i>nun</i> w perfectum i bezokoliczniku Haph'el: <h>הנעל</h> i <h>להנעלה</h>. Pełną pointację form zob. na skanie.",
+   "s": 91
+  },
+  {
+   "t": "p",
+   "x": "<b>e.</b> Druga rdzenna jest podwojona w formach tworzonych z afformatywami zaczynającymi się od samogłoski, a więc w perfectum Pe'al (np. <h>דַּקּוּ</h>, Kere <h>עלת</h>), w imperativie (<i>ō</i> zamiast <i>u</i> należy oceniać tak jak w <h>תרע</h>) i w liczbie mnogiej imiesłowu czynnego Pe'al <h>עלין</h> (Kere, Dan 4,4; 5,8).",
+   "s": 91
+  },
+  {
+   "t": "skan",
+   "x": "Formy ע״ע w Haph'el, Hoph'al i Pe'al zob. dokładnie na skanie, s. 70–71 oryginału.",
+   "s": 91
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest jedyna różnica fleksji czasownika הוה względem ל״ה?",
+   "opcje": [
+    "przedrostek ל w imperfectum 3. os.",
+    "końcówka ā w perfectum",
+    "brak Pa''il",
+    "brak imperativu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego masoreci wprowadzili ל w imperfectum od הוה?",
+   "opcje": [
+    "ze względu na podobieństwo do imienia יהוה",
+    "bo tak mówiono w Judei",
+    "bo to forma aramejska pierwotna",
+    "z powodu rytmu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie formy czasownika חיה są poświadczone?",
+   "opcje": [
+    "imperativ Pe'al <h>חֱיִי</h> i imiesłów Haph'el <h>מַחֵא</h>",
+    "tylko perfectum",
+    "tylko imperfectum",
+    "wszystkie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie tematy czasownika חוה występują?",
+   "opcje": [
+    "Pa''il i Haph'el",
+    "Pe'al i Pa''il",
+    "tylko Pe'al",
+    "Hoph'al i Hithpe'el"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co przypuszcza Marti o formach חוה przekazanych jako Pa''il?",
+   "opcje": [
+    "że należy je czytać jako Haph'el",
+    "że są poprawne",
+    "że są hebraizmami",
+    "że to Pe'al"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy czasownik חוה?",
+   "opcje": [
+    "oznajmiać",
+    "żyć",
+    "być",
+    "iść"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy czasownik חיה?",
+   "opcje": [
+    "żyć",
+    "oznajmiać",
+    "być",
+    "zbudować"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co to są czasowniki ע״ע?",
+   "opcje": [
+    "czasowniki z jednakową drugą i trzecią rdzenną",
+    "czasowniki z gardłową",
+    "czasowniki z א",
+    "czasowniki z jod"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który temat czasowników ע״ע zachowuje trójspółgłoskowość?",
+   "opcje": [
+    "Pa''il / Pō'al (temat intensywny)",
+    "Pe'al",
+    "Haph'el",
+    "Hoph'al"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>מַלֵּל</h> (Pa''il)?",
+   "opcje": [
+    "mówić",
+    "wejść",
+    "żyć",
+    "odpoczywać w cieniu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אֶשְׁתּוֹמַם</h>?",
+   "opcje": [
+    "był zdruzgotany",
+    "był zbudowany",
+    "został znaleziony",
+    "wstał"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co się dzieje z rdzennymi przed sylabami tworzącymi?",
+   "opcje": [
+    "jedna z dwóch zostaje podwojona",
+    "obie wypadają",
+    "obie są wydłużone",
+    "nic"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Którą rdzenną zwykle woli się podwajać?",
+   "opcje": [
+    "pierwszą",
+    "drugą",
+    "trzecią",
+    "żadną"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest <h>עַל</h> w perfectum?",
+   "opcje": [
+    "3. os. lp m. Pe'al od עלל („wszedł”)",
+    "bezokolicznik",
+    "imiesłów bierny",
+    "imperativ"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z pierwszą rdzenną w imperfectum i bezokoliczniku Pe'al ע״ע?",
+   "opcje": [
+    "podwojenie albo wydłużenie samogłoski",
+    "wypadnięcie",
+    "przejście w nun",
+    "przejście w י"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co zamiast podwojenia wstawiono w perfectum i bezokoliczniku Haph'el od עלל?",
+   "opcje": [
+    "nun",
+    "jod",
+    "waw",
+    "alef"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Kiedy druga rdzenna jest podwojona?",
+   "opcje": [
+    "przed afformatywem zaczynającym się od samogłoski",
+    "przed każdą końcówką",
+    "tylko w imperativie",
+    "nigdy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do opisu.",
+   "pary": [
+    [
+     "<h>חֱיִי</h>",
+     "imperativ Pe'al od חיה"
+    ],
+    [
+     "<h>מַחֵא</h>",
+     "imiesłów Haph'el od חיה"
+    ],
+    [
+     "<h>לֶהֱוֵא</h>",
+     "imperfectum 3 lp m. od הוה z ל"
+    ],
+    [
+     "<h>מְמַלֵּל</h>",
+     "imiesłów Pa''il ע״ע"
+    ],
+    [
+     "<h>אֶשְׁתּוֹמַם</h>",
+     "Hithpō'al od שמם"
+    ],
+    [
+     "<h>הֻעַל</h>",
+     "Hoph'al 3 lp m. od עלל"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jaką cyfrą (liczba rzymska) oznacza się klasę ע״ע w podziale Martiego? Wpisz „IV”.",
+   "odp": [
+    "IV",
+    "iv",
+    "4"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "הוה imperfectum",
+   "w tekście masoreckim z ל: <h>לֶהֱוֵא</h>, <h>לֶהֱוֹן</h>"
+  ],
+  [
+   "חיה",
+   "tylko imperativ <h>חֱיִי</h> i imiesłów Haph'el <h>מַחֵא</h>"
+  ],
+  [
+   "חוה",
+   "tylko Pa''il i Haph'el (bez różnicy znaczenia)"
+  ],
+  [
+   "ע״ע (klasa IV)",
+   "jednakowa 2. i 3. rdzenna; Pa''il trójspółgłoskowy: <h>מַלֵּל</h>"
+  ],
+  [
+   "ע״ע Pe'al, Haph'el",
+   "podwojenie pierwszej rdzennej lub wydłużenie; nun zamiast podwojenia w Haph'el"
+  ],
+  [
+   "ע״ע przed afformatywem samogłoskowym",
+   "podwojona druga rdzenna: <h>דַּקּוּ</h>"
+  ]
+ ]
+}

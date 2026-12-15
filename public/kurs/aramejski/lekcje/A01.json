@@ -1,0 +1,666 @@
+{
+ "id": "A01",
+ "par": "§§ 1–3",
+ "tytul": "Język aramejski, pismo i znaki dodatkowe",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 1–3, s. 3–7",
+ "strony": [
+  23,
+  24,
+  25,
+  26,
+  27
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "1. Nazwa języka"
+  },
+  {
+   "t": "p",
+   "x": "Język, w którym napisano fragmenty Dan 2,4b–7,28 oraz Ezr 4,8–6,18 i 7,12–26, a także dwa słowa w Rdz 31,47 i glosę w Jer 10,11, nazywa się <b>aramejskim</b> już w samym Starym Testamencie (Dan 2,4a; Ezr 4,7).",
+   "s": 23
+  },
+  {
+   "t": "p",
+   "x": "Miejsce biblijnej aramejszczyzny wśród języków semickich pokazuje tablica na następnej stronie oryginału.",
+   "s": 23
+  },
+  {
+   "t": "skan",
+   "x": "Tablica przeglądowa języków semickich (s. 4 oryginału) została zostawiona w skanie.",
+   "s": 24
+  },
+  {
+   "t": "nagl",
+   "x": "2. Pismo"
+  },
+  {
+   "t": "p",
+   "x": "Pismo, w którym przekazano fragmenty aramejskie, jest także z pochodzenia aramejskie: pismo kwadratowe używane w Biblii rozwinęło się ze staroaramejskiego, a nie ze starohebrajskiego. Zostało przejęte od Aramejczyków i jeszcze przed początkiem ery chrześcijańskiej weszło w powszechne użycie również w odpisach ksiąg Starego Testamentu, tak jak wcześniej wyparło w zwykłym obiegu pisemnym bardziej kanciaste pismo hebrajskie.",
+   "s": 23
+  },
+  {
+   "t": "p",
+   "x": "Pismo aramejskie było pierwotnie czystym pismem spółgłoskowym i obejmowało następujące 22 znaki:",
+   "s": 25
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Nr",
+    "Nazwa hebrajska",
+    "Litera",
+    "Wymowa",
+    "Transkrypcja"
+   ],
+   "w": [
+    [
+     "1",
+     "<h>אלף</h>",
+     "<h>א</h>",
+     "ʾ (spiritus lenis — lekkie zwarcie krtaniowe)",
+     "ʾ"
+    ],
+    [
+     "2",
+     "<h>בית</h>",
+     "<h>ב</h>",
+     "b",
+     "b"
+    ],
+    [
+     "3",
+     "<h>גימל</h>",
+     "<h>ג</h>",
+     "g",
+     "g"
+    ],
+    [
+     "4",
+     "<h>דלת</h>",
+     "<h>ד</h>",
+     "d",
+     "d"
+    ],
+    [
+     "5",
+     "<h>הא</h>",
+     "<h>ה</h>",
+     "h",
+     "h"
+    ],
+    [
+     "6",
+     "<h>וו</h>",
+     "<h>ו</h>",
+     "w (jak angielskie w)",
+     "w"
+    ],
+    [
+     "7",
+     "<h>זין</h>",
+     "<h>ז</h>",
+     "dźwięczne s, jak francuskie z",
+     "z"
+    ],
+    [
+     "8",
+     "<h>חית</h>",
+     "<h>ח</h>",
+     "ch",
+     "ch (ḥ)"
+    ],
+    [
+     "9",
+     "<h>טית</h>",
+     "<h>ט</h>",
+     "t (emfatyczne)",
+     "ṭ"
+    ],
+    [
+     "10",
+     "<h>יוד</h>",
+     "<h>י</h>",
+     "j",
+     "j"
+    ],
+    [
+     "11",
+     "<h>כף</h>",
+     "<h>כ</h>",
+     "k",
+     "k"
+    ],
+    [
+     "12",
+     "<h>למד</h>",
+     "<h>ל</h>",
+     "l",
+     "l"
+    ],
+    [
+     "13",
+     "<h>מים</h>",
+     "<h>מ</h>",
+     "m",
+     "m"
+    ],
+    [
+     "14",
+     "<h>נון</h>",
+     "<h>נ</h>",
+     "n",
+     "n"
+    ],
+    [
+     "15",
+     "<h>סמך</h>",
+     "<h>ס</h>",
+     "s",
+     "s"
+    ],
+    [
+     "16",
+     "<h>עין</h>",
+     "<h>ע</h>",
+     "ʿ (z zaciśnięciem szpary głosowej)",
+     "ʿ"
+    ],
+    [
+     "17",
+     "<h>פה</h>",
+     "<h>פ</h>",
+     "p",
+     "p"
+    ],
+    [
+     "18",
+     "<h>צדי</h>",
+     "<h>צ</h>",
+     "s (emfatyczne)",
+     "ṣ"
+    ],
+    [
+     "19",
+     "<h>קוף</h>",
+     "<h>ק</h>",
+     "k (emfatyczne)",
+     "ḳ"
+    ],
+    [
+     "20",
+     "<h>ריש</h>",
+     "<h>ר</h>",
+     "r (dentalne lub gardłowe)",
+     "r"
+    ],
+    [
+     "21",
+     "<h>שין</h>",
+     "<h>ש</h>",
+     "zob. § 3a",
+     "š / ś"
+    ],
+    [
+     "22",
+     "<h>תו</h>",
+     "<h>ת</h>",
+     "t",
+     "t"
+    ]
+   ],
+   "opis": "Alfabet aramejski (§ 2).",
+   "s": 25
+  },
+  {
+   "t": "przyp",
+   "x": "W oryginale podano też greckie nazwy liter (alfa, beta, gamma…), ponieważ często wyraźnie wracają one do aramejskiej wymowy. Tutaj zostały pominięte — zob. skan.",
+   "s": 25
+  },
+  {
+   "t": "p",
+   "x": "Na końcu wyrazu litery כ, מ, נ, פ i צ przyjmują postaci końcowe: <h>ך, ם, ן, ף, ץ</h>.",
+   "s": 26
+  },
+  {
+   "t": "nagl",
+   "x": "3. Znaki dodatkowe przy spółgłoskach"
+  },
+  {
+   "t": "p",
+   "x": "<b>a. Punkt diakrytyczny.</b> Znosi on podwójną wartość litery <h>ש</h>. <h>שׁ</h> oznacza niemieckie <i>sch</i> (polskie sz) i jest transkrybowane <i>š</i>, a <h>שׂ</h> oznacza ten sam dźwięk co <h>ס</h>, czyli <i>s</i> (<i>ś</i>).",
+   "s": 26
+  },
+  {
+   "t": "uwaga",
+   "x": "Należy zostawić pod znakiem zapytania, czy to podwójne użycie litery ש jest w aramejskim naprawdę dawne. Także obecny tekst waha się w tym samym wyrazie między ש a ס, np. <h>סבכא</h> w Dan 3,5 i <h>שבכא</h> w Dan 3,7.10 (inne przykłady: Ezr 5,12 i Dan 5,30).",
+   "s": 26
+  },
+  {
+   "t": "p",
+   "x": "<b>b. Dagesz lene.</b> Punkt w spółgłoskach <h>ב, ג, ד, כ, פ, ת</h> (tzw. <i>begadkephath</i>) oznacza wymowę <b>nieaspirowaną</b> (zwartą). Występuje on wtedy, gdy spółgłoska nie następuje bezpośrednio po samogłosce ani po resztce pierwotnej samogłoski (<i>szewa mobile</i> albo <i>medium</i>, zob. § 4b), albo gdy między poprzedzającym wyrazem zakończonym samogłoską a następnym wyrazem zaczynającym się od <i>begadkephath</i> robi się przynajmniej niewielką przerwę.",
+   "s": 26
+  },
+  {
+   "t": "p",
+   "x": "Gdy tego punktu brak, wymienione spółgłoski są aspirowane przez poprzedzającą samogłoskę. Tam, gdzie aspiracja zachodzi wbrew oczekiwaniu albo gdy forma ma się odróżniać od innej, nad spółgłoską umieszcza się dla pewności kreskę <i>rafe</i> (np. Dan 3,5; 3,15; 3,16 i 2,5).",
+   "s": 26
+  },
+  {
+   "t": "uwaga",
+   "x": "Nie wiadomo, jak wcześnie te spółgłoski aramejskie przeszły w „spiranty”, czyli rzeczywiście zmieniły wymowę.",
+   "s": 26
+  },
+  {
+   "t": "p",
+   "x": "<b>c. Dagesz forte.</b> Punkt w jednej z liter <h>בגדכפת</h> zaraz po samogłosce, albo w jakiejkolwiek innej spółgłosce (z wyjątkiem gardłowych), jest znakiem podwojenia i oznacza wzmocnioną (podwojoną) wymowę danej spółgłoski.",
+   "s": 27
+  },
+  {
+   "t": "p",
+   "x": "Takie wzmocnienie może mieć swoją przyczynę w charakterze formy wyrazu, np. w formach czasownikowych rodzaju intensywnego (<i>kattil</i>); może być następstwem asymilacji, np. w formie <i>jippel</i> zamiast <i>jinpel</i> (Dan 3,6); albo może zawdzięczać swoje istnienie ortofonii, czyli być zupełnie wtórne (np. Dan 6,19; 3,29; 7,5).",
+   "s": 27
+  },
+  {
+   "t": "uwaga",
+   "x": "Dagesz w ת w wyrazie <h>בתיכון</h> (Dan 2,5, „wasze domy”) wymaga, by ת wymawiać nieaspirowanie, i jest raczej nietypowym dageszem lene niż dageszem forte.",
+   "s": 27
+  },
+  {
+   "t": "p",
+   "x": "<b>d. Mappik.</b> Punkt w ה stojącym na końcu wyrazu oznacza, że w takim przypadku ה, zwykle niesłyszalne, ma być wymawiane, np. <h>בֵּיתֵהּ</h> (Dan 2,17, „jego dom”).",
+   "s": 27
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Które fragmenty Biblii są napisane po aramejsku? Wybierz pełną i poprawną listę.",
+   "opcje": [
+    "Dan 2,4b–7,28; Ezr 4,8–6,18; 7,12–26 (oraz dwa słowa w Rdz 31,47 i glosa w Jer 10,11)",
+    "Cała księga Daniela i cała księga Ezdrasza",
+    "Cała księga Rodzaju i księga Wyjścia",
+    "Tylko Ezr 4,8–6,18"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W jakich miejscach Starego Testamentu język ten jest nazwany aramejskim?",
+   "opcje": [
+    "Dan 2,4a oraz Ezr 4,7",
+    "Rdz 1,1",
+    "Ps 23",
+    "Iz 53"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Z jakiego pisma rozwinęło się pismo kwadratowe użyte w Biblii?",
+   "opcje": [
+    "ze staroaramejskiego",
+    "ze starohebrajskiego",
+    "z greckiego",
+    "z fenickiego, ale nie z aramejskiego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Ile znaków obejmowało pierwotne pismo aramejskie?",
+   "opcje": [
+    "22",
+    "21",
+    "24",
+    "27"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Pierwotnie pismo aramejskie było:",
+   "opcje": [
+    "czystym pismem spółgłoskowym",
+    "pismem sylabicznym",
+    "pismem z pełnym zapisem samogłosek",
+    "pismem obrazkowym"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które litery mają postaci końcowe?",
+   "opcje": [
+    "<h>ך ם ן ף ץ</h>",
+    "<h>ג ד ה ו ז</h>",
+    "<h>א ב ת ש ק</h>",
+    "<h>ח ט י ל ע</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>שׁ</h> (punkt diakrytyczny po prawej)?",
+   "opcje": [
+    "dźwięk sz (transkrypcja š)",
+    "dźwięk s (transkrypcja ś)",
+    "dźwięk ch",
+    "podwojenie spółgłoski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak transkrybujemy <h>שׂ</h> (punkt po lewej)?",
+   "opcje": [
+    "ś, czyli s jak <h>ס</h>",
+    "š",
+    "ch",
+    "ṣ"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się zestaw liter <h>בגדכפת</h>?",
+   "opcje": [
+    "begadkephath",
+    "mappik",
+    "metheg",
+    "makkeph"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dagesz lene w literach begadkephath oznacza:",
+   "opcje": [
+    "wymowę nieaspirowaną (zwartą)",
+    "podwojenie",
+    "samogłoskę długą",
+    "brak samogłoski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co robi dagesz forte?",
+   "opcje": [
+    "oznacza wzmocnioną (podwojoną) wymowę spółgłoski",
+    "znosi aspirację",
+    "zastępuje samogłoskę",
+    "wskazuje akcent"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Mappik w końcowym ה oznacza, że:",
+   "opcje": [
+    "ה ma być wymawiane",
+    "ה jest niemym znakiem samogłoski",
+    "ה się podwaja",
+    "ה przechodzi w ת"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj nazwę litery do litery.",
+   "pary": [
+    [
+     "<h>אלף</h>",
+     "<h>א</h>"
+    ],
+    [
+     "<h>בית</h>",
+     "<h>ב</h>"
+    ],
+    [
+     "<h>גימל</h>",
+     "<h>ג</h>"
+    ],
+    [
+     "<h>דלת</h>",
+     "<h>ד</h>"
+    ],
+    [
+     "<h>הא</h>",
+     "<h>ה</h>"
+    ],
+    [
+     "<h>וו</h>",
+     "<h>ו</h>"
+    ],
+    [
+     "<h>זין</h>",
+     "<h>ז</h>"
+    ],
+    [
+     "<h>חית</h>",
+     "<h>ח</h>"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj nazwę litery do litery.",
+   "pary": [
+    [
+     "<h>טית</h>",
+     "<h>ט</h>"
+    ],
+    [
+     "<h>יוד</h>",
+     "<h>י</h>"
+    ],
+    [
+     "<h>כף</h>",
+     "<h>כ</h>"
+    ],
+    [
+     "<h>למד</h>",
+     "<h>ל</h>"
+    ],
+    [
+     "<h>מים</h>",
+     "<h>מ</h>"
+    ],
+    [
+     "<h>נון</h>",
+     "<h>נ</h>"
+    ],
+    [
+     "<h>סמך</h>",
+     "<h>ס</h>"
+    ],
+    [
+     "<h>עין</h>",
+     "<h>ע</h>"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj nazwę litery do litery.",
+   "pary": [
+    [
+     "<h>פה</h>",
+     "<h>פ</h>"
+    ],
+    [
+     "<h>צדי</h>",
+     "<h>צ</h>"
+    ],
+    [
+     "<h>קוף</h>",
+     "<h>ק</h>"
+    ],
+    [
+     "<h>ריש</h>",
+     "<h>ר</h>"
+    ],
+    [
+     "<h>שין</h>",
+     "<h>ש</h>"
+    ],
+    [
+     "<h>תו</h>",
+     "<h>ת</h>"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj literę do transkrypcji.",
+   "pary": [
+    [
+     "<h>ח</h>",
+     "ch (ḥ)"
+    ],
+    [
+     "<h>ט</h>",
+     "ṭ"
+    ],
+    [
+     "<h>צ</h>",
+     "ṣ"
+    ],
+    [
+     "<h>ק</h>",
+     "ḳ"
+    ],
+    [
+     "<h>ע</h>",
+     "ʿ"
+    ],
+    [
+     "<h>א</h>",
+     "ʾ"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Wpisz transkrypcję litery <h>ח</h> (w pisowni Martiego: dwie litery).",
+   "odp": [
+    "ch",
+    "h",
+    "ḥ"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Wpisz transkrypcję litery <h>ז</h>.",
+   "odp": [
+    "z"
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jak nazywa się litera <h>ס</h>? (hebrajska nazwa, łacińskimi literami)",
+   "odp": [
+    "samech",
+    "samekh",
+    "samek",
+    "sameḵ"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<h>א</h>  אלף",
+   "ʾ (spiritus lenis — lekkie zwarcie krtaniowe) — ʾ"
+  ],
+  [
+   "<h>ב</h>  בית",
+   "b — b"
+  ],
+  [
+   "<h>ג</h>  גימל",
+   "g — g"
+  ],
+  [
+   "<h>ד</h>  דלת",
+   "d — d"
+  ],
+  [
+   "<h>ה</h>  הא",
+   "h — h"
+  ],
+  [
+   "<h>ו</h>  וו",
+   "w (jak angielskie w) — w"
+  ],
+  [
+   "<h>ז</h>  זין",
+   "dźwięczne s, jak francuskie z — z"
+  ],
+  [
+   "<h>ח</h>  חית",
+   "ch — ch (ḥ)"
+  ],
+  [
+   "<h>ט</h>  טית",
+   "t (emfatyczne) — ṭ"
+  ],
+  [
+   "<h>י</h>  יוד",
+   "j — j"
+  ],
+  [
+   "<h>כ</h>  כף",
+   "k — k"
+  ],
+  [
+   "<h>ל</h>  למד",
+   "l — l"
+  ],
+  [
+   "<h>מ</h>  מים",
+   "m — m"
+  ],
+  [
+   "<h>נ</h>  נון",
+   "n — n"
+  ],
+  [
+   "<h>ס</h>  סמך",
+   "s — s"
+  ],
+  [
+   "<h>ע</h>  עין",
+   "ʿ (z zaciśnięciem szpary głosowej) — ʿ"
+  ],
+  [
+   "<h>פ</h>  פה",
+   "p — p"
+  ],
+  [
+   "<h>צ</h>  צדי",
+   "s (emfatyczne) — ṣ"
+  ],
+  [
+   "<h>ק</h>  קוף",
+   "k (emfatyczne) — ḳ"
+  ],
+  [
+   "<h>ר</h>  ריש",
+   "r (dentalne lub gardłowe) — r"
+  ],
+  [
+   "<h>ש</h>  שין",
+   "zob. § 3a — š / ś"
+  ],
+  [
+   "<h>ת</h>  תו",
+   "t — t"
+  ]
+ ]
+}

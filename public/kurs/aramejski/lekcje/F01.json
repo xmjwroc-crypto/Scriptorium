@@ -1,0 +1,518 @@
+{
+ "id": "F01",
+ "par": "§§ 89–91",
+ "tytul": "Liczebniki",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 89–91, s. 93–95",
+ "strony": [
+  113,
+  114,
+  115
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "Rozdział IV. Liczebnik (§§ 89–91)"
+  },
+  {
+   "t": "nagl",
+   "x": "89. Liczebniki główne"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Liczebniki główne występujące w tekście są następujące (forma męska / żeńska):",
+   "s": 113
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Liczba",
+    "Forma męska",
+    "Forma żeńska"
+   ],
+   "w": [
+    [
+     "1",
+     "<h>חַד</h>",
+     "<h>חֲדָה</h>"
+    ],
+    [
+     "2",
+     "<h>תְּרֵי</h> (konstrukt)",
+     "<h>תַּרְתֵּין</h>"
+    ],
+    [
+     "3",
+     "<h>תְּלָת</h>",
+     "<h>תְּלָתָא</h> (<h>תְּלָתָה</h>)"
+    ],
+    [
+     "4",
+     "<h>אַרְבַּע</h>",
+     "<h>אַרְבְּעָה</h>"
+    ],
+    [
+     "6",
+     "<h>שֵׁת</h>, <h>שִׁת</h>",
+     "—"
+    ],
+    [
+     "7",
+     "—",
+     "<h>שִׁבְעָה</h>, konstrukt <h>שִׁבְעַת</h>"
+    ],
+    [
+     "10",
+     "<h>עֲשַׂר</h>",
+     "<h>עֲשְׂרָה</h>"
+    ],
+    [
+     "12",
+     "<h>תְּרֵי עֲשַׂר</h>",
+     "—"
+    ]
+   ],
+   "opis": "Liczebniki 1–12 (§ 89a). Pointację zob. skan.",
+   "s": 113
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Liczba",
+    "Forma (obie płci)"
+   ],
+   "w": [
+    [
+     "20",
+     "<h>עֶשְׂרִין</h>"
+    ],
+    [
+     "30",
+     "<h>תְּלָתִין</h>"
+    ],
+    [
+     "60",
+     "<h>שִׁתִּין</h>"
+    ],
+    [
+     "62",
+     "<h>שִׁתִּין וְתַרְתֵּין</h>"
+    ],
+    [
+     "100",
+     "<h>מְאָה</h>"
+    ],
+    [
+     "120",
+     "<h>מְאָה וְעֶשְׂרִין</h>"
+    ],
+    [
+     "200",
+     "<h>מָאתַיִן</h>"
+    ],
+    [
+     "400",
+     "<h>אַרְבַּע מְאָה</h>"
+    ],
+    [
+     "1000",
+     "<h>אֲלַף</h>"
+    ],
+    [
+     "10 000",
+     "<h>רִבּוֹ</h>"
+    ]
+   ],
+   "opis": "Dziesiątki i wyższe (§ 89a). Pointację zob. skan.",
+   "s": 113
+  },
+  {
+   "t": "uwaga",
+   "x": "Uwaga. Od dziesiątek wzwyż, których forma pozostaje niezmienna, rodzaje różnią się tylko przy dołączonych jednostkach.",
+   "s": 113
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Liczebniki 1 i 2 są przymiotnikami, natomiast liczebniki 3–10 rzeczownikami, które mają tę osobliwość, że zawsze używa się ich w rodzaju odmiennym od rodzaju wyrazu oznaczającego liczony przedmiot; por. Dan 3,24: <h>גֻּבְרִין תְּלָתָה</h> „trzech mężów” (<h>גֻּבְרִין</h> m., <h>תְּלָתָה</h> w formie żeńskiej); Dan 7,2: <h>אַרְבַּע רוּחֵי שְׁמַיָּא</h> „czwórka wiatrów nieba” (<h>רוּחַ</h> jest rodzaju żeńskiego). Rzeczowniki liczebne stoją przed liczonym albo za nim, z przodu zwykle w konstrukcie, nadrzędne wobec liczonego przedmiotu, który zawsze występuje w liczbie mnogiej. Tylko gdy dołącza się <h>מְאָה</h>, a więc liczy się setki, liczony przedmiot pozostaje w liczbie pojedynczej, por. <h>אַרְבַּע מְאָה</h>.",
+   "s": 113
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Także przy liczbach powyżej 10 liczony przedmiot stoi zawsze w liczbie mnogiej, ale liczebnik następuje tu bez wyjątku dopiero po nim.",
+   "s": 114
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Liczebniki główne służą też do datowania; stoją wówczas w zależności od roku albo dnia, które się liczy, i znów przy liczbach 3–10 wyraz nadrzędny, tu liczony, musi mieć rodzaj odmienny; por. Ezr 6,3: <h>בִּשְׁנַת חֲדָה</h> „w roku pierwszym”; ale 6,15: <h>עַד יוֹם תְּלָתָה</h> „do dnia trzeciego” (<h>יוֹם</h> jest rodzaju męskiego, <h>תְּלָתָה</h> żeńskiego).",
+   "s": 114
+  },
+  {
+   "t": "p",
+   "x": "<b>e.</b> W połączeniu z przyrostkiem występuje tylko liczebnik 3: <h>תְּלָתֵהוֹן</h> (Dan 3,23) „ich trzech”, wymawiane <i>tĕlātēhōn</i>.",
+   "s": 114
+  },
+  {
+   "t": "nagl",
+   "x": "90. Liczebniki porządkowe"
+  },
+  {
+   "t": "p",
+   "x": "Z liczebników porządkowych poświadczone są następujące:",
+   "s": 114
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "Rodzaj męski",
+    "Rodzaj żeński"
+   ],
+   "w": [
+    [
+     "1., lp, status emphaticus",
+     "—",
+     "<h>קַדְמִיתָא</h>"
+    ],
+    [
+     "1., lm, status emphaticus",
+     "<h>קַדְמָיָא</h>",
+     "<h>קַדְמָיָתָא</h>"
+    ],
+    [
+     "2., status absolutus",
+     "<h>תִּנְיָנָה</h>",
+     "—"
+    ],
+    [
+     "3., status absolutus",
+     "<h>תְּלִיתָיָא</h>",
+     "—"
+    ],
+    [
+     "4., status absolutus / emphaticus",
+     "<h>רְבִיעָיָא</h>",
+     "<h>רְבִיעָיְתָא</h>"
+    ]
+   ],
+   "opis": "Liczebniki porządkowe (§ 90). Pointację zob. skan.",
+   "s": 114
+  },
+  {
+   "t": "nagl",
+   "x": "91. Ułamki i inne wyrażenia liczbowe"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Z ułamków znane jest tylko wyrażenie na połowę: <h>פְּלַג</h>, konstrukt Dan 7,25: <h>פְּלַג עִדָּן</h> „pół czasu”.",
+   "s": 114
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Do wyrażenia liczebników przysłownikowych „raz”, „dwa razy” itd. używa się <h>זְמָן</h> „czas, raz” w połączeniu z liczebnikiem głównym; „trzy razy” to więc <h>זִמְנִין תְּלָתָה</h> (Dan 6,11).",
+   "s": 115
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Jako przysłówek porządkowy występuje <h>תִּנְיָנוּת</h> „po raz drugi” (Dan 2,7), utworzony przyrostkiem <h>־וּת</h> od liczebnika porządkowego.",
+   "s": 115
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Mnożenie wyrażone jest przez <h>חַד שִׁבְעָה</h> „siedmiokrotnie” (prawdopodobnie pierwotnie: „w stosunku jeden do siedmiu”, zamiast „jeden siedem”).",
+   "s": 115
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Które liczebniki są przymiotnikami?",
+   "opcje": [
+    "1 i 2",
+    "3–10",
+    "powyżej 10",
+    "wszystkie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które liczebniki są rzeczownikami o odmiennym rodzaju?",
+   "opcje": [
+    "3–10",
+    "1 i 2",
+    "dziesiątki",
+    "setki"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co jest osobliwością liczebników 3–10?",
+   "opcje": [
+    "używane są w rodzaju odmiennym od liczonego przedmiotu",
+    "nie mają formy żeńskiej",
+    "nie stoją w liczbie mnogiej",
+    "mają tylko formę męską"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W jakiej liczbie stoi liczony przedmiot po liczebnikach 3–10?",
+   "opcje": [
+    "w liczbie mnogiej",
+    "w liczbie pojedynczej",
+    "w podwójnej",
+    "bez znaczenia"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Kiedy liczony przedmiot stoi w liczbie pojedynczej?",
+   "opcje": [
+    "gdy liczy się setki (z מְאָה)",
+    "po 1",
+    "po 2",
+    "po liczebnikach tysięcy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אַרְבַּע מְאָה</h>?",
+   "opcje": [
+    "czterysta",
+    "cztery tysiące",
+    "czterdzieści",
+    "czterech"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>מָאתַיִן</h>?",
+   "opcje": [
+    "dwieście",
+    "dwadzieścia",
+    "dwa",
+    "dwunasty"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אֲלַף</h>?",
+   "opcje": [
+    "tysiąc",
+    "sto",
+    "dziesięć",
+    "dziesięć tysięcy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>רִבּוֹ</h>?",
+   "opcje": [
+    "dziesięć tysięcy",
+    "tysiąc",
+    "sto",
+    "dwadzieścia"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>עֶשְׂרִין</h>?",
+   "opcje": [
+    "dwadzieścia",
+    "trzydzieści",
+    "sześćdziesiąt",
+    "sto"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>תְּלָתִין</h>?",
+   "opcje": [
+    "trzydzieści",
+    "dwadzieścia",
+    "sześćdziesiąt",
+    "trzy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>שִׁתִּין</h>?",
+   "opcje": [
+    "sześćdziesiąt",
+    "siedem",
+    "sześć",
+    "trzydzieści"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>מְאָה</h>?",
+   "opcje": [
+    "sto",
+    "tysiąc",
+    "dwieście",
+    "dziesięć"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>תְּרֵי עֲשַׂר</h>?",
+   "opcje": [
+    "dwanaście",
+    "dwa",
+    "dwadzieścia",
+    "dwunasty"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakiej płci wyrazu dotyczy <h>חֲדָה</h> w <h>בִּשְׁנַת חֲדָה</h> (Ezr 6,3)?",
+   "opcje": [
+    "żeńskiej — <h>שְׁנָה</h> „rok”",
+    "męskiej",
+    "obojga",
+    "żadnej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>תְּלָתֵהוֹן</h> (Dan 3,23)?",
+   "opcje": [
+    "ich trzech",
+    "trzy razy",
+    "trzeci",
+    "trzydziestu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>פְּלַג עִדָּן</h> (Dan 7,25)?",
+   "opcje": [
+    "pół czasu",
+    "dwa czasy",
+    "czas i czasy",
+    "trzy czasy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak wyraża się „trzy razy”?",
+   "opcje": [
+    "<h>זִמְנִין תְּלָתָה</h>",
+    "<h>תִּנְיָנוּת</h>",
+    "<h>חַד שִׁבְעָה</h>",
+    "<h>תְּלִיתָיָא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>תִּנְיָנוּת</h> (Dan 2,7)?",
+   "opcje": [
+    "po raz drugi",
+    "drugi raz z rzędu",
+    "dwa razy",
+    "pierwszy raz"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>חַד שִׁבְעָה</h>?",
+   "opcje": [
+    "siedmiokrotnie",
+    "siedem razy",
+    "siódmy",
+    "siedem dni"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj liczebnik do liczby.",
+   "pary": [
+    [
+     "<h>חַד</h>",
+     "1"
+    ],
+    [
+     "<h>תַּרְתֵּין</h>",
+     "2 (ż.)"
+    ],
+    [
+     "<h>עֶשְׂרִין</h>",
+     "20"
+    ],
+    [
+     "<h>מְאָה</h>",
+     "100"
+    ],
+    [
+     "<h>אֲלַף</h>",
+     "1000"
+    ],
+    [
+     "<h>רִבּוֹ</h>",
+     "10 000"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Ile wynosi „שִׁתִּין וְתַרְתֵּין” (cyfrą)?",
+   "odp": [
+    "62"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "liczebniki 1 i 2",
+   "przymiotniki"
+  ],
+  [
+   "liczebniki 3–10",
+   "rzeczowniki; rodzaj odmienny od liczonego przedmiotu"
+  ],
+  [
+   "powyżej 10",
+   "liczony przedmiot w lm, liczebnik po nim"
+  ],
+  [
+   "<h>מְאָה</h>",
+   "sto; po nim liczony przedmiot w lp"
+  ],
+  [
+   "<h>תְּלָתֵהוֹן</h>",
+   "ich trzech (jedyny liczebnik z przyrostkiem)"
+  ],
+  [
+   "<h>פְּלַג</h>",
+   "połowa (jedyny ułamek)"
+  ],
+  [
+   "przysłówki liczbowe",
+   "<h>זִמְנִין תְּלָתָה</h> trzy razy; <h>תִּנְיָנוּת</h> po raz drugi"
+  ]
+ ]
+}

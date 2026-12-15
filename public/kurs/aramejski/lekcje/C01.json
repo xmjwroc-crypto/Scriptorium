@@ -1,0 +1,429 @@
+{
+ "id": "C01",
+ "par": "§§ 39–42",
+ "tytul": "Perfectum: temat prosty, Pa''il, tematy kauzatywne i zwrotne",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 39–42, s. 39–42",
+ "strony": [
+  59,
+  60,
+  61,
+  62
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "39. Perfectum tematu prostego"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Temat prosty ma <b>trzy formy</b>: samogłoska po drugiej rdzennej spółgłosce może być bowiem <i>a</i>, <i>i</i> albo <i>e</i>, a pierwsza rdzenna pozostaje bez samogłoski. Czasowniki z <i>i</i> lub <i>e</i> mają w większości przypadków znaczenie nieprzechodnie (np. <h>קְרֵב</h> „zbliżyć się”, <h>יְתִב</h> „siedzieć”).",
+   "s": 59
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Patach pozostaje we wszystkich formach niezmieniony, z wyjątkiem <b>3. os. lp rodzaju żeńskiego</b> i <b>1. os. lp</b>, gdzie ulatnia się do szewy, a wskutek tego pierwotna samogłoska <i>a</i> pierwszej rdzennej zachowuje się osłabiona do <i>i</i>. 3. os. lp rodzaju żeńskiego tworzy więc <h>כִּתְבַת</h>, a 1. os. lp <h>כִּתְבֵת</h>.",
+   "s": 59
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Czasowniki z <i>i</i> i <i>e</i> mają tę samą odmianę. Przy końcówce fleksyjnej zaczynającej się od samogłoski występuje <i>i</i>, np. 3. os. lm <h>יְתִבוּ</h> (rodzaj żeński <h>יְתִבָה</h>); przy końcówce spółgłoskowej samogłoska jest zawsze <i>e</i>, np. <h>יְתֵבְנָא</h> (1. os. lm). 3. os. lp rodzaju żeńskiego i 1. os. lp tworzy się zupełnie jak przy czasownikach z <i>a</i>: <h>יְתִבַת</h>, <h>יְתִבֵת</h>. Zob. Tablicę paradygmatów II.",
+   "s": 60
+  },
+  {
+   "t": "nagl",
+   "x": "40. Perfectum tematu wzmocnionego Pa''il"
+  },
+  {
+   "t": "p",
+   "x": "Temat wzmocniony <i>Pa''il</i> zachował w pierwszej sylabie pierwotne <i>a</i> tego tematu, w drugiej zaś ma <i>i</i> i w jednym przykładzie <i>e</i> (<h>קַבֵּל</h>). Tylko czasowniki z gardłową jako ostatnią rdzenną zachowały pierwotne <i>a</i> także w drugiej sylabie. Formy z afformatywem zaczynającym się od spółgłoski (czyli 2. os. lp i lm oraz 1. os. lm) od czasownika bez gardłowej i bez słabości trzeciej rdzennej nie występują, i dlatego pozostaje wątpliwe, czy brzmiały z <i>a</i>, czy z <i>e</i>. 3. os. lp rodzaju żeńskiego i 1. os. lp ulatniają samogłoskę <i>i</i>: <h>כַּתְּבַת</h>, <h>כַּתְּבֵת</h>; 3. os. lm zachowuje <i>i</i>: <h>כַּתִּבוּ</h>. Zob. Tablicę paradygmatów III.",
+   "s": 60
+  },
+  {
+   "t": "nagl",
+   "x": "41. Perfectum tematów kauzatywnych"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Tematy kauzatywne <i>Haph'el</i> i <i>Šaph'el</i> zgadzają się w odmianie zupełnie ze sobą. Mają wszędzie pod przedrostkiem tematu samogłoskę <i>a</i>, pierwsza rdzenna jest całkiem bez samogłoski, a druga, zamknięta sylaba ma <i>e</i>. Odmiana jest taka sama jak w <i>Pa''il</i>: w 3. os. lp rodzaju żeńskiego i w 1. os. lp druga samogłoska ulatnia się, a przed końcówką 3. os. lm (<h>־וּ</h>) występuje jako <i>i</i>. Dla 2. os. lp rodzaju męskiego jest tu jeden przykład; forma zachowała <i>e</i>. Pewne są zatem formy: <h>הַכְתֵּב</h> (3. os. lp m.) i <h>הַכְתִּבוּ</h> (3. os. lm m.); formy w nawiasach (3. os. lp ż. i inne) nie są poświadczone. Zob. Tablicę paradygmatów III.",
+   "s": 60
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Strona bierna pierwszego tematu kauzatywnego, <i>Hoph'al</i> (z krótkim <i>o</i> w pierwszej i <i>a</i> w drugiej sylabie), występuje tylko w kilku przykładach. Obok formy 3. os. lp rodzaju męskiego <h>הָנְחַת</h> należy wspomnieć formę rodzaju żeńskiego 3. os. lp i osobliwą formę z Dan 4,33, która może być tylko 3. os. lp rodzaju żeńskiego, choć uważa się ją za 1. os. lp. Zob. uwagę Martiego do tekstu Dan 4,33.",
+   "s": 61
+  },
+  {
+   "t": "nagl",
+   "x": "42. Perfectum tematów zwrotnych"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Temat zwrotny do <i>Pe'al</i>, <i>Hithpe'el</i>, występuje tylko w formach 3. os. lp rodzaju żeńskiego i 3. os. lm rodzaju męskiego. Podczas gdy ta ostatnia ma według reguły, której przestrzegają <i>Pa''il</i>, <i>Haph'el</i> i <i>Šaph'el</i>, samogłoskę <i>i</i> (<h>הִתְרְחִצוּ</h>), pierwsza przybrała osobliwą postać. Brzmi bowiem <h>הִתְגְּזֶרַת</h> (Dan 2,34.45) i powstała z pierwotnego <i>hithgazarath</i> przez ulotnienie <i>a</i> w żeńskiej końcówce <i>-at</i>. Z <i>hithgezareth</i> powstało następnie przez zwykły przegłos i przyjęcie pomocniczego segolu <h>הִתְגְּזֶרַת</h>.",
+   "s": 61
+  },
+  {
+   "t": "uwaga",
+   "x": "Przez analogię do zwykłego sposobu tworzenia 3. os. lp rodzaju żeńskiego z końcówką <i>at</i> oraz do form imperfectum i imiesłowów <i>Hithpe'el</i> należałoby oczekiwać przywrócenia pierwotnego <i>a</i> pod pierwszą rdzenną, czyli formy <i>hithgazerat</i>.",
+   "s": 61
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> W <i>Hithpa''al</i> (zwrotnym od <i>Pa''il</i>) można z pewnością przyjąć, że w zwykłym czasowniku bez słabości miał w ostatniej sylabie tematu samogłoskę <i>a</i>, którą w 3. os. lm regularnie zachował. Za <i>a</i> przemawiają formy <h>הִתְנַדְּבוּ</h> i <h>הִתְחָרַךְ</h> (Dan 3,27).",
+   "s": 62
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Zupełnie sporadycznie występują formy perfectum pozostałych tematów zwrotnych. Od <i>Hithpa'lel</i> jest tylko 2. os. lp rodzaju męskiego <h>הִתְרוֹמַמְתָּ</h>, od <i>Hithpō'al</i> tylko 3. os. lp rodzaju męskiego z א na początku zamiast ה, mianowicie <h>אֶשְׁתּוֹמַם</h>, a od <i>Hištaph'al</i> nie ma w ogóle perfectum. Zob. Tablicę paradygmatów III.",
+   "s": 62
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Ile form ma temat prosty (Pe'al) w perfectum?",
+   "opcje": [
+    "trzy (zależnie od samogłoski po drugiej rdzennej: a, i, e)",
+    "jedną",
+    "dwie",
+    "cztery"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co jest po pierwszej rdzennej w Pe'al perfectum?",
+   "opcje": [
+    "brak samogłoski (szewa)",
+    "długie ā",
+    "samogłoska i",
+    "samogłoska o"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie znaczenie mają zwykle czasowniki z i lub e po drugiej rdzennej?",
+   "opcje": [
+    "nieprzechodnie",
+    "przechodnie",
+    "bierne",
+    "kauzatywne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>יְתִב</h>?",
+   "opcje": [
+    "siedzieć",
+    "zbliżać się",
+    "pisać",
+    "wiedzieć"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>קְרֵב</h>?",
+   "opcje": [
+    "zbliżyć się",
+    "siedzieć",
+    "pisać",
+    "wyjść"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W których formach Pe'al perfectum ulatnia się patach do szewy?",
+   "opcje": [
+    "3. os. lp ż. i 1. os. lp",
+    "3. os. lm",
+    "2. os. lp m.",
+    "1. os. lm"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak powstaje samogłoska pierwszej rdzennej w <h>כִּתְבַת</h>?",
+   "opcje": [
+    "osłabienie pierwotnego a do i",
+    "wydłużenie a do ā",
+    "przegłos w u",
+    "wypadnięcie samogłoski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi 3. os. lp ż. perfectum Pe'al (paradygmat)?",
+   "opcje": [
+    "<h>כִּתְבַת</h>",
+    "<h>כְּתַב</h>",
+    "<h>כִּתְבֵת</h>",
+    "<h>כְּתַבוּ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi 1. os. lp perfectum Pe'al (paradygmat)?",
+   "opcje": [
+    "<h>כִּתְבֵת</h>",
+    "<h>כִּתְבַת</h>",
+    "<h>כְּתַב</h>",
+    "<h>כְּתִבוּ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką samogłoskę mają czasowniki typu i/e przed końcówką samogłoskową (np. 3. os. lm)?",
+   "opcje": [
+    "i",
+    "e",
+    "a",
+    "o"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką samogłoskę mają te czasowniki przed końcówką spółgłoskową?",
+   "opcje": [
+    "e",
+    "i",
+    "a",
+    "u"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi 3. os. lm perfectum od <h>יְתִב</h>?",
+   "opcje": [
+    "<h>יְתִבוּ</h>",
+    "<h>יְתֵבְנָא</h>",
+    "<h>יְתִבַת</h>",
+    "<h>יְתֵבְתָּ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie samogłoski ma Pa''il w perfectum?",
+   "opcje": [
+    "a w pierwszej, i (rzadko e) w drugiej sylabie",
+    "o w pierwszej, a w drugiej",
+    "i w pierwszej, a w drugiej",
+    "a w obu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Przy jakich czasownikach Pa''il zachowuje a także w drugiej sylabie?",
+   "opcje": [
+    "z gardłową jako ostatnią rdzenną",
+    "z ר jako pierwszą rdzenną",
+    "ze słabą pierwszą rdzenną",
+    "z נ jako ostatnią"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi 3. os. lm perfectum Pa''il (paradygmat)?",
+   "opcje": [
+    "<h>כַּתִּבוּ</h>",
+    "<h>כַּתְּבַת</h>",
+    "<h>כַּתְּבֵת</h>",
+    "<h>כִּתְבַת</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki wspólny wzór odmiany mają Haph'el i Šaph'el w perfectum?",
+   "opcje": [
+    "a pod przedrostkiem, pierwsza rdzenna bez samogłoski, e w drugiej sylabie",
+    "o pod przedrostkiem",
+    "wzmocnienie drugiej rdzennej",
+    "tylko przedrostek hit-"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi 3. os. lp m. perfectum Haph'el (paradygmat)?",
+   "opcje": [
+    "<h>הַכְתֵּב</h>",
+    "<h>הָנְחַת</h>",
+    "<h>כַּתִּבוּ</h>",
+    "<h>כִּתְבַת</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest Hoph'al?",
+   "opcje": [
+    "strona bierna pierwszego tematu kauzatywnego (o w pierwszej, a w drugiej sylabie)",
+    "temat zwrotny Pe'al",
+    "temat wzmocniony",
+    "temat prosty"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W jakich formach występuje perfectum Hithpe'el?",
+   "opcje": [
+    "tylko w 3. os. lp ż. i 3. os. lm m.",
+    "we wszystkich",
+    "tylko w 1. os.",
+    "tylko w 2. os."
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi 3. os. lm perfectum Hithpe'el?",
+   "opcje": [
+    "<h>הִתְרְחִצוּ</h>",
+    "<h>הִתְגְּזֶרַת</h>",
+    "<h>הִתְרוֹמַמְתָּ</h>",
+    "<h>אֶשְׁתּוֹמַם</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi 3. os. lp ż. perfectum Hithpe'el?",
+   "opcje": [
+    "<h>הִתְגְּזֶרַת</h>",
+    "<h>הִתְרְחִצוּ</h>",
+    "<h>הִתְנַדְּבוּ</h>",
+    "<h>הִתְחָרַךְ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co poświadczone jest dla Hithpa'lel w perfectum?",
+   "opcje": [
+    "tylko 2. os. lp m. <h>הִתְרוֹמַמְתָּ</h>",
+    "pełna odmiana",
+    "tylko 3. os. lm",
+    "nic"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co poświadczone jest dla Hištaph'al w perfectum?",
+   "opcje": [
+    "nic",
+    "3. os. lp m.",
+    "3. os. lm",
+    "pełna odmiana"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do tematu.",
+   "pary": [
+    [
+     "<h>כִּתְבַת</h>",
+     "Pe'al (3. os. lp ż.)"
+    ],
+    [
+     "<h>כַּתִּבוּ</h>",
+     "Pa''il (3. os. lm)"
+    ],
+    [
+     "<h>הַכְתֵּב</h>",
+     "Haph'el (3. os. lp m.)"
+    ],
+    [
+     "<h>הָנְחַת</h>",
+     "Hoph'al"
+    ],
+    [
+     "<h>הִתְרְחִצוּ</h>",
+     "Hithpe'el (3. os. lm)"
+    ],
+    [
+     "<h>הִתְנַדְּבוּ</h>",
+     "Hithpa''al"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do tematu (zwrotne tematy).",
+   "pary": [
+    [
+     "<h>הִתְרוֹמַמְתָּ</h>",
+     "Hithpa'lel"
+    ],
+    [
+     "<h>אֶשְׁתּוֹמַם</h>",
+     "Hithpō'al"
+    ],
+    [
+     "<h>הִתְגְּזֶרַת</h>",
+     "Hithpe'el (3. os. lp ż.)"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Wpisz, jaka samogłoska (łaciński znak) pojawia się w 3. os. lm perfectum Pa''il w drugiej sylabie (np. „x”).",
+   "odp": [
+    "i"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "Pe'al perfectum",
+   "trzy formy: samogłoska po 2. rdzennej a / i / e"
+  ],
+  [
+   "<h>כִּתְבַת</h> / <h>כִּתְבֵת</h>",
+   "3. os. lp ż. / 1. os. lp (patach → szewa; a → i)"
+  ],
+  [
+   "<h>יְתִבוּ</h>",
+   "3. os. lm perfectum od <h>יְתִב</h> (przed końcówką samogłoskową i)"
+  ],
+  [
+   "<h>כַּתִּבוּ</h>",
+   "3. os. lm Pa''il (zachowane i)"
+  ],
+  [
+   "<h>הַכְתֵּב</h>",
+   "3. os. lp m. Haph'el (a — rdzenna bez samogłoski — e)"
+  ],
+  [
+   "<h>הָנְחַת</h>",
+   "Hoph'al — strona bierna Haph'el"
+  ],
+  [
+   "<h>הִתְרְחִצוּ</h>",
+   "3. os. lm Hithpe'el"
+  ],
+  [
+   "<h>הִתְגְּזֶרַת</h>",
+   "3. os. lp ż. Hithpe'el (Dan 2,34.45)"
+  ]
+ ]
+}

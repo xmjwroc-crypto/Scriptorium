@@ -1,0 +1,468 @@
+{
+ "id": "E07",
+ "par": "§§ 84–88",
+ "tytul": "Twory rzeczownikowe: podwojenie, przedrostki, afformatywy, wyrazy obce",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 84–88, s. 89–92",
+ "strony": [
+  109,
+  110,
+  111,
+  112
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "84. Rzeczowniki z podwojoną drugą rdzenną"
+  },
+  {
+   "t": "p",
+   "x": "Rzeczowniki z podwojoną drugą rdzenną wykazują następujące twory:",
+   "s": 109
+  },
+  {
+   "t": "p",
+   "x": "<b>Forma <i>qattal</i> (<i>qittal</i>):</b> lm konstrukt <h>אִדְּרֵי</h> „klepiska” (od <h>אִדָּר</h>); lm <h>צִפְּרִין</h> „ptaki”; ż. <h>אִגְּרָא</h> „list”; stan określony <h>יַבֶּשְׁתָּא</h> „ląd stały”.",
+   "s": 109
+  },
+  {
+   "t": "p",
+   "x": "<b>Forma <i>qattāl</i> (<i>qittāl</i>):</b> formy wzmocnione dla przymiotników czasownikowych (forma podstawowa <i>qātil</i> itd.) i jako tworzenie odrzeczownikowe do oznaczania tzw. <i>nomina opificum</i> (nazw rzemieślników): <h>קַיָּם</h> „stały, trwały”. Tu należą też bezokoliczniki Pa''il, np. <h>לְחַטָּאָה</h> „oczyścić z grzechu” (Ezr 6,17). Por. dalej <h>חַוָּר</h> „biały”; <h>פַּחָּר</h> „garncarz”; <h>דַּיָּנִין</h> „sędziowie” (lm); <h>גִּבָּרֵי</h> „potężni mężowie”; <h>עַלִּיָּא</h> „Najwyższy”.",
+   "s": 109
+  },
+  {
+   "t": "p",
+   "x": "<b>Forma <i>qattīl</i> (<i>qittīl</i>):</b> o przymiotnikach jak <h>חַכִּים</h> itd. zob. § 82 uw. 2. Do form z podwojoną środkową rdzenną należy natomiast zaliczyć żeńskie <h>עִלִּיתֵהּ</h> „jego górna komnata”.",
+   "s": 109
+  },
+  {
+   "t": "p",
+   "x": "Dalszych pewnych form nie ma; czy <h>אַתּוּן</h> jest formą <i>qattūl</i>, pozostaje wątpliwe.",
+   "s": 109
+  },
+  {
+   "t": "nagl",
+   "x": "85. Rzeczowniki czteroradykalne"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Twory rzeczownikowe o więcej niż trzech rdzennych dzielą się: 1) na powstałe przez powtórzenie jednej lub dwóch rdzennych — przez powtórzenie ostatniej rdzennej powstają następujące formy: <i>qatlal</i> <h>רַעְנַן</h> „szczęśliwy”; <i>qatlāl</i> (<i>qitlāl</i>) <h>נִיחֹחִין</h> „wonności”. Przez powtórzenie dwóch ostatnich rdzennych, a u ע״ע całego tematu: <i>qataltāl</i> <h>שַׁפְרְפָּרָא</h> „jutrzenka”; przez powtórzenie całego tematu z dwoma krótkimi <i>a</i>: <h>גַּלְגַּלּוֹהִי</h> „jego koła”; <h>רַבְרְבִין</h> lm „wielcy”; być może <h>כַּכְּרִין</h> „talenty” za <i>karkerīn</i>; z <i>a</i> w pierwszej i <i>ā</i> w drugiej sylabie: <h>הַרְהֹרִין</h> „myśli”.",
+   "s": 109
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> 2) na takie, które mają rzeczywiście cztery rdzenne: <h>פַּרְזֶל</h> „żelazo”, <h>כָּרְסְיָא</h> „stolec tronowy”, <h>חַרְטֻם</h> „mag”; dalej <h>כַּרְבְּלָתְהוֹן</h> „ich płaszcze”, <h>סַרְבָּלֵיהוֹן</h> „ich spodnie”; wreszcie trudne <h>אֻשַּׁרְנָא</h> (Ezr 5,3.9) o wątpliwym znaczeniu.",
+   "s": 110
+  },
+  {
+   "t": "nagl",
+   "x": "86. Rzeczowniki z przedrostkami"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Rzeczowniki od tematów trójspółgłoskowych tworzy się z przedrostkami. Jako przedrostki służą: מ (<i>ma-</i>), ת (<i>ta-</i>), א, ה i ש (<i>ʾa-</i>, <i>ha-</i> i <i>ša-</i>).",
+   "s": 110
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Przedrostek <b>מ</b> służy do tworzenia bezokoliczników Pe'al (forma podstawowa <i>maqtal</i>, w aramejskim zwykle <i>miqtal</i>), imiesłowów wszystkich tematów pochodnych (§ 49e) oraz rzeczowników miejsca: <h>מַדְבְּחָה</h> „rzeźnia, ołtarz”; <h>מְדִינָה</h> „okręg sądowy”; czasu: <h>מֶעַל</h> „czas zachodu” (por. § 66d); narzędzia: <h>מֹאזְנַיָּא</h> albo <h>מֹאזְנָיָּא</h> „waga”.",
+   "s": 110
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Przedrostek <b>ת</b> występuje tylko w <h>תְּדִירָא</h> „trwanie, okrążenie”, formie bezokolicznikowej rodzaju żeńskiego od formy podstawowej <i>taqtila</i>.",
+   "s": 110
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Przedrostki <b>א</b>, <b>ה</b> i <b>ש</b> wprowadzają rzeczowniki tematu sprawczego: <i>aleph prostheticum</i> jest tylko dołączeniem ortofonicznym (por. § 16a); jako przedrostek rzeczownikowy zastępuje w <h>אַחֲוָיָת</h> „obwieszczanie” zwykłe ה bezokolicznika Haph'el. O tych formach z ה zob. § 48c. Podobnie ש zachował się w rzeczowniku tylko jako przedrostek bezokolicznika Šaph'el, por. <h>לְשֵׁכְלָלָה</h>.",
+   "s": 110
+  },
+  {
+   "t": "nagl",
+   "x": "87. Rzeczowniki z afformatywami"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Jako afformatywy służą: <i>āj</i> (<h>־ָי</h>); dalej <i>ān</i> (<h>־ָן</h>), <i>ōn</i> (<h>־וֹן</h>) i <i>ēn</i> (<h>־ֵן</h>) i wreszcie <i>ī</i> (<h>־ִי</h>) i <i>ū</i> (<h>־וּ</h>) resp. <i>īt</i> i <i>ūt</i> z końcówką żeńską.",
+   "s": 111
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Przez afformatyw <i>āj</i> tworzy się tzw. rzeczowniki odnoszące się (<i>nomina relativa</i>), np. <h>קַדְמָיְתָא</h> „pierwsza”, czyli „należąca do przodu”, <h>תְּלִיתָיָא</h> „trzecia”; szczególnie należą tu tzw. gentilicia, np. <h>כַּשְׂדָּי</h> „Chaldejczyk”, <h>יְהוּדָיִן</h> „Żydzi”.",
+   "s": 111
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Przez afformatywy <i>ān</i>, <i>ōn</i>, <i>ēn</i> tworzy się rzeczowniki i przymiotniki o następujących formach. Rzeczowniki na <i>ān</i> o formie podstawowej <i>qitlān</i>: <h>אִילָן</h> „drzewo”, <h>בִּנְיָנָא</h> „budowla”, <h>עִדָּן</h> „czas”; o formie podstawowej <i>qutlān</i>: <h>שָׁלְטָן</h> „władza”, <h>פֻּלְחָן</h> „służba Boża” (może w aramejskim należy czytać <h>שָׁלְטָן</h>); na <i>ōn</i>: <h>רַעְיוֹנֵי</h> „myśli”, <h>שָׁלְטֹנֵי</h> „dzierżawcy władzy”, <h>דִּכְרוֹנָה</h> „wspomnienie, pamiętna rzecz”.",
+   "s": 111
+  },
+  {
+   "t": "p",
+   "x": "Przymiotniki na <i>ān</i>: <h>רַבְרְבָנִי</h> „moi możni”, <h>אָחֳרָן</h> „inny”; odrzeczownikowo od rodzaju żeńskiego (z zachowaniem końcówki żeńskiej): <h>אֵימְתָנִי</h> „straszny”; podobnie rzeczownik <h>שָׂכְלְתָנוּ</h> „wgląd” wywodzi się od przymiotnika na <i>ān</i>, który wraca do rzeczownika żeńskiego <h>שָׂכְלְתָא</h>. Na <i>ēn</i>: być może <h>אָחֳרֵין</h> „ostatni”; por. jednak § 94b.",
+   "s": 111
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Przez afformatywy <i>ūt</i> albo <i>īt</i> (<i>t</i> = końcówka żeńska) tworzy się rzeczowniki rodzaju żeńskiego. Na <i>ūt</i> idą wszystkie bezokoliczniki tematów pochodnych w formie łączonej albo przed przyrostkami zaimkowymi (zob. § 54). Niektóre z tych tworów są odrzeczownikowe, np. <h>נַהִירוּ</h> „światło, oświecenie” i <h>שָׂכְלְתָנוּ</h> „wgląd”. Dalsze przykłady: <h>מַלְכוּ</h> „królestwo”, <h>גָּלוּ</h> „kupa gruzu”. Z <h>־ִי</h> por. formy <h>שָׁרְשִׁי</h> „wykorzenienie”, <h>גִּוְלִי</h> „kupa gruzu”, a ponadto formy konstruktu <h>אַחֲרִית</h> „koniec”, <h>אַרְעִית</h> „dolna część”, <h>עִלִּיתֵהּ</h> „jego górna komnata” oraz formy żeńskie przymiotników: <h>אָחֳרִי</h> „inna (ż.)”, <h>אֵימְתָנִי</h> „straszna”.",
+   "s": 111
+  },
+  {
+   "t": "nagl",
+   "x": "88. Wyrazy obce"
+  },
+  {
+   "t": "p",
+   "x": "Wyrazy obce biblijnego aramejskiego dostosowały się częściowo do tworzenia aramejskiego, np. <h>כְּרוֹזָא</h> (forma podstawowa <i>qatōl</i>), <h>אִגְּרָה</h> (<i>qattal</i>). W innych przypadkach nie było to możliwe; wyrazy obce mają więc własne formy, które odbiegają tym bardziej, im bardziej pochodzą z nie spokrewnionego języka. Tak jest szczególnie w wyrazach pochodzenia perskiego i greckiego.",
+   "s": 112
+  },
+  {
+   "t": "p",
+   "x": "Pochodzenia perskiego są np. <h>אֲחַשְׁדַּרְפְּנַיָּא</h> „satrapowie”, <h>אֲדַרְגָּזְרַיָּא</h>, <h>גִּזְבְּרַיָּא</h>, <h>גְּדָבְרַיָּא</h>, <h>דְּתָבְרַיָּא</h>, <h>פַּתְגָּם</h> „rozkaz, sprawa”, <h>נִשְׁתְּוָן</h> „list”. Z greckiego natomiast zapożyczone są: <h>קַתְרוֹס</h> „cytra” (κίθαρις), <h>פְּסַנְתֵּרִין</h> „psałterion” (ψαλτήριον), <h>סוּמְפֹּנְיָה</h> (συμφωνία), <h>סַבְּכָא</h> „sambuka”.",
+   "s": 112
+  },
+  {
+   "t": "p",
+   "x": "Co do tych wyrazów, jak i innych, których pochodzenia nie da się równie pewnie określić, por. słownik.",
+   "s": 112
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się forma z podwojoną drugą rdzenną i długą ā w drugiej sylabie?",
+   "opcje": [
+    "qattāl (qittāl)",
+    "qatal",
+    "qatīl",
+    "qutl"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>פַּחָּר</h>?",
+   "opcje": [
+    "garncarz",
+    "sędzia",
+    "biały",
+    "ptak"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>דַּיָּנִין</h>?",
+   "opcje": [
+    "sędziowie",
+    "garncarze",
+    "ptaki",
+    "potężni"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>צִפְּרִין</h>?",
+   "opcje": [
+    "ptaki",
+    "sędziowie",
+    "listy",
+    "lądy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אִגְּרָא</h>?",
+   "opcje": [
+    "list",
+    "ptak",
+    "ląd stały",
+    "sędzia"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>עַלִּיָּא</h>?",
+   "opcje": [
+    "Najwyższy",
+    "potężni",
+    "mądry",
+    "stary"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Do jakich tworów należy <h>רַעְנַן</h> „szczęśliwy”?",
+   "opcje": [
+    "powstałych przez powtórzenie ostatniej rdzennej",
+    "czteroradykalnych",
+    "z przedrostkiem מ",
+    "z afformatywem -ān"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>פַּרְזֶל</h>?",
+   "opcje": [
+    "żelazo",
+    "złoto",
+    "srebro",
+    "miedź"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>חַרְטֻם</h>?",
+   "opcje": [
+    "mag",
+    "król",
+    "sędzia",
+    "herold"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie przedrostki służą do tworzenia rzeczowników od tematów trójspółgłoskowych?",
+   "opcje": [
+    "מ, ת, א, ה, ש",
+    "tylko מ",
+    "tylko ת",
+    "ל, ב, כ"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Do czego służy przedrostek מ?",
+   "opcje": [
+    "bezokoliczniki Pe'al, imiesłowy tematów pochodnych, rzeczowniki miejsca i narzędzia",
+    "tylko bezokoliczniki",
+    "tylko rodzaj żeński",
+    "tylko liczba mnoga"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>מַדְבְּחָה</h>?",
+   "opcje": [
+    "ołtarz / rzeźnia",
+    "okręg sądowy",
+    "waga",
+    "czas zachodu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>מְדִינָה</h>?",
+   "opcje": [
+    "okręg sądowy",
+    "ołtarz",
+    "waga",
+    "trwanie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>מֹאזְנַיָּא</h>?",
+   "opcje": [
+    "waga",
+    "ołtarz",
+    "okręg",
+    "czas"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie jest znaczenie afformatywu āj?",
+   "opcje": [
+    "tworzy rzeczowniki odnoszące się (nomina relativa, gentilicia)",
+    "tworzy bezokoliczniki",
+    "tworzy imiesłowy",
+    "tworzy liczbę podwójną"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>כַּשְׂדָּי</h>?",
+   "opcje": [
+    "Chaldejczyk",
+    "Żyd",
+    "Mede",
+    "Pers"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אִילָן</h>?",
+   "opcje": [
+    "drzewo",
+    "czas",
+    "budowla",
+    "władza"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>עִדָּן</h>?",
+   "opcje": [
+    "czas",
+    "drzewo",
+    "budowla",
+    "władza"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>שָׁלְטָן</h>?",
+   "opcje": [
+    "władza",
+    "czas",
+    "służba Boża",
+    "tron"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>מַלְכוּ</h>?",
+   "opcje": [
+    "królestwo",
+    "królowa",
+    "król",
+    "tron"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Na co idą wszystkie bezokoliczniki tematów pochodnych w formie łączonej?",
+   "opcje": [
+    "-ūt",
+    "-ān",
+    "-ōn",
+    "-āj"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Z jakiego języka pochodzi <h>פַּתְגָּם</h>?",
+   "opcje": [
+    "z perskiego",
+    "z greckiego",
+    "z asyryjskiego",
+    "z hebrajskiego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Z jakiego języka pochodzi <h>פְּסַנְתֵּרִין</h> (ψαλτήριον)?",
+   "opcje": [
+    "z greckiego",
+    "z perskiego",
+    "z asyryjskiego",
+    "z egipskiego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>קַתְרוֹס</h>?",
+   "opcje": [
+    "cytra",
+    "psałterion",
+    "harfa",
+    "flet"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do znaczenia.",
+   "pary": [
+    [
+     "<h>פַּרְזֶל</h>",
+     "żelazo"
+    ],
+    [
+     "<h>פַּחָּר</h>",
+     "garncarz"
+    ],
+    [
+     "<h>אִילָן</h>",
+     "drzewo"
+    ],
+    [
+     "<h>מַלְכוּ</h>",
+     "królestwo"
+    ],
+    [
+     "<h>פַּתְגָּם</h>",
+     "rozkaz (wyraz perski)"
+    ],
+    [
+     "<h>קַתְרוֹס</h>",
+     "cytra (wyraz grecki)"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Wpisz, ile spółgłosek rdzennych mają „rzeczywiste” rzeczowniki czteroradykalne (cyfrą).",
+   "odp": [
+    "4",
+    "cztery"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "qattāl",
+   "przymiotniki wzmocnione i nazwy rzemieślników: <h>פַּחָּר</h>, <h>דַּיָּנִין</h>"
+  ],
+  [
+   "rzeczowniki czteroradykalne",
+   "<h>פַּרְזֶל</h>, <h>חַרְטֻם</h>"
+  ],
+  [
+   "przedrostek מ",
+   "bezokoliczniki Pe'al, imiesłowy pochodne, rzeczowniki miejsca, czasu, narzędzia"
+  ],
+  [
+   "afformatyw -āj",
+   "nomina relativa: <h>כַּשְׂדָּי</h>"
+  ],
+  [
+   "afformatyw -ān",
+   "<h>אִילָן</h>, <h>עִדָּן</h>, <h>שָׁלְטָן</h>"
+  ],
+  [
+   "afformatyw -ūt",
+   "rodzaj żeński, bezokoliczniki pochodne w konstrukcie"
+  ],
+  [
+   "wyrazy obce",
+   "perskie (<h>פַּתְגָּם</h>) i greckie (<h>קַתְרוֹס</h>, <h>פְּסַנְתֵּרִין</h>)"
+  ]
+ ]
+}

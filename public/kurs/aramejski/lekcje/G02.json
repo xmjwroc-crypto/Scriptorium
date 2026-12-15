@@ -1,0 +1,417 @@
+{
+ "id": "G02",
+ "par": "§§ 103–110",
+ "tytul": "Rekcja czasownika: dopełnienia",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 103–110, s. 105–109",
+ "strony": [
+  125,
+  126,
+  127,
+  128,
+  129
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "Rozdział II. Rekcja czasownika (§§ 103–110)"
+  },
+  {
+   "t": "nagl",
+   "x": "103. Uwagi ogólne"
+  },
+  {
+   "t": "p",
+   "x": "Rekcja czasownika może rozciągać się na rzeczowniki, na przyimki z następującym rzeczownikiem i na całe zdania.",
+   "s": 125
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Jeśli rzeczownik podlega rekcji czasownika, stoi w przypadku dopełnienia (biernika), który w aramejskim nie zaznacza się jednak żadną osobną formą.",
+   "s": 125
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Pozycja rzeczownika zależnego od czasownika nie wydaje się stała; ale jeśli nie stoi na swoim zwykłym miejscu po czasowniku, lecz przed nim (bezpośrednio albo oddzielony innymi słowami), mamy do czynienia ze złożonym zdaniem nominalnym (zob. § 124c). Nie inaczej jest, gdy czasownik stoi w bezokoliczniku, który chętnie odnosi się do rzeczownika stojącego na czele zdania. Rzeczownik ten pierwotnie tworzył bowiem podmiot zdania (zob. § 124b uw.), choć język później utracił to poczucie i uznał rzeczownik za dopełnienie bezokolicznika.",
+   "s": 126
+  },
+  {
+   "t": "nagl",
+   "x": "104. Dopełnienie bliższe"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Rzeczownik zależny od czasownika oznacza dopełnienie bliższe albo bliższe określenie czasownika.",
+   "s": 126
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Za dopełnienie bliższe należy też uważać określenie produktu, który powstaje z czynności oznaczonej przez czasownik, albo materii, z którą czynność ma do czynienia, np. Dan 2,5: <h>הַדָּמִין תִּתְעַבְדוּן</h> „zostaniecie porąbani na kawałki” i Ezr 5,8: <h>וְהוּא מִתְבְּנֵא אֶבֶן גְּלָל</h> „jest budowany z kamieni ciosanych”.",
+   "s": 126
+  },
+  {
+   "t": "nagl",
+   "x": "105. Dopełnienie dalsze"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Bliższe określenie pojęcia czasownikowego, które wnosi rzeczownik zależny, dotyczy czasu, sposobu i innych okoliczności czynności, a szczególnie stanu, który ją charakteryzuje. Do przedstawienia stosunku zależności należy uzupełnić wewnętrzne dopełnienie czasownika, zwykle odpowiadający mu bezokolicznik. Tak zależny rzeczownik służy np. do oznaczenia sposobu:",
+   "s": 126
+  },
+  {
+   "t": "lista",
+   "x": [
+    "<h>קְצַף שַׂגִּיא</h> (Dan 2,12) „rozgniewał się gwałtownie” (= „wielkim gniewem”);",
+    "<h>נִשְׁתְּוָנָא מְפָרַשׁ קֱרִי</h> (Ezr 4,18) „pismo zostało mi odczytane wyraźnie” (= „wyraźnym odczytaniem”);",
+    "<h>הֲתִיב עֵטָא וּטְעֵם</h> (Dan 2,14) „odpowiedział z roztropnością i rozsądkiem” (= odpowiedzią, jakiej może udzielić tylko dobra rada i rozum)."
+   ],
+   "s": 126
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Albo do oznaczenia stanu: Dan 5,7: <h>תַּלְתִּי בְמַלְכוּתָא יִשְׁלַט</h> „jako trzeci w królestwie niech panuje” (= niech sprawuje władzę triumwira nad królestwem).",
+   "s": 126
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Zwykle rzeczownik, który służy do bliższego określenia rządzącego czasownika, jest nieokreślony.",
+   "s": 127
+  },
+  {
+   "t": "nagl",
+   "x": "106. Dwa dopełnienia"
+  },
+  {
+   "t": "p",
+   "x": "Dwa dopełnienia, oba bezpośrednio rządzone przez czasownik, aramejski zna tylko wtedy, gdy jedno dopełnienie jest przyrostkiem zaimkowym połączonym z formą czasownika. O pozornych wyjątkach, jak <h>חֲזַיְתָ פַּרְזְלָא מְעָרַב</h>, zob. § 110b.",
+   "s": 127
+  },
+  {
+   "t": "nagl",
+   "x": "107. Dopełnienia złożone"
+  },
+  {
+   "t": "p",
+   "x": "Stosunek zależności, w jakim złożenie z przyimka i rzeczownika pozostaje do rządzącego czasownika, jest ścisły albo luźny, zależnie od tego, czy złożenie to wyraża konieczne uzupełnienie czasownika, czy tylko mniej lub bardziej przypadkową okoliczność poboczną. Przyimki, które z pochodzenia są rzeczownikami, stoją w przypadku dopełnienia, drugi człon złożenia zaś zależy od pierwszego (zob. § 95).",
+   "s": 127
+  },
+  {
+   "t": "nagl",
+   "x": "108. Przyimek ל przy dopełnieniu"
+  },
+  {
+   "t": "p",
+   "x": "Najogólniejsze zastosowanie w takich złożeniach zależnych od czasownika znalazł przyimek <h>לְ</h>. O jego wszechstronności świadczą już następujące przypadki:",
+   "s": 127
+  },
+  {
+   "t": "lista",
+   "x": [
+    "<b>b.</b> <h>לְ</h> często stoi na czele dopełnienia bliższego i zastępuje w ten sposób hebrajską partykułę biernikową <h>אֶת</h>, która w aramejskim biblijnym pojawia się tylko jeden raz w formie <h>יָת</h> (Dan 3,12). Uwaga 1: nawet to jedyne miejsce nie jest pewne, bo można przypuszczać, że <h>יָת</h> wpłynęło z dittografii dwóch ostatnich liter poprzedniego wyrazu (por. Dan 3,12: <h>מַנִּיתָ יָתְהוֹן</h>). Uwaga 2: jeśli występują dwa dopełnienia, z których żadne nie jest zaimkiem, w bezpośredniej zależności od czasownika, jedno z nich musi być wprowadzone przez <h>לְ</h>, np. Dan 5,29: <h>הַלְבִּשׁוּ לְדָנִיֵּאל אַרְגְּוָנָא</h> „ubrali Daniela w purpurę”.",
+    "<b>c.</b> <h>לְ</h> zawsze służy do oznaczenia celu przy czasownikach ruchu; por. <h>אֲזַל</h> (Dan 6,19: <h>אֲזַל לְהֵיכְלֵהּ</h> „poszedł do swego pałacu”), <h>עֲלַל</h> (Dan 5,10: <h>לְבֵית מִשְׁתְּיָא עַלַּלַת</h> „weszła do sali biesiadnej”), <h>רְמָא</h> (Dan 3,20: <h>לְמִרְמֵא לְאַתּוּן</h>) itd.;",
+    "<b>d.</b> dalej <h>לְ</h> stoi na czele dalszego dopełnienia, które my tłumaczymy celownikiem, np. Dan 2,23: <h>גְּבוּרְתָא יְהַבְתְּ לִי</h> „moc dałeś mi”;",
+    "<b>e.</b> bezokoliczniki użyte jako dopełnienie czasownika są zawsze wprowadzone przez <h>לְ</h>."
+   ],
+   "s": 127
+  },
+  {
+   "t": "nagl",
+   "x": "109. Czasowniki z różnymi przyimkami"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Ten sam czasownik może rządzić dopełnieniem bezpośrednio albo w złożeniu z <h>לְ</h>. Różnica w znaczeniu wydaje się w tym wypadku niezwykle mała. Haph'el od <h>עלל</h> stoi np. w Dan 4,3; 5,7 z <h>לְ</h>, podczas gdy w Dan 6,19 ma przy sobie rzeczownik w zależności bezpośredniej; por. też Haph'el od <h>אתא</h> w Dan 5,2 z <h>לְ</h>, ale w Dan 5,3 i 6,25 bez <h>לְ</h>.",
+   "s": 128
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Niektóre czasowniki wymagają, by ich dopełnienie było zawsze wprowadzone tym samym przyimkiem. Np. dopełnienie czasownika <h>שְׁלֵט</h> „panować” zawsze ma na czele przyimek <h>בְּ</h>.",
+   "s": 128
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Przy użyciu różnych przyimków u podstaw leży różnica w ujęciu, np. <h>שְׁפַר</h> z <h>עַל</h> w Dan 4,24 w sensie: „niech moja rada wyda ci się dobra”, a z <h>קֳדָם</h> w Dan 3,32; 6,2 w sensie: „według mojego uznania jest dobrze”.",
+   "s": 128
+  },
+  {
+   "t": "nagl",
+   "x": "110. Całe zdanie w zależności"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Całe zdanie mogą rządzić czasowniki wyrażające spostrzeganie, znajdowanie, uznawanie za coś, oświadczanie albo rozkazywanie. Zwykle te zdania dopełnieniowe są wprowadzone przez <h>דִּי</h>, które należy ujmować jako rzeczownik, od którego zależy następne zdanie, mniej więcej „okoliczność, że” (por. § 135).",
+   "s": 129
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> To wprowadzające <h>דִּי</h>, które w ogólnym pojęciu streszcza następujące zdanie, zwykle brakuje przy czasownikach mówienia albo rozkazywania, po których dopełnienie jest oddane w mowie niezależnej, często także przy czasownikach spostrzegania, uznawania i znajdowania, gdy orzeczenie zdania zależnego stanowi imiesłów. Np. Dan 2,43: <h>חֲזַיְתָ פַּרְזְלָא מְעָרַב</h> „widziałeś: żelazo było zmieszane”.",
+   "s": 129
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Że język utracił poczucie tego, iż oba rzeczowniki pozostają w stosunku podmiotu i orzeczenia, pokazuje zastosowanie <h>לְ</h> przed podmiotem tego zdania zależnego w Dan 6,12: <h>הַשְׁכַּחוּ לְדָנִיֵּאל בָּעֵה</h> (masoreci rozdzielają oba rzeczowniki nawet akcentem <i>athnach</i>). Język rozwiązał więc pierwotny stosunek obu rzeczowników do siebie, związał pierwszy ściślej z czasownikiem, a w drugim widział bliższe określenie pierwszego.",
+   "s": 129
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "W jakim przypadku stoi rzeczownik zależny od czasownika?",
+   "opcje": [
+    "w przypadku dopełnienia (biernika), bez osobnej formy",
+    "w dopełniaczu",
+    "w celowniku",
+    "w mianowniku"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza dopełnienie, które stoi przed czasownikiem?",
+   "opcje": [
+    "złożone zdanie nominalne",
+    "zdanie pytające",
+    "zdanie rozkazujące",
+    "błąd pisarski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>הַדָּמִין תִּתְעַבְדוּן</h> (Dan 2,5)?",
+   "opcje": [
+    "zostaniecie porąbani na kawałki",
+    "zbudujecie dom",
+    "zabijecie króla",
+    "wyjdziecie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>קְצַף שַׂגִּיא</h> (Dan 2,12)?",
+   "opcje": [
+    "rozgniewał się gwałtownie",
+    "odpowiedział mądrze",
+    "stanął",
+    "przemówił"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>הֲתִיב עֵטָא וּטְעֵם</h> (Dan 2,14)?",
+   "opcje": [
+    "odpowiedział z roztropnością i rozsądkiem",
+    "rozgniewał się",
+    "zapytał",
+    "milczał"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak zwykle wygląda rzeczownik bliżej określający rządzący czasownik?",
+   "opcje": [
+    "jest nieokreślony",
+    "jest określony",
+    "ma przyrostek",
+    "jest w liczbie podwójnej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Kiedy aramejski zna dwa dopełnienia bezpośrednie?",
+   "opcje": [
+    "gdy jedno z nich jest przyrostkiem zaimkowym przy czasowniku",
+    "zawsze",
+    "nigdy",
+    "gdy czasownik jest w imperatywie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który przyimek zastępuje hebrajską partykułę biernikową?",
+   "opcje": [
+    "<h>לְ</h>",
+    "<h>בְּ</h>",
+    "<h>מִן</h>",
+    "<h>עַל</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Ile razy występuje <h>יָת</h> (jak hebr. אֶת) w biblijnym aramejskim?",
+   "opcje": [
+    "tylko raz (Dan 3,12)",
+    "często",
+    "nigdy",
+    "dwa razy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>הַלְבִּשׁוּ לְדָנִיֵּאל אַרְגְּוָנָא</h> (Dan 5,29)?",
+   "opcje": [
+    "ubrali Daniela w purpurę",
+    "dali Danielowi złoto",
+    "zabrali Danielowi purpurę",
+    "wygnali Daniela"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który przyimek oznacza cel przy czasownikach ruchu?",
+   "opcje": [
+    "<h>לְ</h>",
+    "<h>מִן</h>",
+    "<h>עַל</h>",
+    "<h>כְּ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>אֲזַל לְהֵיכְלֵהּ</h> (Dan 6,19)?",
+   "opcje": [
+    "poszedł do swego pałacu",
+    "wyszedł z pałacu",
+    "zbudował pałac",
+    "zniszczył pałac"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>גְּבוּרְתָא יְהַבְתְּ לִי</h> (Dan 2,23)?",
+   "opcje": [
+    "moc dałeś mi",
+    "mocy mi nie dałeś",
+    "dam ci moc",
+    "weź moc"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak wprowadzony jest bezokolicznik użyty jako dopełnienie?",
+   "opcje": [
+    "zawsze przez <h>לְ</h>",
+    "zawsze przez <h>בְּ</h>",
+    "bez przyimka",
+    "przez <h>דִּי</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Z jakim przyimkiem występuje dopełnienie czasownika <h>שְׁלֵט</h>?",
+   "opcje": [
+    "<h>בְּ</h>",
+    "<h>לְ</h>",
+    "<h>עִם</h>",
+    "<h>מִן</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co wprowadza zdanie dopełnieniowe po czasownikach spostrzegania i uznawania?",
+   "opcje": [
+    "<h>דִּי</h>",
+    "<h>לָא</h>",
+    "<h>אַל</h>",
+    "<h>וְ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Kiedy <h>דִּי</h> zwykle brakuje po czasownikach mówienia?",
+   "opcje": [
+    "gdy dopełnienie jest w mowie niezależnej",
+    "zawsze",
+    "gdy czasownik jest w imperatywie",
+    "po czasownikach ruchu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>חֲזַיְתָ פַּרְזְלָא מְעָרַב</h> (Dan 2,43)?",
+   "opcje": [
+    "widziałeś: żelazo było zmieszane",
+    "zmieszałeś żelazo",
+    "zobaczysz żelazo",
+    "żelazo nie było zmieszane"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do znaczenia.",
+   "pary": [
+    [
+     "<h>קְצַף שַׂגִּיא</h>",
+     "rozgniewał się gwałtownie"
+    ],
+    [
+     "<h>הַלְבִּשׁוּ לְדָנִיֵּאל אַרְגְּוָנָא</h>",
+     "ubrali Daniela w purpurę"
+    ],
+    [
+     "<h>אֲזַל לְהֵיכְלֵהּ</h>",
+     "poszedł do swego pałacu"
+    ],
+    [
+     "<h>גְּבוּרְתָא יְהַבְתְּ לִי</h>",
+     "moc dałeś mi"
+    ],
+    [
+     "<h>הַדָּמִין תִּתְעַבְדוּן</h>",
+     "zostaniecie porąbani na kawałki"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jak nazywa się przypadek, w którym stoi rzeczownik zależny od czasownika (po polsku: „biernik”)?",
+   "odp": [
+    "biernik",
+    "biernika",
+    "bierniku"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "dopełnienie bliższe",
+   "bez osobnej formy; przypadek dopełnienia"
+  ],
+  [
+   "dwa dopełnienia",
+   "tylko gdy jedno jest przyrostkiem; inaczej jedno z <h>לְ</h>"
+  ],
+  [
+   "<h>לְ</h>",
+   "zastępuje hebr. אֶת; cel przy czas. ruchu; dalsze dopełnienie"
+  ],
+  [
+   "<h>יָת</h>",
+   "jedyny raz w Dan 3,12 (jak hebr. אֶת)"
+  ],
+  [
+   "zdanie dopełnieniowe",
+   "wprowadza je <h>דִּי</h> („okoliczność, że”)"
+  ]
+ ]
+}

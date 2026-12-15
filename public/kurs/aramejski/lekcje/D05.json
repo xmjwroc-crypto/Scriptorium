@@ -1,0 +1,437 @@
+{
+ "id": "D05",
+ "par": "§ 64 i–u",
+ "tytul": "Czasowniki ל״ה: formy z afformatywami i przyrostkami",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 64 i–u, s. 64–68",
+ "strony": [
+  84,
+  85,
+  86,
+  87,
+  88
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "Czasowniki ל״ה: formy z afformatywami (§ 64 i–u)"
+  },
+  {
+   "t": "p",
+   "x": "<b>i.</b> <b>2.</b> Jeśli afformatyw tworzący zaczyna się od samogłoski (<h>ֻ</h> — samo <i>u</i>) albo od samogłoski z następną spółgłoską (<h>־וּן</h>, <h>־ָת</h>), to jod ulega albo elizji, albo zachowuje się jako spółgłoska.",
+   "s": 84
+  },
+  {
+   "t": "p",
+   "x": "Elizja nastąpiła wszędzie tam, gdzie trzeba było dołączyć afformatyw <h>וּ</h> albo <h>וּן</h>. Wtedy poprzedzające jod <i>a</i> zlało się z końcówką <i>ū</i> (<i>ūn</i>) w dyftong <i>ō</i> (<i>ōn</i>), natomiast <i>i</i> zachowało się i razem z <i>ū</i> końcówki utworzyło dyftong <i>iw</i> (z akcentem na <i>i</i>, a <i>u</i> jako zgłoska dobiegająca), zapisywany <h>־יו</h>.",
+   "s": 85
+  },
+  {
+   "t": "p",
+   "x": "<b>k.</b> Ponieważ charakterystyczna samogłoska <i>i</i> występuje tylko w perfectach tematów pochodnych, w intransytywnej formie Pe'al i w biernym perfectum Pe'īl, możliwe są tylko formy perfectum z <i>iw</i>. Poświadczone są formy następujących tematów:",
+   "s": 85
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Temat",
+    "Przykład"
+   ],
+   "w": [
+    [
+     "Intransytywne Pe'al",
+     "<h>אֶשְׁתְּוִיו</h> (z prostetycznym א, § 16a)"
+    ],
+    [
+     "Bierne perfectum Pe'īl",
+     "<h>רְמִיו</h>"
+    ],
+    [
+     "Pa''il",
+     "<h>שָׁרִיו</h>, <h>שַׁנִּיו</h>"
+    ],
+    [
+     "Haph'el",
+     "<h>הֶעְדִּיו</h>, <h>הֵיתִיו</h>"
+    ],
+    [
+     "Hithpa''al",
+     "<h>אשתנו</h> (Dan 3,19; Kere czyta lp; zapis bez samogłosek)"
+    ]
+   ],
+   "opis": "Perfecta z końcówką -iw (§ 64k). Pointacja form zob. skan.",
+   "s": 85
+  },
+  {
+   "t": "p",
+   "x": "<b>l.</b> Wszędzie indziej, a więc w transytywnym perfectum Pe'al, w imperfectum i imperativie wszystkich tematów, charakterystyczną samogłoską jest <i>a</i>, tak że znajdujemy końcówki <h>ֹו</h> i <h>ֹון</h>. Rzeczywiście poświadczone są następujące formy:",
+   "s": 85
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Temat i forma",
+    "Przykład"
+   ],
+   "w": [
+    [
+     "Perfectum Pe'al 3 lm m.",
+     "<h>עֲנוֹ</h>, <h>בְּנוֹ</h>"
+    ],
+    [
+     "Imperfectum Pe'al 3 lm m.",
+     "<h>יִקְרוֹן</h>, <h>יִבְנוֹן</h>"
+    ],
+    [
+     "Imperfectum Pa''il 3 lm m.",
+     "<h>יְבַעוֹן</h>, <h>יְשַׁנּוֹן</h>"
+    ],
+    [
+     "Imperfectum Haph'el 3 lm m.",
+     "<h>יְהַעְדּוֹן</h>"
+    ],
+    [
+     "Imperfectum Haph'el 2 lm m.",
+     "<h>תְּהַחֲוֹן</h>"
+    ],
+    [
+     "Imperfectum Hithpe'el 2 lm m.",
+     "<h>תִּתְרְמוֹן</h>"
+    ],
+    [
+     "Imperfectum Hithpa''al 3 lm m.",
+     "<h>יִשְׁתַּנּוֹן</h> (por. jussiv bez nun po <h>אַל</h>, § 52a)"
+    ],
+    [
+     "Imperativ Pe'al 2 lm",
+     "<h>הֱוֹ</h>, <h>אֲתוֹ</h>"
+    ],
+    [
+     "Imperativ Haph'el 2 lm z przyrostkiem",
+     "<h>הַחֲוֹנִי</h>"
+    ]
+   ],
+   "opis": "Formy z końcówkami -ō / -ōn (§ 64l). Pointacja form zob. skan.",
+   "s": 86
+  },
+  {
+   "t": "p",
+   "x": "W biernej formie Haph'el <h>הֵיתִי</h> jod nie jest zelidowany; w perfectum plur. z zachowaniem samogłoski <i>a</i> brzmi <h>הַיְתִיו</h> (Dan 3,13; zob. § 60b).",
+   "s": 86
+  },
+  {
+   "t": "p",
+   "x": "<b>m.</b> Jako spółgłoska jod zachował się przed końcówką <h>־ָן</h> (rodzaj żeński 3. os. lm) w 3. os. ż. lm imperfectum, jak pokazuje przykład <h>לְהֱוְיָן</h> (od <h>הוה</h>; co do przedrostka ל zob. § 37b uw. 2). Samogłoska bezpośrednio poprzedzająca afformatyw uległa regularnie osłabieniu (§ 43b).",
+   "s": 86
+  },
+  {
+   "t": "p",
+   "x": "<b>n.</b> Przed końcówką rodzaju żeńskiego 3. os. lp perfectum <h>־ת</h> pierwotne jod w Pe'al się nie zachowało, choć raz (Dan 4,21) pojawia się w Kethibh jako wariant; końcówka żeńska <i>at</i> połączyła się z formą męską 3. os. i stała się przez to <i>āt</i>, którego <i>qames</i> w niektórych przykładach wtórnie skrócono do patach (§ 20b). Tradycja się waha. Właściwe długie <i>ā</i> znajduje się w: <h>הֲוָת</h> (Dan 7,19; Ezr 4,24; 5,5), <h>מְטָת</h> (Dan 4,21), <h>עֲדָת</h> (Dan 3,27; 4,28), <h>רְבָת</h> (Dan 4,19), <h>מְלָאת</h> (Dan 2,35); natomiast patach wdarło się w <h>הֲוַת</h> (Dan 2,35), <h>מְטַת</h> (Dan 2,34.35), <h>רְבַת</h> (Dan 4,19), <h>עֲנַת</h> (Dan 5,10).",
+   "s": 87
+  },
+  {
+   "t": "p",
+   "x": "<b>o.</b> W Hithpe'el natomiast, gdzie przed końcówką <i>at</i> stała samogłoska <i>i</i>, wraz z tym <i>i</i> utrzymało się jod, ale zostało podwojone przez dagesz: <h>אתכרית</h> (Dan 7,15; zapis bez samogłosek).",
+   "s": 87
+  },
+  {
+   "t": "p",
+   "x": "<b>p.</b> W osobliwej formie biernej Haph'el <h>הֵיתָית</h> (Dan 6,18) końcówka żeńska dołączyła się po prostu do formy czasownikowej bez poprzedzającego <i>a</i>, a oparcie dla jod wzmocniła jeszcze samogłoska pomocnicza <i>i</i>. Tu, jak w liczbie mnogiej <h>הֵיתִיו</h>, utrzymało się <i>a</i> prawdopodobnie dlatego, że należy do biernego charakteru formy (por. § 60b).",
+   "s": 87
+  },
+  {
+   "t": "p",
+   "x": "<b>q.</b> <b>3.</b> Jeśli afformatyw tworzący zaczyna się od spółgłoski, jak to jest wszędzie w 2. i 1. osobie perfectum liczby pojedynczej i mnogiej (końcówka 1 lp musiała pierwotnie brzmieć <i>ti</i>), trzeba znów odróżnić Pe'al od tematów pochodnych.",
+   "s": 87
+  },
+  {
+   "t": "p",
+   "x": "W Pe'al samogłoską tematu jest <i>a</i>. Przed końcówką 2 lp <h>תָּ</h> jod tworzy z nią dyftong <i>ai</i> (<h>ַי</h>), np. <h>חֲזַיְתָ</h>, <h>הֲוַיְתָ</h> (Kere <h>רְבִית</h> za <h>רְבַיְתָ</h> w Dan 4,19 jest nie do przyjęcia); przed końcówkami 2 i 1 lm <h>תּוּן</h> i <h>נָא</h> z <i>a</i> + <i>j</i> powstało nie tylko <i>ai</i>, lecz skontrahowane <i>ē</i> (<h>ֵ</h>), np. <h>חֲזֵיתוּן</h> i <h>רְמֵינָא</h>. Przed końcówką 1 lp <i>ti</i>, która w aramejskim wszędzie straciła samogłoskę <i>i</i>, <i>ai</i> skontrahowało się u czasowników o formie transytywnej również w <i>ē</i> (<h>ֵ</h>), np. <h>הֲוֵית</h>, <h>חֲזֵית</h>; natomiast przy formie intransytywnej samogłoska <i>i</i> zlała się z końcowym jod przed końcówką ת w długie <i>ī</i>, np. <h>צְבִית</h> (Dan 7,19).",
+   "s": 88
+  },
+  {
+   "t": "p",
+   "x": "<b>s.</b> Należy jednak zauważyć, że tam, gdzie samogłoska poprzedzająca jod jest z natury długa albo niezbędna dla formy, jod i samogłoska zachowały się mimo następującej po jod samogłoski, np. w bezokolicznikach tematów pochodnych, z których poświadczone są co prawda tylko przykłady Haph'el: <h>לְהֵיתָיָה</h>, <h>לְהַשְׁנָיָה</h>, oraz w wspomnianych już biernych formach Haph'el od <h>אתא</h>: <h>הֵיתָית</h> i <h>הֵיתִיו</h>.",
+   "s": 88
+  },
+  {
+   "t": "p",
+   "x": "<b>t.</b> <b>Z przyrostkami zaimkowymi</b> obok ogólnych praw z § 50–54 obowiązują szczególne reguły: w perfectum 3. os. lp Pe'al forma jest traktowana jak kończąca się samogłoską, a więc przyrostek przyjmuje swoją pierwotną postać, por. <h>בְּנָהִי</h> (= <h>בְּנָא</h> + <h>־הִי</h>, z wypadnięciem א). W imperfectum na miejsce zwykłych końcówek występują końcówki trybu energicznego <i>inna</i> i <i>unna</i>, które następnie przyjmują przyrostki jak w czasowniku mocnym, np. <h>יְחַוֻּנַּנִי</h>. W bezokoliczniku Pe'al pierwotne jod znowu wychodzi na wierzch, ale poza tym przyrostki dołączają się regularnie (tzn. z osłabieniem samogłoski ostatniej sylaby), np. <h>מִצְבְּיֵהּ</h>.",
+   "s": 88
+  },
+  {
+   "t": "p",
+   "x": "<b>u.</b> Osobliwe formy bezokolicznika ma tekst dla czasownika <h>בנא</h> („budować”). Obok regularnej formy <h>לְמִבְנֵא</h> znajdujemy w Ezr 5,9 <h>לְמִבְנְיָה</h> i w Ezr 5,3.13 <h>לְבְנָא</h>, ale ani jednej, ani drugiej nie można uważać za bezokolicznik. Jeśli nie chce się ujmować <h>לְמִבְנְיָה</h> jako <i>status emphaticus</i> albo poprawiać na <i>infinitivus cum suffixo</i> (takie połączenie byłoby możliwe), to w tekście Ezr 5,3–15, nie najlepiej tu przekazanym, formy te należałoby po prostu wszędzie poprawić na <h>לְמִבְנֵא</h>.",
+   "s": 88
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z jod przed afformatywem ū/ūn po samogłosce a?",
+   "opcje": [
+    "zlewa się z końcówką w dyftong ō / ōn",
+    "zostaje jako spółgłoska",
+    "przechodzi w ē",
+    "wypada bez zmian samogłoski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co powstaje z i + ū w końcówce tych czasowników?",
+   "opcje": [
+    "dyftong iw",
+    "dyftong ō",
+    "długie ē",
+    "długie ā"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W jakich formach perfectum możliwe jest -iw?",
+   "opcje": [
+    "w perfectach tematów pochodnych, intransytywnym Pe'al i Pe'īl",
+    "tylko w Pe'al",
+    "tylko w Hithpe'el",
+    "we wszystkich"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest przykład Pe'īl z końcówką -iw?",
+   "opcje": [
+    "<h>רְמִיו</h>",
+    "<h>עֲנוֹ</h>",
+    "<h>יִקְרוֹן</h>",
+    "<h>בְּנוֹ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka końcówka wystąpi w transytywnym perfectum Pe'al, 3 lm m.?",
+   "opcje": [
+    "-ō (np. <h>בְּנוֹ</h>)",
+    "-iw",
+    "-ōn",
+    "-ū"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi imperfectum Pe'al 3 lm m. od בנא?",
+   "opcje": [
+    "<h>יִבְנוֹן</h>",
+    "<h>יִבְנוּ</h>",
+    "<h>תִּבְנוֹן</h>",
+    "<h>יִבְנֵיוּ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi imperativ Pe'al 2 lm od אתא?",
+   "opcje": [
+    "<h>אֲתוֹ</h>",
+    "<h>אֲתִי</h>",
+    "<h>אֲתֵא</h>",
+    "<h>אַתּוּ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z jod w 3 lm ż. imperfectum (np. <h>לְהֱוְיָן</h>)?",
+   "opcje": [
+    "zachowuje się jako spółgłoska",
+    "odpada",
+    "zlewa się w ō",
+    "zlewa się w iw"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego Kethibh jest ważne dla form żeńskich 3 lp perfectum ל״ה?",
+   "opcje": [
+    "tradycja waha się między ā a patach",
+    "zawsze ma patach",
+    "zawsze ma ē",
+    "zawsze ma ī"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Która forma ma długie ā w 3 lp ż. perfectum Pe'al?",
+   "opcje": [
+    "<h>הֲוָת</h> (Dan 7,19)",
+    "<h>הֲוַת</h> (Dan 2,35)",
+    "<h>מְטַת</h> (Dan 2,34)",
+    "<h>עֲנַת</h> (Dan 5,10)"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Która forma ma patach w 3 lp ż. perfectum Pe'al?",
+   "opcje": [
+    "<h>הֲוַת</h> (Dan 2,35)",
+    "<h>הֲוָת</h> (Dan 7,19)",
+    "<h>מְטָת</h> (Dan 4,21)",
+    "<h>עֲדָת</h> (Dan 3,27)"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego w Hithpe'el 3 lp ż. perfectum jod się utrzymało?",
+   "opcje": [
+    "bo przed at stało i — jod zostało podwojone",
+    "bo to forma bierna",
+    "bo jest hebraizmem",
+    "bo kończy się na ה"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co powstaje z a + j przed końcówką 2 lp <h>תָּ</h>?",
+   "opcje": [
+    "dyftong ai",
+    "ē",
+    "ī",
+    "ō"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co powstaje z a + j przed końcówkami 2 lm i 1 lm?",
+   "opcje": [
+    "ē",
+    "ai",
+    "ī",
+    "ō"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi 1 lp perfectum Pe'al od הוה (transytywne)?",
+   "opcje": [
+    "<h>הֲוֵית</h>",
+    "<h>הֲוַיְתָ</h>",
+    "<h>הֲוִית</h>",
+    "<h>הֲוָת</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi 1 lp intransytywna Pe'al (Dan 7,19)?",
+   "opcje": [
+    "<h>צְבִית</h>",
+    "<h>הֲוֵית</h>",
+    "<h>חֲזֵית</h>",
+    "<h>רְמֵינָא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakie końcówki przyjmuje imperfectum przed przyrostkami?",
+   "opcje": [
+    "tryb energiczny inna / unna",
+    "zwykłe końcówki",
+    "ū / ūn",
+    "żadnych"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi bezokolicznik Pe'al od בנא?",
+   "opcje": [
+    "<h>לְמִבְנֵא</h>",
+    "<h>לְמִבְנְיָה</h>",
+    "<h>לְבְנָא</h>",
+    "<h>לְהַבְנָיָה</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do opisu.",
+   "pary": [
+    [
+     "<h>עֲנוֹ</h>",
+     "perfectum Pe'al 3 lm m."
+    ],
+    [
+     "<h>יִקְרוֹן</h>",
+     "imperfectum Pe'al 3 lm m."
+    ],
+    [
+     "<h>רְמִיו</h>",
+     "bierne perfectum Pe'īl 3 lm"
+    ],
+    [
+     "<h>חֲזֵית</h>",
+     "perfectum Pe'al 1 lp"
+    ],
+    [
+     "<h>בְּנָהִי</h>",
+     "perfectum Pe'al 3 lp m. z przyrostkiem"
+    ],
+    [
+     "<h>לְהֵיתָיָה</h>",
+     "bezokolicznik Haph'el"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jaką cyfrą oznacza się Tablicę paradygmatów, do której Marti odsyła w § 64 (liczba rzymska: VII)? Wpisz „VII”.",
+   "odp": [
+    "VII",
+    "vii",
+    "7"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "ל״ה + ū / ūn",
+   "a + ū → ō: <h>עֲנוֹ</h>, <h>יִקְרוֹן</h>"
+  ],
+  [
+   "ל״ה: i + ū",
+   "iw: <h>רְמִיו</h>"
+  ],
+  [
+   "ל״ה 3 lp ż. perf. Pe'al",
+   "-āt (<h>הֲוָת</h>), czasem skrócone: <h>הֲוַת</h>"
+  ],
+  [
+   "ל״ה 2/1 lp perf. Pe'al",
+   "ai/ē/ī: <h>חֲזַיְתָ</h>, <h>חֲזֵית</h>, <h>צְבִית</h>"
+  ],
+  [
+   "ל״ה z przyrostkami",
+   "perf.: <h>בְּנָהִי</h>; imperf.: -inna / -unna"
+  ],
+  [
+   "בנא bezokolicznik",
+   "regularny <h>לְמִבְנֵא</h>; formy w Ezr 5,3–15 do poprawy"
+  ]
+ ]
+}

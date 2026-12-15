@@ -1,0 +1,347 @@
+{
+ "id": "G04",
+ "par": "§§ 115–119",
+ "tytul": "Aneksja (konstrukt)",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 115–119, s. 112–115",
+ "strony": [
+  132,
+  133,
+  134,
+  135
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "115. Aneksja (konstrukt)"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Jeśli jeden rzeczownik pozostaje do drugiego w stosunku przynależności, następuje podporządkowanie (aneksja) i oba rzeczowniki wchodzą ze sobą w związek.",
+   "s": 132
+  },
+  {
+   "t": "p",
+   "x": "Pierwszy rzeczownik, który wtedy zawsze musi stać w <i>status constructus</i> (§ 70c), jest określony przez następujący w aneksji rzeczownik, przy czym stopień określoności bywa różny, zależnie od tego, czy rzeczownik podrzędny sam jest określony, czy nieokreślony.",
+   "s": 132
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Jeśli rzeczownik zależny jest określony, określenie ma charakter indywidualizujący, np. Dan 6,13: <h>גֹּב אַרְיָוָתָא</h> „jama lwów”; Dan 5,10: <h>בֵּית מִשְׁתְּיָא</h> „(określona) sala biesiadna”. Tę samą siłę określającą mają przyrostki zaimkowe połączone z rzeczownikiem, np. Dan 2,17: <h>בֵּיתֵהּ</h> „jego dom”. Tylko gdy rzeczownik podrzędny jest określony jedynie ogólnie, określenie rzeczownika nadrzędnego jest odpowiednio mniej ścisłe, np. <h>קָל קַרְנָא</h> „dźwięk rogu”, <h>קְיָם מַלְכָּא</h> „królewski edykt”.",
+   "s": 133
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Jeśli rzeczownik podrzędny stoi w <i>status absolutus</i>, określenie ma charakter bardziej ogólny, np. <h>אִדְּרֵי־קֵיט</h> „letnie klepiska”; <h>לְבַב אֱנָשׁ</h> „serce ludzkie”; <h>בַּר־אֱלָהִין</h> „syn bogów (istota niebiańska)”; <h>רוּחַ־אֱלָהִין קַדִּישִׁין</h> „duch świętych bogów”; <h>כָּל־חַרְטֹם</h> „jakikolwiek mag”.",
+   "s": 133
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Jeśli nieokreśloność ma być starannie podkreślona, zamiast podporządkowania trzeba użyć współrzędności za pomocą kwalifikacji, złożonej z przyimka <h>לְ</h> i rzeczownika (por. § 114a i przykład <h>מֶלֶךְ לְיִשְׂרָאֵל</h> „król izraelski”).",
+   "s": 133
+  },
+  {
+   "t": "nagl",
+   "x": "116. Szereg rzeczowników"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Po rzeczowniku podrzędnym może znów następować rzeczownik w aneksji, np. <h>שְׁאָר חַכִּימֵי בָבֶל</h> „reszta mędrców Babilonu” (Dan 2,18).",
+   "s": 133
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Od jednego i tego samego rzeczownika nadrzędnego może też zależeć cały szereg równorzędnych rzeczowników, np. Dan 3,5: <h>קָל קַרְנָא מַשְׁרוֹקִיתָא קִיתָרוֹס שַׂבְּכָא פְּסַנְתֵּרִין סוּמְפֹּנְיָה וְכֹל זְנֵי זְמָרָא</h> „dźwięk rogu, fletu, cytry, sambuki, psałterionu, symfonii i wszelkich rodzajów muzyki”.",
+   "s": 133
+  },
+  {
+   "t": "nagl",
+   "x": "117. Złożenia"
+  },
+  {
+   "t": "p",
+   "x": "Czasem oba rzeczowniki są tak bardzo zrośnięte, że nie stoją już daleko od złożenia, por. <h>עֲבַר־נַהֲרָה</h> „(prowincja) Zaeufratu”. Oba słowa tworzą wówczas niejako jedno pojęcie.",
+   "s": 134
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Wskutek tego ścisłego związku w jednym wypadku także rzeczownik zależny przyjmuje końcówkę liczby mnogiej, ponieważ nadrzędny stoi w liczbie mnogiej: <h>קַדִּישֵׁי עֶלְיוֹנִין</h> „święci Najwyższego” (Dan 7,25.27). Por. w hebrajskim: <h>בָּתֵּי כְלָאִים</h> (Iz 42,22). Podobnie w Dan 3,19 czasownik następuje w liczbie mnogiej po złożeniu, którego drugi człon stoi tylko w liczbie mnogiej: <h>צְלֵם אַנְפּוֹהִי</h> „jego oblicze”, a w Dan 4,23 przyrostek w <h>עִקַּר שָׁרְשׁוֹהִי</h> „jego pień korzeniowy” należy do całego złożenia.",
+   "s": 134
+  },
+  {
+   "t": "nagl",
+   "x": "118. Aneksja nieściśle zwana"
+  },
+  {
+   "t": "p",
+   "x": "Za nieściślą nazywa się aneksję: 1. gdy pierwszy wyraz jest tylko streszczającym określeniem drugiego, np. <h>עַם קַדִּישֵׁי עֶלְיוֹנִין</h> „lud, który składa się ze świętych Najwyższego” (Dan 7,27); tak samo przy <h>כֹּל</h> „całość” (por. § 112b); i 2. gdy aneksowany wyraz wyraża bliższe określenie nadrzędnego przymiotnika, np. <h>עַתִּיק יוֹמִין</h> = „(stary co do lat) sędziwy” (Dan 7,9).",
+   "s": 134
+  },
+  {
+   "t": "nagl",
+   "x": "119. Bezokolicznik i imiesłów z aneksją"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Bezokoliczniki i imiesłowy mogą na mocy swej podwójnej natury nie tylko, jak czasowniki, wywierać rekcję czasownikową (por. §§ 103–110), lecz także, jak rzeczowniki, wchodzić w związki rzeczownikowe.",
+   "s": 134
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Do bezokolicznika może dołączyć się zarówno podmiot, jak dopełnienie czynności czasownikowej, do imiesłowu natomiast tylko dopełnienie. Przykłady: bezokolicznik z aneksowanym podmiotem <h>כִּמְקְרְבֵהּ</h> (Dan 6,21: „gdy się zbliżał”); bezokolicznik z aneksowanym dopełnieniem <h>לְהַנְזָקַת מַלְכִין</h> (Ezr 4,22: „szkodzić królom”); imiesłów z aneksowanym dopełnieniem <h>מְהַנְזְקֵת מַלְכִין</h> (Ezr 4,15).",
+   "s": 135
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się podporządkowanie jednego rzeczownika drugiemu?",
+   "opcje": [
+    "aneksja (konstrukt)",
+    "apozycja",
+    "kwalifikacja",
+    "asyndeton"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W jakim stanie stoi pierwszy rzeczownik w aneksji?",
+   "opcje": [
+    "status constructus",
+    "status absolutus",
+    "status emphaticus",
+    "w dowolnym"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>גֹּב אַרְיָוָתָא</h> (Dan 6,13)?",
+   "opcje": [
+    "jama lwów",
+    "lew",
+    "jama lwa",
+    "lwy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>בֵּית מִשְׁתְּיָא</h> (Dan 5,10)?",
+   "opcje": [
+    "sala biesiadna",
+    "dom wina",
+    "biesiadnik",
+    "pałac"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>קָל קַרְנָא</h>?",
+   "opcje": [
+    "dźwięk rogu",
+    "król rogu",
+    "róg i głos",
+    "wielki róg"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>קְיָם מַלְכָּא</h>?",
+   "opcje": [
+    "królewski edykt",
+    "król i edykt",
+    "wielki król",
+    "prawo ludu"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>לְבַב אֱנָשׁ</h>?",
+   "opcje": [
+    "serce ludzkie",
+    "człowiek serca",
+    "serca ludzi",
+    "serce zwierzęcia"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>בַּר־אֱלָהִין</h>?",
+   "opcje": [
+    "syn bogów",
+    "bóg synów",
+    "dom bogów",
+    "ojciec bogów"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>כָּל־חַרְטֹם</h>?",
+   "opcje": [
+    "jakikolwiek mag",
+    "wszyscy magowie",
+    "żaden mag",
+    "wielki mag"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>שְׁאָר חַכִּימֵי בָבֶל</h> (Dan 2,18)?",
+   "opcje": [
+    "reszta mędrców Babilonu",
+    "mędrcy Babilonu",
+    "król Babilonu",
+    "wszyscy Chaldejczycy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>עֲבַר־נַהֲרָה</h>?",
+   "opcje": [
+    "Zaeufrację",
+    "rzeka",
+    "most",
+    "brzeg"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>קַדִּישֵׁי עֶלְיוֹנִין</h> (Dan 7,25)?",
+   "opcje": [
+    "święci Najwyższego",
+    "najwyższy święty",
+    "święty lud",
+    "bogowie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>עַתִּיק יוֹמִין</h> (Dan 7,9)?",
+   "opcje": [
+    "sędziwy (stary co do lat)",
+    "stary dzień",
+    "nowy dzień",
+    "młody"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>לְהַנְזָקַת מַלְכִין</h> (Ezr 4,22)?",
+   "opcje": [
+    "szkodzić królom",
+    "król szkodzi",
+    "wielcy królowie",
+    "królowie szkodzą"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co może dołączyć się do bezokolicznika w aneksji?",
+   "opcje": [
+    "podmiot albo dopełnienie",
+    "tylko dopełnienie",
+    "tylko podmiot",
+    "nic"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co może dołączyć się do imiesłowu w aneksji?",
+   "opcje": [
+    "tylko dopełnienie",
+    "podmiot i dopełnienie",
+    "tylko podmiot",
+    "nic"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>כִּמְקְרְבֵהּ</h> (Dan 6,21)?",
+   "opcje": [
+    "gdy się zbliżał",
+    "gdy odszedł",
+    "aby się zbliżyć",
+    "nie zbliżał się"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj frazę do znaczenia.",
+   "pary": [
+    [
+     "<h>גֹּב אַרְיָוָתָא</h>",
+     "jama lwów"
+    ],
+    [
+     "<h>בַּר־אֱלָהִין</h>",
+     "syn bogów"
+    ],
+    [
+     "<h>לְבַב אֱנָשׁ</h>",
+     "serce ludzkie"
+    ],
+    [
+     "<h>קָל קַרְנָא</h>",
+     "dźwięk rogu"
+    ],
+    [
+     "<h>קַדִּישֵׁי עֶלְיוֹנִין</h>",
+     "święci Najwyższego"
+    ],
+    [
+     "<h>עַתִּיק יוֹמִין</h>",
+     "sędziwy"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jak nazywa się stan formy łączonej (łac.: status …)?",
+   "odp": [
+    "constructus"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "aneksja",
+   "pierwszy rzeczownik w status constructus; drugi w absolutus/emphaticus/z przyrostkiem"
+  ],
+  [
+   "rzeczownik podrzędny określony",
+   "określenie indywidualizujące: <h>גֹּב אַרְיָוָתָא</h>"
+  ],
+  [
+   "rzeczownik podrzędny nieokreślony",
+   "określenie ogólne: <h>לְבַב אֱנָשׁ</h>, <h>בַּר־אֱלָהִין</h>"
+  ],
+  [
+   "nieokreśloność podkreślona",
+   "kwalifikacja z <h>לְ</h>: <h>מֶלֶךְ לְיִשְׂרָאֵל</h>"
+  ],
+  [
+   "bezokolicznik/imiesłów z aneksją",
+   "podmiot albo dopełnienie (bezok.), dopełnienie (imiesłów)"
+  ]
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "id": "A05",
+ "par": "§§ 17–23",
+ "tytul": "Zmiany samogłosek: gardłowe, głoska r, samogłoski niezmienne, powstawanie nowych",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 17–23, s. 20–25",
+ "strony": [
+  40,
+  41,
+  42,
+  43,
+  44,
+  45
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "17. Zmiany samogłosek"
+  },
+  {
+   "t": "p",
+   "x": "Zmiany samogłosek są wywoływane zarówno tym, że przy odmianie potrzebny jest nowy podział na sylaby i związana z nim zmiana akcentu wyrazowego, jak i tym, że wpływ mają akcent zdaniowy (pauza) i miejsce wyrazu w kontekście. Wreszcie szczególne zmiany powodują gardłowe i głoska <i>r</i>.",
+   "s": 40
+  },
+  {
+   "t": "nagl",
+   "x": "18. Wpływ gardłowych"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Gardłowe, gdy stoją na początku sylaby, nigdy nie mają zwykłej szewy, lecz zawsze powodują zabarwienie jej przez dodanie patachu lub segolu. Tak ע i ח przyjmują zawsze chatef-patach, a א i ה zwykle chatef-segol; tam jednak, gdzie pierwotne <i>a</i> uległo ulotnieniu, także zaopatruje się je chatef-patachem.",
+   "s": 41
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Jeśli gardłowa stoi na końcu sylaby niekończącej wyrazu, to często także tu pojawia się zamiast zwykłej szewy szewa z barwą, która bierze swoją barwę od poprzedniej samogłoski. Zamiast tej zabarwionej szewy gardłowa dostaje odpowiednią pełną samogłoskę, gdy tylko wskutek jakiejś odmiany następna spółgłoska traci samogłoskę (np. Ezr 6,8; 4,15). Gardłowa zamykająca sylabę wewnątrz wyrazu nigdy nie znosi przed sobą czystego <i>i</i>: tam, gdzie odpowiednia forma niegardłowa ma <i>i</i>, żąda ona segolu albo patachu.",
+   "s": 41
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Zupełnie jak w hebrajskim, wzmocnienie (podwojenie) gardłowych zasadniczo nie jest zapisywane. Zmiany w wokalizmie, które się z tym łączą, można więc uważać być może za czyste hebraizmy. Zamiast wzmocnienia może wystąpić wydłużenie zastępcze. W obu przypadkach zachodzą pewne zmiany poprzedzającej samogłoski. Jeśli następuje wzmocnienie, co jest możliwe przy ה i ע, a przy ח konieczne, to z patachu musi co najmniej powstać segol, gdy gardłowa ma być wymawiana z kamecem (np. Dan 5,7; Ezr 5,14; Dan 2,41; Ezr 7,18). Jeśli wzmocnienie zaniechano, co zdarza się tylko przy ה i ע, to poprzedzająca samogłoska ulega wydłużeniu (np. Dan 5,9; 2,40).",
+   "s": 41
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Jeśli gardłowa stoi na końcu wyrazu, to po heterogenicznej samogłosce długiej przyjmuje patach furtivum (zob. § 4f); wszędzie zaś tam, gdzie odpowiednia forma od rdzenia niegardłowo zakończonego ma w ostatniej sylabie <i>i</i> lub <i>e</i>, końcowa gardłowa żąda przed sobą patachu (np. Dan 6,17; 2,23; 2,8; 2,25).",
+   "s": 42
+  },
+  {
+   "t": "p",
+   "x": "<b>e.</b> W pojedynczych przypadkach gardłowa wpłynęła także na następującą po niej samogłoskę: wpływowi ח należy przypisać, że forma określona od „sen” brzmi nie <i>chilmā</i>, lecz <h>חלמא</h> (Dan 2,4) i że formy z przyrostkami mają segol (Dan 2,28; 4,6; 5,12). Podobnie gardłowa sprawiła, że pierwotny patach zachował się w 1. os. w Dan 3,15 i Dan 4,5.",
+   "s": 42
+  },
+  {
+   "t": "p",
+   "x": "<b>f.</b> W bardzo osobliwy sposób gardłowa wpłynęła na formę 1. os. lp perfectum Haph'el czasownika <h>שכח</h>: umlaut, wywoływany zwykle przez pierwotną końcówkę, nie nastąpił, a akcent padł na drugą rdzenną spółgłoskę: <h>השכחת</h> <i>haškăchāth</i> „znalazłem” (Dan 2,25). Podobnie w Hitpe'elu tego samego czasownika dla żeńskiej 3. os. perfectum nie nastąpiło zwykłe aramejskie rozbudowanie i forma brzmi inaczej (Dan 5,11). Patach pod ח jest samogłoską pomocniczą, nie ważniejszą niż patach furtivum; por. nawet zachowanie tego patachu przed ת z dageszem i szewą w Dan 5,27 (2. os. lp perfectum Hitpe'el).",
+   "s": 42
+  },
+  {
+   "t": "nagl",
+   "x": "19. Wpływ głoski ר"
+  },
+  {
+   "t": "p",
+   "x": "Głoska <i>r</i> (ר) ma z gardłowymi wspólne cechy: na końcu wyrazu nie znosi przed sobą krótkiej lub tonicznie długiej samogłoski <i>i</i> lub <i>e</i>, lecz zmienia ją w <i>a</i>, oraz żąda zawsze zamiast wzmocnienia wydłużenia poprzedzającej samogłoski. Przykłady przemiany w samogłoskę <i>a</i>: <h>אמר</h> „mówiący”; Dan 6,15 („wytężający się”); Ezr 6,12 („obali”); dla wydłużenia zastępczego: Dan 2,19 („pobłogosławił”); Dan 3,27 („został osmalony”); Dan 2,41 („zmieszany”); Dan 2,40 („zmiażdży”).",
+   "s": 43
+  },
+  {
+   "t": "nagl",
+   "x": "20. Samogłoski niezmienne"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Niezmienne są z natury długie samogłoski, np. <h>כתב</h> „pismo”, <h>היכל</h> „pałac”, <h>עתיק</h> „stary”, <h>יום</h> „dzień”, a także krótkie samogłoski: a) w zamkniętej sylabie początkowej i b) w innych sylabach, które kończą się spółgłoską wzmocnioną. To samo dotyczy c) samogłosek, które zostały wydłużone dla zastąpienia niemożliwego wzmocnienia przed gardłowymi i ר.",
+   "s": 43
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Za wtórne skrócenie, które następuje ze względu na analogię, należy uważać to, że w czasownikach obok form z końcówką 3. os. lp rodzaju żeńskiego <i>-āt</i> występują często takie z <i>at</i> (por. § 64n).",
+   "s": 44
+  },
+  {
+   "t": "nagl",
+   "x": "21. Wydłużanie i skracanie samogłosek"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Zmiany samogłosek, które wynikają z odmiany, omawia nauka o formach. Tutaj zwrócimy uwagę tylko na kilka szczególnych zjawisk. Wydłużenie krótkiej samogłoski następuje przez akcent zdaniowy (przy <i>silluq</i> i <i>atnach</i>) tylko rzadko i dotyczy też tylko patachu, który w kilku niewielu przypadkach wydłuża się w kamec. Również akcent wyrazowy nie ma takiej siły jak w hebrajskim; tylko <i>i</i> często zmieniło się po hebrajsku w <i>e</i> (por. § 8b), podczas gdy patach się zachował.",
+   "s": 44
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Często zdarza się przegłos <i>a</i> w segol, np. <h>מלך</h> „król” z formy podstawowej <i>malk</i>, jak też rozrzedzenie <i>a</i> do <i>i</i> w wyrazach zaczynających się od głoski zębowej lub językowej.",
+   "s": 44
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Ponieważ aramejski znosi też w sylabie otwartej krótką samogłoskę, nie musi za każdym razem dochodzić do ulotnienia samogłoski, gdy wskutek odmiany samogłoska, która poprzednio stała w sylabie zamkniętej, traci chroniące ją zamknięcie sylaby, ani do wydłużenia. Tak np. w pewnych formach liczby mnogiej patach, który widocznie niesie akcent, nie jest ani ulotniony, ani wydłużony.",
+   "s": 44
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> W innych przypadkach ulotnienie nastąpiło (np. w wyrazach oznaczających „ołtarz” i „wgląd”); niekiedy pozostała jeszcze zabarwiona szewa, której barwa przypomina pierwotną samogłoskę (np. Dan 4,30; 7,23; 7,11).",
+   "s": 45
+  },
+  {
+   "t": "nagl",
+   "x": "22. Nowe samogłoski"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Nowa stała samogłoska powstaje, gdy szewa mobile poprzedza inną szewę. Jeśli ta druga szewa jest prosta, powstaje samogłoska <i>i</i>; jeśli natomiast jest zabarwiona, powstaje ta samogłoska, której barwę niesie, w miejsce szewy mobile. Przy przedrostku ו („i”) zob. § 14a.",
+   "s": 45
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Podobnie א, które w innych sytuacjach łatwo zanika, w sylabie pobocznej na początku wyrazu przyjmuje zamiast chatef-segolu stałe <i>e</i>; może tu działa nawyk syryjski, który nie zna chatefów i wymawia takie א na początku z wyraźnym <i>e</i>. Dwa przykłady to Dan 3,22 („rozpalony”) i Ezr 5,15 („idź”). Dalsze zmiany wokalizmu wywoływane przez א zob. § 15b i c.",
+   "s": 45
+  },
+  {
+   "t": "nagl",
+   "x": "23. Wpływ miejsca wyrazu w zdaniu"
+  },
+  {
+   "t": "p",
+   "x": "Bardzo niewielkie zmiany w wokalizmie wywołało miejsce wyrazu w zdaniu względem jego otoczenia. Przykładem jest Ezr 4,19, gdzie z powodu ścisłego związku z następnym wyrazem stoi segol (i maqqef).",
+   "s": 45
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jaką szewę przyjmują gardłowe ע i ח na początku sylaby?",
+   "opcje": [
+    "zawsze chatef-patach",
+    "chatef-segol",
+    "szewę quiescens",
+    "kamec"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką szewę zwykle przyjmują א i ה na początku sylaby?",
+   "opcje": [
+    "chatef-segol",
+    "chatef-patach",
+    "zwykłą szewę",
+    "cholem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Gardłowa zamykająca sylabę wewnątrz wyrazu nigdy nie znosi przed sobą:",
+   "opcje": [
+    "czystego i",
+    "czystego a",
+    "czystego u",
+    "żadnej samogłoski"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co zastępuje wzmocnienie (podwojenie) gardłowych?",
+   "opcje": [
+    "wydłużenie zastępcze poprzedzającej samogłoski",
+    "wypadnięcie samogłoski",
+    "przestawka",
+    "szewa quiescens"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy podwojenie gardłowych zasadniczo zapisuje się dageszem?",
+   "opcje": [
+    "nie",
+    "tak, zawsze",
+    "tylko w nagłosie",
+    "tylko w wygłosie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co robi końcowa gardłowa po heterogenicznej samogłosce długiej?",
+   "opcje": [
+    "przyjmuje patach furtivum",
+    "podwaja się",
+    "wypada",
+    "zmienia się w ו"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak zachowuje się głoska ר względem poprzedzającego i/e na końcu wyrazu?",
+   "opcje": [
+    "zmienia je w a",
+    "podwaja się",
+    "wypada",
+    "zostawia je bez zmian"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co robi ר zamiast wzmocnienia?",
+   "opcje": [
+    "żąda wydłużenia poprzedzającej samogłoski",
+    "żąda szewy",
+    "wypada",
+    "przechodzi w ל"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które samogłoski są niezmienne?",
+   "opcje": [
+    "z natury długie (i krótkie w zamkniętej sylabie początkowej itd.)",
+    "wszystkie krótkie",
+    "tylko a",
+    "tylko ā"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z patachem przy akcencie zdaniowym (silluq, atnach)?",
+   "opcje": [
+    "rzadko wydłuża się w kamec",
+    "zawsze wydłuża się w kamec",
+    "zawsze wypada",
+    "zmienia się w cholem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak aramejski traktuje krótką samogłoskę w sylabie otwartej?",
+   "opcje": [
+    "dopuszcza ją",
+    "zawsze ją wydłuża",
+    "zawsze ją ulatnia",
+    "zawsze ją skraca"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co powstaje, gdy szewa mobile poprzedza inną prostą szewę?",
+   "opcje": [
+    "samogłoska i",
+    "samogłoska a",
+    "samogłoska u",
+    "samogłoska o"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co powstaje, gdy szewa mobile poprzedza zabarwioną szewę?",
+   "opcje": [
+    "samogłoska o barwie tej drugiej szewy",
+    "samogłoska i",
+    "szewa quiescens",
+    "podwojenie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest umlaut a → segol widoczny np. w <h>מלך</h>?",
+   "opcje": [
+    "przegłosem a w segol",
+    "wydłużeniem zastępczym",
+    "podwojeniem",
+    "apokopą"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj zjawisko do opisu.",
+   "pary": [
+    [
+     "patach furtivum",
+     "ă przed końcową gardłową po długiej samogłosce"
+    ],
+    [
+     "wydłużenie zastępcze",
+     "zamiast niezapisanego podwojenia gardłowej lub ר"
+    ],
+    [
+     "chatef",
+     "szewa z barwą samogłoski"
+    ],
+    [
+     "segol zamiast patachu",
+     "przy wzmocnieniu gardłowej z kamecem"
+    ],
+    [
+     "samogłoski niezmienne",
+     "z natury długie"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Którą głoskę (łacińską transkrypcją) traktuje aramejski podobnie jak gardłowe: nie znosi przed końcowym i/e, żąda wydłużenia zamiast wzmocnienia? (jedna litera)",
+   "odp": [
+    "r"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "chatef",
+   "szewa o barwie krótkiej samogłoski (patach/segol/kamec)"
+  ],
+  [
+   "gardłowe i szewa",
+   "ע ח → chatef-patach; א ה → zwykle chatef-segol"
+  ],
+  [
+   "gardłowe i podwojenie",
+   "nie zapisuje się; wydłużenie zastępcze"
+  ],
+  [
+   "ר",
+   "jak gardłowe: końcowe i/e → a; zamiast podwojenia — wydłużenie"
+  ],
+  [
+   "przegłos a → segol",
+   "np. <h>מלך</h> z <i>malk</i>"
+  ],
+  [
+   "nowa samogłoska",
+   "szewa mobile + szewa prosta → i; + zabarwiona → barwa drugiej"
+  ]
+ ]
+}

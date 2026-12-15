@@ -1,0 +1,634 @@
+{
+ "id": "F02",
+ "par": "§§ 92–98",
+ "tytul": "Partykuły: zaprzeczenia, przysłówki, przyimki, spójniki",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 92–98, s. 95–100",
+ "strony": [
+  115,
+  116,
+  117,
+  118,
+  119,
+  120
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "Rozdział V. Partykuły (§§ 92–98)"
+  },
+  {
+   "t": "nagl",
+   "x": "92. Uwagi wstępne"
+  },
+  {
+   "t": "p",
+   "x": "Pełne wyliczenie przysłówków, przyimków i spójników nie jest tu na miejscu. Poza tym granicę przysłówków trudno wytyczyć, ponieważ istnieją np. połączenia rzeczownika i przyimka, które odczuwano niemal całkowicie jako przysłówki, np. <h>בִּתְדִירָא</h> „z nieustanną starannością”, czyli „stale, nieprzerwanie”. Nie ma też osobnej końcówki przysłówkowej; za taką można co najwyżej uważać <h>־וּת</h> w przysłówku liczebnikowym <h>תִּנְיָנוּת</h> (§ 91c). Rzeczowniki i przymiotniki mogą więc być używane przysłówkowo bez zmiany formy; także przyimki są w dużej mierze niczym innym niż dawnymi, choć może mocno skróconymi rzeczownikami, a rządzony przez nie rzeczownik pozostaje do nich w takim samym stosunku zależności, jak do jakiegokolwiek innego nadrzędnego rzeczownika. Same przyimki mogą z kolei pozostawać w wyraźnej zależności od rzeczownika albo czasownika; tam zaś, gdzie zależność nie jest bezpośrednia, mają jak wszystkie właściwe przysłówki być pojmowane w szczególnym, choć niewyróżnionym już osobną końcówką stanie. Ślad tego widać w zachowaniu <h>ת</h> w <h>תִּנְיָנוּת</h> („drugi raz”). W dalszym ciągu omówione zostaną tylko najważniejsze zjawiska.",
+   "s": 115
+  },
+  {
+   "t": "nagl",
+   "x": "93. Zaprzeczenia"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Właściwą partykułą przeczącą jest <h>לָא</h> (zapisane <h>לָה</h> w Dan 4,32) przed perfectum, imperfectum, bezokolicznikiem, imiesłowem. Połączona ściśle z imiesłowem ma takie samo znaczenie jak nasze przedrostkowe <i>nie-</i> i tworzy w ten sposób rodzaj złożenia rzeczownikowego, np. Dan 4,32: <h>לָא חֲשִׁיבִין</h> „nic nieznaczący” (dosł. „nieuznani”), por. też <h>לָא־יָכְלִין</h> „niezdolni” (Dan 4,15); przed rzeczownikiem przeczy istnieniu całego rodzaju i znaczy: „wcale nie ma” (Ezr 6,9; Dan 2,27); podobnie <h>לָא בְ</h> = „wcale nie przez” (Dan 2,34).",
+   "s": 116
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> <h>אַל</h> (gr. μή) stoi natomiast tylko przed jussivem, a więc gdy wyraża się życzenie albo prośbę, by coś nie nastąpiło: Dan 2,24; 4,16 i 5,10 (dwukrotnie).",
+   "s": 116
+  },
+  {
+   "t": "nagl",
+   "x": "94. Przysłówki"
+  },
+  {
+   "t": "p",
+   "x": "Wymieńmy z przysłówków:",
+   "s": 116
+  },
+  {
+   "t": "lista",
+   "x": [
+    "<b>a.</b> partykuły miejsca: <h>כָּה</h> „tutaj”, <h>עַד־כָּה</h> „dotąd” i <h>תַּמָּה</h> „tam”;",
+    "<b>b.</b> partykuły czasu: <h>אֱדַיִן</h> i <h>בֵּאדַיִן</h> (z przedrostkiem ב; por. § 15c uw. 1) „wtedy”; <h>אחרין</h> (prawdopodobnie czytane <h>אָחֳרֵין</h>) „wreszcie, na końcu”; <h>כְּעַן</h> i <h>כְּעֶנֶת</h> „teraz”, także z przedrostkiem כ: <h>כַּחֲדָה</h> „razem, jednocześnie”; <h>עוֹד</h> „jeszcze”;",
+    "<b>c.</b> partykuły stosunku: <h>כֵּן</h> „tak” oraz z dołączonym <h>מָה</h> (<i>indefinitum</i>): <h>כִּנְמָא</h> „mniej więcej tak”; stosunek wyjątku wyraża także utworzone ze skróconego <h>מָה</h> słowo <h>בְּרַם</h> (= <h>ברמא</h>) „jednak, wyjątkowo”."
+   ],
+   "s": 116
+  },
+  {
+   "t": "nagl",
+   "x": "95. Przyimki"
+  },
+  {
+   "t": "p",
+   "x": "Przyimki są albo rzeczywiście tylko poprzedzonymi partykułami, dołączonymi do rzeczownika, albo połączeniami takich partykuł z rzeczownikami. Obok nich inne przyimki zachowały dłuższą formę, tak że nie musiały zlewać się z następującym rzeczownikiem w jeden wyraz.",
+   "s": 117
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Najkrótsze przyimki:",
+   "s": 117
+  },
+  {
+   "t": "lista",
+   "x": [
+    "<h>בְּ</h> „w, przy” wyraża ogólne pojęcie przylegania do czegoś, zawierania się w czymś, np. <h>שְׁתָה בְ</h> „pić zawartość czegoś”;",
+    "<h>כְּ</h> (właściwie „podobieństwo do, w podobieństwie z, w odpowiedni sposób”), czyli „jak”;",
+    "<h>לְ</h> „do, ku”; w aramejskim służy do wyrażania stosunku i oddziaływania, które czasownik wywiera na rzeczownik, a więc często tłumaczy się go celownikiem, a często biernikiem;",
+    "<h>מִן</h> (czasem z zasymilowanym <i>nun</i>) „od”, w najogólniejszym sensie: „część z, z dala od, wychodząc od” itd."
+   ],
+   "s": 117
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Podobnie jak niezasymilowane <h>מִן</h> nie zlewają się z rzeczownikiem proste przyimki:",
+   "s": 117
+  },
+  {
+   "t": "lista",
+   "x": [
+    "<h>אַחֲרֵי</h> „po”, <h>בֵּין</h> „między”, <h>נֶגֶד</h> „naprzeciw od”, <h>עַד</h> „aż do”, <h>עַל</h> „na, nad, z powodu”, <h>עִם</h> „z, przy”, <h>קֳדָם</h> „przed”, <h>תְּחוֹת</h> „pod”."
+   ],
+   "s": 117
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Spośród tych prostych przyimków <h>בֵּין</h>, <h>עַל</h>, <h>קֳדָם</h> i <h>תְּחוֹת</h> otrzymują przy połączeniu z przyrostkami formę przedłużoną o <i>ai</i>, bardziej pierwotną, tak że powstają te same końcówki co przy liczbie mnogiej rodzaju męskiego z przyrostkami. Tylko <h>עַל</h> z przyrostkiem 1. os. lm brzmi <h>עֲלֵינָא</h> z <i>ē</i>, a nie z <i>ā</i>. Być może w tych przedłużonych formach występuje rzeczywisty status constructus liczby mnogiej.",
+   "s": 117
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Złożenia z różnych części składowych tworzą następujące wyrażenia używane jak przyimki:",
+   "s": 118
+  },
+  {
+   "t": "lista",
+   "x": [
+    "<h>בָּתַר</h> „po” (powstałe z <h>בְּ</h> + <h>אֲתַר</h> „ślad”), dosł. „śladem kogoś”; Kethibh Dan 7,7 <h>באתר</h> (por. § 15c);",
+    "<h>בְּגוֹא</h> „wewnątrz”, <h>לְגוֹא</h> „do wnętrza”, <h>מִן־גּוֹא</h> „z wnętrza”;",
+    "<h>מִן־לְוָת</h> „od, ze wspólnoty z”;",
+    "<h>לְצַד</h> „ku stronie kogoś”, <h>מִצַּד</h> „ze strony”;",
+    "<h>לְקֳבֵל</h> „w kierunku oblicza, przed oczami, w polu widzenia kogoś”;",
+    "<h>כָּל־קֳבֵל</h> (z כָּל powiększone, fałszywie zapisywane jako dwa wyrazy): „odpowiednio do tego, co leży w polu widzenia; zgodnie z”;",
+    "<h>מִן־קֳדָם</h> „od przodu kogoś, przed”."
+   ],
+   "s": 118
+  },
+  {
+   "t": "p",
+   "x": "O formach przyimków w połączeniu z przyrostkami zob. Tablica paradygmatów XIII.",
+   "s": 118
+  },
+  {
+   "t": "nagl",
+   "x": "96. Spójniki"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Najogólniejszym spośród spójników jest <h>וְ</h> „i”, które łączy zarówno pojedyncze wyrazy, jak zdania i po prostu szereguje je obok siebie. Sens „lecz” albo „podczas gdy” zyskuje dopiero przez zmieniony szyk wyrazów, odpowiednio nową budowę zdania przez nie wprowadzonego. Wzmacnia się <h>וְ</h> przez dodanie <h>אַף</h> „także”. Por. § 130.",
+   "s": 118
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Do wyrażenia, że jakiś związek nowego zdania z poprzednim, odpowiednio następującym, istnieje, używa się ogólnej <i>nota relationis</i> <b><h>דִּי</h></b>. W jakim stosunku zdanie wprowadzone przez <h>דִּי</h> pozostaje do całego okresu albo do jego części, musi pokazać kontekst (zob. § 132 nn.).",
+   "s": 119
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Szczególne stosunki wyrażane są przez dodanie przyimków (por. § 136), np.:",
+   "s": 119
+  },
+  {
+   "t": "lista",
+   "x": [
+    "<h>כְּדִי</h> „gdy; jednocześnie z tym, że”, np. Dan 3,7;",
+    "<h>מִן־דִּי</h> „od tego, że” = „jak tylko” albo „ponieważ” (Dan 3,22);",
+    "<h>עַד־דִּי</h> „aż do tego, że; dopóki”;",
+    "<h>עַל־דִּבְרַת דִּי</h> (resp. <h>עַד</h> Dan 4,14; błąd pisarski albo asymilacja) „na podstawie wypowiedzi, że” = „ze względu na to, że, ponieważ”;",
+    "<h>כָּל־קֳבֵל דִּי</h> „odpowiednio do tego, że” = „zgodnie z tym, że”; Dan 5,22: „choć by to odpowiadało temu, że” = „mimo że”."
+   ],
+   "s": 119
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Do wprowadzenia zdania warunkowego służy <h>הֵן</h> „jeśli”. W połączeniu z <h>לְ</h> ma <h>לָהֵן</h> różne znaczenia zgodnie z różnym pochodzeniem <h>לָ</h>. Raz wywodzi się z <h>לָא</h> + <h>הֵן</h> i oznacza odpowiednio „chyba że, o ile nie”, a po zaprzeczeniu „lecz”; innym razem <h>לָהֵן</h> jest wzmocnieniem <h>הֵן</h> w pierwotnym znaczeniu „oto, stan rzeczy jest taki, że jedyną możliwością jest”, a więc <h>לָהֵן</h> = „nie pozostaje więc nic innego, a więc jedyną możliwością jest: …”.",
+   "s": 119
+  },
+  {
+   "t": "nagl",
+   "x": "97. Partykuła pytająca; אִיתַי"
+  },
+  {
+   "t": "p",
+   "x": "Warto wspomnieć jeszcze o partykule pytającej <h>הַ</h>, która przed א i przed bezsamogłoskowymi niegardłowymi brzmi <h>הֲ</h>, a te ostatnie, gdy mogą przyjąć <i>dagesz forte</i>, wzmacnia. <h>אִיתַי</h> (<h>אִית</h>) to dawny rzeczownik („istnienie, bycie”), który dziś znaczy: „jest, istnieje”, i łączy się z przyrostkami zupełnie jak rzeczownik liczby mnogiej rodzaju męskiego, np. <h>איתיך</h> „ty jesteś”.",
+   "s": 120
+  },
+  {
+   "t": "nagl",
+   "x": "98. Wykrzykniki"
+  },
+  {
+   "t": "p",
+   "x": "Obok wykrzykników <h>הֲא</h> (Dan 2,43), <h>הָא</h> (Dan 3,25), <h>אֲרוּ</h> i <h>אֲלוּ</h>, które wszystkie znaczą „oto!”, trzeba jeszcze zwrócić uwagę na szczególne, niemal wykrzyknikowe użycie, jakie czasem robi się z <h>עַד</h>. W takim użyciu związek z tym, co poprzedza, jest rozluźniony; <h>עַד</h> podkreśla wówczas tylko moment, w którym następuje wydarzenie ważne dla toku opowiadania. Ma znaczenie: „wreszcie, teraz w końcu” (por. Dan 4,5: „Gdy wreszcie [ostatni raz stanął przede mną Daniel]”), a gdy potem następuje <h>דִּי</h>: „gdy teraz wreszcie zdarzyło się, że; gdy w końcu nastał stan rzeczy, że”.",
+   "s": 120
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Czy aramejski ma osobną końcówkę przysłówkową?",
+   "opcje": [
+    "nie (co najwyżej -ūt w przysłówku liczebnikowym)",
+    "tak, -ā",
+    "tak, -īn",
+    "tak, -ān"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>בִּתְדִירָא</h>?",
+   "opcje": [
+    "stale, nieprzerwanie",
+    "nagle",
+    "wreszcie",
+    "razem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest właściwa partykuła przeczącą?",
+   "opcje": [
+    "<h>לָא</h>",
+    "<h>אַל</h>",
+    "<h>הֵן</h>",
+    "<h>דִּי</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Przed czym stoi <h>אַל</h>?",
+   "opcje": [
+    "przed jussivem",
+    "przed perfectum",
+    "przed imiesłowem",
+    "przed rzeczownikiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>לָא יָכְלִין</h> (Dan 4,15)?",
+   "opcje": [
+    "niezdolni",
+    "zdolni",
+    "wszyscy",
+    "nikt"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>כָּה</h>?",
+   "opcje": [
+    "tutaj",
+    "tam",
+    "teraz",
+    "wtedy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>תַּמָּה</h>?",
+   "opcje": [
+    "tam",
+    "tutaj",
+    "teraz",
+    "jeszcze"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אֱדַיִן</h>?",
+   "opcje": [
+    "wtedy",
+    "teraz",
+    "jeszcze",
+    "tutaj"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>כְּעַן</h>?",
+   "opcje": [
+    "teraz",
+    "wtedy",
+    "jeszcze",
+    "wreszcie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>עוֹד</h>?",
+   "opcje": [
+    "jeszcze",
+    "teraz",
+    "wtedy",
+    "tam"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>כֵּן</h>?",
+   "opcje": [
+    "tak",
+    "tutaj",
+    "teraz",
+    "wtedy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>בְּרַם</h>?",
+   "opcje": [
+    "jednak, wyjątkowo",
+    "wtedy",
+    "tak",
+    "razem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy przyimek <h>בְּ</h>?",
+   "opcje": [
+    "w, przy",
+    "od",
+    "do",
+    "jak"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy przyimek <h>כְּ</h>?",
+   "opcje": [
+    "jak",
+    "w",
+    "do",
+    "od"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy przyimek <h>לְ</h>?",
+   "opcje": [
+    "do, ku (oddziaływanie czasownika na rzeczownik)",
+    "od",
+    "w",
+    "jak"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy przyimek <h>מִן</h>?",
+   "opcje": [
+    "od, z",
+    "do",
+    "w",
+    "jak"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>עִם</h>?",
+   "opcje": [
+    "z, przy",
+    "po",
+    "przed",
+    "pod"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>קֳדָם</h>?",
+   "opcje": [
+    "przed",
+    "po",
+    "pod",
+    "między"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>תְּחוֹת</h>?",
+   "opcje": [
+    "pod",
+    "przed",
+    "po",
+    "między"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>בֵּין</h>?",
+   "opcje": [
+    "między",
+    "po",
+    "przed",
+    "pod"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אַחֲרֵי</h>?",
+   "opcje": [
+    "po",
+    "przed",
+    "pod",
+    "między"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>עַד</h> jako przyimek?",
+   "opcje": [
+    "aż do",
+    "przed",
+    "po",
+    "pod"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>בָּתַר</h>?",
+   "opcje": [
+    "po",
+    "przed",
+    "pod",
+    "przy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>לְקֳבֵל</h>?",
+   "opcje": [
+    "naprzeciw, przed oczami",
+    "po",
+    "pod",
+    "razem z"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>וְ</h>?",
+   "opcje": [
+    "i",
+    "lub",
+    "ale (zawsze)",
+    "jeśli"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אַף</h>?",
+   "opcje": [
+    "także",
+    "więc",
+    "wtedy",
+    "tutaj"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest <h>דִּי</h>?",
+   "opcje": [
+    "ogólną nota relationis",
+    "zaprzeczeniem",
+    "przyimkiem miejsca",
+    "liczebnikiem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>כְּדִי</h>?",
+   "opcje": [
+    "gdy; jednocześnie z tym, że",
+    "ponieważ",
+    "aż",
+    "chyba że"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>עַד־דִּי</h>?",
+   "opcje": [
+    "aż do tego, że; dopóki",
+    "gdy",
+    "ponieważ",
+    "mimo że"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>הֵן</h>?",
+   "opcje": [
+    "jeśli",
+    "tak",
+    "oto",
+    "i"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אִיתַי</h>?",
+   "opcje": [
+    "jest, istnieje",
+    "nie ma",
+    "oto",
+    "tutaj"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczą <h>אֲרוּ</h> i <h>אֲלוּ</h>?",
+   "opcje": [
+    "oto!",
+    "więc",
+    "nie",
+    "jeśli"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj partykułę do znaczenia.",
+   "pary": [
+    [
+     "<h>כָּה</h>",
+     "tutaj"
+    ],
+    [
+     "<h>תַּמָּה</h>",
+     "tam"
+    ],
+    [
+     "<h>אֱדַיִן</h>",
+     "wtedy"
+    ],
+    [
+     "<h>כְּעַן</h>",
+     "teraz"
+    ],
+    [
+     "<h>עוֹד</h>",
+     "jeszcze"
+    ],
+    [
+     "<h>כֵּן</h>",
+     "tak"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj przyimek do znaczenia.",
+   "pary": [
+    [
+     "<h>קֳדָם</h>",
+     "przed"
+    ],
+    [
+     "<h>תְּחוֹת</h>",
+     "pod"
+    ],
+    [
+     "<h>בֵּין</h>",
+     "między"
+    ],
+    [
+     "<h>אַחֲרֵי</h>",
+     "po"
+    ],
+    [
+     "<h>עִם</h>",
+     "z"
+    ],
+    [
+     "<h>עַד</h>",
+     "aż do"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Dokończ łacińską nazwę partykuły דִּי: nota …",
+   "odp": [
+    "relationis"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<h>לָא</h> / <h>אַל</h>",
+   "zaprzeczenie zwykłe / przed jussivem (prośba)"
+  ],
+  [
+   "przysłówki miejsca",
+   "<h>כָּה</h> tutaj, <h>תַּמָּה</h> tam"
+  ],
+  [
+   "przysłówki czasu",
+   "<h>אֱדַיִן</h> wtedy, <h>כְּעַן</h> teraz, <h>עוֹד</h> jeszcze"
+  ],
+  [
+   "najkrótsze przyimki",
+   "<h>בְּ</h> w, <h>כְּ</h> jak, <h>לְ</h> do, <h>מִן</h> od"
+  ],
+  [
+   "proste przyimki",
+   "<h>עַד</h>, <h>עַל</h>, <h>עִם</h>, <h>קֳדָם</h>, <h>תְּחוֹת</h>"
+  ],
+  [
+   "<h>דִּי</h>",
+   "ogólna nota relationis (który, że, aby)"
+  ],
+  [
+   "wykrzykniki",
+   "<h>הֲא</h>, <h>אֲרוּ</h>, <h>אֲלוּ</h> — oto!"
+  ]
+ ]
+}

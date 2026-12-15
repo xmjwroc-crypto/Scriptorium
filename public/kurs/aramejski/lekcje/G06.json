@@ -1,0 +1,261 @@
+{
+ "id": "G06",
+ "par": "§§ 126–129",
+ "tytul": "Zgodność, zdania poboczne i zestawienie zdań",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 126–129, s. 118–120",
+ "strony": [
+  137,
+  138,
+  139,
+  140
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "126. Zgodność podmiotu i orzeczenia w zdaniu czasownikowym"
+  },
+  {
+   "t": "p",
+   "x": "Zgodność podmiotu i orzeczenia nie jest ani w zdaniu czasownikowym, ani w nominalnym zupełna.",
+   "s": 138
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> W zdaniu czasownikowym, gdzie podmiot jest tylko następczą eksplikacją zaimka zawartego w formie czasownikowej, czasownik i rzeczownik mogą się różnić rodzajem i liczbą. W tym względzie w pewnym stopniu wszystko zależy od zamiaru autora.",
+   "s": 138
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Po formie czasownikowej w rodzaju męskim może następować rzeczownik żeński jako wykładnik podmiotu; w gruncie rzeczy jest to apozycja w innym rodzaju do zaimka zawartego w formie czasownikowej, np. <h>הִשְׁתְּכַח מְגִלָּה</h> „znaleziono zwój” (Ezr 6,2).",
+   "s": 138
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Czasownik może stać w liczbie pojedynczej, a po nim może następować wiele wykładników podmiotu, np. <h>אֲתָה עֲלֵיהוֹן תַּתְּנַי וּשְׁתַר־בּוֹזְנַי וּכְנָוָתְהוֹן</h> „przyszedł do nich Tatenaj i Szetar-Boznaj i ich towarzysze” (Ezr 5,3); por. też Dan 4,11; Ezr 5,1.6. W takich wypadkach oczywiście może też stać liczba mnoga, nawet tam, gdzie pierwszy wykładnik ma liczbę pojedynczą (Dan 5,2).",
+   "s": 138
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Jeśli zdanie czasownikowe stanowi orzeczenie zdania nominalnego (§ 124c), a poprzedzający rzeczownik jest co do sensu także podmiotem zdania czasownikowego, panuje ta sama swoboda. Tak kolektyw może być traktowany jako mnogość i czasownik stoi w liczbie mnogiej (Dan 7,10). Ponadto z całego szeregu rzeczowników jeden może być wyjęty jako pojęcie główne, a czasownik w rodzaju i liczbie za nim następuje (Dan 5,12). Gdzie ten szereg rzeczowników wylicza osoby, naturalne jest, że czasownik stoi w liczbie mnogiej (Dan 5,23).",
+   "s": 139
+  },
+  {
+   "t": "nagl",
+   "x": "127. Zgodność w zdaniu nominalnym"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> W zdaniu nominalnym przymiotnik albo imiesłów orzekający zgadza się w rodzaju i liczbie z podmiotem, np. Dan 2,15: <h>עַל־מָה דָתָא מְהַחְצְפָה</h> „czemu rozkaz jest tak surowy?”.",
+   "s": 139
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Wzmianki zasługuje, że w Ezr 6,8 po podmiocie rodzaju żeńskiego pierwsze orzeczenie imiesłowowe stoi w rodzaju żeńskim, drugie zaś w męskim. Widocznie związek drugiego z podmiotem jest rozluźniony, a z podmiotu wyjęto pojęcie ogólniejsze (dla nas oddawane przez nieokreślone, nijakie „to”). <h>עֲבִידְתָּא אָסְפַּרְנָא מִתְעַבְדָא וּמַצְלַח בִּידֵיהוֹן</h> należy więc tłumaczyć: „praca jest wykonywana jak najdokładniej i idzie naprzód pod ich rękami”.",
+   "s": 139
+  },
+  {
+   "t": "nagl",
+   "x": "128. „Zdania poboczne”"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> W aramejskim wszystkie spójniki (§ 96), z wyjątkiem <h>דִּי</h> i złożeń z <h>דִּי</h>, wprowadzają zdania samodzielne, które pozostają jednak w ścisłym związku z poprzedzającym albo następującym, ale nie mogą stanowić tylko członu innego zdania.",
+   "s": 139
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Zdania wprowadzone partykułą <h>דִּי</h> tworzą natomiast zawsze składnik innego zdania i mogą przedstawiać wszystkie człony zdania: podmiot, orzeczenie i dopełnienie, apozycję, kwalifikację, określenie rzeczownika, jak też zależne od czasownika złożenie przyimka i rzeczownika. Por. § 132–141.",
+   "s": 140
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Związek bywa jednak tak luźny, że zdanie dołączone przez <h>דִּי</h> wolno ująć jako samodzielne. Dzieje się tak, gdy nowe zdanie odnosi się do całego poprzedniego i mówi o okoliczności, która ma być wzięta pod uwagę. Por. Dan 2,9: <h>דִּי הֵן</h> „odpowiednio do tego, jeśli; a więc”.",
+   "s": 140
+  },
+  {
+   "t": "nagl",
+   "x": "Rozdział V. Łączenie zdań i zdanie złożone (§§ 129–141)"
+  },
+  {
+   "t": "nagl",
+   "x": "129. Zestawienie obok siebie"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Najprostsze połączenie zdań polega na samym zestawieniu obok siebie, bez żadnej partykuły łączącej. To zestawienie następuje, gdy czynności zupełnie albo częściowo zbiegają się albo szybko po sobie następują. (Por. Dan 7,1: „Potem zapisał sen, relację, w której podał rzecz główną”.) Dalsze wypadki zob. w następnej lekcji (§ 130 nn.).",
+   "s": 140
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Czy zgodność podmiotu i orzeczenia jest w aramejskim zupełna?",
+   "opcje": [
+    "nie, ani w zdaniu czasownikowym, ani nominalnym",
+    "tak, zawsze",
+    "tylko w nominalnym",
+    "tylko w czasownikowym"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co może następować po formie czasownikowej w rodzaju męskim?",
+   "opcje": [
+    "rzeczownik żeński jako wykładnik podmiotu",
+    "tylko rzeczownik męski",
+    "tylko zaimek",
+    "nic"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>הִשְׁתְּכַח מְגִלָּה</h> (Ezr 6,2)?",
+   "opcje": [
+    "znaleziono zwój",
+    "zwój zginął",
+    "zwoje zostały spalone",
+    "zwój przeczytano"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy czasownik może stać w lp przy wielu podmiotach następujących po nim?",
+   "opcje": [
+    "tak (Ezr 5,3)",
+    "nie",
+    "tylko w Dan",
+    "tylko w zdaniu pytającym"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak może być traktowany kolektyw w zdaniu czasownikowym?",
+   "opcje": [
+    "jako mnogość (czasownik w lm)",
+    "tylko w lp",
+    "zawsze w dualis",
+    "jako zaimek"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W czym zgadza się przymiotnik orzekający w zdaniu nominalnym z podmiotem?",
+   "opcje": [
+    "w rodzaju i liczbie",
+    "tylko w liczbie",
+    "tylko w rodzaju",
+    "w żadnym"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>עַל־מָה דָתָא מְהַחְצְפָה</h> (Dan 2,15)?",
+   "opcje": [
+    "czemu rozkaz jest tak surowy?",
+    "rozkaz jest łagodny",
+    "dlaczego król milczy?",
+    "dokąd idzie rozkaz?"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>דָתָא</h>?",
+   "opcje": [
+    "rozkaz, edykt",
+    "dom",
+    "słowo",
+    "sen"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które spójniki wprowadzają zdania będące tylko członem innego zdania?",
+   "opcje": [
+    "<h>דִּי</h> i złożenia z <h>דִּי</h>",
+    "<h>וְ</h>",
+    "<h>אַף</h>",
+    "<h>הֵן</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy zdania z <h>דִּי</h> mogą przedstawiać podmiot, orzeczenie i dopełnienie?",
+   "opcje": [
+    "tak, wszystkie człony zdania",
+    "tylko podmiot",
+    "tylko dopełnienie",
+    "nie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co to jest zestawienie obok siebie (Nebenreihung)?",
+   "opcje": [
+    "łączenie zdań bez partykuły łączącej",
+    "łączenie z <h>דִּי</h>",
+    "łączenie z <h>וְ</h>",
+    "podporządkowanie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj sytuację do zgodności.",
+   "pary": [
+    [
+     "kolektyw",
+     "czasownik w lm (Dan 7,10)"
+    ],
+    [
+     "wiele wykładników podmiotu po czasowniku w lp",
+     "Ezr 5,3"
+    ],
+    [
+     "rzeczownik żeński po formie męskiej",
+     "Ezr 6,2"
+    ],
+    [
+     "przymiotnik orzekający",
+     "zgadza się w rodzaju i liczbie"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "zgodność w zdaniu czasownikowym",
+   "niepełna: czasownik i rzeczownik mogą różnić się rodzajem i liczbą"
+  ],
+  [
+   "zgodność w zdaniu nominalnym",
+   "przymiotnik/imiesłów zgadza się w rodzaju i liczbie"
+  ],
+  [
+   "zdania z <h>דִּי</h>",
+   "zawsze człon innego zdania"
+  ],
+  [
+   "inne spójniki",
+   "wprowadzają zdania samodzielne"
+  ],
+  [
+   "zestawienie obok siebie",
+   "najprostsze połączenie zdań, bez partykuły"
+  ]
+ ]
+}

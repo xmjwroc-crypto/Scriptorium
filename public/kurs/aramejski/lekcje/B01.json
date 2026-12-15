@@ -1,0 +1,566 @@
+{
+ "id": "B01",
+ "par": "§§ 24–28",
+ "tytul": "Zaimki: osobowe, wskazujące, względny, pytające, nieokreślone",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 24–28, s. 26–29",
+ "strony": [
+  46,
+  47,
+  48,
+  49
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "24. Zaimki osobowe"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Zaimki osobowe dzielą się na <b>samodzielne</b> (<i>separata</i>) i <b>przyrostkowe</b> (<i>suffixa</i>). Samodzielne zaimki osobowe zachowały się w następujących formach:",
+   "s": 46
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "III os., rodzaj męski",
+     "<h>הוּא</h>",
+     "<h>אִנּוּן</h>, <h>הִמּוֹן</h>, <h>הִמּוֹ</h>"
+    ],
+    [
+     "III os., rodzaj żeński",
+     "<h>הִיא</h>",
+     "<h>אִנִּין</h>"
+    ],
+    [
+     "II os., rodzaj męski",
+     "<h>אַנְתְּ</h> (<i>ketiw</i> <h>אנתה</h>)",
+     "<h>אַנְתּוּן</h>"
+    ],
+    [
+     "II os., rodzaj żeński",
+     "nie poświadczona",
+     "nie poświadczona"
+    ],
+    [
+     "I os.",
+     "<h>אֲנָה</h>",
+     "<h>אֲנַחְנָא</h> (<h>אֲנַחְנָה</h>)"
+    ]
+   ],
+   "opis": "Samodzielne zaimki osobowe (§ 24a).",
+   "s": 46
+  },
+  {
+   "t": "uwaga",
+   "x": "1. Samodzielne zaimki osobowe III os. lm rodzaju męskiego używa się nie tylko na oznaczenie podmiotu, lecz także dopełnienia. Forma <h>אִנּוּן</h> występuje zarówno w Ezdraszu, jak i w Danielu; natomiast <h>הִמּוֹ</h> tylko w Ezdraszu, a <h>הִמּוֹן</h> tylko w Danielu.",
+   "s": 46
+  },
+  {
+   "t": "uwaga",
+   "x": "2. Zamiast <h>אִנִּין</h> stoi w <i>ketiw</i> forma męska <h>אִנּוּן</h>, lecz lepszą lekturą jest <h>אִנִּין</h>.",
+   "s": 46
+  },
+  {
+   "t": "uwaga",
+   "x": "3. <h>אנתה</h>, jak zawsze brzmi <i>ketiw</i> dla II os. lp rodzaju męskiego, prowadzi do starszej formy <h>אַנְתָּה</h>, za którą później weszła <h>אַנְתְּ</h>, i tę czyta <i>qere</i> wszędzie.",
+   "s": 47
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Zaimki osobowe przyrostkowe łączą się z rzeczownikiem i z czasownikiem. Przy rzeczowniku stoją w stosunku dopełniacza, przy czasowniku w stosunku biernika. Najstarsze formy osiągalne w aramejskim biblijnym są następujące:",
+   "s": 47
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "III os., rodzaj męski",
+     "<h>־הִי</h> (także <h>־ֵהּ</h>, np. Dan 2,17)",
+     "<h>־הוֹן</h>"
+    ],
+    [
+     "III os., rodzaj żeński",
+     "<h>־הּ</h> (resp. <i>ha</i>)",
+     "<h>־הֵין</h>"
+    ],
+    [
+     "II os., rodzaj męski",
+     "<h>־ךְ</h> (resp. <i>ka</i>)",
+     "<h>־כוֹן</h>"
+    ],
+    [
+     "II os., rodzaj żeński",
+     "nie poświadczona",
+     "nie poświadczona"
+    ],
+    [
+     "I os., przy rzeczowniku",
+     "<h>־ִי</h>",
+     "<h>־נָא</h>"
+    ],
+    [
+     "I os., przy czasowniku",
+     "<h>־נִי</h>",
+     "<h>־נָא</h>"
+    ]
+   ],
+   "opis": "Zaimki przyrostkowe (§ 24b). Dokładną postać znaków zob. skan s. 27.",
+   "s": 47
+  },
+  {
+   "t": "skan",
+   "x": "Tabelę zaimków przyrostkowych (s. 27 oryginału) trzeba oglądać na skanie, bo zawiera znaki samogłoskowe i zapisy typu „resp. ha / ka”.",
+   "s": 47
+  },
+  {
+   "t": "uwaga",
+   "x": "1. Obok form <h>־הוֹן</h> i <h>־כוֹן</h> tekst Ezdraszowy ma jeszcze formy <h>־הֹם</h> i <h>־כֹם</h>, czyli przyrostki z ם zamiast ן (np. Ezr 5,3.4.5.8.9.10; 6,9; 7,16.24; por. także Jer 10,11). Formy te trudno zrozumieć inaczej niż jako hebraizmy, zwłaszcza że w tych samych tekstach występują także zwykłe formy.",
+   "s": 47
+  },
+  {
+   "t": "uwaga",
+   "x": "2. Dla przyrostka III os. lm rodzaju żeńskiego stoi w <i>ketiw</i> wszędzie (por. Dan 2,33.41.42; 7,19) forma męska <h>־הוֹן</h>, ale <i>qere</i> poprawia ją, najwyraźniej słusznie, na <h>־הֵין</h>.",
+   "s": 47
+  },
+  {
+   "t": "uwaga",
+   "x": "3. O zmianach, jakim te formy przyrostków ulegają, zależnie od tego, czy łączą się z formami rzeczownikowymi lub czasownikowymi zakończonymi samogłoską czy spółgłoską, zob. §§ 50 i 75 oraz Tablicę paradygmatów XII.",
+   "s": 47
+  },
+  {
+   "t": "uwaga",
+   "x": "4. Przyrostek zaimkowy, który oznacza osobę dotkniętą czynnością wyrażoną w czasowniku, tylko raz jest oddzielony od czasownika partykułą dopełnienia <h>יָת</h> (por. Dan 3,12 i § 108b). Natomiast samodzielne zaimki osobowe III os. lm mogą być też użyte w zależności od czasownika (zob. § 24a, uwaga 1).",
+   "s": 48
+  },
+  {
+   "t": "nagl",
+   "x": "25. Zaimki wskazujące"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Na oznaczenie tego, co bliższe, służą:",
+   "s": 48
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "Rodzaj męski",
+    "Rodzaj żeński"
+   ],
+   "w": [
+    [
+     "Liczba pojedyncza",
+     "<h>דְּנָה</h>",
+     "<h>דָּא</h>"
+    ],
+    [
+     "Liczba mnoga",
+     "<h>אִלֵּין</h> (także <h>אִלֵּן</h> w Dan 6,7)",
+     "(wspólna forma)"
+    ]
+   ],
+   "opis": "Zaimki wskazujące bliższe (§ 25a).",
+   "s": 48
+  },
+  {
+   "t": "uwaga",
+   "x": "Formy <h>אִלֵּה</h> nie należy uznawać za aramejską; w Jer 10,11 to słowo nie należy już do aramejskiej glosy, a w Ezr 5,15, gdzie masora chce czytać <h>אֵל</h> zamiast <h>אִלֵּה</h>, tekst jest zepsuty i prawdopodobnie należy przywrócić <h>אִלֵּין</h>.",
+   "s": 48
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Na oznaczenie tego, co dalsze, służy zaimek wskazujący w następujących formach:",
+   "s": 48
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "",
+    "Rodzaj męski",
+    "Rodzaj żeński"
+   ],
+   "w": [
+    [
+     "Liczba pojedyncza",
+     "<h>דְּכֵן</h> i <h>דֵּךְ</h>",
+     "<h>דָּךְ</h>"
+    ],
+    [
+     "Liczba mnoga",
+     "<h>אִלֵּךְ</h> i <h>אִנּוּן</h>",
+     "nie poświadczona"
+    ]
+   ],
+   "opis": "Zaimki wskazujące dalsze (§ 25b). Pisownię i punktację sprawdź na skanie.",
+   "s": 48
+  },
+  {
+   "t": "uwaga",
+   "x": "1. Przypadkiem będzie, że <h>דך</h> występuje tylko w Ezdraszu, a <h>דכן</h> tylko w Danielu. Forma <h>דכן</h> ma się do <h>דך</h> podobnie jak <h>דְּנָה</h> do krótszego zaimka wskazującego, który w hebrajskim ma postać <h>זֶה</h>, a w aramejskim zachował się w żeńskiej formie <h>דָּא</h>. Zresztą formy zaimka wskazującego na to, co dalsze, mają w porównaniu z formami zaimka bliższego <i>kaf</i>. Wyjątek stanowi tylko <h>אִנּוּן</h>: to samodzielny zaimek osobowy, który, jak w hebrajskim (por. <h>הָהֵמָּה</h>), użyty jest wskazująco.",
+   "s": 48
+  },
+  {
+   "t": "nagl",
+   "x": "26. Zaimek względny"
+  },
+  {
+   "t": "p",
+   "x": "Funkcję zaimka względnego pełni słowo wskazujące <h>דִּי</h>, które bardzo ogólnie wyraża, że to, co następuje bezpośrednio, pozostaje w odniesieniu do tego, co poprzedza. Zgodnie z tym ogólnym znaczeniem ta tzw. <i>nota relationis</i> nie zważa na rodzaj i liczbę, jest więc nieodmienna.",
+   "s": 48
+  },
+  {
+   "t": "nagl",
+   "x": "27. Zaimki pytające i nieokreślone"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Zaimki pytające to: <h>מָן</h> „kto? który, która?”; <h>מָה</h> (raz w Ezr 6,8 zapisane <h>מָא</h>) „co?”. Wzmocnione samodzielnym zaimkiem osobowym jest <h>מָן</h> w <h>מָן־הוּא</h> (Dan 3,15) i <h>מָן־אִנּוּן</h> (Ezr 5,4) = „kto? który?”. <h>כַּמָּה</h> znaczy „jak?”, <h>לְמָה</h> „po co?”.",
+   "s": 49
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Z zaimkiem pytającym zgadza się zaimek nieokreślony. Tak <h>מָה</h> występuje w Ezr 6,9 w znaczeniu „to, co”; zwykle jednak dochodzi do niego <h>דִּי</h> i powstają następujące zaimki nieokreślone: <h>מָן־דִּי</h> „ktokolwiek; każdy, który”; <h>מָה־דִּי</h> „to, co; cokolwiek”. Jeśli nie zapomni się o sensie pytania, to zrozumiałe jest również, że <h>לְמָה</h> i <h>לְמָא דִי</h> mogą znaczyć „by nie…, żeby przypadkiem nie”.",
+   "s": 49
+  },
+  {
+   "t": "uwaga",
+   "x": "Pisownia <h>מִן</h> wymagana przez masorę, którą należy rozumieć jako rodzaj pauzalnego wydłużenia akcentu, a więc opiera się na dobrej tradycji, nie występuje w najstarszych wydaniach.",
+   "s": 49
+  },
+  {
+   "t": "nagl",
+   "x": "28. Dodatek: zastępnik rodzajnika"
+  },
+  {
+   "t": "p",
+   "x": "Rodzajnik, który w hebrajskim i arabskim jest w gruncie rzeczy tylko zaimkiem wskazującym, w aramejskim <b>nie istnieje</b>. Ten brak zastępuje swoista aramejska forma rzeczownika, tzw. <b>forma wskazująca</b> albo <b>status emphaticus</b>. Zob. o tym w nauce o rzeczowniku, § 70b.",
+   "s": 49
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jak dzielą się zaimki osobowe?",
+   "opcje": [
+    "na samodzielne i przyrostkowe",
+    "na wskazujące i względne",
+    "na pytające i nieokreślone",
+    "na męskie i żeńskie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi III os. lp rodzaju męskiego (samodzielny zaimek)?",
+   "opcje": [
+    "<h>הוּא</h>",
+    "<h>הִיא</h>",
+    "<h>אֲנָה</h>",
+    "<h>אַנְתְּ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi III os. lp rodzaju żeńskiego?",
+   "opcje": [
+    "<h>הִיא</h>",
+    "<h>הוּא</h>",
+    "<h>אִנִּין</h>",
+    "<h>אֲנָה</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi I os. lp?",
+   "opcje": [
+    "<h>אֲנָה</h>",
+    "<h>אֲנַחְנָא</h>",
+    "<h>אַנְתּוּן</h>",
+    "<h>הוּא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi I os. lm?",
+   "opcje": [
+    "<h>אֲנַחְנָא</h>",
+    "<h>אֲנָה</h>",
+    "<h>אִנּוּן</h>",
+    "<h>אַנְתְּ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi II os. lm rodzaju męskiego?",
+   "opcje": [
+    "<h>אַנְתּוּן</h>",
+    "<h>אַנְתְּ</h>",
+    "<h>אִנּוּן</h>",
+    "<h>אֲנָה</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy w biblijnym aramejskim są poświadczone formy II os. rodzaju żeńskiego?",
+   "opcje": [
+    "nie",
+    "tak, w Danielu",
+    "tak, w Ezdraszu",
+    "tylko w liczbie mnogiej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Do czego służą samodzielne zaimki III os. lm rodzaju męskiego?",
+   "opcje": [
+    "do oznaczania podmiotu i dopełnienia",
+    "tylko do podmiotu",
+    "tylko do dopełnienia",
+    "tylko do wołacza"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które z form III os. lm rodzaju męskiego występuje tylko w Ezdraszu?",
+   "opcje": [
+    "<h>הִמּוֹ</h>",
+    "<h>הִמּוֹן</h>",
+    "<h>אִנּוּן</h>",
+    "<h>אִנִּין</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które z form III os. lm rodzaju męskiego występuje tylko w Danielu?",
+   "opcje": [
+    "<h>הִמּוֹן</h>",
+    "<h>הִמּוֹ</h>",
+    "<h>אִנּוּן</h>",
+    "<h>אֲנָה</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W jakim stosunku do rzeczownika stoją przyrostki zaimkowe?",
+   "opcje": [
+    "w stosunku dopełniacza",
+    "w stosunku biernika",
+    "w stosunku celownika",
+    "w stosunku mianownika"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "W jakim stosunku do czasownika stoją przyrostki zaimkowe?",
+   "opcje": [
+    "w stosunku biernika",
+    "w stosunku dopełniacza",
+    "w stosunku celownika",
+    "w stosunku narzędnika"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co wskazuje zaimek <h>דְּנָה</h>?",
+   "opcje": [
+    "to, co bliższe (m. lp)",
+    "to, co dalsze",
+    "pytanie",
+    "względność"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką funkcję pełni <h>דִּי</h>?",
+   "opcje": [
+    "zaimka względnego (nieodmienna nota relationis)",
+    "zaimka pytającego",
+    "zaimka osobowego",
+    "rodzajnika"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>מָן</h>?",
+   "opcje": [
+    "kto? który?",
+    "co?",
+    "jak?",
+    "po co?"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>מָה</h>?",
+   "opcje": [
+    "co?",
+    "kto?",
+    "jak?",
+    "gdzie?"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>כַּמָּה</h>?",
+   "opcje": [
+    "jak?",
+    "po co?",
+    "co?",
+    "kto?"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>לְמָה</h>?",
+   "opcje": [
+    "po co? dlaczego?",
+    "jak?",
+    "kto?",
+    "co?"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym aramejski zastępuje rodzajnik?",
+   "opcje": [
+    "formą wskazującą (status emphaticus)",
+    "przyrostkiem zaimkowym",
+    "partykułą <h>דִּי</h>",
+    "zaimkiem <h>הוּא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj zaimek do funkcji.",
+   "pary": [
+    [
+     "<h>הוּא</h>",
+     "III os. lp m."
+    ],
+    [
+     "<h>הִיא</h>",
+     "III os. lp ż."
+    ],
+    [
+     "<h>אֲנָה</h>",
+     "I os. lp"
+    ],
+    [
+     "<h>אַנְתּוּן</h>",
+     "II os. lm m."
+    ],
+    [
+     "<h>אֲנַחְנָא</h>",
+     "I os. lm"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę pytającą do znaczenia.",
+   "pary": [
+    [
+     "<h>מָן</h>",
+     "kto?"
+    ],
+    [
+     "<h>מָה</h>",
+     "co?"
+    ],
+    [
+     "<h>כַּמָּה</h>",
+     "jak?"
+    ],
+    [
+     "<h>לְמָה</h>",
+     "po co?"
+    ],
+    [
+     "<h>מָן־דִּי</h>",
+     "ktokolwiek"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jak nazywa się forma rzeczownika, która zastępuje w aramejskim rodzajnik? (po łacinie, dwa wyrazy)",
+   "odp": [
+    "status emphaticus",
+    "status emphaticus "
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<h>הוּא</h> / <h>הִיא</h>",
+   "on / ona"
+  ],
+  [
+   "<h>אֲנָה</h> / <h>אֲנַחְנָא</h>",
+   "ja / my"
+  ],
+  [
+   "<h>אַנְתּוּן</h>",
+   "wy (m.)"
+  ],
+  [
+   "<h>אִנּוּן</h>",
+   "oni (m.); także dopełnienie; wskazująco „tamci”"
+  ],
+  [
+   "<h>דִּי</h>",
+   "który, która, które (zaimek względny, nieodmienny)"
+  ],
+  [
+   "<h>מָן</h>",
+   "kto? który?"
+  ],
+  [
+   "<h>מָה</h>",
+   "co?"
+  ],
+  [
+   "<h>דְּנָה</h> / <h>דָּא</h>",
+   "ten / ta (bliższe)"
+  ],
+  [
+   "<h>אִלֵּין</h>",
+   "ci, te (bliższe, lm)"
+  ]
+ ]
+}

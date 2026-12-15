@@ -1,0 +1,220 @@
+{
+ "id": "G08",
+ "par": "§§ 134–136",
+ "tytul": "Zdania orzecznikowe, dopełnieniowe i okolicznikowe",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 134–136, s. 124–126",
+ "strony": [
+  144,
+  145,
+  146
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "134. Zdanie orzecznikowe"
+  },
+  {
+   "t": "p",
+   "x": "Zdanie z <h>דִּי</h> może być orzeczeniem zdania nominalnego, np. Dan 6,27: <h>מַלְכוּתֵהּ דִּי־לָא תִתְחַבַּל</h> „jego królestwo jest takie, że nie zostanie zniszczone”.",
+   "s": 144
+  },
+  {
+   "t": "nagl",
+   "x": "135. Zdanie dopełnieniowe"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Po czasownikach wiedzy i widzenia zdanie z <h>דִּי</h> wyraża treść wiedzy lub spostrzeżenia („że…”).",
+   "s": 144
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> <h>דִּי</h> może też wprowadzać mowę niezależną (<i>recitativum</i>), odpowiadając naszemu dwukropkowi albo cudzysłowowi.",
+   "s": 145
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Po czasownikach prośby, rozkazu i podobnych zdanie z <h>דִּי</h> wyraża cel: Dan 2,18: <h>דִּי לָא יְהוֹבְדוּן</h> „aby nie zginęli”.",
+   "s": 145
+  },
+  {
+   "t": "nagl",
+   "x": "136. Zdania okolicznikowe z <h>דִּי</h>"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Czasowe: <h>כְּדִי</h>, <h>מִן־דִּי</h>, <h>עַד־דִּי</h> „gdy; odkąd; aż”.",
+   "s": 145
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Miejsca: <h>אֲתַר דִּי</h> „miejsce, gdzie” (Ezr 6,3).",
+   "s": 145
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Przyczynowe: <h>מִן־דִּי</h>, <h>כָּל־קֳבֵל דִּי</h> „ponieważ” (Dan 2,8).",
+   "s": 146
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Celowe: <h>עַל־דִּבְרַת דִּי</h> „po to, aby” (Dan 2,30).",
+   "s": 146
+  },
+  {
+   "t": "p",
+   "x": "<b>e.</b> Sposobu: <h>דִּי־לָא שָׁלוּ</h> „aby bez zaniedbania” (Ezr 6,9); <h>דִּי־לָא בִידַיִן</h> „nie ręką (ludzką)” (Dan 2,34). Szczegóły i dalsze przykłady zob. skan.",
+   "s": 146
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>מַלְכוּתֵהּ דִּי־לָא תִתְחַבַּל</h> (Dan 6,27)?",
+   "opcje": [
+    "jego królestwo, które nie zostanie zniszczone",
+    "jego królestwo upadnie",
+    "król nie żyje",
+    "królestwo ziemi"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co wyraża zdanie z <h>דִּי</h> po czasownikach wiedzy i widzenia?",
+   "opcje": [
+    "treść wiedzy lub spostrzeżenia",
+    "cel",
+    "przyczynę",
+    "czas"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy recitativum <h>דִּי</h>?",
+   "opcje": [
+    "wprowadza mowę niezależną",
+    "wprowadza pytanie",
+    "znaczy „nie”",
+    "znaczy „i”"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>דִּי לָא יְהוֹבְדוּן</h> (Dan 2,18)?",
+   "opcje": [
+    "aby nie zginęli",
+    "ponieważ zginęli",
+    "gdy zginą",
+    "że zginęli"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>כְּדִי</h>?",
+   "opcje": [
+    "gdy",
+    "ponieważ",
+    "aby",
+    "jeśli"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>עַד־דִּי</h>?",
+   "opcje": [
+    "aż",
+    "ponieważ",
+    "po co",
+    "gdzie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>אֲתַר דִּי</h> (Ezr 6,3)?",
+   "opcje": [
+    "miejsce, gdzie",
+    "czas, gdy",
+    "przyczyna",
+    "cel"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>כָּל־קֳבֵל דִּי</h> (Dan 2,8)?",
+   "opcje": [
+    "ponieważ",
+    "aby",
+    "gdy",
+    "aż"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>עַל־דִּבְרַת דִּי</h> (Dan 2,30)?",
+   "opcje": [
+    "po to, aby",
+    "ponieważ",
+    "gdy",
+    "jeśli"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj spójnik do rodzaju zdania.",
+   "pary": [
+    [
+     "<h>כְּדִי</h>",
+     "czasowe"
+    ],
+    [
+     "<h>אֲתַר דִּי</h>",
+     "miejsca"
+    ],
+    [
+     "<h>כָּל־קֳבֵל דִּי</h>",
+     "przyczynowe"
+    ],
+    [
+     "<h>עַל־דִּבְרַת דִּי</h>",
+     "celowe"
+    ]
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "<h>כְּדִי</h>",
+   "gdy"
+  ],
+  [
+   "<h>עַד־דִּי</h>",
+   "aż"
+  ],
+  [
+   "<h>אֲתַר דִּי</h>",
+   "miejsce, gdzie"
+  ],
+  [
+   "<h>כָּל־קֳבֵל דִּי</h>",
+   "ponieważ"
+  ],
+  [
+   "<h>עַל־דִּבְרַת דִּי</h>",
+   "po to, aby"
+  ]
+ ]
+}

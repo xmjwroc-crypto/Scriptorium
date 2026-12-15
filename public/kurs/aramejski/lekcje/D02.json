@@ -1,0 +1,376 @@
+{
+ "id": "D02",
+ "par": "§§ 59–60",
+ "tytul": "Czasowniki פ״ו, פ״י i פ״א",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 59–60, s. 54–57",
+ "strony": [
+  74,
+  75,
+  76,
+  77
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "59. Czasowniki פ״ו i פ״י"
+  },
+  {
+   "t": "p",
+   "x": "Oba rodzaje tych czasowników są w podstawowej formie perfectum Pe'al jednakowe, ponieważ ו przeszło w י (§ 13a).",
+   "s": 74
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Z czasowników pierwotnie zaczynających się od י zachował się w aramejskim tylko jeden przykład: imperfectum Pe'al <h>יֵיטַב</h> od <h>יטב</h>, powstałe przez kontrakcję z <i>jajṭab</i>, <i>jaiṭab</i>.",
+   "s": 75
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Czasowniki pierwotnie zaczynające się od ו, a dziś od י (פ״ו), odbiegają od budowy czasowników mocnych w następujący sposób:",
+   "s": 75
+  },
+  {
+   "t": "p",
+   "x": "<b>1)</b> Stojące na końcu sylaby, czyli pozbawione samogłoski <i>waw</i> zlewa się w tematach Haph'el i Šaph'el z poprzedzającą samogłoską. Dzieje się to albo w pierwotnej postaci <i>waw</i>: <i>a</i> + ו daje <i>ō</i> (<h>וֹ</h>), np. w perfectum <h>הוֹתַב</h>, <h>הוֹדַע</h>; w imperfectum <h>יְהוֹדַע</h>; w bezokoliczniku <h>לְהוֹדָעָה</h>. W Hoph'al <i>u</i> + ו daje <i>ū</i> (<h>וּ</h>), np. <h>הוּסְפַת</h> (Dan 4,33).",
+   "s": 75
+  },
+  {
+   "t": "p",
+   "x": "<b>2)</b> Albo <i>waw</i> występuje w późniejszej postaci jako <i>jod</i>: <i>a</i> + י daje <i>ē</i> (<h>ֵי</h>). Tak w Haph'el perfectum <h>הֵיכֵל</h> i bezokolicznik <h>לְהֵיכָלָה</h>; w Šaph'el perfectum <h>שֵׁיזֵב</h> (od <h>יזב</h>), imperfectum <h>יְשֵׁיזִב</h>, imiesłów <h>מְשֵׁיזִב</h>.",
+   "s": 75
+  },
+  {
+   "t": "p",
+   "x": "<b>3)</b> W imperfectum Pe'al bezsamogłoskowe <i>waw</i> asymiluje się natomiast do następnej spółgłoski, która przez to ulega podwojeniu. Tak powstają formy takie jak <h>יִכַּל</h>, <h>תִּכַּל</h> (od <h>יכל</h> „móc”) i <h>יִתֵּב</h> (od <h>יתב</h> „siedzieć”).",
+   "s": 75
+  },
+  {
+   "t": "uwaga",
+   "x": "Uwaga 1. W czasowniku <h>ידע</h> asymilację równoważy wstawienie <i>nun</i>: <h>תִּנְדַּע</h>, <h>יִנְדְּעוּן</h>, <h>אֶנְדַּע</h>.",
+   "s": 75
+  },
+  {
+   "t": "uwaga",
+   "x": "Uwaga 2. Zapis <h>יוּכַל</h> (Dan 2,10) jest hebraizmem, a nie formą pierwotną; masoreci zostawili go bez zastrzeżeń, natomiast słusznie poprawili <h>תוּכַל</h> w Dan 5,16 (dwukrotnie) na <h>תִּכַּל</h>.",
+   "s": 75
+  },
+  {
+   "t": "p",
+   "x": "<b>4)</b> Stojące na początku wyrazu bez pełnej samogłoski ו (albo י) wypada całkowicie w imperativie Pe'al, por. <h>הַב</h> („daj”, od <h>יהב</h>) i <h>דַּע</h> („wiedz”, od <h>ידע</h>), podczas gdy w perfectum י zachowuje się bez zastrzeżeń.",
+   "s": 75
+  },
+  {
+   "t": "nagl",
+   "x": "60. Czasowniki פ״א"
+  },
+  {
+   "t": "p",
+   "x": "Spółgłoska א nie utrzymała się jako spółgłoska tam, gdzie miałaby być wymawiana bez własnej pełnej samogłoski po samogłosce.",
+   "s": 76
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Czasownik <h>אבד</h> („ginąć”) utworzył Haph'el i Hoph'al na wzór czasowników פ״ו (§ 59). Powstały formy: Haph'el imperfectum <h>יְהוֹבְדוּן</h>; bezokolicznik <h>לְהוֹבָדָה</h>; Hoph'al perfectum <h>הוֹבַד</h>.",
+   "s": 76
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Poza tym bezsamogłoskowe א zagęściło się w י. Wtedy częściowo zachował się dyftong <i>ai</i>, a częściowo przeszedł on przez kontrakcję w <i>ē</i> (często z zachowaniem zapisu etymologicznego z א, czyli <h>א</h> obok <h>י</h>).",
+   "s": 76
+  },
+  {
+   "t": "p",
+   "x": "Dyftong <i>ai</i> pozostał niezkontrahowany tylko w formach Haph'el od <h>אתא</h> (także <h>אתה</h>): perfectum plur. <h>הֵיתִיו</h>, bezokolicznik <h>לְהֵיתָיָה</h>.",
+   "s": 76
+  },
+  {
+   "t": "p",
+   "x": "W pozostałych przypadkach powstało <i>ē</i>:",
+   "s": 76
+  },
+  {
+   "t": "lista",
+   "x": [
+    "a) w imperfectum Pe'al czasowników <h>אבד</h> („ginąć”), <h>אזא</h> („rozpalać”), <h>אכל</h> („jeść”), <h>אמר</h> („mówić”) i <h>אתא</h> („przyjść”), np. <h>תֵּאמַר</h>, <h>תֵּאמְרוּן</h>, <h>יֵאמַר</h>, <h>נֵאמַר</h>;",
+    "bezokolicznik: <h>לְמֵאמַר</h> (z א), także zapisywany bez א: <h>לְמֵמַר</h>, oraz <h>לְמֵתֵא</h>.",
+    "b) w Haph'el od <h>אמן</h> („być pewnym”): perfectum <h>הֵימֵן</h>, imiesłów bierny <h>מְהֵימַן</h>;",
+    "c) w osobliwych formach biernych Haph'el od <h>אתא</h>: 3 lp ż. <h>הֵיתִית</h> i 3 lm <h>הֵיתִיו</h>. Bierny charakter tych form zależy prawdopodobnie od patach pod ה."
+   ],
+   "s": 77
+  },
+  {
+   "t": "p",
+   "x": "Co do imperativu <h>אֲזֵל</h> od <h>אזל</h> („iść”) zob. § 23.",
+   "s": 77
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Dlaczego perfectum Pe'al czasowników פ״ו i פ״י wygląda jednakowo?",
+   "opcje": [
+    "bo ו przeszło w י",
+    "bo י przeszło w ו",
+    "bo oba tracą pierwszą rdzenną",
+    "bo oba mają gardłową"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Ile pierwotnych פ״י zachowało się w aramejskim (wg Martiego)?",
+   "opcje": [
+    "tylko jeden przykład: <h>יֵיטַב</h>",
+    "około dziesięciu",
+    "żaden",
+    "wszystkie"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co powstaje z a + ו w Haph'el i Šaph'el?",
+   "opcje": [
+    "ō",
+    "ū",
+    "ē",
+    "ā"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co powstaje z u + ו w Hoph'al?",
+   "opcje": [
+    "ū",
+    "ō",
+    "ē",
+    "ī"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co powstaje z a + י w Haph'el i Šaph'el?",
+   "opcje": [
+    "ē",
+    "ō",
+    "ū",
+    "ī"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Która forma jest perfectum Haph'el od <h>ידע</h>?",
+   "opcje": [
+    "<h>הוֹדַע</h>",
+    "<h>יִנְדַּע</h>",
+    "<h>דַּע</h>",
+    "<h>הוּסְפַת</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Która forma jest bezokolicznikiem Haph'el od <h>ידע</h>?",
+   "opcje": [
+    "<h>לְהוֹדָעָה</h>",
+    "<h>לְהֵיכָלָה</h>",
+    "<h>לְמִנְדַּע</h>",
+    "<h>לְמֵאמַר</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Która forma jest perfectum Hoph'al od <h>יסף</h> (Dan 4,33)?",
+   "opcje": [
+    "<h>הוּסְפַת</h>",
+    "<h>הוֹתַב</h>",
+    "<h>הֵיכֵל</h>",
+    "<h>שֵׁיזֵב</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Która forma jest perfectum Šaph'el od <h>יזב</h>?",
+   "opcje": [
+    "<h>שֵׁיזֵב</h>",
+    "<h>הֵיכֵל</h>",
+    "<h>הוֹתַב</h>",
+    "<h>הוּסְפַת</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z waw w imperfectum Pe'al פ״ו (np. <h>יִכַּל</h>)?",
+   "opcje": [
+    "asymiluje się i podwaja następną spółgłoskę",
+    "wypada bez śladu",
+    "zostaje jako י",
+    "zostaje jako ו"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak wygląda imperfectum czasownika <h>ידע</h> (wstawione nun)?",
+   "opcje": [
+    "<h>תִּנְדַּע</h>",
+    "<h>תִּדַּע</h>",
+    "<h>תֵּדַע</h>",
+    "<h>תִּידַע</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z początkowym ו/י w imperativie Pe'al פ״ו?",
+   "opcje": [
+    "wypada całkowicie",
+    "zostaje bez zmian",
+    "zmienia się w א",
+    "podwaja się"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Która forma jest imperativem od <h>יהב</h>?",
+   "opcje": [
+    "<h>הַב</h>",
+    "<h>יְהַב</h>",
+    "<h>הָבָה</h>",
+    "<h>הִיבַב</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co mówi Marti o zapisie <h>יוּכַל</h> (Dan 2,10)?",
+   "opcje": [
+    "to hebraizm, nie forma pierwotna",
+    "to forma pierwotna",
+    "to błąd kopisty bez znaczenia",
+    "to forma aramejska Haph'el"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Na wzór jakich czasowników zbudowany jest Haph'el od <h>אבד</h>?",
+   "opcje": [
+    "na wzór פ״ו",
+    "na wzór ע״ע",
+    "na wzór פ״נ",
+    "na wzór ל״ה"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Gdzie zachował się dyftong ai niezkontrahowany w czasownikach פ״א?",
+   "opcje": [
+    "w Haph'el od <h>אתא</h>",
+    "w Pe'al od <h>אמר</h>",
+    "w Pa''il od <h>אכל</h>",
+    "w Hithpe'el od <h>אבד</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi imperfectum Pe'al od <h>אמר</h> dla 1 lm?",
+   "opcje": [
+    "<h>נֵאמַר</h>",
+    "<h>נִאמַר</h>",
+    "<h>נָמַר</h>",
+    "<h>נֵמַר</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi bezokolicznik Pe'al od <h>אמר</h> (z א)?",
+   "opcje": [
+    "<h>לְמֵאמַר</h>",
+    "<h>לְהוֹבָדָה</h>",
+    "<h>לְהֵיתָיָה</h>",
+    "<h>לְהֵיכָלָה</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do opisu.",
+   "pary": [
+    [
+     "<h>יֵיטַב</h>",
+     "jedyny ślad czasowników פ״י"
+    ],
+    [
+     "<h>הוּסְפַת</h>",
+     "Hoph'al, u + ו → ū"
+    ],
+    [
+     "<h>יִכַּל</h>",
+     "imperfectum Pe'al, asymilacja waw"
+    ],
+    [
+     "<h>הוֹבַד</h>",
+     "Hoph'al od אבד"
+    ],
+    [
+     "<h>מְהֵימַן</h>",
+     "imiesłów bierny Haph'el od אמן"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jak nazywa się zjawisko, w którym ו przed spółgłoską w imperfectum Pe'al upodabnia się do niej? (jeden wyraz po polsku: „asy…”)",
+   "odp": [
+    "asymilacja",
+    "asymilacji"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "פ״ו Haph'el/Šaph'el",
+   "a + ו → ō (<h>הוֹדַע</h>), albo a + י → ē (<h>הֵיכֵל</h>, <h>שֵׁיזֵב</h>)"
+  ],
+  [
+   "פ״ו Hoph'al",
+   "u + ו → ū: <h>הוּסְפַת</h>"
+  ],
+  [
+   "פ״ו imperfectum Pe'al",
+   "asymilacja waw: <h>יִכַּל</h>, <h>יִתֵּב</h>"
+  ],
+  [
+   "פ״ו imperativ Pe'al",
+   "początkowe ו/י wypada: <h>הַב</h>, <h>דַּע</h>"
+  ],
+  [
+   "פ״י w aramejskim",
+   "tylko <h>יֵיטַב</h>"
+  ],
+  [
+   "פ״א",
+   "א zagęszcza się w י: dyftong ai lub ē (<h>תֵּאמַר</h>)"
+  ],
+  [
+   "אבד Haph'el/Hoph'al",
+   "jak פ״ו: <h>יְהוֹבְדוּן</h>, <h>הוֹבַד</h>"
+  ]
+ ]
+}

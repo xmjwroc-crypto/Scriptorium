@@ -1,0 +1,346 @@
+{
+ "id": "E01",
+ "par": "§§ 67–70",
+ "tytul": "Rzeczownik: rodzaj, liczba i trzy stany",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 67–70, s. 72–74",
+ "strony": [
+  92,
+  93,
+  94
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "Rozdział III. Rzeczownik (§§ 67–88)"
+  },
+  {
+   "t": "nagl",
+   "x": "67. Uwagi wstępne"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Do rzeczowników (<i>nomina</i>) w szerszym sensie należą także liczebniki (§§ 89–91) i zaimki (§§ 24–28). Tutaj, jak zwykle, do rzeczowników zalicza się tylko rzeczowniki samodzielne i przymiotniki, czyli <i>nomina</i> w ścisłym sensie.",
+   "s": 92
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Pod względem pochodzenia rozróżnia się rzeczowniki <b>pierwotne</b>, których nie da się sprowadzić do czasownika ani do innego rzeczownika, oraz <b>pochodne</b>, zwane <i>deverbalia</i> albo <i>denominativa</i>, zależnie od tego, czy wywodzą się od czasownika, czy od rzeczownika. Wreszcie trzeba odróżnić <b>zapożyczenia</b>, które aramejski przejął z obcych języków (asyryjskiego, perskiego i greckiego).",
+   "s": 92
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Pod względem formy rozróżnia się twory rzeczownikowe od najkrótszych pierwiastków, następnie od trójspółgłoskowych tematów bez zewnętrznego powiększenia, i wreszcie takie, które wykazują powiększenie — czy to przez to, że temat ma więcej niż trzy rdzenne, czy przez to, że formę powiększono o przedrostki lub przyrostki. O tworach rzeczownikowych zob. §§ 77–88.",
+   "s": 92
+  },
+  {
+   "t": "nagl",
+   "x": "A. Fleksja rzeczowników"
+  },
+  {
+   "t": "nagl",
+   "x": "68. Rodzaje rzeczownika"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Aramejski rozróżnia rodzaj męski i żeński. Także niektóre rzeczowniki rodzaju żeńskiego nie mają, jak męskie, żadnego zewnętrznego oznaczenia rodzaju, np. <h>יַד</h> „ręka” i <h>עַיִן</h> „oko”.",
+   "s": 92
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Zwykle jednak rodzaj żeński oznacza się końcówką <h>־ָא</h> albo <h>־ָה</h>, która powstała przez odrzucenie właściwego znaku żeńskiego <h>ת</h> z <h>־ָת</h> (<i>-at</i>), podobnie jak tworzenie rodzaju żeńskiego na <h>־וּ</h> i <h>־ִי</h> z <h>־וּת</h> i <h>־ִית</h>. Zapis z א albo ה oznacza tylko różnicę ortograficzną.",
+   "s": 93
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Za zbiorowe (<i>kollektiva</i>) należy uważać <h>יְהוּד</h> (utworzone wstecznie od <h>יְהוּדִי</h>), <h>מָדַי</h> i <h>פָּרַס</h> — „Żydzi, Medowie i Persowie”.",
+   "s": 93
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> Od <h>מִלִּין</h> („słowa”) powstaje żeński liczby pojedynczej <h>מִלָּה</h>, <i>nomen unitatis</i> („słowo”).",
+   "s": 94
+  },
+  {
+   "t": "nagl",
+   "x": "69. Liczby rzeczownika"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Fleksja rzeczowników zna liczbę pojedynczą, podwójną i mnogą, ale liczba podwójna jest reprezentowana bardzo skąpo. Ma trzy różne końcówki:",
+   "s": 93
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. na <i>ēn</i> — liczby podwójne liczebników „dwa”: <h>תְּרֵי</h> (konstrukt m.) i <h>תַּרְתֵּין</h> (ż.);",
+    "2. na <i>ajin</i> (<h>־ַיִן</h>) — liczby podwójne: <h>מָאתַיִן</h> „dwieście”, <h>יְדַיִן</h> „ręce”, <h>קַרְנַיִן</h> „rogi”, <h>רַגְלַיִן</h> „stopy”, <h>שִׁנַּיִן</h> „zęby w dwóch rzędach”;",
+    "3. na <i>īn</i> (<h>־ִין</h>) w następujących formach, które trudno rozumieć inaczej niż jako liczby podwójne: <h>עַיְנִין</h> „oczy” (Dan 7,8), <h>עִדָּנִין</h> „dwa czasy” (Dan 7,25), <h>פַּרְסִין</h> „dwie połówki miny” (Dan 5,25)."
+   ],
+   "s": 93
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Końcówką liczby mnogiej jest <b><h>־ִין</h></b> (<i>īn</i>) dla wyrazów, które w liczbie pojedynczej nie mają oznaczenia rodzaju, czyli głównie dla rodzaju męskiego; <h>־ִין</h> może jednak łączyć się także z rzeczownikami żeńskimi, por. <h>רוּחֵי</h> (pl. konstrukt od <h>רוּחַ</h> „wiatr”).",
+   "s": 93
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Końcówką liczby mnogiej rodzaju żeńskiego jest natomiast <b><h>־ָן</h></b> (<i>ān</i>), występująca zwykle tam, gdzie liczba pojedyncza ma zewnętrzne oznaczenie rodzaju żeńskiego przez końcówkę <i>ā</i>. Także tu praktyka językowa nie jest konsekwentna: końcówki żeńskie przyjmują też liczby mnogie wyrazów rodzaju męskiego, np. od <h>אַב</h> „ojciec”.",
+   "s": 94
+  },
+  {
+   "t": "nagl",
+   "x": "70. Trzy stany rzeczownika"
+  },
+  {
+   "t": "p",
+   "x": "Rzeczowniki mają dla rodzaju męskiego i żeńskiego, zarówno w liczbie pojedynczej, jak i mnogiej, po trzy różne formy, tzw. <b>stany</b>:",
+   "s": 94
+  },
+  {
+   "t": "lista",
+   "x": [
+    "<b>a.</b> <i>status absolutus</i> — forma nieokreślona, czyli forma główna, którą rzeczownik ma, gdy stoi sam, bez bliższego określenia przez zaimek wskazujący, przyrostek zaimkowy albo następujący rzeczownik;",
+    "<b>b.</b> <i>status emphaticus</i> — forma określona, czyli forma wskazująca, służąca do oznaczenia określonego nosiciela nazwy;",
+    "<b>c.</b> <i>status constructus</i> — forma łączona, czyli forma, jaką przyjmuje rzeczownik, który jest określany przez bezpośrednio następujący rzeczownik."
+   ],
+   "s": 94
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Jak nazywa się rzeczownik, którego nie da się sprowadzić do czasownika ani innego rzeczownika?",
+   "opcje": [
+    "pierwotny (primitivum)",
+    "pochodny od czasownika (deverbale)",
+    "zapożyczenie",
+    "zbiorowy"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Z jakich języków pochodzą zapożyczenia w aramejskim biblijnym (wg Martiego)?",
+   "opcje": [
+    "z asyryjskiego, perskiego i greckiego",
+    "tylko z łaciny",
+    "z arabskiego",
+    "z egipskiego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak oznacza się zwykle rodzaj żeński rzeczownika?",
+   "opcje": [
+    "końcówką -ā (א lub ה), powstałą z -at",
+    "przedrostkiem מ",
+    "podwojeniem",
+    "końcówką -īn"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Które rzeczowniki żeńskie nie mają zewnętrznego oznaczenia rodzaju?",
+   "opcje": [
+    "<h>יַד</h> i <h>עַיִן</h>",
+    "<h>מִלָּה</h>",
+    "<h>מַלְכָּא</h>",
+    "<h>חֵיוָא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest <h>מִלָּה</h> wobec <h>מִלִּין</h>?",
+   "opcje": [
+    "nomen unitatis (pojedyncze słowo)",
+    "dualis",
+    "status constructus",
+    "imiesłowem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Ile liczb rozróżnia fleksja rzeczownika?",
+   "opcje": [
+    "trzy: pojedynczą, podwójną i mnogą",
+    "dwie",
+    "cztery",
+    "jedną"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest końcówka liczby mnogiej rodzaju męskiego?",
+   "opcje": [
+    "<h>־ִין</h>",
+    "<h>־ָן</h>",
+    "<h>־ֵי</h>",
+    "<h>־ָה</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest końcówka liczby mnogiej rodzaju żeńskiego (stan absolutny)?",
+   "opcje": [
+    "<h>־ָן</h>",
+    "<h>־ִין</h>",
+    "<h>־ַיִן</h>",
+    "<h>־ֵי</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Która forma jest liczbą podwójną?",
+   "opcje": [
+    "<h>יְדַיִן</h> (ręce)",
+    "<h>מִלִּין</h>",
+    "<h>מַלְכִין</h>",
+    "<h>יוֹמִין</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>מָאתַיִן</h>?",
+   "opcje": [
+    "dwieście",
+    "dwadzieścia",
+    "dwa",
+    "sto"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>פַּרְסִין</h> (Dan 5,25)?",
+   "opcje": [
+    "dwie połówki miny",
+    "Persowie",
+    "trzy miny",
+    "pół miny"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który stan to forma główna, nieokreślona?",
+   "opcje": [
+    "status absolutus",
+    "status emphaticus",
+    "status constructus",
+    "status pluralis"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który stan służy do oznaczenia określonego nosiciela nazwy?",
+   "opcje": [
+    "status emphaticus",
+    "status absolutus",
+    "status constructus",
+    "status dualis"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który stan przyjmuje rzeczownik określany przez następny rzeczownik?",
+   "opcje": [
+    "status constructus",
+    "status absolutus",
+    "status emphaticus",
+    "żaden"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co oznacza <h>תְּרֵי</h>?",
+   "opcje": [
+    "dwa (konstrukt m.)",
+    "trzy",
+    "dwie (ż.)",
+    "drugi"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do opisu.",
+   "pary": [
+    [
+     "<h>יְדַיִן</h>",
+     "liczba podwójna na -ajin"
+    ],
+    [
+     "<h>תַּרְתֵּין</h>",
+     "liczebnik „dwie” (ż.)"
+    ],
+    [
+     "<h>עִדָּנִין</h>",
+     "dwa czasy (Dan 7,25)"
+    ],
+    [
+     "<h>מִלָּה</h>",
+     "nomen unitatis"
+    ],
+    [
+     "<h>מָדַי</h>",
+     "kolektyw: Medowie"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Ile jest stanów rzeczownika? (cyfrą)",
+   "odp": [
+    "3",
+    "trzy"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "rodzaj żeński",
+   "końcówka -ā (א/ה) z -at; niektóre bez oznaczenia: <h>יַד</h>, <h>עַיִן</h>"
+  ],
+  [
+   "liczba podwójna",
+   "-ēn, -ajin, -īn: <h>תַּרְתֵּין</h>, <h>יְדַיִן</h>, <h>עַיְנִין</h>"
+  ],
+  [
+   "liczba mnoga m.",
+   "<h>־ִין</h>"
+  ],
+  [
+   "liczba mnoga ż.",
+   "<h>־ָן</h>"
+  ],
+  [
+   "status absolutus",
+   "forma nieokreślona"
+  ],
+  [
+   "status emphaticus",
+   "forma określona (-ā)"
+  ],
+  [
+   "status constructus",
+   "forma przed następnym rzeczownikiem"
+  ]
+ ]
+}

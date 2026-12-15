@@ -1,0 +1,453 @@
+{
+ "id": "C04",
+ "par": "§§ 50–54",
+ "tytul": "Czasownik z przyrostkami zaimkowymi",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 50–54, s. 48–51",
+ "strony": [
+  68,
+  69,
+  70,
+  71
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "50. Czasownik z przyrostkami zaimkowymi"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Przyrostki zaimkowe (§ 24b i Tablica paradygmatów IX) mogą dołączać się do form czasownikowych zakończonych samogłoską bez żadnej zmiany, podczas gdy przy łączeniu z formami zakończonymi spółgłoską ulegają zmianom (Tablica X). Ale także same formy czasownikowe nie są wszędzie zwykłymi formami: częściowo zachowały się starsze formy, bo chroniły je dodane przyrostki, a z drugiej strony nowe stosunki akcentowe wywołały przekształcenie formy.",
+   "s": 68
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Formy przyrostków dołączających się do form czasownikowych zakończonych spółgłoską powstały przez to, że rzeczywisty przyrostek wszedł w połączenie z pierwotnym wygłosem <i>a</i> form, które są dziś bez samogłoski. Są to:",
+   "s": 68
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Przyrostek",
+    "Powstanie"
+   ],
+   "w": [
+    [
+     "III os. lp m. (<h>־ַהּ</h>)",
+     "<i>hi</i> + <i>a</i> daje <i>ahi</i>, stąd (prawdopodobnie przez odrzucenie <i>i</i>) <i>ah</i>"
+    ],
+    [
+     "III os. lp ż. (<h>־ַהּ</h>)",
+     "pierwotne <i>ha</i> z <i>a</i> daje <i>ah[a]</i>"
+    ],
+    [
+     "II os. lp m. (<h>־ַךְ</h>)",
+     "pierwotne <i>ka</i> z <i>a</i> daje <i>ak[a]</i>"
+    ],
+    [
+     "I os. lp (<h>־ַנִי</h>)",
+     "powstało z <i>nī</i> + <i>a</i>"
+    ],
+    [
+     "I os. lm (<h>־ַנָא</h>)",
+     "powstało z <i>nā</i> + <i>a</i>"
+    ]
+   ],
+   "opis": "Przyrostki przy formach zakończonych spółgłoską (§ 50b).",
+   "s": 68
+  },
+  {
+   "t": "uwaga",
+   "x": "1. Taką postać mają przyrostki oczywiście także tam, gdzie dołączają się do form czasownikowych, które już same z siebie kończą się na <i>a</i>. Jednorazową zmianę patachu w segol, która nastąpiła w tym przypadku, należy prawdopodobnie ocenić jako hebraizm, por. <h>הוֹדַעְתַּנָא</h> („dałeś nam poznać”) Dan 2,23.",
+   "s": 69
+  },
+  {
+   "t": "uwaga",
+   "x": "2. Są dwa przypadki, w których łączące <i>a</i> się ulatnia: 1) w imperatywie Haph'el czasownika <h>עלל</h> z przyrostkiem <h>נִי</h> Dan 2,24: <h>הַעֲלֵנִי</h> („wprowadź mnie”) oraz 2) w energicznych formach imperfectum z przyrostkiem 2. os. lm m. <h>כוֹן</h>: <h>יְשֵׁיזִבְנְכוֹן</h> Dan 3,15 („wybawi was na pewno”) i <h>יִשְׁאֲלֶנְכוֹן</h> Ezr 7,21 („poprosi was”).",
+   "s": 69
+  },
+  {
+   "t": "nagl",
+   "x": "51. Perfectum z przyrostkami zaimkowymi"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Zmiany form czasownikowych przy dodaniu przyrostków są następujące. W perfectum 3. os. zarówno lm, jak i lp traci samogłoskę drugiej rdzennej; w liczbie pojedynczej odzyskuje za to słyszalność pierwotny patach pierwszej rdzennej. Tak 3. os. lp przed przyrostkiem brzmi <h>כְּתַב</h>- w <i>Pe'al</i>, <h>הַכְתֵּב</h>- w <i>Haph'el</i>, <h>שַׁכְלֵל</h>- w <i>Šaph'el</i>, a 3. os. lm m. <h>כַּתְּבוּ</h>- w <i>Pa''il</i> i <h>הַכְתִּבוּ</h>- w <i>Haph'el</i>.",
+   "s": 69
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> W 1. os. lp według jedynego przykładu <h>בְּנִיתַהּ</h> (Dan 4,27) = „zbudowałem ją” przywrócona jest pierwotniejsza forma z dyftongiem. Należy przypuszczać, że przy czasowniku mocnym forma brzmiała <i>kĕthabht-</i>. Por. Dalman, <i>op. cit.</i>, s. 305.",
+   "s": 69
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> Formy perfectum z przyrostkami są więc następujące (przykłady z Dan i Ezr, w skrócie): 3. os. m. lp z przyrostkiem 3. os. m. lp — <h>שַׁכְלְלֵהּ</h>, <h>הַשְׁלְטֵהּ</h>, <h>סְתַרֵהּ</h>; 2. os. m. lp z przyrostkiem 1. os. lm — <h>הוֹדַעְתַּנָא</h> (por. jednak § 50b, uwaga 1); 1. os. lp z przyrostkiem 3. os. ż. — <h>בְּנִיתַהּ</h>; 3. os. m. lm z przyrostkiem 1. os. lp w <i>Pa''il</i> — <h>חַבְּלוּנִי</h>, z przyrostkiem 3. os. lp w <i>Haph'el</i> — <h>הַקְרִבוּהִי</h>.",
+   "s": 70
+  },
+  {
+   "t": "nagl",
+   "x": "52. Imperfectum z przyrostkami zaimkowymi"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> W imperfectum zachowały się w dwóch przykładach formy jussivu, które obie, połączone z <h>אַל</h>, wyrażają prośbę: w Dan 4,16 stoi 3. os. lp, a w Dan 5,10 3. os. lm m. <i>Pa''il</i> z przyrostkiem 2. os. lp m. Obie formy uległy zmianom: w pierwszej <h>יְבַהֲלֻךְ</h> samogłoska drugiej rdzennej naturalnie ulotniła się w zabarwioną szewę, a w drugiej <h>יְבַהֲלוּךְ</h> przed przyrostkiem rzeczywiście zniknęło <i>nun</i> zwykłego imperfectum, ponieważ jussiv nie zna tego <i>nun</i> (zob. § 32b).",
+   "s": 70
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Poza tym przed przyrostkami wszędzie występuje starsze <i>imperfectum energicum</i> (§ 32b), które zachowało się już tylko w tym połączeniu. Ulatnia ono wszędzie samogłoskę drugiej rdzennej także tam, gdzie zachowuje ją zwykłe imperfectum, i dołącza końcówkę <i>inna</i>, resp. w 3. os. lm <i>unna</i>, do tematu czasownika. Przyrostki zatem łączą się z imperfectum energicznym przez <i>a</i>, przyjmują omówione w § 50b połączenia i przybierają tam wymienione formy, jak pokazują następujące przykłady: 3. os. m. lp z przyrostkiem 3. os. ż. lp — <h>יִתְּנִנַּהּ</h> (Dan 4,14); 2. os. m. lp — <h>יְשֵׁיזְבִנָּךְ</h>.",
+   "s": 70
+  },
+  {
+   "t": "nagl",
+   "x": "53. Imperativ z przyrostkami"
+  },
+  {
+   "t": "p",
+   "x": "Imperativ czasownika mocnego także ulatnia samogłoskę drugiej rdzennej, jak dowodzi jedyna występująca forma: <h>חַבְּלוּהִי</h> (Dan 4,20), imperativ <i>Pa''il</i> z przyrostkiem 3. os. m. lp. Dalsze przykłady imperatywu i imperfectum z przyrostkami zob. na skanie, s. 50–51.",
+   "s": 71
+  },
+  {
+   "t": "nagl",
+   "x": "54. Bezokolicznik z przyrostkami"
+  },
+  {
+   "t": "p",
+   "x": "Co do przyrostków przy bezokoliczniku, który także i tu zachowuje swoją siłę czasownikową przez to, że może przyjąć przyrostek zaimkowy 1. os. lp w tej samej postaci, w jakiej dołącza się do czasownika, należy zauważyć tylko:",
+   "s": 71
+  },
+  {
+   "t": "lista",
+   "x": [
+    "1. Bezokolicznik <i>Pe'al</i> traci samogłoskę drugiej rdzennej <i>a</i>. Tak np. z <h>מִקְרַב</h> z przyrostkiem 3. os. m. lp powstaje <h>מִקְרְבֵהּ</h>, podobnie z <h>מְזָא</h> (powstałego z <i>mĕzaj</i>) z tym samym przyrostkiem <h>מְזֵהּ</h>.",
+    "2. Pozostałe bezokoliczniki przy łączeniu z przyrostkami mają zamiast końcówki <h>־ָה</h> końcówkę <h>־וּת</h>. Tak powstają formy takie jak <h>הוֹדָעוּתָנִי</h>, <h>שֵׁיזָבוּתָךְ</h>, <h>הַצָּלוּתֵהּ</h>."
+   ],
+   "s": 71
+  },
+  {
+   "t": "p",
+   "x": "O łączeniu imiesłowów z przyrostkami zob. w nauce o rzeczowniku § 75.",
+   "s": 71
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z przyrostkiem zaimkowym przy formach czasownikowych zakończonych samogłoską?",
+   "opcje": [
+    "dołącza się bez zmiany",
+    "zmienia się w ־ַ",
+    "wypada",
+    "podwaja się"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z przyrostkami przy formach zakończonych spółgłoską?",
+   "opcje": [
+    "ulegają zmianom",
+    "zostają bez zmian",
+    "wypadają",
+    "zmieniają się w przyimki"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Skąd pochodzi łącząca samogłoska a przed przyrostkami przy formach zakończonych spółgłoską?",
+   "opcje": [
+    "z pierwotnego wygłosu a form bez samogłoski",
+    "z przyrostka",
+    "z akcentu",
+    "z hebrajskiego"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak powstał przyrostek II os. lp m. przy formach zakończonych spółgłoską?",
+   "opcje": [
+    "ka + a → ak[a]",
+    "ha + a → ah",
+    "nī + a",
+    "nā + a"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Z czego powstał przyrostek I os. lp przy formach zakończonych spółgłoską?",
+   "opcje": [
+    "nī + a",
+    "ka + a",
+    "hi + a",
+    "nā + a"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Z czego powstał przyrostek I os. lm przy formach zakończonych spółgłoską?",
+   "opcje": [
+    "nā + a",
+    "nī + a",
+    "ka + a",
+    "ha + a"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z 3. os. perfectum przed przyrostkiem?",
+   "opcje": [
+    "traci samogłoskę drugiej rdzennej (a pierwszej wraca)",
+    "zostaje bez zmian",
+    "wydłuża się",
+    "podwaja się"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi 3. os. lp Pe'al przed przyrostkiem?",
+   "opcje": [
+    "<h>כְּתַב</h>-",
+    "<h>הַכְתֵּב</h>-",
+    "<h>שַׁכְלֵל</h>-",
+    "<h>כַּתְּבוּ</h>-"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaki jest jedyny przykład 1. os. lp perfectum z przyrostkiem?",
+   "opcje": [
+    "<h>בְּנִיתַהּ</h> (Dan 4,27)",
+    "<h>הוֹדַעְתַּנָא</h>",
+    "<h>חַבְּלוּנִי</h>",
+    "<h>הַקְרִבוּהִי</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>הוֹדַעְתַּנָא</h> (Dan 2,23)?",
+   "opcje": [
+    "dałeś nam poznać",
+    "zbudowałem ją",
+    "wprowadź mnie",
+    "wybawi was"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>הַעֲלֵנִי</h> (Dan 2,24)?",
+   "opcje": [
+    "wprowadź mnie",
+    "dałeś nam poznać",
+    "wybawi was",
+    "zbudowałem ją"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co znaczy <h>בְּנִיתַהּ</h> (Dan 4,27)?",
+   "opcje": [
+    "zbudowałem ją",
+    "wprowadź mnie",
+    "wybawi was",
+    "dałeś nam poznać"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym jest forma <h>יְבַהֲלוּךְ</h> (Dan 5,10)?",
+   "opcje": [
+    "jussiv po <h>אַל</h> bez nun",
+    "perfectum",
+    "imperativ",
+    "imiesłów"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką formę imperfectum zachowały przyrostki?",
+   "opcje": [
+    "imperfectum energicum",
+    "jussiv",
+    "imperativ",
+    "perfectum"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką końcówkę dołącza imperfectum energicum do tematu przed przyrostkiem?",
+   "opcje": [
+    "inna (3. os. lm unna)",
+    "-ūn",
+    "-ān",
+    "-at"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi przyrostek 2. os. lm m. w <h>יְשֵׁיזְבִנְכוֹן</h> (Dan 3,15)?",
+   "opcje": [
+    "<h>כוֹן</h>",
+    "<h>הוֹן</h>",
+    "<h>נִי</h>",
+    "<h>נָא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z drugą samogłoską rdzenną imperativu przed przyrostkiem?",
+   "opcje": [
+    "ulatnia się",
+    "wydłuża się",
+    "wypada razem z rdzenną",
+    "zostaje bez zmian"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaka jest jedyna forma imperativu mocnego z przyrostkiem?",
+   "opcje": [
+    "<h>חַבְּלוּהִי</h> (Dan 4,20)",
+    "<h>הַעֲלֵנִי</h>",
+    "<h>כְּתֻב</h>",
+    "<h>הַכְתָּבָה</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dzieje się z bezokolicznikiem Pe'al przed przyrostkiem?",
+   "opcje": [
+    "traci samogłoskę drugiej rdzennej (np. <h>מִקְרְבֵהּ</h>)",
+    "wydłuża ā",
+    "przybiera końcówkę ־וּת",
+    "zostaje bez zmian"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką końcówkę mają pozostałe bezokoliczniki przy przyrostkach?",
+   "opcje": [
+    "<h>־וּת</h>",
+    "<h>־ָה</h>",
+    "<h>־ִין</h>",
+    "<h>־ַהּ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do tłumaczenia.",
+   "pary": [
+    [
+     "<h>בְּנִיתַהּ</h>",
+     "zbudowałem ją"
+    ],
+    [
+     "<h>הוֹדַעְתַּנָא</h>",
+     "dałeś nam poznać"
+    ],
+    [
+     "<h>הַעֲלֵנִי</h>",
+     "wprowadź mnie"
+    ],
+    [
+     "<h>חַבְּלוּהִי</h>",
+     "zniszcz go (Dan 4,20)"
+    ],
+    [
+     "<h>יְשֵׁיזְבִנְכוֹן</h>",
+     "wybawi was na pewno"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj przyrostek do osoby.",
+   "pary": [
+    [
+     "<h>־ַהּ</h>",
+     "III os. lp (ah)"
+    ],
+    [
+     "<h>־ַךְ</h>",
+     "II os. lp m. (ak)"
+    ],
+    [
+     "<h>־ַנִי</h>",
+     "I os. lp"
+    ],
+    [
+     "<h>־ַנָא</h>",
+     "I os. lm"
+    ],
+    [
+     "<h>־כוֹן</h>",
+     "II os. lm m."
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jak nazywa się starsza forma imperfectum, która zachowała się przed przyrostkami? (po łacinie: imperfectum …)",
+   "odp": [
+    "imperfectum energicum",
+    "energicum",
+    "energiczne",
+    "imperfectum energiczne",
+    "energiczne imperfectum"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "przyrostek zaimkowy przy czasowniku",
+   "samogłoska + przyrostek: przy formach zakończonych spółgłoską przez łączące a"
+  ],
+  [
+   "<h>בְּנִיתַהּ</h>",
+   "zbudowałem ją (Dan 4,27)"
+  ],
+  [
+   "<h>הוֹדַעְתַּנָא</h>",
+   "dałeś nam poznać (Dan 2,23)"
+  ],
+  [
+   "<h>הַעֲלֵנִי</h>",
+   "wprowadź mnie (Dan 2,24)"
+  ],
+  [
+   "<h>יְשֵׁיזְבִנְכוֹן</h>",
+   "wybawi was (Dan 3,15) — imperfectum energicum"
+  ],
+  [
+   "imperfectum energicum",
+   "forma z końcówką inna / unna; tylko przed przyrostkami"
+  ],
+  [
+   "bezokolicznik z przyrostkiem",
+   "Pe'al: <h>מִקְרְבֵהּ</h>; pozostałe tematy: końcówka <h>־וּת</h>"
+  ]
+ ]
+}

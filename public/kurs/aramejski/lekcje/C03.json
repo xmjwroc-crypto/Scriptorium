@@ -1,0 +1,489 @@
+{
+ "id": "C03",
+ "par": "§§ 47–49",
+ "tytul": "Imperativ, bezokolicznik i imiesłowy",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 47–49, s. 44–48",
+ "strony": [
+  64,
+  65,
+  66,
+  67,
+  68
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "47. Formy imperativu"
+  },
+  {
+   "t": "p",
+   "x": "Formy imperativu odpowiadają w swoim wokalizmie formom imperfectum danego tematu bez przedrostków. Tylko samogłoski drugiej rdzennej nie ulatniają się przed afformatywami. Ponieważ imperativ nie zna przedrostków (§ 38), otrzymujemy następujące formy:",
+   "s": 64
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Temat",
+    "Liczba pojedyncza",
+    "Liczba mnoga"
+   ],
+   "w": [
+    [
+     "Pe'al",
+     "m. <h>כְּתֻב</h>; ż. <h>כְּתֻבִי</h>",
+     "m. <h>כְּתֻבוּ</h>"
+    ],
+    [
+     "Pe'al z a (np. <h>אֲמַר</h>)",
+     "<h>אֲמַר</h>",
+     "<h>אֲמַרוּ</h>"
+    ],
+    [
+     "Pa''il",
+     "—",
+     "<h>כַּתִּבוּ</h>"
+    ],
+    [
+     "Haph'el",
+     "<h>הַשְׁלֵם</h>",
+     "<h>אַתְרוּ</h> (z <i>a</i> z powodu ר)"
+    ]
+   ],
+   "opis": "Imperativ (§ 47). Formy zapisane tak, jak w tabelce Martiego.",
+   "s": 65
+  },
+  {
+   "t": "uwaga",
+   "x": "1. Od pozostałych tematów nie zachowały się formy imperativu.",
+   "s": 65
+  },
+  {
+   "t": "uwaga",
+   "x": "2. Od 2. os. lm rodzaju żeńskiego nie ma w tekstach aramejskich Starego Testamentu żadnego przykładu. Czy brzmiała według analogii późniejszego aramejskiego <i>kĕthubhā</i>, jak można się domyślać, trzeba pozostawić bez rozstrzygnięcia (por. § 38).",
+   "s": 65
+  },
+  {
+   "t": "nagl",
+   "x": "48. Formy bezokolicznika"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Aramejski zna tylko <b>jeden bezokolicznik</b>, a jego rzeczownikowy charakter jest we wszystkich tematach jeszcze dość wyraźny.",
+   "s": 65
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> W <i>Pe'al</i> bezokolicznik tworzy się według formy rzeczownikowej <i>miktal</i> (zob. § 86b). Tak powstają formy takie jak: <h>מִכְנַשׁ</h>, <h>מִנְתַּן</h>, <h>מִשְׁבַּק</h>, <h>מִנְדַּע</h>, <h>מֶעְבַּד</h> (co do ostatniej formy por. § 18b).",
+   "s": 65
+  },
+  {
+   "t": "uwaga",
+   "x": "1. Bezokolicznik jest zawsze wprowadzony przez przyimek (zwykle <h>לְ</h>) albo połączony z podporządkowanym mu rzeczownikiem. Starszych form bezokolicznika tworzonych bez <h>מ</h> nie da się wykazać z pełną pewnością. W <h>טְעֵם</h> (Dan 5,2) siła bezokolicznikowa wydaje się jeszcze wyczuwalna.",
+   "s": 65
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> We wszystkich pozostałych tematach bezokolicznik otrzymuje w ostatniej sylabie tematu niewypieralne <i>ā</i> i kończy się jako rzeczownik żeński na żeńską końcówkę (<h>־ָה</h>). W formie łączonej (konstrukt) i przed przyrostkami na miejscu <h>־ָה</h> występuje zwykle <i>ū</i> (<h>ו</h>) rzeczowników abstrakcyjnych razem z żeńską końcówką <h>ת</h> (forma główna: <h>־וּ</h>, por. § 15i). Bezokoliczniki bez przyrostków brzmią więc: <i>Pa''il</i> <h>כַּתָּבָה</h>; <i>Haph'el</i> <h>הַכְתָּבָה</h>; <i>Šaph'el</i> <h>שַׁכְתָּבָה</h>; <i>Hithpe'el</i> <h>הִתְכַּתָּבָה</h>; <i>Hithpa''al</i> (forma łączona) <h>הִתְכַּתְּבוּת</h>. Dalszych form nie można wykazać.",
+   "s": 66
+  },
+  {
+   "t": "nagl",
+   "x": "49. Formy imiesłowów"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Poza tematami zwrotnymi aramejski rozróżnia imiesłowy czynne i bierne.",
+   "s": 66
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> <b>Imiesłów czynny Pe'al</b> ma bezpośrednio po pierwszej rdzennej długie, niewypieralne <i>ā</i>, a po drugiej rdzennej głoskę <i>i</i>, która częściowo zachowała się jako <i>i</i>, a częściowo przeszła w <i>e</i>; por. np. <h>נָחִת</h>, <h>יָכִל</h> z <i>i</i> oraz <h>קָטֵל</h>, <h>נָגֵד</h> z <i>e</i>.",
+   "s": 66
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> <b>Imiesłów bierny Pe'al</b> ma formę <i>kĕthīb</i>, tzn. szewa po pierwszej rdzennej i długie <i>ī</i> po drugiej, np. <h>שְׁלִים</h>, <h>שְׁלִיחַ</h>, <h>בְּרִיךְ</h> (Ezr 5,16 bez spoczynkowego <i>jod</i>).",
+   "s": 66
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> <b>Pe'īl.</b> Obok fleksji rzeczownikowej aramejski imiesłów bierny Pe'al zna — w opisany już (§ 32a) osobliwy sposób — także fleksję czasownikową przez dodanie afformatywów perfectum. To <i>Pe'īl</i> zastępuje niezachowaną stronę bierną <i>Pe'al</i> i ma następujące formy: 3. os. lp ż. <h>יְהִיבַת</h> (także <h>בְּטִלַת</h>), 2. os. lp m. <h>תְּקִלְתָּא</h>, 3. os. lm m. <h>כְּפִתוּ</h>, <h>פְּתִיחוּ</h>.",
+   "s": 66
+  },
+  {
+   "t": "p",
+   "x": "<b>e.</b> Wszystkie pozostałe tematy tworzą imiesłowy przez dodanie przedrostka <b><h>מ</h></b>. Tematy czynne odróżniają imiesłów bierny od czynnego samogłoską pod środkową rdzenną: w imiesłowie czynnym jest to <i>i</i> lub <i>e</i>, w biernym natomiast <i>a</i> (patach). Obie samogłoski znikają przy dodaniu końcówek fleksji rzeczownikowej i formalnie oba imiesłowy nie dają się już odróżnić. Nie wszystkie formy są poświadczone; por.:",
+   "s": 67
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Temat",
+    "Imiesłów czynny",
+    "Imiesłów bierny"
+   ],
+   "w": [
+    [
+     "Pa''il",
+     "<h>מְמַלֵּל</h>, <h>מְהַלֵּךְ</h>",
+     "<h>מְבָרַךְ</h> (z końcówką: <h>מְצַבְּעִין</h>)"
+    ],
+    [
+     "Haph'el",
+     "<h>מַשְׁפֵּל</h> (z synkopą ה)",
+     "<h>מְהֵימַן</h> (z końcówką: <h>מְהַקְרְבִין</h>, <h>מְהַחְצְפָה</h>)"
+    ],
+    [
+     "Šaph'el",
+     "<h>מְשֵׁיזִב</h>",
+     "—"
+    ],
+    [
+     "Pō'al (lm)",
+     "—",
+     "<h>מְסוֹבְלִין</h>"
+    ]
+   ],
+   "opis": "Imiesłowy tematów pochodnych (§ 49e).",
+   "s": 67
+  },
+  {
+   "t": "p",
+   "x": "<b>f.</b> Z tematów zwrotnych zachowały się tylko imiesłowy <i>Hithpe'el</i> i <i>Hithpa''al</i>. Samogłoska imiesłowu <i>Hithpe'el</i> pod środkową rdzenną to <i>e</i>, w <i>Hithpa''al</i> — <i>a</i>; imiesłów tego ostatniego odróżnia się zarazem naturalnie stałym <i>a</i> po pierwszej rdzennej i wzmocnieniem drugiej rdzennej. Tylko przy dodaniu sylab fleksyjnych pojawia się w <i>Hithpe'el</i> także po pierwszej rdzennej, lecz bez wzmocnienia drugiej, patach. Formy zob. skan s. 47–48.",
+   "s": 67
+  },
+  {
+   "t": "skan",
+   "x": "Tabelka imiesłowów Hithpe'el i Hithpa''al (s. 48 oryginału, górna część) została zostawiona w skanie.",
+   "s": 68
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "Czym różnią się formy imperativu od imperfectum?",
+   "opcje": [
+    "brakiem przedrostków; samogłoska drugiej rdzennej nie ulatnia się",
+    "tylko przedrostkami",
+    "dodatkowym nun",
+    "akcentem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi imperativ lp m. Pe'al (paradygmat)?",
+   "opcje": [
+    "<h>כְּתֻב</h>",
+    "<h>כְּתֻבִי</h>",
+    "<h>כְּתֻבוּ</h>",
+    "<h>כַּתִּבוּ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi imperativ lp ż. Pe'al?",
+   "opcje": [
+    "<h>כְּתֻבִי</h>",
+    "<h>כְּתֻב</h>",
+    "<h>כְּתֻבוּ</h>",
+    "<h>אֲמַר</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi imperativ lm m. Pe'al?",
+   "opcje": [
+    "<h>כְּתֻבוּ</h>",
+    "<h>כְּתֻבִי</h>",
+    "<h>כְּתֻב</h>",
+    "<h>אֲמַרוּ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czy Pa''il ma poświadczony imperativ w lm?",
+   "opcje": [
+    "tak, <h>כַּתִּבוּ</h>",
+    "nie",
+    "tylko w lp",
+    "tylko w rodzaju żeńskim"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Ile bezokoliczników zna aramejski?",
+   "opcje": [
+    "jeden",
+    "dwa",
+    "trzy",
+    "żaden"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Według jakiej formy rzeczownikowej tworzy się bezokolicznik Pe'al?",
+   "opcje": [
+    "miktal",
+    "kattil",
+    "kitbat",
+    "pe'al"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jakim przyimkiem zwykle wprowadza się bezokolicznik?",
+   "opcje": [
+    "<h>לְ</h>",
+    "<h>בְּ</h>",
+    "<h>מִן</h>",
+    "<h>עַל</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co ma bezokolicznik tematów pochodnych w ostatniej sylabie?",
+   "opcje": [
+    "niewypieralne ā",
+    "krótkie i",
+    "szewę",
+    "o"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką końcówką kończy się bezokolicznik tematów pochodnych?",
+   "opcje": [
+    "żeńską <h>־ָה</h>",
+    "<h>־ִי</h>",
+    "<h>־וּן</h>",
+    "żadną"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi bezokolicznik Haph'el (paradygmat)?",
+   "opcje": [
+    "<h>הַכְתָּבָה</h>",
+    "<h>מִכְנַשׁ</h>",
+    "<h>כַּתָּבָה</h>",
+    "<h>שַׁכְתָּבָה</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi bezokolicznik Pa''il (paradygmat)?",
+   "opcje": [
+    "<h>כַּתָּבָה</h>",
+    "<h>הַכְתָּבָה</h>",
+    "<h>שַׁכְתָּבָה</h>",
+    "<h>הִתְכַּתָּבָה</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co jest charakterystyczne dla imiesłowu czynnego Pe'al?",
+   "opcje": [
+    "długie ā po pierwszej rdzennej i i/e po drugiej",
+    "szewa po pierwszej i ī po drugiej",
+    "przedrostek מ",
+    "samogłoska a po drugiej rdzennej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi imiesłów czynny Pe'al z e (przykład)?",
+   "opcje": [
+    "<h>קָטֵל</h>",
+    "<h>נָחִת</h>",
+    "<h>שְׁלִים</h>",
+    "<h>מְמַלֵּל</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co jest charakterystyczne dla imiesłowu biernego Pe'al?",
+   "opcje": [
+    "szewa po pierwszej rdzennej i długie ī po drugiej",
+    "długie ā po pierwszej",
+    "przedrostek מ",
+    "wzmocnienie drugiej rdzennej"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi imiesłów bierny Pe'al (przykład)?",
+   "opcje": [
+    "<h>שְׁלִים</h>",
+    "<h>קָטֵל</h>",
+    "<h>נָגֵד</h>",
+    "<h>מְהַלֵּךְ</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co to jest Pe'īl?",
+   "opcje": [
+    "bierna odmiana czasownikowa imiesłowu biernego Pe'al",
+    "temat zwrotny",
+    "temat wzmocniony",
+    "bezokolicznik"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co dodają tematy pochodne do tworzenia imiesłowów?",
+   "opcje": [
+    "przedrostek <h>מ</h>",
+    "przyrostek <h>ת</h>",
+    "wzmocnienie",
+    "nic"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Czym różni się imiesłów czynny od biernego w tematach pochodnych (czynnych)?",
+   "opcje": [
+    "samogłoską pod środkową rdzenną (i/e — a)",
+    "przedrostkiem",
+    "końcówką",
+    "akcentem"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką samogłoskę ma imiesłów Hithpe'el pod środkową rdzenną?",
+   "opcje": [
+    "e",
+    "a",
+    "i",
+    "o"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką samogłoskę ma imiesłów Hithpa''al pod środkową rdzenną?",
+   "opcje": [
+    "a",
+    "e",
+    "i",
+    "o"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do opisu.",
+   "pary": [
+    [
+     "<h>כְּתֻב</h>",
+     "imperativ lp m. Pe'al"
+    ],
+    [
+     "<h>מִכְנַשׁ</h>",
+     "bezokolicznik Pe'al"
+    ],
+    [
+     "<h>קָטֵל</h>",
+     "imiesłów czynny Pe'al"
+    ],
+    [
+     "<h>שְׁלִים</h>",
+     "imiesłów bierny Pe'al"
+    ],
+    [
+     "<h>הַכְתָּבָה</h>",
+     "bezokolicznik Haph'el"
+    ],
+    [
+     "<h>מְהֵימַן</h>",
+     "imiesłów bierny Haph'el"
+    ]
+   ]
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do tematu.",
+   "pary": [
+    [
+     "<h>מְמַלֵּל</h>",
+     "Pa''il czynny"
+    ],
+    [
+     "<h>מְבָרַךְ</h>",
+     "Pa''il bierny"
+    ],
+    [
+     "<h>מְשֵׁיזִב</h>",
+     "Šaph'el czynny"
+    ],
+    [
+     "<h>מְסוֹבְלִין</h>",
+     "Pō'al"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jaki przedrostek (litera hebrajska zapisana łacińsko: „mem”) tworzą imiesłowy tematów pochodnych?",
+   "odp": [
+    "mem",
+    "m"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "imperativ Pe'al",
+   "<h>כְּתֻב</h> / <h>כְּתֻבִי</h> / <h>כְּתֻבוּ</h>"
+  ],
+  [
+   "bezokolicznik Pe'al",
+   "miktal: <h>מִנְדַּע</h>, <h>מִנְתַּן</h>"
+  ],
+  [
+   "bezokolicznik tematów pochodnych",
+   "ā + końcówka żeńska: <h>הַכְתָּבָה</h>, <h>כַּתָּבָה</h>"
+  ],
+  [
+   "imiesłów czynny Pe'al",
+   "ā po 1. rdzennej, i/e po 2.: <h>קָטֵל</h>, <h>נָחִת</h>"
+  ],
+  [
+   "imiesłów bierny Pe'al",
+   "kĕthīb: <h>שְׁלִים</h>, <h>בְּרִיךְ</h>"
+  ],
+  [
+   "Pe'īl",
+   "czasownikowa odmiana imiesłowu biernego Pe'al (afformatywy perfectum)"
+  ],
+  [
+   "imiesłowy tematów pochodnych",
+   "przedrostek <h>מ</h>; czynny: i/e, bierny: a"
+  ]
+ ]
+}

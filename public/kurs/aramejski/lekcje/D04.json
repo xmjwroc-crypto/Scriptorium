@@ -1,0 +1,403 @@
+{
+ "id": "D04",
+ "par": "§ 64 a–h",
+ "tytul": "Czasowniki ל״ה: formy bez afformatywu",
+ "zrodlo": "K. Marti, Kurzgefasste Grammatik der biblisch-aramäischen Sprache (1896), § 64 a–h, s. 61–64",
+ "strony": [
+  81,
+  82,
+  83,
+  84
+ ],
+ "status": "",
+ "bloki": [
+  {
+   "t": "nagl",
+   "x": "64. Klasa III: czasowniki ze słabą trzecią rdzenną (ל״ה)"
+  },
+  {
+   "t": "p",
+   "x": "<b>a.</b> Por. Tablica paradygmatów VII. Choć w aramejskim istniały niegdyś czasowniki zakończone na א, ו lub י i odmieniały się odmiennie, w stadium języka, z którego pochodzą teksty Starego Testamentu, wszystkie traktowane są jednakowo i stały się czasownikami, w których ostatnia rdzenna zanikła, a w zamian samogłoska została wydłużona i dla jej podparcia w piśmie przyjęła א albo ה. Dzisiejsza fleksja traktuje te czasowniki jako pierwotne ל״י. Tylko w kilku przykładach przynajmniej Kethibh zdaje się jeszcze znać ślad pierwotnych ל״א. Możliwe więc, że w Kethibh <h>מלאת</h> (Dan 2,35) leży u podstaw tworzenie czasownika mocnego i należy czytać <h>מְלָאת</h>. Podobnie być może א jako spółgłoska utrzymało się w Ezr 4,19 (<h>מִתְנַשְּׂאָה</h>), jeśli to א nie jest tylko wynikiem sposobu pisania i mówienia, który traktuje א między dwiema samogłoskami jak י.",
+   "s": 81
+  },
+  {
+   "t": "p",
+   "x": "<b>b.</b> Jod, który dla fleksji stanowi końcówkę tych czasowników (niezależnie od tego, czy pierwotnie rzeczywiście występował, czy tylko był próbą utrzymania się א jako spółgłoski), uległ najrozmaitszym zmianom. Można je uporządkować według następujących punktów widzenia.",
+   "s": 82
+  },
+  {
+   "t": "nagl",
+   "x": "Formy bez afformatywu"
+  },
+  {
+   "t": "p",
+   "x": "<b>c.</b> <b>1.</b> Jeśli dana forma nie przyjmuje afformatywu, jod stałby na końcu. Postępowano wtedy różnie w zależności od bezpośrednio poprzedzającej samogłoski. Po samogłosce <i>a</i> (w perfectum w grę wchodzi tylko Pe'al) jod odpadł, a z <i>aj</i> powstało <i>ā</i> z matres lectionis א. 3. os. lp m. perfectum Pe'al brzmi więc <h>בְּנָא</h>. W imperfectum i imiesłowie wszędzie, a w bezokoliczniku i imperativie tylko w Pe'al, z <i>a</i> + jod przez kontrakcję powstało <i>ē</i>, zwykle pisane z cichym א, czasem z י.",
+   "s": 82
+  },
+  {
+   "t": "p",
+   "x": "<b>d.</b> W imperfectum 3 os., 2 os. m., 1 lp i 1 lm powstały formy:",
+   "s": 83
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Temat",
+    "Formy imperfectum"
+   ],
+   "w": [
+    [
+     "Pe'al",
+     "<h>אֶקְרֵא</h>, <h>תִּקְנֵא</h>, <h>תֶּהֱוֵא</h>, <h>יִצְבֵּא</h>"
+    ],
+    [
+     "Pa''il",
+     "<h>יְכַלֵּא</h>"
+    ],
+    [
+     "Haph'el",
+     "<h>נְהַחֲוֵה</h>, <h>יְהַשְׁנֵא</h>"
+    ]
+   ],
+   "opis": "Imperfectum ל״ה (§ 64d).",
+   "s": 83
+  },
+  {
+   "t": "uwaga",
+   "x": "Zapis perfectum z <h>־ה</h> (por. <h>רְבָה</h>) i imperfectum z <h>־ה</h> należy uważać chyba tylko za hebraizm.",
+   "s": 83
+  },
+  {
+   "t": "p",
+   "x": "<b>e.</b> <b>Imiesłowy.</b>",
+   "s": 83
+  },
+  {
+   "t": "tab",
+   "kol": [
+    "Temat",
+    "Imiesłów"
+   ],
+   "w": [
+    [
+     "Pe'al czynny",
+     "<h>קָרֵא</h>, <h>חָזֵה</h>"
+    ],
+    [
+     "Pe'al bierny",
+     "<h>בְּנֵה</h>, <h>מְנֵא</h>"
+    ],
+    [
+     "Pa''il",
+     "<h>מְצַלֵּא</h>"
+    ],
+    [
+     "Haph'el",
+     "<h>מְהַשְׁנֵא</h>"
+    ],
+    [
+     "Hithpe'el",
+     "<h>מִתְבְּנֵא</h>"
+    ],
+    [
+     "Hithpa''al",
+     "brak w imiesłowie bez afformatywu"
+    ]
+   ],
+   "opis": "Imiesłowy ל״ה (§ 64e).",
+   "s": 83
+  },
+  {
+   "t": "p",
+   "x": "<b>f.</b> Bezokolicznik i imperativ Pe'al: bezokolicznik <h>לְמִקְרֵא</h>, <h>לְמִגְלֵא</h>, <h>לְמִבְנֵא</h> itd.; imperativ <h>שֵׂא</h> (od <h>נשׂא</h>); wyjątek stanowi <h>חֱיִי</h> (§ 65b).",
+   "s": 83
+  },
+  {
+   "t": "p",
+   "x": "<b>g.</b> Po poprzedzającej samogłosce <i>i</i>, którą te czasowniki mają we wszystkich formach perfectum poza Pe'al oraz w imperativie Pa''il, jod zlał się z tą jednorodną samogłoską w <i>ī</i> (<h>ִי</h>). Por. przykłady 3. os. lp perfectum: Pa''il <h>רַבִּי</h>, <h>מַנִּי</h>; Haph'el <h>הַגְלִי</h>; Hithpe'el <h>הִתְמְלִי</h>; Hithpa''al <h>הִתְנַבִּי</h>; por. też Šaph'el <h>שֵׁיצִי</h>; wreszcie jedyny przykład imperativu Pa''il <h>מַנִּי</h> (z patach zamiast ṣere, Ezr 7,25). Po długim <i>ī</i> jod oczywiście odpadł, tak w Pe'īl <h>גְּלִי</h> i <h>קְרִי</h>.",
+   "s": 84
+  },
+  {
+   "t": "nagl",
+   "x": "Podsumowanie"
+  },
+  {
+   "t": "p",
+   "x": "<b>h.</b> Formy bez afformatywu mają zatem:",
+   "s": 84
+  },
+  {
+   "t": "lista",
+   "x": [
+    "końcówkę <b>ā</b> (<h>־אָ</h> albo <h>־הָ</h>) w perfectum Pe'al;",
+    "końcówkę <b>ē</b> (<h>־אֵ</h> albo <h>־הֵ</h>) we wszystkich imperfectach i imiesłowach oraz w imperativie i bezokoliczniku Pe'al;",
+    "końcówkę <b>ī</b> (<h>־ִי</h>) we wszystkich perfectach poza Pe'al, w imperativie Pa''il i w biernym perfectum Pe'īl."
+   ],
+   "s": 84
+  },
+  {
+   "t": "red",
+   "x": "Ćwiczenia, fiszki oraz uwagi oznaczone w ten sposób zostały dodane przez redakcję programu."
+  }
+ ],
+ "cwiczenia": [
+  {
+   "typ": "wybor",
+   "pyt": "W jakim stadium języka czasowniki ל״ה są traktowane jednakowo?",
+   "opcje": [
+    "w stadium tekstów Starego Testamentu",
+    "tylko w aramejskim targumicznym",
+    "tylko w hebrajskim",
+    "tylko w perfectum"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co stało się z ostatnią rdzenną w tych czasownikach?",
+   "opcje": [
+    "zanikła, a samogłoska została wydłużona",
+    "zachowała się jako י",
+    "zachowała się jako ו",
+    "zamieniła się w nun"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak fleksja traktuje te czasowniki?",
+   "opcje": [
+    "jako pierwotne ל״י",
+    "jako pierwotne ל״ו",
+    "jako ע״ע",
+    "jako mocne"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi 3. os. lp m. perfectum Pe'al od בנא?",
+   "opcje": [
+    "<h>בְּנָא</h>",
+    "<h>בְּנֵא</h>",
+    "<h>בְּנִי</h>",
+    "<h>בְּנָה</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką końcówkę mają imperfecta ל״ה?",
+   "opcje": [
+    "ē",
+    "ā",
+    "ī",
+    "ū"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką końcówkę ma perfectum Pe'al ל״ה (3 lp m.)?",
+   "opcje": [
+    "ā",
+    "ē",
+    "ī",
+    "ō"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jaką końcówkę mają perfecta Pa''il, Haph'el itd. (3 lp m.)?",
+   "opcje": [
+    "ī",
+    "ā",
+    "ē",
+    "ū"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi imperfectum Pa''il (przykład)?",
+   "opcje": [
+    "<h>יְכַלֵּא</h>",
+    "<h>יִקְרֵא</h>",
+    "<h>תֶּהֱוֵא</h>",
+    "<h>יְהַשְׁנֵא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi imperfectum Haph'el 1 lm?",
+   "opcje": [
+    "<h>נְהַחֲוֵה</h>",
+    "<h>אֶקְרֵא</h>",
+    "<h>תִּקְנֵא</h>",
+    "<h>יִצְבֵּא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi imiesłów czynny Pe'al ל״ה?",
+   "opcje": [
+    "<h>קָרֵא</h>, <h>חָזֵה</h>",
+    "<h>בְּנֵה</h>, <h>מְנֵא</h>",
+    "<h>מְצַלֵּא</h>",
+    "<h>מִתְבְּנֵא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi imiesłów bierny Pe'al ל״ה?",
+   "opcje": [
+    "<h>בְּנֵה</h>, <h>מְנֵא</h>",
+    "<h>קָרֵא</h>",
+    "<h>חָזֵה</h>",
+    "<h>מְהַשְׁנֵא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi imiesłów Pa''il (przykład)?",
+   "opcje": [
+    "<h>מְצַלֵּא</h>",
+    "<h>קָרֵא</h>",
+    "<h>מְנֵא</h>",
+    "<h>מִתְבְּנֵא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi bezokolicznik Pe'al od קרא?",
+   "opcje": [
+    "<h>לְמִקְרֵא</h>",
+    "<h>לְמִקְרָא</h>",
+    "<h>לְקַרְיָה</h>",
+    "<h>לְהַקְרָיָה</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi imperativ Pe'al od נשׂא?",
+   "opcje": [
+    "<h>שֵׂא</h>",
+    "<h>שְׂאִי</h>",
+    "<h>נְשָׂא</h>",
+    "<h>שָׂא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co z jod po poprzedzającym i w perfectum Pa''il?",
+   "opcje": [
+    "zlewa się w długie ī",
+    "odpada",
+    "zostaje jako spółgłoska",
+    "przechodzi w א"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Co z jod po długim ī w Pe'īl?",
+   "opcje": [
+    "odpada",
+    "zlewa się w ē",
+    "podwaja się",
+    "zostaje"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Jak brzmi 3 lp m. perfectum Haph'el od גלה (Ezr 4,10)?",
+   "opcje": [
+    "<h>הַגְלִי</h>",
+    "<h>גְּלָא</h>",
+    "<h>גְּלִי</h>",
+    "<h>הִתְגְּלֵא</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "wybor",
+   "pyt": "Który jest jedyny przykład imperativu Pa''il ל״ה?",
+   "opcje": [
+    "<h>מַנִּי</h> (Ezr 7,25)",
+    "<h>שֵׂא</h>",
+    "<h>קְרִי</h>",
+    "<h>הַגְלִי</h>"
+   ],
+   "ok": 0
+  },
+  {
+   "typ": "para",
+   "pyt": "Dopasuj formę do opisu.",
+   "pary": [
+    [
+     "<h>בְּנָא</h>",
+     "perfectum Pe'al 3 lp m."
+    ],
+    [
+     "<h>יְכַלֵּא</h>",
+     "imperfectum Pa''il"
+    ],
+    [
+     "<h>קָרֵא</h>",
+     "imiesłów czynny Pe'al"
+    ],
+    [
+     "<h>בְּנֵה</h>",
+     "imiesłów bierny Pe'al"
+    ],
+    [
+     "<h>לְמִבְנֵא</h>",
+     "bezokolicznik Pe'al"
+    ],
+    [
+     "<h>הַגְלִי</h>",
+     "perfectum Haph'el"
+    ],
+    [
+     "<h>גְּלִי</h>",
+     "perfectum Pe'īl"
+    ]
+   ]
+  },
+  {
+   "typ": "wpisz",
+   "pyt": "Jaką samogłoską (litera łacińska) kończą się wszystkie formy imperfectum ל״ה?",
+   "odp": [
+    "e",
+    "ē"
+   ]
+  }
+ ],
+ "karty": [
+  [
+   "ל״ה: afformatyw brak, perfectum Pe'al",
+   "ā: <h>בְּנָא</h>"
+  ],
+  [
+   "ל״ה: imperfectum, imiesłowy, imperativ i bezokolicznik Pe'al",
+   "ē: <h>יִקְרֵא</h>, <h>קָרֵא</h>, <h>לְמִקְרֵא</h>"
+  ],
+  [
+   "ל״ה: perfecta pochodnych tematów",
+   "ī: <h>רַבִּי</h>, <h>הַגְלִי</h>"
+  ],
+  [
+   "Pe'īl ל״ה",
+   "jod odpada po długim ī: <h>גְּלִי</h>, <h>קְרִי</h>"
+  ]
+ ]
+}
