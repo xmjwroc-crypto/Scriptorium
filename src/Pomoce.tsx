@@ -7,9 +7,14 @@ type Item = { id: string; group: "Mapy" | "Modele 3D" | "Tabele" | "Kursy"; titl
 
 // Pliki leżą w public/pomoce/ (kopiowane do aplikacji przy budowaniu)
 const ITEMS: Item[] = [
+  { id: "abraham", group: "Mapy", title: "Wędrówka Abrahama", sub: "Z Ur przez Charan do Kanaanu i Egiptu, ze szczegółową mapą Kanaanu (ok. 2000–1800 r. p.n.e.)", src: "/pomoce/mapy/wedrowka-abrahama.jpg" },
   { id: "wyjscie", group: "Mapy", title: "Wędrówka Izraela z Egiptu", sub: "Trasa Wyjścia i 40 lat wędrówki do Ziemi Obiecanej (ok. XIII w. p.n.e.)", src: "/pomoce/mapy/wedrowka-izraela.jpg" },
   { id: "krolestwo", group: "Mapy", title: "Zjednoczone Królestwo Izraela", sub: "Za panowania Dawida i Salomona (X w. p.n.e.)", src: "/pomoce/mapy/krolestwo-dawida.jpg" },
   { id: "jezus", group: "Mapy", title: "Palestyna w czasach Jezusa", sub: "Ziemia Święta w I wieku n.e. (ok. 30 r. n.e.)", src: "/pomoce/mapy/palestyna-jezusa.jpg" },
+  { id: "pawel1", group: "Mapy", title: "Pierwsza podróż Pawła", sub: "Antiochia, Cypr, Azja Mniejsza (ok. 45–49 r. n.e.; Dz 13,1 – 14,28)", src: "/pomoce/mapy/podroz-pawla-1.jpg" },
+  { id: "pawel2", group: "Mapy", title: "Druga podróż Pawła", sub: "Azja Mniejsza, Macedonia i Grecja (ok. 49–52 r. n.e.; Dz 15,36 – 18,22)", src: "/pomoce/mapy/podroz-pawla-2.jpg" },
+  { id: "pawel3", group: "Mapy", title: "Trzecia podróż Pawła", sub: "Efez, Macedonia, Grecja i powrót do Jerozolimy (ok. 53–58 r. n.e.; Dz 18,23 – 21,17)", src: "/pomoce/mapy/podroz-pawla-3.jpg" },
+  { id: "pawel4", group: "Mapy", title: "Podróż Pawła do Rzymu", sub: "Z Cezarei przez Maltę do Rzymu (ok. 59–61 r. n.e.; Dz 27,1 – 28,16)", src: "/pomoce/mapy/podroz-pawla-rzym.jpg" },
   { id: "swiatynia", group: "Modele 3D", title: "Świątynia Jerozolimska za Heroda", sub: "Interaktywny model 3D: obracanie, opisy miejsc, przekrój Przybytku", src: "/pomoce/swiatynia/index.html" },
   { id: "kafarnaum", group: "Modele 3D", title: "Dom z Kafarnaum", sub: "Galilejski dom z płaskim dachem; animacja uzdrowienia paralityka (Mk 2,1–12)", src: "/pomoce/kafarnaum/index.html" },
   { id: "arcykaplan", group: "Modele 3D", title: "Strój arcykapłana", sub: "Szaty z Wj 28: ubieranie warstwa po warstwie, pektorał z 12 kamieniami, Jom Kipur", src: "/pomoce/arcykaplan/index.html" },
