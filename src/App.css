@@ -560,17 +560,31 @@ table.lic tr.editing { background: var(--surface2); }
 /* Mapa miejsc biblijnych */
 .modal.miejsca { width: min(1180px, 96vw); height: 88vh; }
 .miejsca-body { display: flex; flex: 1; min-height: 0; }
-.miejsca-map { position: relative; flex: 1; min-width: 0; background: #cfe3f1; }
+.miejsca-map { position: relative; flex: 1; min-width: 0; background: #bfd9ea; }
 .miejsca-map svg { width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
-.m-sea { fill: #cfe3f1; }
-.m-land { fill: #efe9d6; stroke: #b8ae8f; stroke-width: .8; }
-.m-river { fill: none; stroke: #7fb0d4; stroke-width: 1.6; }
+.m-sea { fill: #bfd9ea; }
+.m-grid { stroke: rgba(70,110,150,.18); stroke-width: .6; stroke-dasharray: 2 4; }
+.m-shore { fill: none; stroke: #9fc6df; stroke-width: 7; stroke-linejoin: round; opacity: .55; }
+.m-land { fill: #f1ead7; stroke: #a89a73; stroke-width: .9; stroke-linejoin: round; }
+.m-lake { fill: #bfd9ea; stroke: #8fb6d2; stroke-width: .8; }
+.m-river { fill: none; stroke: #6ea5cd; stroke-width: 1.1; stroke-linecap: round; stroke-linejoin: round; }
+.m-river.r1 { stroke-width: 2; }
+.m-river.r2 { stroke-width: 1.5; }
+.m-etyk-m { font: italic 600 15px Georgia, serif; fill: #4f7ea3; letter-spacing: .25em; pointer-events: none; paint-order: stroke; stroke: rgba(191,217,234,.8); stroke-width: 3px; }
+.m-etyk-k { font: 600 12px Georgia, serif; fill: #8a7c55; letter-spacing: .3em; text-transform: uppercase; pointer-events: none; paint-order: stroke; stroke: rgba(241,234,215,.8); stroke-width: 3px; }
+.m-etyk-r { font: italic 11px Georgia, serif; fill: #3f78a6; pointer-events: none; paint-order: stroke; stroke: rgba(241,234,215,.85); stroke-width: 3px; }
 .m-pin circle { fill: #c0392b; stroke: #fff; stroke-width: 2; }
 .m-pin .m-halo { fill: rgba(192,57,43,.2); stroke: none; }
-.m-pin text { font: 700 15px sans-serif; fill: #222; paint-order: stroke; stroke: #fff; stroke-width: 4px; }
+.m-pin text { font: 700 15px Georgia, serif; fill: #222; paint-order: stroke; stroke: #fff; stroke-width: 4px; }
 .m-other { cursor: pointer; }
 .m-other circle { fill: #5b6b86; stroke: #fff; stroke-width: 1; }
-.m-other text { font: 11px sans-serif; fill: #333; paint-order: stroke; stroke: #fff; stroke-width: 3px; }
+.m-other .m-gora { fill: #8a6d4b; stroke: #fff; stroke-width: .8; }
+.m-other text { font: 11.5px Georgia, serif; fill: #2d3548; paint-order: stroke; stroke: rgba(255,255,255,.9); stroke-width: 3px; }
+.m-other.t-region text, .m-other.t-natural-area text { font-style: italic; fill: #7a6a3d; letter-spacing: .08em; }
+.m-other.t-body-of-water text { font-style: italic; fill: #3f78a6; }
+.m-podz rect { fill: rgba(255,255,255,.75); }
+.m-podz path { fill: none; stroke: #333; stroke-width: 1.4; }
+.m-podz text { font: 10px sans-serif; fill: #333; }
 .miejsca-ctl { position: absolute; left: 10px; top: 10px; display: flex; gap: 6px; align-items: center; background: rgba(255,255,255,.85); padding: 4px 6px; border-radius: 6px; }
 .miejsca-attr { position: absolute; right: 8px; bottom: 6px; font-size: 10px; color: #444; background: rgba(255,255,255,.7); padding: 1px 5px; border-radius: 4px; }
 .miejsca-side { width: 270px; border-left: 1px solid var(--line); padding: 12px 14px; overflow: auto; background: var(--surface); }
