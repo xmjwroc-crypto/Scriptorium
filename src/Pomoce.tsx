@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import Miary from "./MiaryPanel";
 import Kurs from "./Kurs";
+import { KalendarzBiblijny, SwietaZydowskie } from "./KalendarzZydowski";
 
 type Item = { id: string; group: "Mapy" | "Modele 3D" | "Tabele" | "Kursy"; title: string; sub: string; src: string };
 
@@ -16,6 +17,8 @@ const ITEMS: Item[] = [
   { id: "kurs-gr", group: "Kursy", title: "Grecki Nowego Testamentu", sub: "Kurs na podstawie J. G. Machena, New Testament Greek for Beginners (tłumaczenie, ćwiczenia, quizy)", src: "" },
   { id: "kurs-ar", group: "Kursy", title: "Aramejski biblijny", sub: "Kurs na podstawie K. Martiego, Kurzgefasste Grammatik der biblisch-aram\u00e4ischen Sprache (t\u0142umaczenie, \u0107wiczenia, quizy)", src: "" },
   { id: "miary", group: "Tabele", title: "Miary, wagi i monety", sub: "Tabele z odpowiednikami współczesnymi i przelicznik (np. „2 talenty”)", src: "" },
+  { id: "kalendarz", group: "Tabele", title: "Kalendarz biblijny", sub: "Miesiące żydowskie (religijny i cywilny rok) z odpowiednikami w kalendarzu współczesnym", src: "" },
+  { id: "swieta", group: "Tabele", title: "Święta żydowskie", sub: "Nazwa, tłumaczenie, data, funkcja i sposób obchodu; z zaznaczeniem świąt pielgrzymkowych", src: "" },
 ];
 
 const ZOOMS: { label: string; v: number | "fit" }[] = [
@@ -90,7 +93,7 @@ export default function Pomoce({ onClose }: { onClose: () => void }) {
             {isKurs ? (
               <Kurs key={item.id} id={item.id === "kurs-gr" ? "grecki" : item.id === "kurs-ar" ? "aramejski" : "hebrajski"} />
             ) : isTable ? (
-              <div className="pomoce-scroll"><Miary /></div>
+              <div className="pomoce-scroll">{item.id === "kalendarz" ? <KalendarzBiblijny /> : item.id === "swieta" ? <SwietaZydowskie /> : <Miary />}</div>
             ) : isModel ? (
               <iframe key={item.id} className="pomoce-frame" src={item.src} title={item.title} onLoad={onFrameLoad} />
             ) : (

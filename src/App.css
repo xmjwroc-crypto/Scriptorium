@@ -478,6 +478,13 @@ table.lic tr.editing { background: var(--surface2); }
 .miary-table td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .miary-table tbody tr { cursor: pointer; }
 .miary-table tbody tr:hover { background: var(--hover); }
+.kal-table tbody tr { cursor: default; }
+.kal-table td.c { text-align: center; }
+.kal-table td.b { font-weight: 600; }
+.kal-table td.i { font-style: italic; }
+.kal-table tbody tr.pilg { background: var(--active); }
+.kal-badge { font-size: 11px; font-weight: 600; color: var(--accent); margin-top: 3px; }
+.miary p { font-size: 13px; line-height: 1.5; }
 
 /* Aktualizacje */
 .updbanner { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; background: var(--active); color: var(--text); border-bottom: 1px solid var(--line-strong); padding: 8px 14px; font-size: 13px; }
