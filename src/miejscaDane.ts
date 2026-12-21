@@ -3,9 +3,10 @@ export type Miejsce = { i: string; n: string; t: string; x: number; y: number; u
 export type NazwyPl = Record<string, { n: string; s: string[]; q: string }>;
 export type Podklad = {
   bbox: [number, number, number, number];
-  land: number[][][][];
+  land: number[][][][]; // wielokąty: [obrys, otwory…]
+  landC?: number[][][][]; // wersja uproszczona (przy małym przybliżeniu)
   lakes: { n: string; p: number[][][][] }[];
-  rivers: { n: string; l: number[][][] }[];
+  rivers: { n: string; r?: number; l: number[][][] }[]; // r: 1 wielka, 2 średnia, 3 mała
 };
 
 // kod BibleWorks -> OSIS użyty w danych OpenBible
