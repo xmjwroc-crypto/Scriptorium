@@ -9,6 +9,7 @@ import PackageMaker from "./PackageMaker";
 import AboutDialog from "./AboutDialog";
 import Pomoce from "./Pomoce";
 import Miejsca from "./Miejsca";
+import Synopsa from "./Synopsa";
 import { znajdz, bwToOb, type Miejsce, type NazwyPl, type Podklad, type Wynik } from "./miejscaDane";
 import ErrorBoundary from "./ErrorBoundary";
 import { UpdateBanner } from "./Updater";
@@ -335,6 +336,21 @@ function AppInner() {
   } as React.CSSProperties;
   const [searchOpen, setSearchOpen] = useState(true);
   const [analysisOpen, setAnalysisOpen] = useState(true);
+  // Synopsa: tekst czterech ewangelii w kolumnach w oknie głównym; przy włączeniu zwija panele boczne
+  const [synOpen, setSynOpen] = useState(false);
+  const synPrev = useRef<{ search: boolean; an: boolean } | null>(null);
+  function toggleSyn(on: boolean) {
+    if (on) {
+      synPrev.current = { search: !(searchRef.current?.isCollapsed() ?? false), an: !(analysisRef.current?.isCollapsed() ?? false) };
+      searchRef.current?.collapse();
+      analysisRef.current?.collapse();
+    } else if (synPrev.current) {
+      if (synPrev.current.search) searchRef.current?.expand();
+      if (synPrev.current.an) analysisRef.current?.expand();
+      synPrev.current = null;
+    }
+    setSynOpen(on);
+  }
   const [error, setError] = useState("");
 
   // Dymek i analiza
@@ -1383,6 +1399,20 @@ function AppInner() {
               </div>
               <div className="bcaption">Panele</div>
             </div>
+            <div className="bgroup">
+              <div className="bbody">
+                <button
+                  className={`bigbtn ${synOpen ? "on" : ""}`}
+                  onClick={() => toggleSyn(!synOpen)}
+                  aria-pressed={synOpen}
+                  title="Cztery ewangelie obok siebie, perykopa po perykopie (Mt | Mk | Łk | J)"
+                >
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M4 5v14M9.5 5v14M14.5 5v14M20 5v14" /></svg>
+                  <span className="biglabel">Synopsa</span>
+                </button>
+              </div>
+              <div className="bcaption">Widok</div>
+            </div>
           </div>
         )}
 
@@ -1715,6 +1745,25 @@ function AppInner() {
         <PanelResizeHandle className="handle" />
 
         <Panel defaultSize={50} minSize={30}>
+          {synOpen ? (
+            <div className="syn-wrap" style={{ "--zoom": settings.zoom } as React.CSSProperties}>
+              <Synopsa
+                db={dbRef.current}
+                books={books}
+                translations={bibleActive}
+                primaryId={primary?.id ?? null}
+                start={{ bw: book?.bw, ch: chapter, v: verse }}
+                onOpenVerse={(bw, ch, v) => {
+                  const b = books.find((x) => x.bw === bw);
+                  if (!b) return;
+                  setBookId(b.id); setChapter(ch); setVerse(v);
+                  if (mode === "chapter") setMode("verse");
+                  toggleSyn(false);
+                }}
+                onClose={() => toggleSyn(false)}
+              />
+            </div>
+          ) : (
           <section className="panel" style={{ "--zoom": settings.zoom } as React.CSSProperties}>
             <h2 className="phead">
               {!apoMode && (
@@ -1945,6 +1994,7 @@ function AppInner() {
                 ))}
             </div>
           </section>
+          )}
         </Panel>
 
         <PanelResizeHandle className="handle" />

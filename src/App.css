@@ -598,3 +598,22 @@ table.lic tr.editing { background: var(--surface2); }
 .miejsca-side h4 { margin: 14px 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
 .miejsca-side .btn { margin: 0 4px 4px 0; }
 .miejsca-refs { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 13px; }
+
+/* Synopsa */
+.syn-wrap { height: 100%; display: flex; flex-direction: column; min-height: 0; }
+.panel.syn { height: 100%; display: flex; flex-direction: column; min-height: 0; }
+.synhead { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.syncontrols { display: inline-flex; gap: 6px; align-items: center; }
+.synbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 6px 10px; border-bottom: 1px solid var(--line); }
+.synfilter { flex: 1 1 200px; min-width: 160px; padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--text); }
+.synpick { max-width: 340px; }
+.syntitle { padding: 6px 12px 0; }
+.synbody { overflow: auto; padding: 8px 12px 20px; }
+.syngrid { display: grid; gap: 14px; align-items: start; }
+.syncol { min-width: 0; border-left: 2px solid var(--line); padding-left: 10px; }
+.synchead { position: sticky; top: 0; background: var(--surface); padding: 2px 0 6px; z-index: 1; }
+.syntext { margin: 0; line-height: 1.55; }
+.synv { cursor: pointer; color: var(--accent); }
+.synv:hover { text-decoration: underline; }
+.synch { font-weight: 700; margin-right: 4px; color: var(--muted); }
+.syninne { margin-top: 18px; border-top: 1px dashed var(--line); padding-top: 8px; }
