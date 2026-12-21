@@ -15,6 +15,7 @@ const ITEMS: Item[] = [
   { id: "pawel2", group: "Mapy", title: "Druga podróż Pawła", sub: "Azja Mniejsza, Macedonia i Grecja (ok. 49–52 r. n.e.; Dz 15,36 – 18,22)", src: "/pomoce/mapy/podroz-pawla-2.jpg" },
   { id: "pawel3", group: "Mapy", title: "Trzecia podróż Pawła", sub: "Efez, Macedonia, Grecja i powrót do Jerozolimy (ok. 53–58 r. n.e.; Dz 18,23 – 21,17)", src: "/pomoce/mapy/podroz-pawla-3.jpg" },
   { id: "pawel4", group: "Mapy", title: "Podróż Pawła do Rzymu", sub: "Z Cezarei przez Maltę do Rzymu (ok. 59–61 r. n.e.; Dz 27,1 – 28,16)", src: "/pomoce/mapy/podroz-pawla-rzym.jpg" },
+  { id: "namiot", group: "Modele 3D", title: "Namiot Spotkania (Przybytek)", sub: "Interaktywny model 3D według Wj 25–40: okrycia, wnętrze w przekroju, Arka, obóz pokoleń, dzień i noc", src: "/pomoce/namiot/index.html" },
   { id: "swiatynia", group: "Modele 3D", title: "Świątynia Jerozolimska za Heroda", sub: "Interaktywny model 3D: obracanie, opisy miejsc, przekrój Przybytku", src: "/pomoce/swiatynia/index.html" },
   { id: "kafarnaum", group: "Modele 3D", title: "Dom z Kafarnaum", sub: "Galilejski dom z płaskim dachem; animacja uzdrowienia paralityka (Mk 2,1–12)", src: "/pomoce/kafarnaum/index.html" },
   { id: "arcykaplan", group: "Modele 3D", title: "Strój arcykapłana", sub: "Szaty z Wj 28: ubieranie warstwa po warstwie, pektorał z 12 kamieniami, Jom Kipur", src: "/pomoce/arcykaplan/index.html" },
