@@ -1,7 +1,7 @@
 // Okienko powitalne Scriptorium: pokazuje się na starcie, znika po wczytaniu bazy (nie krócej niż MIN_MS).
 export const APP_NAME = "Scriptorium";
 export const APP_TAGLINE = "Pracownia studiów nad Pismem Świętym";
-export const APP_VERSION = "2.3";
+export const APP_VERSION = "2.4.1";
 export const APP_AUTHOR = "ks. Marcin Januszkiewicz";
 
 type Props = { fading: boolean; onSkip: () => void };
