@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<title>Ziemia Święta 3D</title>
+<meta name="claude:search" content="Interaktywny model 3D Ziemi Świętej z I wieku, oparty na pomiarach wysokości. Można go oglądać z góry, latać nad nim i spacerować po terenie, włączać wysokości, poziomice, regiony i szlaki oraz szukać miejsc z Ewangelii. Wygląda jak plastyczna mapa reliefowa z górami, jeziorami i rzekami. Inne nazwy: mapa biblijna 3D, wirtualny spacer, makieta terenu.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:dark;--p:#0e3a46;--p2:#17505e;--ink:#fff;--soft:#c9dfe0;--acc:#ff6a4d;--line:#ffffff2e}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;overflow:hidden;background:#b9cfd6}
+body{color:var(--ink);font:16px/1.4 "Alegreya Sans","Segoe UI",sans-serif}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:var(--p2);border-radius:8px;min-height:44px;padding:0 14px;font-weight:700}
+button:hover{background:#21687a}button[aria-pressed=true]{background:#fff;color:#0e3a46}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+h1{font-size:25px;line-height:1.05;font-weight:800;margin:0}h2{font-size:23px;line-height:1.1;margin:0;font-weight:800}
+p{margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.box{position:absolute;background:var(--p);border-radius:12px;z-index:3}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#gl:active{cursor:grabbing}
+#labels{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+#labels>*{position:absolute;left:0;top:0;white-space:nowrap;will-change:transform;display:none}
+#labels button{pointer-events:auto;min-height:0;padding:2px 8px 3px;border-radius:6px;background:#0e3a46e6;font-size:14px;line-height:1.25;font-weight:700}
+#labels button::after{content:"";position:absolute;left:50%;top:100%;width:2px;height:12px;background:#0e3a46;margin-left:-1px}
+#labels button.sel{background:var(--acc);color:#270700}
+#labels .g{font-size:15px;font-style:italic;font-weight:700;color:#e9fbff;text-shadow:0 0 4px #06303d,0 0 4px #06303d,0 0 8px #06303d}
+#labels .r{font-size:15px;font-weight:800;text-align:center;line-height:1.1;color:#fff;text-shadow:0 0 4px #2a1a10,0 0 4px #2a1a10,0 0 9px #2a1a10}
+</style></head><body>
+<canvas id="gl" tabindex="0" aria-label="Model 3D terenu. Przeciągnij, aby się poruszać."></canvas>
+<div id="labels"></div>
+
+<style>
+#side{left:14px;top:14px;width:290px;max-height:calc(100% - 28px);overflow:auto;padding:16px;display:grid;gap:12px}
+#side .sub{color:var(--soft);font-size:15px;margin-top:4px}
+#q{width:100%;height:44px;border-radius:8px;border:2px solid var(--line);background:#082a33;padding:0 12px;font-size:16px}
+#q::placeholder{color:#a9c6c9}
+#res{display:grid;gap:4px;max-height:236px;overflow:auto}#res:empty{display:none}
+#res button{display:flex;justify-content:space-between;gap:8px;align-items:center;text-align:left;flex:none}
+#res small{color:var(--soft);font-size:14px;font-weight:500;white-space:nowrap}
+details{border-top:1px solid var(--line);padding-top:4px}
+summary{cursor:pointer;font-weight:800;font-size:17px;min-height:40px;display:flex;align-items:center;justify-content:space-between;list-style:none}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:22px}details[open] summary::after{content:"–"}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;background:#082a33;border-radius:10px;padding:4px}.seg button{padding:0 8px;background:none}.seg button[aria-pressed=true]{background:#fff}
+.chk{display:flex;align-items:center;gap:10px;min-height:38px;cursor:pointer}.chk input{width:20px;height:20px;accent-color:var(--acc);margin:0}
+input[type=range]{width:100%;accent-color:var(--acc);height:32px;margin:0}
+#ramp{height:14px;border-radius:4px}#rampl{position:relative;height:20px;font-size:13px;color:var(--soft)}#rampl span{position:absolute;transform:translateX(-50%)}
+#routes{display:grid;gap:4px}#routes button{text-align:left;line-height:1.2;padding:7px 12px}
+.note{font-size:14px;color:var(--soft)}.note p+p{margin-top:8px}.note a{color:#fff}
+#menu{display:none}
+#mini{right:14px;top:14px;padding:6px;line-height:0}#mini canvas{border-radius:7px;width:132px;cursor:crosshair}
+#zoom{right:14px;top:216px;display:grid;grid-template-columns:repeat(2,44px);padding:4px;gap:4px}#zoom button{width:44px;padding:0;font-size:22px;background:none}
+#dock{left:50%;bottom:14px;transform:translateX(-50%);padding:8px;display:grid;gap:4px;width:min(500px,calc(100% - 28px))}
+#hud{display:flex;justify-content:space-between;gap:10px;padding:2px 8px;font-size:15px}#hud b{font-size:19px;font-variant-numeric:tabular-nums}#hud span{color:var(--soft);text-align:right;align-self:center}
+#hint{font-size:14px;color:var(--soft);padding:0 8px 2px;text-align:center}
+#card{right:14px;bottom:14px;width:310px;padding:16px;display:none;gap:10px}#card.on{display:grid}
+#card .x{position:absolute;right:6px;top:6px;width:44px;padding:0;background:none;font-size:22px}#card h2{padding-right:36px}
+#card .m{color:var(--soft);font-size:15px}#card .row{display:flex;gap:6px;flex-wrap:wrap}
+#prof{width:100%;height:110px;display:block}#prof text{fill:#fff;font-size:13px}
+#joy{position:absolute;left:24px;bottom:150px;width:116px;height:116px;border-radius:50%;background:#0e3a4699;border:2px solid #ffffff88;z-index:4;touch-action:none;display:none}
+#joy i{position:absolute;left:33px;top:33px;width:46px;height:46px;border-radius:50%;background:#fff}
+#load{position:absolute;inset:0;z-index:9;background:#0e3a46;display:grid;place-content:center;gap:14px;text-align:center;padding:20px}
+#load h1{font-size:clamp(32px,6vw,48px)}#load progress{width:min(320px,80vw);height:10px;justify-self:center;accent-color:var(--acc)}
+@media(max-width:1180px){#card{bottom:136px}}@media(min-width:761px) and (max-width:1130px){#dock{left:auto;right:14px;transform:none;width:min(500px,calc(100% - 332px))}}
+@media(max-width:760px){
+#menu{display:block;left:10px;top:10px;position:absolute;z-index:4;background:var(--p)}
+#side{display:none;left:10px;top:62px;max-height:calc(100% - 200px);width:min(300px,calc(100% - 20px));z-index:6}#side.on{display:grid}
+#mini{right:10px;top:10px;padding:4px}#mini canvas{width:84px}#zoom{right:10px;top:142px;grid-template-columns:44px}
+#dock{bottom:10px;width:calc(100% - 20px)}#hint{display:none}
+#card{left:10px;right:10px;width:auto;bottom:112px;padding:14px;max-height:44%;overflow:auto;z-index:5}}
+</style>
+<button id="menu" aria-expanded="false">Miejsca i warstwy</button>
+<div id="side" class="box">
+ <div><h1>Ziemia Święta w czasach Jezusa</h1><p class="sub">Model terenu, ok. 30 r. n.e.</p></div>
+ <input id="q" type="search" placeholder="Szukaj miejsca, np. Kana" autocomplete="off" aria-label="Szukaj miejsca">
+ <div id="res"></div>
+ <details open><summary>Warstwy</summary>
+  <div class="seg" id="surf"><button data-s="0" aria-pressed="true">Krajobraz</button><button data-s="1" aria-pressed="false">Wysokości</button></div>
+  <div id="legend" hidden style="padding-top:10px"><div id="ramp"></div><div id="rampl"></div></div>
+  <label class="chk"><input type="checkbox" id="lCont">Poziomice co 100 m</label>
+  <label class="chk"><input type="checkbox" id="lReg">Kto rządził regionami</label>
+  <label class="chk"><input type="checkbox" id="lLab" checked>Nazwy miejsc i wód</label>
+  <label for="ex">Przewyższenie gór: <b id="exv">2×</b></label><input type="range" id="ex" min="1" max="5" step="0.5" value="2">
+ </details>
+ <details id="dr"><summary>Szlaki z profilem wysokości</summary><div id="routes"></div></details>
+ <details><summary>Co jest pewne, a co nie</summary><div class="note">
+  <p>Rzeźba terenu to współczesne pomiary (siatka ok. 500 m, w Jerozolimie 50 m). Drobne wzniesienia i wąwozy są przez to wygładzone. Kilka znanych szczytów, np. Tabor i Masadę, podniesiono do ich znanej wysokości.</p>
+  <p>Wody cofnięto do I wieku: Morze Martwe na poziomie 395 m p.p.m. (badania podają wahania 390–415 m), z zalaną częścią południową, oraz osuszone w XX wieku jezioro Hule z mokradłami, którego zarys jest przybliżony.</p>
+  <p>Roślinność, domy, mury i Świątynia są schematyczne. Granice regionów i przebieg szlaków są przybliżone, a część miejsc ma tylko tradycyjną lub sporną lokalizację.</p>
+  <p>Źródła: wysokości <a target="_blank" rel="noopener noreferrer" href="https://www.gmrt.org/">GMRT</a> i NASA SRTM, część rzek <a target="_blank" rel="noopener noreferrer" href="https://www.naturalearthdata.com/">Natural Earth</a>; siatka wysokości i granice regionów z <a target="_blank" rel="noopener noreferrer" href="https://github.com/Artlands/Messiah-Land-Map">Messiah Land Map</a> (Jie Li, CC BY 4.0, zmienione); poziom Morza Martwego <a target="_blank" rel="noopener noreferrer" href="https://cris.huji.ac.il/en/publications/late-holocene-lake-levels-of-the-dead-sea/">Bookman i in. 2004</a>.</p>
+ </div></details>
+</div>
+<div id="mini" class="box"><canvas id="mm" width="231" height="316" aria-label="Mapka, kliknij, aby się przenieść"></canvas></div>
+<div id="zoom" class="box"><button data-z="in" aria-label="Przybliż">+</button><button data-z="out" aria-label="Oddal">−</button><button data-z="rot" aria-label="Obróć">↻</button><button data-z="tilt" aria-label="Zmień pochylenie">◢</button></div>
+<div id="joy" aria-hidden="true"><i></i></div>
+<div id="card" class="box" aria-live="polite"></div>
+<div id="dock" class="box">
+ <div id="hud"><b id="alt">–</b><span id="pos"></span></div>
+ <div class="seg" id="modes"><button data-m="orbit" aria-pressed="true">Z góry</button><button data-m="fly" aria-pressed="false">Lot</button><button data-m="walk" aria-pressed="false">Spacer</button></div>
+ <div id="hint"></div>
+</div>
+<div id="load"><h1>Ziemia Święta w czasach Jezusa</h1><p id="lt">Wczytuję rzeźbę terenu…</p><progress id="lp" max="100" value="3"></progress></div>
+<script src="three.min.js"></script>
+<script src="miejsca.js"></script>
+<script src="mapa.js"></script>
+</body></html>
