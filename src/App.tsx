@@ -7,6 +7,9 @@ import { describeMorph } from "./morph";
 import SettingsDialog from "./SettingsDialog";
 import PackageMaker from "./PackageMaker";
 import AboutDialog from "./AboutDialog";
+import CoNowego from "./CoNowego";
+import { CO_NOWEGO, wydaniaDoPokazania, type Wydanie } from "./coNowego";
+import { getVersion } from "@tauri-apps/api/app";
 import Pomoce from "./Pomoce";
 import Miejsca from "./Miejsca";
 import Synopsa from "./Synopsa";
@@ -259,6 +262,19 @@ function AppInner() {
   const [commAuthor, setCommAuthor] = useState("");
   const [commOpen, setCommOpen] = useState(true);
   const [aboutOpen, setAboutOpen] = useState(false);
+  // „Co nowego”: po pierwszym uruchomieniu nowej wersji pokazujemy zmiany od ostatnio widzianej wersji
+  const [nowosci, setNowosci] = useState<{ wersja: string; wydania: Wydanie[] } | null>(null);
+  useEffect(() => {
+    if (!ready) return;
+    getVersion().then((v) => {
+      let ostatnio: string | null = null;
+      try { ostatnio = localStorage.getItem("biblia.ostatniaWersja"); } catch { /* ignoruj */ }
+      if (ostatnio === v) return;
+      const w = wydaniaDoPokazania(v, ostatnio);
+      try { localStorage.setItem("biblia.ostatniaWersja", v); } catch { /* ignoruj */ }
+      if (w.length) setNowosci({ wersja: v, wydania: w });
+    }).catch(() => { /* ignoruj */ });
+  }, [ready]);
   const [pomoceOpen, setPomoceOpen] = useState(false);
   const [mapaMiejsca, setMapaMiejsca] = useState<{ slowo: string; w: Wynik } | null>(null);
   const miejscaRef = useRef<{ lista: Miejsce[]; podklad: Podklad | null; nazwy: NazwyPl } | null>(null);
@@ -1356,6 +1372,7 @@ function AppInner() {
           <button className="tab" onClick={() => setPomoceOpen(true)}><Ico n="map" /> Pomoce</button>
           <button className="tab" onClick={() => setSettingsOpen(true)}><Ico n="gear" /> Ustawienia</button>
           <button className="tab" onClick={() => { setAboutDict(null); setAboutOpen(true); }}>O programie</button>
+          <button className="tab" onClick={() => getVersion().then((v) => setNowosci({ wersja: v, wydania: CO_NOWEGO.slice(0, 3) })).catch(() => setNowosci({ wersja: "", wydania: CO_NOWEGO.slice(0, 3) }))}>Co nowego</button>
           <span className="tabspacer" />
           <button
             className="themebtn"
@@ -2154,6 +2171,7 @@ function AppInner() {
           onDictsChanged={reloadDicts}
         />
       )}
+      {nowosci && <CoNowego wersja={nowosci.wersja} wydania={nowosci.wydania} onClose={() => setNowosci(null)} />}
       {pomoceOpen && <Pomoce onClose={() => setPomoceOpen(false)} />}
       {mapaMiejsca && miejscaRef.current && (
         <Miejsca

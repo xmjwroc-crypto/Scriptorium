@@ -1,0 +1,54 @@
+// Dziennik zmian pokazywany po aktualizacji i w oknie „O programie”.
+// Nowy wpis dodaj NA POCZĄTKU listy (najnowsza wersja pierwsza) przy każdym wydaniu.
+export type Wydanie = { wersja: string; data: string; punkty: string[] };
+
+export const CO_NOWEGO: Wydanie[] = [
+  {
+    wersja: "2.4.3",
+    data: "2026-12-21",
+    punkty: [
+      "Okno „Co nowego”: po aktualizacji program pokazuje zmiany w nowej wersji (można je też otworzyć przyciskiem „Co nowego” obok „O programie”).",
+    ],
+  },
+  {
+    wersja: "2.4.2",
+    data: "2026-12-21",
+    punkty: [
+      "Nowy model 3D: Ziemia Święta w czasach Jezusa (lot, spacer, wysokości, poziomice, regiony, szlaki z profilem i miejsca z Ewangelii).",
+      "Nowy model 3D: Namiot Spotkania (Przybytek) według Wj 25–40: okrycia, przekrój, Arka, obóz pokoleń, dzień i noc.",
+    ],
+  },
+  {
+    wersja: "2.4.1",
+    data: "2026-12-21",
+    punkty: [
+      "Synopsa czterech ewangelii: Mt | Mk | Łk | J obok siebie, 359 perykop (przycisk na wstążce Narzędzia główne). Panele boczne zwijają się automatycznie.",
+    ],
+  },
+  {
+    wersja: "2.4.0",
+    data: "2026-12-21",
+    punkty: [
+      "Pomoce: Kalendarz biblijny (żydowski) z odpowiednikami w kalendarzu współczesnym oraz tabela świąt żydowskich ze świętami pielgrzymkowymi.",
+      "Pomoce: nowe mapy w tym samym stylu: wędrówka Abrahama oraz trzy podróże misyjne św. Pawła i podróż do Rzymu.",
+      "Mapa miejsc (dwukrotne kliknięcie nazwy w tekście): dokładniejszy brzeg, więcej rzek, jezior i etykiet mórz, siatka i podziałka, lepszy dobór miejsc w tle.",
+      "Mapa miejsc: jednolite polskie nazwy w mianowniku, bez angielskich.",
+    ],
+  },
+];
+
+const num = (v: string) => v.split(".").map((x) => parseInt(x, 10) || 0);
+/** >0, gdy a jest nowsza niż b */
+export function porownaj(a: string, b: string): number {
+  const x = num(a), y = num(b);
+  for (let i = 0; i < Math.max(x.length, y.length); i++) {
+    const d = (x[i] ?? 0) - (y[i] ?? 0);
+    if (d) return d;
+  }
+  return 0;
+}
+
+/** Wydania nowsze niż ostatnio widziane, ale nie nowsze niż bieżąca wersja programu. */
+export function wydaniaDoPokazania(obecna: string, ostatnio: string | null): Wydanie[] {
+  return CO_NOWEGO.filter((w) => porownaj(w.wersja, obecna) <= 0 && (ostatnio === null || porownaj(w.wersja, ostatnio) > 0));
+}
