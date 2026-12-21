@@ -4,18 +4,12 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
-    wersja: "2.4.3",
-    data: "2026-12-21",
-    punkty: [
-      "Okno „Co nowego”: po aktualizacji program pokazuje zmiany w nowej wersji (można je też otworzyć przyciskiem „Co nowego” obok „O programie”).",
-    ],
-  },
-  {
     wersja: "2.4.2",
     data: "2026-12-21",
     punkty: [
       "Nowy model 3D: Ziemia Święta w czasach Jezusa (lot, spacer, wysokości, poziomice, regiony, szlaki z profilem i miejsca z Ewangelii).",
       "Nowy model 3D: Namiot Spotkania (Przybytek) według Wj 25–40: okrycia, przekrój, Arka, obóz pokoleń, dzień i noc.",
+      "Okno „Co nowego”: po aktualizacji program pokazuje zmiany w nowej wersji (można je też otworzyć przyciskiem „Co nowego” obok „O programie”).",
     ],
   },
   {
