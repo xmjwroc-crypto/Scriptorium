@@ -8,7 +8,7 @@ import SettingsDialog from "./SettingsDialog";
 import PackageMaker from "./PackageMaker";
 import AboutDialog from "./AboutDialog";
 import CoNowego from "./CoNowego";
-import { CO_NOWEGO, wydaniaDoPokazania, type Wydanie } from "./coNowego";
+import { CO_NOWEGO, wydaniaDoPokazania, type Wydanie } from "./dziennikZmian";
 import { getVersion } from "@tauri-apps/api/app";
 import Pomoce from "./Pomoce";
 import Miejsca from "./Miejsca";

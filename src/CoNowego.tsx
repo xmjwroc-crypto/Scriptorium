@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import type { Wydanie } from "./coNowego";
+import type { Wydanie } from "./dziennikZmian";
 
 type Props = { wydania: Wydanie[]; wersja: string; onClose: () => void };
 
