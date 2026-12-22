@@ -1,0 +1,62 @@
+name: Dołącz macOS do szkicu wydania
+
+# Awaryjny workflow: gdy zadanie macOS w głównym "Wydaniu" długo stoi w kolejce.
+# Buduje TYLKO macOS (universal) i dołącza pliki oraz latest.json do ISTNIEJĄCEGO szkicu "vX.Y.Z"
+# (wersja z src-tauri/tauri.conf.json). Szkic musi już istnieć (utworzony przez "Wydanie").
+# Etykietę maszyny można zmienić w polu "runner" (np. macos-14, macos-15, macos-15-intel).
+on:
+  workflow_dispatch:
+    inputs:
+      runner:
+        description: "Etykieta maszyny macOS"
+        default: "macos-14"
+        required: true
+
+jobs:
+  macos:
+    runs-on: ${{ inputs.runner }}
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - id: rel
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VER=$(node -p "require('./src-tauri/tauri.conf.json').version")
+          ID=$(gh api "repos/$GITHUB_REPOSITORY/releases" --paginate --jq ".[] | select(.tag_name==\"v$VER\" and .draft==true) | .id" | head -n1)
+          if [ -z "$ID" ]; then echo "Brak szkicu v$VER - najpierw uruchom 'Wydanie'."; exit 1; fi
+          echo "release_id=$ID" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
+      - name: Pobierz bazę podstawową z Release "data"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p src-tauri/resources
+          gh release download data --repo "$GITHUB_REPOSITORY" --pattern biblia_base.db --dir src-tauri/resources --clobber
+          ls -la src-tauri/resources
+
+      - run: npm ci
+
+      - uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+        with:
+          releaseId: ${{ steps.rel.outputs.release_id }}
+          args: --target universal-apple-darwin
