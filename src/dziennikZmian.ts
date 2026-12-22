@@ -4,6 +4,13 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "2.4.3",
+    data: "2026-12-22",
+    punkty: [
+      "Naprawiono błąd „n.a.at is not a function” przy starcie na starszych systemach macOS (11 i starsze Safari).",
+    ],
+  },
+  {
     wersja: "2.4.2",
     data: "2026-12-21",
     punkty: [
