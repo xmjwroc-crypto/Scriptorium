@@ -4,6 +4,7 @@ import type Database from "@tauri-apps/plugin-sql";
 type Book = { id: number; short_pl: string; name_pl: string; testament?: string };
 
 type Props = {
+  start?: "book" | "chapter" | "verse";
   db: Database | null;
   books: Book[];
   bookId: number;
@@ -17,8 +18,8 @@ type Props = {
 const TEST: Record<string, string> = { OT: "Stary Testament", NT: "Nowy Testament", AP: "Księgi deuterokanoniczne i apokryfy" };
 
 // Okno "Wybór miejsca": księga, rozdział i werset w jednym widoku (siatki liczb)
-export default function WyborMiejsca({ db, books, bookId, chapter, verse, psaId, onPick, onClose }: Props) {
-  const [step, setStep] = useState<"book" | "chapter" | "verse">("book");
+export default function WyborMiejsca({ start = "book", db, books, bookId, chapter, verse, psaId, onPick, onClose }: Props) {
+  const [step, setStep] = useState<"book" | "chapter" | "verse">(start);
   const [b, setB] = useState(bookId);
   const [ch, setCh] = useState(chapter);
   const [chCount, setChCount] = useState(0);

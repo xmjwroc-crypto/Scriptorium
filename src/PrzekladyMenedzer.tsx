@@ -21,6 +21,7 @@ type Props = {
   langNames: Record<string, string>;
   onChange: (ids: number[]) => void;
   onClose: () => void;
+  onPaczka?: () => void;
 };
 
 type Filtr = "all" | "pl" | "strong" | "moje";
@@ -32,7 +33,7 @@ const GRUPY: { id: string; nazwa: string; ok: (t: Tr) => boolean }[] = [
 ];
 
 // Okno "Przekłady": dostępne z polami wyboru (po lewej), kolejność wyświetlania i zestawy (po prawej)
-export default function PrzekladyMenedzer({ translations, privIds, active, langNames, onChange, onClose }: Props) {
+export default function PrzekladyMenedzer({ translations, privIds, active, langNames, onChange, onClose, onPaczka }: Props) {
   const [q, setQ] = useState("");
   const [filtr, setFiltr] = useState<Filtr>("all");
   const [draft, setDraft] = useState<number[]>(active);
@@ -175,7 +176,9 @@ export default function PrzekladyMenedzer({ translations, privIds, active, langN
           </section>
         </div>
         <div className="przfoot">
-          <span className="muted small">Tekst oryginalny jest na górze tylko wtedy, gdy ustawisz go jako pierwszy.</span>
+          <span className="przfootl">
+            {onPaczka && <button className="btn" onClick={onPaczka}>＋ Dodaj paczkę…</button>}
+            <span className="muted small">Tekst oryginalny jest na górze tylko wtedy, gdy ustawisz go jako pierwszy.</span></span>
           <span>
             <button className="btn" onClick={onClose}>Anuluj</button>{" "}
             <button className="btn primary" onClick={apply}>Zastosuj</button>

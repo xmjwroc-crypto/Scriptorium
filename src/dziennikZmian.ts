@@ -4,6 +4,15 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "3.0.2",
+    data: "2026-12-23",
+    punkty: [
+      "Kopiowanie tekstu z okna czytania używa teraz czcionek i rozmiarów z Ustawień („Czcionki do eksportu”): osobno dla greki, hebrajskiego i polskiego.",
+      "Wybór miejsca: osobne przyciski księgi, rozdziału i wersetu (każdy otwiera od razu właściwy krok). Strzałki ‹ › przeskakują o werset, a « » o rozdział.",
+      "Okno Przekłady: poprawione nakładające się napisy i dodany przycisk „Dodaj paczkę…”. Dodatki mają karty instalacji paczek, a ikona „Onomastykon” ma pełną nazwę.",
+    ],
+  },
+  {
     wersja: "3.0.1",
     data: "2026-12-23",
     punkty: [

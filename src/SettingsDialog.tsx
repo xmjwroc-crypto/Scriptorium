@@ -179,10 +179,10 @@ export default function SettingsDialog({ settings, onChange, onClose, cssFont }:
               </tbody>
             </table>
             <p className="muted small">
-              Eksport będzie zawsze w standardzie <strong>Unicode (UTF-8)</strong>: tekst grecki i hebrajski zapisywany
-              jest jako zwykłe znaki Unicode, a nie w dawnych czcionkach z własnym kodowaniem (typu Bwhebb). Dzięki temu
-              plik otworzy się poprawnie w Wordzie i innych programach. Sam eksport dodamy w osobnym kroku – te ustawienia
-              zostaną wtedy użyte.
+              Te czcionki i rozmiary są używane przy kopiowaniu tekstu z okna czytania (np. do Worda): grecki, hebrajski
+              i polski mogą mieć różne kroje. Tekst jest zawsze w standardzie <strong>Unicode (UTF-8)</strong>, bez dawnych
+              czcionek z własnym kodowaniem (typu Bwhebb). Wklejony do Notatnika tekst nie ma formatowania, tylko do
+              programów, które je obsługują.
             </p>
 
             <div className="modal-foot">
