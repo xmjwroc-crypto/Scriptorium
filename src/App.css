@@ -723,3 +723,10 @@ table.lic tr.editing { background: var(--surface2); }
 .przset { display: flex; gap: 8px; align-items: center; margin-bottom: 6px; }
 .przset .wybor-q { margin-top: 0; }
 .sbmanage { margin-left: auto; opacity: .85; }
+
+/* Strong i morfologia pod słowami (3.0) */
+.w.ann { display: inline-flex; flex-direction: column; align-items: center; vertical-align: top; margin: 0 2px 6px; }
+.wcap { display: block; font: 500 10px/1.25 Inter, sans-serif; color: var(--muted); letter-spacing: .02em; white-space: nowrap; direction: ltr; }
+.wcap.wstrong { color: var(--accent); }
+.togbox { margin-left: 8px; }
+.p-an h2 { text-transform: none; font-size: 13px; letter-spacing: 0; }

@@ -21,6 +21,8 @@ export type Settings = {
   zoom: number; // mnożnik rozmiaru tekstu w oknie tekstu (przyciski A− / A+)
   theme: Theme; // motyw: jasny, ciemny albo zgodny z systemem
   paper: Paper; // tło okna tekstu w jasnym motywie
+  showStrong: boolean; // pod słowami greckimi i hebrajskimi numer Stronga
+  showMorph: boolean; // pod słowami kod morfologiczny
   copyRefs: boolean; // kopiowanie zaznaczonego tekstu z odnośnikiem (Mt 1,3-5) na końcu
 };
 
@@ -65,6 +67,8 @@ export const DEFAULTS: Settings = {
   zoom: 1,
   theme: "light",
   paper: "none",
+  showStrong: false,
+  showMorph: false,
   copyRefs: false,
 };
 
@@ -101,6 +105,8 @@ export function loadSettings(): Settings {
       zoom: typeof s.zoom === "number" ? s.zoom : 1,
       theme: s.theme === "dark" || s.theme === "auto" ? s.theme : "light",
       paper: s.paper in PAPER_LABELS ? s.paper : "none",
+      showStrong: s.showStrong === true,
+      showMorph: s.showMorph === true,
       copyRefs: s.copyRefs === true,
     };
   } catch {
