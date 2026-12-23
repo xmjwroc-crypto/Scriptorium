@@ -13,6 +13,7 @@ import { getVersion } from "@tauri-apps/api/app";
 import Pomoce from "./Pomoce";
 import WyborMiejsca from "./WyborMiejsca";
 import PrzekladyMenedzer from "./PrzekladyMenedzer";
+import Biblioteka from "./Biblioteka";
 import Miejsca from "./Miejsca";
 import Onomastykon from "./Onomastykon";
 import { wczytajOnomastykon, znajdzImie, type Imie } from "./onomastykonDane";
@@ -302,6 +303,7 @@ function AppInner() {
   const [pomoceOpen, setPomoceOpen] = useState(false);
   const [wyborOpen, setWyborOpen] = useState(false);
   const [przOpen, setPrzOpen] = useState(false);
+  const [bibOpen, setBibOpen] = useState(false);
   const [onomOpen, setOnomOpen] = useState<{ imie: Imie | null } | null>(null);
   const [mapaMiejsca, setMapaMiejsca] = useState<{ slowo: string; w: Wynik } | null>(null);
   const miejscaRef = useRef<{ lista: Miejsce[]; podklad: Podklad | null; nazwy: NazwyPl } | null>(null);
@@ -1400,7 +1402,7 @@ function AppInner() {
         <button className={`railbtn ${searchOpen ? "on" : ""}`} onClick={() => togglePanel(searchRef)} title="Szukaj"><Ico n="search" size={20} /><span>Szukaj</span></button>
         <button className={`railbtn ${ribbonTab === "dict" && ribbonOpen ? "on" : ""}`} onClick={() => pickRibbonTab("dict")} title="Słowniki i komentarze"><Ico n="dict" size={20} /><span>Słowniki</span></button>
         {apoList.length > 0 && (
-          <button className={`railbtn ${(ribbonTab === "apo" && ribbonOpen) || apoMode ? "on" : ""}`} onClick={() => pickRibbonTab("apo")} title="Biblioteka (apokryfy)"><Ico n="scroll" size={20} /><span>Biblioteka</span></button>
+          <button className={`railbtn ${(ribbonTab === "apo" && ribbonOpen) || apoMode ? "on" : ""}`} onClick={() => setBibOpen(true)} title="Biblioteka (apokryfy)"><Ico n="scroll" size={20} /><span>Biblioteka</span></button>
         )}
         <button className="railbtn" onClick={() => setPomoceOpen(true)} title="Mapy i pomoce"><Ico n="map" size={20} /><span>Mapy</span></button>
         <button className={`railbtn ${ribbonTab === "pkg" && ribbonOpen ? "on" : ""}`} onClick={() => pickRibbonTab("pkg")} title="Dodatki i paczki"><Ico n="grid" size={20} /><span>Dodatki</span></button>
@@ -2301,6 +2303,10 @@ function AppInner() {
       )}
       {nowosci && <CoNowego wersja={nowosci.wersja} wydania={nowosci.wydania} onClose={() => setNowosci(null)} />}
       {pomoceOpen && <Pomoce onClose={() => setPomoceOpen(false)} />}
+      {bibOpen && (
+        <Biblioteka list={apoList} currentId={apoId} langNames={LANG_NAMES}
+          onOpen={(id) => enterApo(id)} onExit={exitApo} onClose={() => setBibOpen(false)} />
+      )}
       {wyborOpen && (
         <WyborMiejsca db={dbRef.current} books={shownBooks} bookId={bookId} chapter={chapter} verse={verse} psaId={psaId}
           onClose={() => setWyborOpen(false)}
