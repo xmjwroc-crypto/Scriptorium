@@ -104,6 +104,20 @@ def wczytaj_tipnr(path):
     return rec
 
 
+def rozstrzygnij(klucz, sub, pl_of):
+    """Którą polską nazwą nazwać daną formę rekordu TIPNR (None = to nie jest imię z listy, np. Christ, Cephas).
+    Zwraca (klucz_efektywny, klucz_znaczenia, szawel)."""
+    en = re.split(r"[ =\[]", sub["en"])[0]
+    sn = strong_num(sub["strong"])
+    if klucz == "Paul" and sn in STRONG_PL:
+        return "Paul", "Saul", True            # forma Saul/Saulos u Pawła: Szaweł, znaczenie jak imię Saul
+    if klucz == "Israel" and en == "Jacob":
+        return "Jacob", "Jacob", False         # patriarcha: rekord "Israel", forma Jacob
+    if en in pl_of:
+        return en, en, False
+    return None
+
+
 def main():
     if len(sys.argv) != 4:
         raise SystemExit(__doc__)
@@ -149,12 +163,13 @@ def main():
         ref1 = glowa.split("@")[1].split("-")[0]
         for s in r["subs"]:
             sn = strong_num(s["strong"])
+            rr = rozstrzygnij(klucz, s, pl_of)
+            if rr is None:
+                continue
+            kl, zn_klucz, szawel = rr
             h = hasla.setdefault(sn, {"formy": collections.OrderedDict(), "osoby": [], "pl": collections.OrderedDict(), "zn": collections.OrderedDict()})
             h["formy"][s["form"]] = 1
-            kl = "Jacob" if (klucz == "Israel" and s["en"] == "Jacob") else klucz   # patriarcha: rekord "Israel", forma Jacob
-            szawel = sn in STRONG_PL and klucz == "Paul"      # forma Saul/Saulos u Pawła: Szaweł, znaczenie jak imię Saul
             nazwa_pl = STRONG_PL[sn] if szawel else pl_of[kl]
-            zn_klucz = "Saul" if szawel else kl
             h["pl"][nazwa_pl] = h["pl"].get(nazwa_pl, 0) + 1
             if zn_klucz in zn_of:
                 h["zn"][(nazwa_pl, zn_of[zn_klucz])] = 1
@@ -188,6 +203,37 @@ def main():
         if len(os_) > 15:
             body += f'<div class="lx d0 small">i {len(os_) - 15} innych</div>'
         entries.append([sn, body])
+
+    # --- JSON dla okna "Onomastykon" w programie: jedno hasło na polską nazwę
+    po_nazwie = collections.OrderedDict()
+    for klucz, r in wybrane:
+        glowa = r["uniq"].split("=")[0]
+        ref_glowy = glowa.split("@")[1].split("-")[0]
+        # postacie NT: pierwsze wystąpienie w NT (nie zapowiedź proroka, np. Jezus w Iz 7,14)
+        pierwszy = (next((x["ref"] for x in r["subs"] if x["ref"]), "") if "New Testament" in r["desc"] else "") or ref_glowy
+        for s in r["subs"]:
+            sn = strong_num(s["strong"])
+            rr = rozstrzygnij(klucz, s, pl_of)
+            if rr is None:
+                continue
+            kl, zk, szawel = rr
+            nazwa = STRONG_PL[sn] if szawel else pl_of[kl]
+            h = po_nazwie.setdefault(nazwa, {"pl": nazwa, "heb": [], "gr": [], "strong": [], "zn": zn_of.get(zk, ""), "nos": {}})
+            lst = h["heb"] if sn[0] == "H" else h["gr"]
+            if s["form"] not in lst:
+                lst.append(s["form"])
+            if sn not in h["strong"]:
+                h["strong"].append(sn)
+            if glowa not in h["nos"]:
+                rp = ref_pl(pierwszy)
+                h["nos"][glowa] = {"o": opis_pl(r["desc"], klucz), "t": rp[0] if rp else "", "r": rp[1] if rp else ""}
+    json_out = []
+    for i, (n, h) in enumerate(sorted(po_nazwie.items(), key=lambda kv: kv[0].lower())):
+        nos = list(h["nos"].values())
+        json_out.append({"id": f"o{i}", "pl": n, "heb": h["heb"][:4], "gr": h["gr"][:4], "strong": h["strong"],
+                         "zn": h["zn"], "nos": nos[:40], "wiecej": max(0, len(nos) - 40)})
+    json.dump(json_out, open(os.path.join(out, "onomastykon.json"), "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
+    print(f"onomastykon.json: {len(json_out)} haseł")
 
     entries.sort(key=lambda e: (e[0][0], int(e[0][1:])))
     note = ("Pilotaż: ok. 100 najważniejszych imion. Formy hebrajskie i greckie, numery Stronga, opisy i pierwsze wystąpienia: "
