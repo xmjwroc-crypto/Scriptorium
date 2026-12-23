@@ -4,6 +4,14 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "3.0.1",
+    data: "2026-12-23",
+    punkty: [
+      "Górny pasek zamiast wstążki z zakładkami: wyszukiwarka (Ctrl K) oraz przyciski Analiza, Komentarze i Synopsa. Reszta funkcji jest na pasku bocznym (dodano Przekłady, Słowniki i Imiona).",
+      "Nowe okno Przekłady: lista z polami wyboru i filtrami (polskie, ze Strongiem, moje), kolejność wyświetlania przeciąganiem oraz zestawy jako przyciski; zmiany po kliknięciu „Zastosuj”.",
+    ],
+  },
+  {
     wersja: "3.0.0",
     data: "2026-12-23",
     punkty: [
