@@ -67,7 +67,7 @@ function saveList(key: string, v: string[]) {
   try { localStorage.setItem(key, JSON.stringify(v)); } catch { /* brak dostępu do pamięci */ }
 }
 type Hit = { book_id: number; chapter: number; verse: number; text: string };
-type Mode = "verse" | "chapter" | "parallel" | "continuous";
+type Mode = "verse" | "chapter" | "parallel" | "columns" | "continuous";
 
 // Zapamiętanie stanu między uruchomieniami: wybrane przekłady, miejsce w tekście i tryb widoku
 type Session = {
@@ -265,7 +265,7 @@ function AppInner() {
   const [psaNoteOff, setPsaNoteOff] = useState(() => { try { return localStorage.getItem("biblia.psanote") === "off"; } catch { return false; } });
   const [gIds, setGIds] = useState<number[]>([]);   // przekłady z numeracją psalmów grecko-wulgatową (LXX, Wujek, Wulgata)
   const [verseCount, setVerseCount] = useState(1);
-  const [mode, setMode] = useState<Mode>(SESSION.mode ?? "verse");
+  const [mode, setMode] = useState<Mode>(SESSION.mode ?? "parallel");
   const [rows, setRows] = useState<Row[]>([]);
   const [tokens, setTokens] = useState<Token[]>([]);
   const lexCache = useRef<Record<string, LexEntry | null>>({});
@@ -792,7 +792,7 @@ function AppInner() {
 
   // 5. W układzie równoległym przewiń do wybranego wersetu
   useEffect(() => {
-    if (mode === "parallel") {
+    if (mode === "parallel" || mode === "columns") {
       document.getElementById(`v-${verse}`)?.scrollIntoView({ block: "center" });
     }
   }, [rows, mode, verse]);
@@ -1934,25 +1934,26 @@ function AppInner() {
               {!apoMode && (
                 <span className="modebox" role="group" aria-label="Układ tekstu">
                   {([
-                    ["chapter", "Cały rozdział", "#2f6fcb",
-                      <svg key="c" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 5h14M5 9h14M5 13h14M5 17h9" /></svg>],
-                    ["verse", "Werset", "#d9822b",
-                      <svg key="v" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 12h14" /><path d="M5 6h4M5 18h4" opacity=".35" /></svg>],
-                    ["parallel", "Równolegle", "#2e9e6b",
-                      <svg key="p" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><rect x="4" y="4" width="16" height="7" rx="1.5" /><rect x="4" y="13" width="16" height="7" rx="1.5" /></svg>],
-                    ["continuous", "Tekst ciągły (przewijanie przez kolejne rozdziały)", "#8a5cc7",
-                      <svg key="t" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 4h14M5 8h14M5 12h14M5 16h14M5 20h9" /><path d="M20 15v6m0 0l-2-2m2 2l2-2" /></svg>],
-                  ] as [Mode, string, string, ReactElement][]).map(([m, label, color, icon]) => (
+                    ["parallel", "Pod sobą: werset pod wersetem we wszystkich przekładach", "Pod sobą",
+                      <svg key="p" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><rect x="4" y="4" width="16" height="7" rx="1.5" /><rect x="4" y="13" width="16" height="7" rx="1.5" /></svg>],
+                    ["columns", "Kolumny: 2–3 przekłady obok siebie (do porównania)", "Kolumny",
+                      <svg key="k" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><rect x="3" y="4" width="5" height="16" rx="1" /><rect x="9.5" y="4" width="5" height="16" rx="1" /><rect x="16" y="4" width="5" height="16" rx="1" /></svg>],
+                    ["continuous", "Tekst ciągły (przewijanie przez kolejne rozdziały)", "Ciągły",
+                      <svg key="t" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 4h14M5 8h14M5 12h14M5 16h14M5 20h9" /></svg>],
+                    ["chapter", "Cały rozdział jednym przekładem", "Rozdział",
+                      <svg key="c" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 5h14M5 9h14M5 13h14M5 17h9" /></svg>],
+                    ["verse", "Pojedynczy werset", "Werset",
+                      <svg key="v" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M5 12h14" /></svg>],
+                  ] as [Mode, string, string, ReactElement][]).map(([m, label, short, icon]) => (
                     <button
                       key={m}
-                      className={`iconbtn modebtn ${mode === m ? "on" : ""}`}
-                      style={{ color }}
+                      className={`modeseg ${mode === m ? "on" : ""}`}
                       onClick={() => setMode(m)}
                       title={label}
                       aria-label={label}
                       aria-pressed={mode === m}
                     >
-                      {icon}
+                      {icon}<span>{short}</span>
                     </button>
                   ))}
                 </span>
@@ -2068,6 +2069,30 @@ function AppInner() {
                   </div>
                 </div>
               )}
+
+              {!apoMode && mode === "columns" && (() => {
+                const cols = shownTr.slice(0, 3);
+                const gt = { "--n": cols.length } as React.CSSProperties;
+                return (
+                  <div className="colsview">
+                    {shownTr.length > 3 && <p className="muted small">Kolumny pokazują pierwsze 3 przekłady z {shownTr.length}; pozostałe są w układzie „Pod sobą”.</p>}
+                    {cols.length < 2 && <p className="muted small">Włącz co najmniej dwa przekłady, aby porównać je w kolumnach.</p>}
+                    <div className="colgrid colhead" style={gt}>
+                      {cols.map((t) => <div key={t.id} title={t.name}><b>{t.code}</b> <span className="muted">{t.name}</span></div>)}
+                    </div>
+                    {verseNumbers.map((n) => (
+                      <div className={`vblock ${n === verse ? "sel" : ""}`} id={`v-${n}`} key={n}>
+                        <div className="vhead">{book?.short_pl} {chapter}:{n}</div>
+                        <div className="colgrid" style={gt}>
+                          {cols.map((t) => (
+                            <div className="colcell" key={t.id}>{renderVerse(t, n) ?? <span className="muted">—</span>}</div>
+                          ))}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                );
+              })()}
 
               {!apoMode && mode === "parallel" &&
                 verseNumbers.map((n) => (
