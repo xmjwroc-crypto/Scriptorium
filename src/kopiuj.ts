@@ -9,8 +9,13 @@ export type KopiujOpcje = {
   rodzina: (sc: Pisma, family: string) => string; // lista czcionek w CSS z rezerwą
 };
 
-const stylDla = (o: KopiujOpcje, sc: Pisma) =>
-  `font-family:${o.rodzina(sc, o.fonty[sc].family).replace(/"/g, "'")};font-size:${o.fonty[sc].size}pt`;
+// Styl inline. Word dla pism pisanych od prawej (hebrajski, arabski) czyta rozmiar i krój z osobnych właściwości
+// "dla złożonych pism" (mso-bidi-*), więc podajemy je obok zwykłych.
+export const stylCss = (family: string, size: number) => {
+  const first = family.split(",")[0].trim(); // Word czyta w mso-* tylko jedną nazwę czcionki
+  return `font-family:${family};font-size:${size}pt;mso-ascii-font-family:${first};mso-hansi-font-family:${first};mso-bidi-font-family:${first};mso-bidi-font-size:${size}pt;mso-ansi-font-size:${size}pt`;
+};
+const stylDla = (o: KopiujOpcje, sc: Pisma) => stylCss(o.rodzina(sc, o.fonty[sc].family).replace(/"/g, "'"), o.fonty[sc].size);
 
 export function odnosnikZZakresu(root: ParentNode, range: Range, o: KopiujOpcje): string {
   const els = Array.from(root.querySelectorAll<HTMLElement>("[data-bw][data-ch][data-v]")).filter((el) => range.intersectsNode(el));
@@ -35,9 +40,18 @@ export function zawartoscSchowka(root: ParentNode, range: Range, plain: string, 
     el.setAttribute("style", stylDla(o, sc));
     el.removeAttribute("class");
   });
+  // Zaznaczenie wewnątrz jednego wersetu nie zawiera opakowania z klasą pisma: bierzemy je z otoczenia zaznaczenia
+  const anc = range.commonAncestorContainer;
+  const host = ((anc.nodeType === 1 ? anc : anc.parentElement) as HTMLElement | null)?.closest<HTMLElement>('[class*="txt-"]');
+  let inner = box.innerHTML;
+  if (host) {
+    const c = String(host.getAttribute("class") ?? "");
+    const sc: Pisma = c.includes("txt-grc") ? "grc" : c.includes("txt-he") ? "he" : "lat";
+    inner = `<span${sc === "he" ? ' dir="rtl"' : ""} style="${stylDla(o, sc)}">${inner}</span>`;
+  }
   const text = plain.replace(/\s+$/, "");
   return {
     text: ref ? `${text} (${ref})` : text,
-    html: `<meta charset="utf-8"><div style="${stylDla(o, "lat")}">${box.innerHTML}${ref ? ` (${ref})` : ""}</div>`,
+    html: `<meta charset="utf-8"><div style="${stylDla(o, "lat")}">${inner}${ref ? ` (${ref})` : ""}</div>`,
   };
 }

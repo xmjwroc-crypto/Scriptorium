@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import FontPicker from "./FontPicker";
+import { stylCss } from "./kopiuj";
 import {
   cssFamily, DEFAULTS, FONT_SUGGESTIONS, PANEL_LABELS, PAPER_LABELS, SCRIPT_LABELS, THEME_LABELS,
   type PanelKey, type Paper, type Script, type Settings, type Theme,
@@ -182,7 +183,7 @@ export default function SettingsDialog({ settings, onChange, onClose, cssFont }:
             <p>
               <button className="btn" onClick={async () => {
                 const fam = (sc: Script, f: string) => cssFamily(f, sc === "he" ? '"Scriptorium Hebrew", serif' : sc === "grc" ? '"Scriptorium Greek", serif' : "serif").replace(/"/g, "'");
-                const st = (sc: Script) => `font-family:${fam(sc, settings.exportFonts[sc].family)};font-size:${settings.exportFonts[sc].size}pt`;
+                const st = (sc: Script) => stylCss(fam(sc, settings.exportFonts[sc].family), settings.exportFonts[sc].size);
                 const html = `<meta charset="utf-8"><p><span style="${st("lat")}">Na początku było Słowo. </span><span style="${st("grc")}">Ἐν ἀρχῇ ἦν ὁ λόγος. </span><span dir="rtl" style="${st("he")}">בְּרֵאשִׁית בָּרָא אֱלֹהִים</span></p>`;
                 const text = "Na początku było Słowo. Ἐν ἀρχῇ ἦν ὁ λόγος. בְּרֵאשִׁית בָּרָא אֱלֹהִים";
                 try {

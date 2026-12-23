@@ -4,6 +4,14 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "3.0.4",
+    data: "2026-12-23",
+    punkty: [
+      "Kopiowanie: rozmiar czcionki z Ustawień działa także dla hebrajskiego w Wordzie (Word czyta dla pism od prawej osobny rozmiar „dla złożonych pism”).",
+      "Kopiowanie: zaznaczenie wewnątrz jednego wersetu greckiego lub hebrajskiego dostaje czcionkę i rozmiar swojego pisma (wcześniej brało ustawienia polskiego tekstu).",
+    ],
+  },
+  {
     wersja: "3.0.3",
     data: "2026-12-23",
     punkty: [
