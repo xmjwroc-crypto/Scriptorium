@@ -104,6 +104,7 @@ type Tip = { x: number; y: number; tr: Translation; tok: Token };
 // Proste ikony (piktogramy) wstążki
 const ICONS: Record<string, string> = {
   home: "M3 11l9-7 9 7M5 10v10h5v-6h4v6h5V10",
+  user: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0",
   search: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5",
   grid: "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z",
   map: "M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14",
@@ -304,6 +305,12 @@ function AppInner() {
   const [wyborOpen, setWyborOpen] = useState(false);
   const [przOpen, setPrzOpen] = useState(false);
   const [bibOpen, setBibOpen] = useState(false);
+  const [privIds, setPrivIds] = useState<number[]>([]);
+  useEffect(() => {
+    if (!ready || !dbRef.current) return;
+    dbRef.current.select<{ id: number }[]>("SELECT id FROM translations WHERE private = 1")
+      .then((r) => setPrivIds(r.map((x) => x.id))).catch(() => setPrivIds([]));
+  }, [ready, translations]);
   const [onomOpen, setOnomOpen] = useState<{ imie: Imie | null } | null>(null);
   const [mapaMiejsca, setMapaMiejsca] = useState<{ slowo: string; w: Wynik } | null>(null);
   const miejscaRef = useRef<{ lista: Miejsce[]; podklad: Podklad | null; nazwy: NazwyPl } | null>(null);
@@ -321,7 +328,16 @@ function AppInner() {
   const [pkgMsg, setPkgMsg] = useState("");
   const [pkgFrac, setPkgFrac] = useState(0);
   const [delId, setDelId] = useState<number | null>(null); // przekład czekający na potwierdzenie usunięcia
-  const [ribbonOpen, setRibbonOpen] = useState(true);
+  const [ribbonOpen, setRibbonOpen] = useState(false);
+  const [topQ, setTopQ] = useState("");
+  const topSearchRef = useRef<HTMLInputElement>(null);
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); topSearchRef.current?.focus(); topSearchRef.current?.select(); }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
   const [contUpto, setContUpto] = useState(3); // do którego rozdziału wyświetlono tekst ciągły
   const bodyRef = useRef<HTMLDivElement>(null);
   const sentinelRef = useRef<HTMLDivElement>(null);
@@ -1398,11 +1414,13 @@ function AppInner() {
       )}
 
       <nav className="rail" aria-label="Główne menu">
-        <button className={`railbtn ${ribbonTab === "home" && ribbonOpen && !apoMode ? "on" : ""}`} onClick={() => { if (apoMode) exitApo(); pickRibbonTab("home"); }} title="Biblia"><Ico n="book" size={20} /><span>Biblia</span></button>
-        <button className={`railbtn ${searchOpen ? "on" : ""}`} onClick={() => togglePanel(searchRef)} title="Szukaj"><Ico n="search" size={20} /><span>Szukaj</span></button>
+        <button className={`railbtn ${!ribbonOpen && !apoMode ? "on" : ""}`} onClick={() => { if (apoMode) exitApo(); setRibbonOpen(false); }} title="Biblia"><Ico n="book" size={20} /><span>Biblia</span></button>
+        <button className={`railbtn ${searchOpen ? "on" : ""}`} onClick={() => { togglePanel(searchRef); }} title="Panel wyszukiwania"><Ico n="search" size={20} /><span>Szukaj</span></button>
+        <button className={`railbtn ${przOpen ? "on" : ""}`} onClick={() => setPrzOpen(true)} title={`Przekłady (${bibleCount}): ` + bibleActive.map((t) => t.name).join(", ")}><Ico n="check" size={20} /><span>Przekłady</span></button>
         <button className={`railbtn ${ribbonTab === "dict" && ribbonOpen ? "on" : ""}`} onClick={() => pickRibbonTab("dict")} title="Słowniki i komentarze"><Ico n="dict" size={20} /><span>Słowniki</span></button>
+        <button className="railbtn" onClick={() => setOnomOpen({ imie: null })} title="Onomastykon: imiona i nazwy biblijne"><Ico n="user" size={20} /><span>Imiona</span></button>
         {apoList.length > 0 && (
-          <button className={`railbtn ${(ribbonTab === "apo" && ribbonOpen) || apoMode ? "on" : ""}`} onClick={() => setBibOpen(true)} title="Biblioteka (apokryfy)"><Ico n="scroll" size={20} /><span>Biblioteka</span></button>
+          <button className={`railbtn ${apoMode ? "on" : ""}`} onClick={() => setBibOpen(true)} title="Biblioteka (apokryfy)"><Ico n="scroll" size={20} /><span>Biblioteka</span></button>
         )}
         <button className="railbtn" onClick={() => setPomoceOpen("mapy")} title="Mapy"><Ico n="map" size={20} /><span>Mapy</span></button>
         <button className={`railbtn ${pomoceOpen === "dodatki" ? "on" : ""}`} onClick={() => setPomoceOpen("dodatki")} title="Dodatki: modele 3D, tabele, kursy, paczki"><Ico n="grid" size={20} /><span>Dodatki</span></button>
@@ -1410,54 +1428,27 @@ function AppInner() {
         <button className="railbtn" onClick={() => setSettingsOpen(true)} title="Ustawienia"><Ico n="gear" size={20} /><span>Ustawienia</span></button>
       </nav>
       <div className="ribbon">
-        <div className="ribbon-tabs" role="tablist">
-          <button
-            role="tab"
-            aria-selected={ribbonTab === "home" && ribbonOpen}
-            className={`tab ${ribbonTab === "home" && ribbonOpen ? "on" : ""}`}
-            onClick={() => pickRibbonTab("home")}
-          >
-            <Ico n="home" /> Narzędzia główne
-          </button>
-          <button
-            role="tab"
-            aria-selected={ribbonTab === "tr" && ribbonOpen}
-            className={`tab ${ribbonTab === "tr" && ribbonOpen ? "on" : ""}`}
-            onClick={() => pickRibbonTab("tr")}
-            title={bibleActive.map((t) => t.name).join("\n")}
-          >
-            <Ico n="book" /> Przekłady ({bibleCount})
-          </button>
-          {apoList.length > 0 && (
-            <button
-              role="tab"
-              aria-selected={ribbonTab === "apo" && ribbonOpen}
-              className={`tab ${(ribbonTab === "apo" && ribbonOpen) || apoMode ? "on" : ""}`}
-              onClick={() => pickRibbonTab("apo")}
-            >
-              <Ico n="scroll" /> Apokryfy
-            </button>
-          )}
-          <button
-            role="tab"
-            aria-selected={ribbonTab === "pkg" && ribbonOpen}
-            className={`tab ${ribbonTab === "pkg" && ribbonOpen ? "on" : ""}`}
-            onClick={() => pickRibbonTab("pkg")}
-          >
-            <Ico n="package" /> Paczki
-          </button>
-          <button
-            role="tab"
-            aria-selected={ribbonTab === "dict" && ribbonOpen}
-            className={`tab ${ribbonTab === "dict" && ribbonOpen ? "on" : ""}`}
-            onClick={() => pickRibbonTab("dict")}
-          >
-            <Ico n="dict" /> Słowniki i komentarze
-          </button>
-          <button className="tab" onClick={() => setOnomOpen({ imie: null })}><Ico n="dict" /> Onomastykon</button>
-          <button className="tab" onClick={() => { setAboutDict(null); setAboutOpen(true); }}>O programie</button>
-          <button className="tab" onClick={() => getVersion().then((v) => setNowosci({ wersja: v, wydania: CO_NOWEGO.slice(0, 3) })).catch(() => setNowosci({ wersja: "", wydania: CO_NOWEGO.slice(0, 3) }))}>Co nowego</button>
+        <div className="topbar">
+          <form className="topsearch" role="search" onSubmit={(e) => {
+            e.preventDefault();
+            const q = topQ.trim();
+            if (!q) return;
+            if (searchRef.current?.isCollapsed()) searchRef.current.expand();
+            runSearch(q);
+          }}>
+            <Ico n="search" size={15} />
+            <input ref={topSearchRef} value={topQ} onChange={(e) => setTopQ(e.target.value)}
+              placeholder="Szukaj w tekście (Ctrl K)" aria-label="Szukaj w tekście" />
+          </form>
           <span className="tabspacer" />
+          <button className={`topbtn ${analysisOpen ? "on" : ""}`} onClick={() => togglePanel(analysisRef)} aria-pressed={analysisOpen} title="Panel analizy słowa">Analiza</button>
+          <button className={`topbtn ${showComm ? "on" : ""}`} onClick={() => setCommOpen((o) => !o)} aria-pressed={showComm}
+            title={commOn.length === 0 ? "Najpierw włącz zestaw komentarzy w Słownikach" : "Komentarze"}>Komentarze</button>
+          <button className={`topbtn ${synOpen ? "on" : ""}`} onClick={() => toggleSyn(!synOpen)} aria-pressed={synOpen}
+            title="Cztery ewangelie obok siebie (Mt | Mk | Łk | J)">Synopsa</button>
+          <span className="topsep" />
+          <button className="topbtn" onClick={() => getVersion().then((v) => setNowosci({ wersja: v, wydania: CO_NOWEGO.slice(0, 3) })).catch(() => setNowosci({ wersja: "", wydania: CO_NOWEGO.slice(0, 3) }))}>Co nowego</button>
+          <button className="topbtn" onClick={() => { setAboutDict(null); setAboutOpen(true); }}>O programie</button>
           <button
             className="themebtn"
             onClick={() => setSettings((st) => ({ ...st, theme: dark ? "light" : "dark" }))}
@@ -2318,10 +2309,10 @@ function AppInner() {
           onPick={(b2, c2, v2) => { setBookId(b2); setChapter(c2); setVerse(v2); setWyborOpen(false); }} />
       )}
       {przOpen && (
-        <PrzekladyMenedzer translations={translations.filter((t) => !apoTrIds.includes(t.id))}
+        <PrzekladyMenedzer translations={translations.filter((t) => !apoTrIds.includes(t.id))} privIds={privIds}
           active={active.filter((id) => !apoTrIds.includes(id))} langNames={LANG_NAMES}
           onClose={() => setPrzOpen(false)}
-          onChange={(ids) => { if (apoId != null) exitApo(); setActive(ids.length ? ids : active); }} />
+          onChange={(ids) => { if (apoId != null) exitApo(); ids.filter((id) => !active.includes(id)).forEach(bumpUsage); setActive(ids.length ? ids : active); }} />
       )}
       {onomOpen && (
         <Onomastykon
