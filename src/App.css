@@ -745,3 +745,16 @@ table.lic tr.editing { background: var(--surface2); }
 .bib-list { flex: 1; overflow: auto; margin-top: 8px; }
 .bib-list .przrow.cur { background: var(--active); box-shadow: inset 3px 0 0 var(--accent); }
 .bib-list .przrow i { color: var(--muted); font-weight: 400; font-size: 12px; }
+
+.bib-catrow { display: flex; align-items: center; gap: 4px; }
+.bib-catrow .bib-cat { flex: 1; min-width: 0; }
+.bib-catact { display: none; gap: 2px; }
+.bib-catrow:hover .bib-catact { display: inline-flex; }
+.bib-new { display: flex; gap: 6px; margin-top: 10px; }
+.bib-new .wybor-q { margin-top: 0; }
+.bibrow { cursor: default; }
+.bibopen { flex: 1; min-width: 0; display: flex; gap: 8px; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; padding: 0; }
+.bibopen b { min-width: 52px; color: var(--accent); }
+.bibopen span { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--text); }
+.bibmove { max-width: 170px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); font-size: 12px; padding: 3px; }
+.bibrow.drag { opacity: .4; }
