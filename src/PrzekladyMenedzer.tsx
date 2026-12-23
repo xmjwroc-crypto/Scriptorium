@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 
-type Tr = { id: number; code: string; name: string; lang: string };
+type Tr = { id: number; code: string; name: string; lang: string; has_tokens: number };
 export type Zestaw = { nazwa: string; kody: string[] };
 const KEY = "biblia.zestawy";
 
@@ -16,16 +16,28 @@ function zapiszZestawy(z: Zestaw[]) {
 
 type Props = {
   translations: Tr[];          // przekłady biblijne (bez apokryfów)
+  privIds: number[];           // przekłady tylko do własnego użytku
   active: number[];            // kolejność = kolejność wyświetlania
   langNames: Record<string, string>;
   onChange: (ids: number[]) => void;
   onClose: () => void;
 };
 
-// Okno "Przekłady": dostępne (po lewej), aktywne w kolejności (po prawej) i zestawy
-export default function PrzekladyMenedzer({ translations, active, langNames, onChange, onClose }: Props) {
+type Filtr = "all" | "pl" | "strong" | "moje";
+const GRUPY: { id: string; nazwa: string; ok: (t: Tr) => boolean }[] = [
+  { id: "pl", nazwa: "Polskie", ok: (t) => t.lang === "pl" },
+  { id: "or", nazwa: "Oryginały", ok: (t) => t.lang === "grc" || t.lang === "he" || t.lang === "arc" },
+  { id: "la", nazwa: "Łacina i inne", ok: (t) => t.lang === "la" || t.lang === "syr" || t.lang === "cop" || t.lang === "cu" },
+  { id: "en", nazwa: "Angielskie", ok: (t) => t.lang === "en" },
+];
+
+// Okno "Przekłady": dostępne z polami wyboru (po lewej), kolejność wyświetlania i zestawy (po prawej)
+export default function PrzekladyMenedzer({ translations, privIds, active, langNames, onChange, onClose }: Props) {
   const [q, setQ] = useState("");
+  const [filtr, setFiltr] = useState<Filtr>("all");
+  const [draft, setDraft] = useState<number[]>(active);
   const [zestawy, setZestawy] = useState<Zestaw[]>(wczytajZestawy);
+  const [zapisuje, setZapisuje] = useState(false);
   const [nazwa, setNazwa] = useState("");
   const [drag, setDrag] = useState<number | null>(null);
 
@@ -37,74 +49,98 @@ export default function PrzekladyMenedzer({ translations, active, langNames, onC
   useEffect(() => zapiszZestawy(zestawy), [zestawy]);
 
   const byId = (id: number) => translations.find((t) => t.id === id);
-  const act = active.map(byId).filter((t): t is Tr => !!t);
-  const groups = useMemo(() => {
-    const f = q.trim().toLowerCase();
-    const m = new Map<string, Tr[]>();
-    for (const t of translations) {
-      if (active.includes(t.id)) continue;
-      if (f && !(t.code.toLowerCase().includes(f) || t.name.toLowerCase().includes(f))) continue;
-      m.set(t.lang, [...(m.get(t.lang) ?? []), t]);
-    }
-    return [...m.entries()].sort((a, b) => (langNames[a[0]] ?? a[0]).localeCompare(langNames[b[0]] ?? b[0], "pl"));
-  }, [translations, active, q, langNames]);
+  const act = draft.map(byId).filter((t): t is Tr => !!t);
+  const isPriv = (t: Tr) => privIds.includes(t.id);
 
-  const add = (id: number) => onChange([...active, id]);
-  const remove = (id: number) => active.length > 1 && onChange(active.filter((x) => x !== id));
-  const move = (i: number, d: number) => {
-    const j = i + d;
-    if (j < 0 || j >= active.length) return;
-    const a = [...active];
+  const sekcje = useMemo(() => {
+    const f = q.trim().toLowerCase();
+    const pass = (t: Tr) =>
+      (!f || t.code.toLowerCase().includes(f) || t.name.toLowerCase().includes(f)) &&
+      (filtr === "all" || (filtr === "pl" && t.lang === "pl") || (filtr === "strong" && !!t.has_tokens) || (filtr === "moje" && privIds.includes(t.id)));
+    const left = translations.filter(pass);
+    const used = new Set<number>();
+    const out: { nazwa: string; list: Tr[] }[] = [];
+    for (const g of GRUPY) {
+      const list = left.filter((t) => g.ok(t));
+      list.forEach((t) => used.add(t.id));
+      if (list.length) out.push({ nazwa: g.nazwa, list });
+    }
+    const rest = new Map<string, Tr[]>();
+    for (const t of left.filter((t) => !used.has(t.id))) rest.set(t.lang, [...(rest.get(t.lang) ?? []), t]);
+    for (const [l, list] of [...rest.entries()].sort((a, b) => (langNames[a[0]] ?? a[0]).localeCompare(langNames[b[0]] ?? b[0], "pl")))
+      out.push({ nazwa: (langNames[l] ?? l).replace(/^./, (c) => c.toUpperCase()), list });
+    return out;
+  }, [translations, q, filtr, privIds, langNames]);
+
+  const toggle = (id: number) =>
+    setDraft((d) => (d.includes(id) ? (d.length > 1 ? d.filter((x) => x !== id) : d) : [...d, id]));
+  const move = (i: number, dlt: number) => {
+    const j = i + dlt;
+    if (j < 0 || j >= draft.length) return;
+    const a = [...draft];
     [a[i], a[j]] = [a[j], a[i]];
-    onChange(a);
+    setDraft(a);
   };
   const dropOn = (to: number) => {
     if (drag == null || drag === to) return;
-    const a = [...active];
+    const a = [...draft];
     const [x] = a.splice(drag, 1);
     a.splice(to, 0, x);
-    onChange(a);
+    setDraft(a);
     setDrag(null);
   };
+  const kodyDraft = act.map((t) => t.code);
   const zapisz = () => {
     const n = nazwa.trim();
     if (!n) return;
-    const kody = act.map((t) => t.code);
-    setZestawy((z) => [...z.filter((x) => x.nazwa !== n), { nazwa: n, kody }]);
-    setNazwa("");
+    setZestawy((z) => [...z.filter((x) => x.nazwa !== n), { nazwa: n, kody: kodyDraft }]);
+    setNazwa(""); setZapisuje(false);
   };
   const zastosuj = (z: Zestaw) => {
     const ids = z.kody.map((c) => translations.find((t) => t.code === c)?.id).filter((x): x is number => x != null);
-    if (ids.length) onChange(ids);
+    if (ids.length) setDraft(ids);
   };
+  const same = (z: Zestaw) => z.kody.length === kodyDraft.length && z.kody.every((c, i) => c === kodyDraft[i]);
+  const apply = () => { onChange(draft); onClose(); };
 
   return (
     <div className="modal-back" onMouseDown={(e) => e.target === e.currentTarget && onClose()}>
       <div className="modal przmen" role="dialog" aria-modal="true" aria-label="Przekłady">
-        <div className="modal-head">
+        <div className="modal-head przhead">
           <strong>Przekłady</strong>
           <button className="btn" onClick={onClose} aria-label="Zamknij">✕</button>
         </div>
         <div className="przmen-body">
           <section>
-            <h4>Dostępne</h4>
-            <input className="wybor-q" placeholder="Szukaj przekładu…" value={q} onChange={(e) => setQ(e.target.value)} />
-            <div className="przlist">
-              {groups.map(([lang, list]) => (
-                <div key={lang}>
-                  <div className="przlang">{langNames[lang] ?? lang}</div>
-                  {list.map((t) => (
-                    <button key={t.id} className="przrow" onClick={() => add(t.id)} title="Dodaj do aktywnych">
-                      <b>{t.code}</b><span>{t.name}</span><i>＋</i>
-                    </button>
-                  ))}
+            <input className="wybor-q" autoFocus placeholder="Szukaj przekładu…" value={q} onChange={(e) => setQ(e.target.value)} />
+            <div className="przchips">
+              {([["all", "Wszystkie"], ["pl", "Polskie"], ["strong", "Ze Strongiem"], ["moje", "Moje"]] as [Filtr, string][]).map(([k, l]) => (
+                <button key={k} className={`przchip ${filtr === k ? "on" : ""}`} onClick={() => setFiltr(k)}>{l}</button>
+              ))}
+            </div>
+            <div className="przlist tall">
+              {sekcje.map((g) => (
+                <div key={g.nazwa}>
+                  <div className="przlang">{g.nazwa}</div>
+                  {g.list.map((t) => {
+                    const on = draft.includes(t.id);
+                    return (
+                      <label key={t.id} className="przrow chk">
+                        <input type="checkbox" checked={on} onChange={() => toggle(t.id)} />
+                        <span className="przname">{t.name}</span>
+                        {!!t.has_tokens && <em className="przbadge strong">Strong · morf.</em>}
+                        {isPriv(t) && <em className="przbadge">prywatny</em>}
+                        <b className="przcode">{t.code}</b>
+                      </label>
+                    );
+                  })}
                 </div>
               ))}
-              {groups.length === 0 && <p className="muted small">Brak więcej przekładów.</p>}
+              {sekcje.length === 0 && <p className="muted small">Nic nie pasuje do filtrów.</p>}
             </div>
           </section>
           <section>
-            <h4>Aktywne ({act.length}), kolejność wyświetlania</h4>
+            <h4>Wyświetlane ({act.length}), od góry do dołu pod wersetem</h4>
             <div className="przlist">
               {act.map((t, i) => (
                 <div key={t.id} className={`przrow act ${drag === i ? "drag" : ""}`} draggable
@@ -113,24 +149,37 @@ export default function PrzekladyMenedzer({ translations, active, langNames, onC
                   <em>{i + 1}</em><b>{t.code}</b><span>{t.name}</span>
                   <button className="mini" onClick={() => move(i, -1)} disabled={i === 0} aria-label="W górę">↑</button>
                   <button className="mini" onClick={() => move(i, 1)} disabled={i === act.length - 1} aria-label="W dół">↓</button>
-                  <button className="mini" onClick={() => remove(t.id)} disabled={act.length < 2} aria-label="Usuń">✕</button>
+                  <button className="mini" onClick={() => toggle(t.id)} disabled={act.length < 2} aria-label="Usuń">✕</button>
                 </div>
               ))}
             </div>
+            <p className="muted small">Przeciągnij za ⠿ albo użyj strzałek. Ta kolejność obowiązuje w układzie „Pod sobą”. W kolumnach program bierze pierwsze 3 przekłady.</p>
             <h4>Zestawy</h4>
-            <div className="przset">
-              <input className="wybor-q" placeholder="Nazwa zestawu (np. Grecka + polskie)" value={nazwa}
-                onChange={(e) => setNazwa(e.target.value)} onKeyDown={(e) => e.key === "Enter" && zapisz()} />
-              <button className="btn" onClick={zapisz} disabled={!nazwa.trim()}>Zapisz aktywne jako zestaw</button>
+            <div className="przchips">
+              {zestawy.map((z) => (
+                <span key={z.nazwa} className={`przchip set ${same(z) ? "on" : ""}`}>
+                  <button className="setbtn" onClick={() => zastosuj(z)} title={z.kody.join(" · ")}>{z.nazwa}</button>
+                  <button className="setx" onClick={() => setZestawy((x) => x.filter((y) => y.nazwa !== z.nazwa))} aria-label={`Usuń zestaw ${z.nazwa}`}>×</button>
+                </span>
+              ))}
+              {zapisuje ? (
+                <span className="przset">
+                  <input className="wybor-q" autoFocus placeholder="Nazwa zestawu" value={nazwa} onChange={(e) => setNazwa(e.target.value)}
+                    onKeyDown={(e) => { if (e.key === "Enter") zapisz(); if (e.key === "Escape") setZapisuje(false); }} />
+                  <button className="btn" onClick={zapisz} disabled={!nazwa.trim()}>Zapisz</button>
+                </span>
+              ) : (
+                <button className="przchip dashed" onClick={() => setZapisuje(true)}>+ Zapisz jako zestaw</button>
+              )}
             </div>
-            {zestawy.map((z) => (
-              <div key={z.nazwa} className="przrow">
-                <button className="linkbtn" onClick={() => zastosuj(z)} title="Włącz ten zestaw"><b>{z.nazwa}</b></button>
-                <span>{z.kody.join(" · ")}</span>
-                <button className="mini" onClick={() => setZestawy((x) => x.filter((y) => y.nazwa !== z.nazwa))} aria-label="Usuń zestaw">✕</button>
-              </div>
-            ))}
           </section>
+        </div>
+        <div className="przfoot">
+          <span className="muted small">Tekst oryginalny jest na górze tylko wtedy, gdy ustawisz go jako pierwszy.</span>
+          <span>
+            <button className="btn" onClick={onClose}>Anuluj</button>{" "}
+            <button className="btn primary" onClick={apply}>Zastosuj</button>
+          </span>
         </div>
       </div>
     </div>

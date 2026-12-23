@@ -305,6 +305,12 @@ function AppInner() {
   const [wyborOpen, setWyborOpen] = useState(false);
   const [przOpen, setPrzOpen] = useState(false);
   const [bibOpen, setBibOpen] = useState(false);
+  const [privIds, setPrivIds] = useState<number[]>([]);
+  useEffect(() => {
+    if (!ready || !dbRef.current) return;
+    dbRef.current.select<{ id: number }[]>("SELECT id FROM translations WHERE private = 1")
+      .then((r) => setPrivIds(r.map((x) => x.id))).catch(() => setPrivIds([]));
+  }, [ready, translations]);
   const [onomOpen, setOnomOpen] = useState<{ imie: Imie | null } | null>(null);
   const [mapaMiejsca, setMapaMiejsca] = useState<{ slowo: string; w: Wynik } | null>(null);
   const miejscaRef = useRef<{ lista: Miejsce[]; podklad: Podklad | null; nazwy: NazwyPl } | null>(null);
@@ -1410,7 +1416,7 @@ function AppInner() {
       <nav className="rail" aria-label="Główne menu">
         <button className={`railbtn ${!ribbonOpen && !apoMode ? "on" : ""}`} onClick={() => { if (apoMode) exitApo(); setRibbonOpen(false); }} title="Biblia"><Ico n="book" size={20} /><span>Biblia</span></button>
         <button className={`railbtn ${searchOpen ? "on" : ""}`} onClick={() => { togglePanel(searchRef); }} title="Panel wyszukiwania"><Ico n="search" size={20} /><span>Szukaj</span></button>
-        <button className={`railbtn ${ribbonTab === "tr" && ribbonOpen ? "on" : ""}`} onClick={() => pickRibbonTab("tr")} title={`Przekłady (${bibleCount}): ` + bibleActive.map((t) => t.name).join(", ")}><Ico n="check" size={20} /><span>Przekłady</span></button>
+        <button className={`railbtn ${przOpen ? "on" : ""}`} onClick={() => setPrzOpen(true)} title={`Przekłady (${bibleCount}): ` + bibleActive.map((t) => t.name).join(", ")}><Ico n="check" size={20} /><span>Przekłady</span></button>
         <button className={`railbtn ${ribbonTab === "dict" && ribbonOpen ? "on" : ""}`} onClick={() => pickRibbonTab("dict")} title="Słowniki i komentarze"><Ico n="dict" size={20} /><span>Słowniki</span></button>
         <button className="railbtn" onClick={() => setOnomOpen({ imie: null })} title="Onomastykon: imiona i nazwy biblijne"><Ico n="user" size={20} /><span>Imiona</span></button>
         {apoList.length > 0 && (
@@ -2303,10 +2309,10 @@ function AppInner() {
           onPick={(b2, c2, v2) => { setBookId(b2); setChapter(c2); setVerse(v2); setWyborOpen(false); }} />
       )}
       {przOpen && (
-        <PrzekladyMenedzer translations={translations.filter((t) => !apoTrIds.includes(t.id))}
+        <PrzekladyMenedzer translations={translations.filter((t) => !apoTrIds.includes(t.id))} privIds={privIds}
           active={active.filter((id) => !apoTrIds.includes(id))} langNames={LANG_NAMES}
           onClose={() => setPrzOpen(false)}
-          onChange={(ids) => { if (apoId != null) exitApo(); setActive(ids.length ? ids : active); }} />
+          onChange={(ids) => { if (apoId != null) exitApo(); ids.filter((id) => !active.includes(id)).forEach(bumpUsage); setActive(ids.length ? ids : active); }} />
       )}
       {onomOpen && (
         <Onomastykon
