@@ -25,6 +25,20 @@ import { finishMigration, getDbPath, installDictPackage, installPackage, migrate
 import MultiImport from "./MultiImport";
 import { GREEK_MAP, HEBREW_MAP, toScript } from "./translit";
 import { cssFamily, loadSettings, saveSettings, ZOOM_MAX, ZOOM_MIN, type Script, type Settings } from "./settings";
+import "@fontsource/source-serif-4/latin-400.css";
+import "@fontsource/source-serif-4/latin-600.css";
+import "@fontsource/source-serif-4/latin-700.css";
+import "@fontsource/source-serif-4/latin-400-italic.css";
+import "@fontsource/source-serif-4/latin-ext-400.css";
+import "@fontsource/source-serif-4/latin-ext-600.css";
+import "@fontsource/source-serif-4/latin-ext-700.css";
+import "@fontsource/source-serif-4/latin-ext-400-italic.css";
+import "@fontsource/inter/latin-400.css";
+import "@fontsource/inter/latin-500.css";
+import "@fontsource/inter/latin-600.css";
+import "@fontsource/inter/latin-ext-400.css";
+import "@fontsource/inter/latin-ext-500.css";
+import "@fontsource/inter/latin-ext-600.css";
 import "./App.css";
 
 const MAX_HITS = 500;
@@ -87,6 +101,8 @@ type Tip = { x: number; y: number; tr: Translation; tok: Token };
 // Proste ikony (piktogramy) wstążki
 const ICONS: Record<string, string> = {
   home: "M3 11l9-7 9 7M5 10v10h5v-6h4v6h5V10",
+  search: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5",
+  grid: "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z",
   map: "M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14",
   book: "M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2zM4 20a2 2 0 0 0 2 2h13v-4",
   scroll: "M7 4h11a2 2 0 0 1 2 2v1H9v11a2 2 0 0 1-4 0V6a2 2 0 0 1 2-2zM9 7v11a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-1",
@@ -1369,6 +1385,18 @@ function AppInner() {
         </div>
       )}
 
+      <nav className="rail" aria-label="Główne menu">
+        <button className={`railbtn ${ribbonTab === "home" && ribbonOpen && !apoMode ? "on" : ""}`} onClick={() => { if (apoMode) exitApo(); pickRibbonTab("home"); }} title="Biblia"><Ico n="book" size={20} /><span>Biblia</span></button>
+        <button className={`railbtn ${searchOpen ? "on" : ""}`} onClick={() => togglePanel(searchRef)} title="Szukaj"><Ico n="search" size={20} /><span>Szukaj</span></button>
+        <button className={`railbtn ${ribbonTab === "dict" && ribbonOpen ? "on" : ""}`} onClick={() => pickRibbonTab("dict")} title="Słowniki i komentarze"><Ico n="dict" size={20} /><span>Słowniki</span></button>
+        {apoList.length > 0 && (
+          <button className={`railbtn ${(ribbonTab === "apo" && ribbonOpen) || apoMode ? "on" : ""}`} onClick={() => pickRibbonTab("apo")} title="Biblioteka (apokryfy)"><Ico n="scroll" size={20} /><span>Biblioteka</span></button>
+        )}
+        <button className="railbtn" onClick={() => setPomoceOpen(true)} title="Mapy i pomoce"><Ico n="map" size={20} /><span>Mapy</span></button>
+        <button className={`railbtn ${ribbonTab === "pkg" && ribbonOpen ? "on" : ""}`} onClick={() => pickRibbonTab("pkg")} title="Dodatki i paczki"><Ico n="grid" size={20} /><span>Dodatki</span></button>
+        <span className="tabspacer" />
+        <button className="railbtn" onClick={() => setSettingsOpen(true)} title="Ustawienia"><Ico n="gear" size={20} /><span>Ustawienia</span></button>
+      </nav>
       <div className="ribbon">
         <div className="ribbon-tabs" role="tablist">
           <button
@@ -1414,9 +1442,7 @@ function AppInner() {
           >
             <Ico n="dict" /> Słowniki i komentarze
           </button>
-          <button className="tab" onClick={() => setPomoceOpen(true)}><Ico n="map" /> Pomoce</button>
           <button className="tab" onClick={() => setOnomOpen({ imie: null })}><Ico n="dict" /> Onomastykon</button>
-          <button className="tab" onClick={() => setSettingsOpen(true)}><Ico n="gear" /> Ustawienia</button>
           <button className="tab" onClick={() => { setAboutDict(null); setAboutOpen(true); }}>O programie</button>
           <button className="tab" onClick={() => getVersion().then((v) => setNowosci({ wersja: v, wydania: CO_NOWEGO.slice(0, 3) })).catch(() => setNowosci({ wersja: "", wydania: CO_NOWEGO.slice(0, 3) }))}>Co nowego</button>
           <span className="tabspacer" />
