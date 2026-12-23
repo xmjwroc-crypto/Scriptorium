@@ -300,7 +300,7 @@ function AppInner() {
       if (w.length) setNowosci({ wersja: v, wydania: w });
     }).catch(() => { /* ignoruj */ });
   }, [ready]);
-  const [pomoceOpen, setPomoceOpen] = useState(false);
+  const [pomoceOpen, setPomoceOpen] = useState<"mapy" | "dodatki" | null>(null);
   const [wyborOpen, setWyborOpen] = useState(false);
   const [przOpen, setPrzOpen] = useState(false);
   const [bibOpen, setBibOpen] = useState(false);
@@ -1404,8 +1404,8 @@ function AppInner() {
         {apoList.length > 0 && (
           <button className={`railbtn ${(ribbonTab === "apo" && ribbonOpen) || apoMode ? "on" : ""}`} onClick={() => setBibOpen(true)} title="Biblioteka (apokryfy)"><Ico n="scroll" size={20} /><span>Biblioteka</span></button>
         )}
-        <button className="railbtn" onClick={() => setPomoceOpen(true)} title="Mapy i pomoce"><Ico n="map" size={20} /><span>Mapy</span></button>
-        <button className={`railbtn ${ribbonTab === "pkg" && ribbonOpen ? "on" : ""}`} onClick={() => pickRibbonTab("pkg")} title="Dodatki i paczki"><Ico n="grid" size={20} /><span>Dodatki</span></button>
+        <button className="railbtn" onClick={() => setPomoceOpen("mapy")} title="Mapy"><Ico n="map" size={20} /><span>Mapy</span></button>
+        <button className={`railbtn ${pomoceOpen === "dodatki" ? "on" : ""}`} onClick={() => setPomoceOpen("dodatki")} title="Dodatki: modele 3D, tabele, kursy, paczki"><Ico n="grid" size={20} /><span>Dodatki</span></button>
         <span className="tabspacer" />
         <button className="railbtn" onClick={() => setSettingsOpen(true)} title="Ustawienia"><Ico n="gear" size={20} /><span>Ustawienia</span></button>
       </nav>
@@ -2302,7 +2302,12 @@ function AppInner() {
         />
       )}
       {nowosci && <CoNowego wersja={nowosci.wersja} wydania={nowosci.wydania} onClose={() => setNowosci(null)} />}
-      {pomoceOpen && <Pomoce onClose={() => setPomoceOpen(false)} />}
+      {pomoceOpen && (
+        <Pomoce onClose={() => setPomoceOpen(null)}
+          grupy={pomoceOpen === "mapy" ? ["Mapy"] : ["Modele 3D", "Tabele", "Kursy"]}
+          tytul={pomoceOpen === "mapy" ? "Mapy" : "Dodatki"}
+          onPaczki={pomoceOpen === "dodatki" ? () => { setRibbonTab("pkg"); setRibbonOpen(true); } : undefined} />
+      )}
       {bibOpen && (
         <Biblioteka list={apoList} currentId={apoId} langNames={LANG_NAMES}
           onOpen={(id) => enterApo(id)} onExit={exitApo} onClose={() => setBibOpen(false)} />

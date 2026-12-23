@@ -4,6 +4,19 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "3.0.0",
+    data: "2026-12-23",
+    punkty: [
+      "Nowy wygląd: papierowa paleta z granatowym akcentem w jasnym motywie i grafit ze złotem w ciemnym, czcionki Source Serif 4 i Inter oraz pasek boczny (Biblia, Szukaj, Słowniki, Biblioteka, Mapy, Dodatki, Ustawienia).",
+      "Układy czytania: Pod sobą (domyślny), Kolumny (2–3 przekłady obok siebie), Ciągły, Rozdział i Werset w jednym przełączniku.",
+      "Nowe okno wyboru księgi, rozdziału i wersetu oraz menedżer przekładów: kolejność przeciąganiem, zestawy przekładów zapisywane pod własną nazwą.",
+      "Przełączniki Strong i Morfologia: numery Stronga i kody morfologiczne pod słowami greckimi i hebrajskimi.",
+      "Biblioteka apokryfów: kategorie, wyszukiwanie, filtr języka oraz własne kategorie i ręczna kolejność dzieł.",
+      "Centrum Dodatków: modele 3D, tabele i zestawienia, kursy oraz paczki, z przypinaniem ulubionych gwiazdką. Mapy mają własną ikonę na pasku bocznym.",
+      "Ustawienia: tło okna tekstu (papier jasny, pergamin, papirus, sepia, szare) oraz „Kopiuj z referencjami”: skopiowany werset lub fragment dostaje na końcu odnośnik, np. (Mt 1,3-5).",
+    ],
+  },
+  {
     wersja: "2.5.0",
     data: "2026-12-23",
     punkty: [
