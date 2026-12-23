@@ -213,22 +213,26 @@ type TokensProps = {
   onHover: (e: MouseEvent<HTMLSpanElement>, tr: Translation, t: Token) => void;
   onLeave: () => void;
   onPick: (tr: Translation, t: Token) => void;
+  showStrong?: boolean;
+  showMorph?: boolean;
 };
 
 // Werset złożony z klikalnych słów
-function Tokens({ tr, text, toks, selId, onHover, onLeave, onPick }: TokensProps) {
+function Tokens({ tr, text, toks, selId, onHover, onLeave, onPick, showStrong, showMorph }: TokensProps) {
   const after = afterTokens(text, toks);
   return (
     <>
       {toks.map((t, i) => (
         <span key={t.pos}>
           <span
-            className={`w ${selId === tokId(t) ? "sel" : ""}`}
+            className={`w ${selId === tokId(t) ? "sel" : ""} ${(showStrong && t.strong) || (showMorph && t.morph) ? "ann" : ""}`}
             onMouseEnter={(e) => onHover(e, tr, t)}
             onMouseLeave={onLeave}
             onClick={() => onPick(tr, t)}
           >
             {t.text}
+            {showStrong && t.strong && <small className="wcap wstrong">{t.strong}</small>}
+            {showMorph && t.morph && <small className="wcap wmorph">{t.morph}</small>}
           </span>
           {after[i]}
         </span>
@@ -1098,6 +1102,8 @@ function AppInner() {
             onHover={hoverToken}
             onLeave={() => setTip(null)}
             onPick={pickToken}
+            showStrong={settings.showStrong}
+            showMorph={settings.showMorph}
           />
         ) : (
           text
@@ -1972,6 +1978,16 @@ function AppInner() {
                   ))}
                 </span>
               )}
+              {!apoMode && (
+                <span className="modebox togbox" role="group" aria-label="Dodatkowe informacje pod słowami">
+                  <button className={`modeseg ${settings.showStrong ? "on" : ""}`} aria-pressed={settings.showStrong}
+                    onClick={() => setSettings((st) => ({ ...st, showStrong: !st.showStrong }))}
+                    title="Numery Stronga pod słowami greckimi i hebrajskimi"><span>Strong</span></button>
+                  <button className={`modeseg ${settings.showMorph ? "on" : ""}`} aria-pressed={settings.showMorph}
+                    onClick={() => setSettings((st) => ({ ...st, showMorph: !st.showMorph }))}
+                    title="Kody morfologiczne pod słowami greckimi i hebrajskimi"><span>Morfologia</span></button>
+                </span>
+              )}
               {apoMode && (
                 <button
                   className={`iconbtn notesbtn ${showNotes ? "on" : ""}`}
@@ -2137,7 +2153,7 @@ function AppInner() {
           onExpand={() => setAnalysisOpen(true)}
         >
           <section className="panel p-an">
-            <h2>Analiza morfologiczna</h2>
+            <h2>Analiza słowa</h2>
             <div className="panel-body">
               {!sel && (
                 <p className="muted">
