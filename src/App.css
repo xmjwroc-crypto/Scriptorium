@@ -730,3 +730,18 @@ table.lic tr.editing { background: var(--surface2); }
 .wcap.wstrong { color: var(--accent); }
 .togbox { margin-left: 8px; }
 .p-an h2 { text-transform: none; font-size: 13px; letter-spacing: 0; }
+
+/* Biblioteka (3.0) */
+.modal.bib { width: min(1000px, 95vw); height: min(680px, 88vh); }
+.bib-body { display: flex; min-height: 0; flex: 1; }
+.bib-tree { width: 250px; border-right: 1px solid var(--line); background: var(--surface2); padding: 10px 8px; display: flex; flex-direction: column; gap: 3px; overflow: auto; }
+.bib-cat { display: flex; justify-content: space-between; gap: 8px; border: 0; background: none; color: var(--text); text-align: left; padding: 8px 10px; border-radius: 8px; font: 13px Inter, sans-serif; cursor: pointer; }
+.bib-cat i { font-style: normal; color: var(--muted); }
+.bib-cat:hover { background: var(--hover); }
+.bib-cat.on { background: var(--active); color: var(--accent); font-weight: 600; }
+.bib-main { flex: 1; min-width: 0; display: flex; flex-direction: column; padding: 10px 16px; }
+.bib-tools { display: flex; gap: 8px; align-items: center; }
+.bib-tools .wybor-q { margin-top: 0; flex: 1; }
+.bib-list { flex: 1; overflow: auto; margin-top: 8px; }
+.bib-list .przrow.cur { background: var(--active); box-shadow: inset 3px 0 0 var(--accent); }
+.bib-list .przrow i { color: var(--muted); font-weight: 400; font-size: 12px; }
