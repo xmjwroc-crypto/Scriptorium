@@ -302,7 +302,7 @@ function AppInner() {
     }).catch(() => { /* ignoruj */ });
   }, [ready]);
   const [pomoceOpen, setPomoceOpen] = useState<"mapy" | "dodatki" | null>(null);
-  const [wyborOpen, setWyborOpen] = useState(false);
+  const [wyborOpen, setWyborOpen] = useState<"book" | "chapter" | "verse" | null>(null);
   const [przOpen, setPrzOpen] = useState(false);
   const [bibOpen, setBibOpen] = useState(false);
   const [privIds, setPrivIds] = useState<number[]>([]);
@@ -375,34 +375,46 @@ function AppInner() {
   useEffect(() => {
     document.documentElement.dataset.paper = settings.paper;
   }, [settings.paper]);
-  // Kopiowanie z referencjami: do skopiowanego tekstu z okna czytania dopisujemy odnośnik, np. (Mt 1,3-5)
+  // Kopiowanie z okna czytania: czcionki i rozmiary z Ustawień ("Czcionki do eksportu") oraz,
+  // gdy włączono "Kopiuj z referencjami", odnośnik na końcu, np. (Mt 1,3-5)
   useEffect(() => {
-    if (!settings.copyRefs) return;
     const onCopy = (e: ClipboardEvent) => {
       const sel = window.getSelection();
       const body = bodyRef.current;
       if (!sel || sel.isCollapsed || !sel.rangeCount || !body || !e.clipboardData) return;
       const range = sel.getRangeAt(0);
-      const els = Array.from(body.querySelectorAll<HTMLElement>("[data-bw][data-ch][data-v]")).filter((el) => range.intersectsNode(el));
-      if (!els.length) return;
-      const bw = els[0].dataset.bw;
-      const b = books.find((x) => x.bw === bw);
-      if (!b) return;
-      const pts = els.filter((el) => el.dataset.bw === bw).map((el) => [Number(el.dataset.ch), Number(el.dataset.v)] as const);
-      pts.sort((x, y) => x[0] - y[0] || x[1] - y[1]);
-      const [c1, v1] = pts[0];
-      const [c2, v2] = pts[pts.length - 1];
-      const ref = c1 === c2 ? (v1 === v2 ? `${b.short_pl} ${c1},${v1}` : `${b.short_pl} ${c1},${v1}-${v2}`) : `${b.short_pl} ${c1},${v1}-${c2},${v2}`;
+      if (!body.contains(range.commonAncestorContainer)) return;
+      let ref = "";
+      if (settings.copyRefs) {
+        const els = Array.from(body.querySelectorAll<HTMLElement>("[data-bw][data-ch][data-v]")).filter((el) => range.intersectsNode(el));
+        const bw = els[0]?.dataset.bw;
+        const b = books.find((x) => x.bw === bw);
+        if (b) {
+          const pts = els.filter((el) => el.dataset.bw === bw).map((el) => [Number(el.dataset.ch), Number(el.dataset.v)] as const);
+          pts.sort((x, y) => x[0] - y[0] || x[1] - y[1]);
+          const [c1, v1] = pts[0];
+          const [c2, v2] = pts[pts.length - 1];
+          ref = c1 === c2 ? (v1 === v2 ? `${b.short_pl} ${c1},${v1}` : `${b.short_pl} ${c1},${v1}-${v2}`) : `${b.short_pl} ${c1},${v1}-${c2},${v2}`;
+        }
+      }
+      const ex = settings.exportFonts;
+      const css = (sc: Script) => `font-family:${cssFamily(ex[sc].family, fallbackOf(sc)).replace(/"/g, "'")};font-size:${ex[sc].size}pt`;
       const box = document.createElement("div");
       box.appendChild(range.cloneContents());
-      const html = `${box.innerHTML} (${ref})`;
-      e.clipboardData.setData("text/plain", `${sel.toString().replace(/\s+$/, "")} (${ref})`);
-      e.clipboardData.setData("text/html", html);
+      box.querySelectorAll<HTMLElement>('[class*="txt-"], .vnum, .vhead, .tag').forEach((el) => {
+        const c = el.className.toString();
+        const sc: Script = c.includes("txt-grc") ? "grc" : c.includes("txt-he") ? "he" : "lat";
+        el.setAttribute("style", css(sc));
+        el.removeAttribute("class");
+      });
+      const plain = sel.toString().replace(/\s+$/, "");
+      e.clipboardData.setData("text/plain", ref ? `${plain} (${ref})` : plain);
+      e.clipboardData.setData("text/html", `<div style="${css("lat")}">${box.innerHTML}${ref ? ` (${ref})` : ""}</div>`);
       e.preventDefault();
     };
     document.addEventListener("copy", onCopy);
     return () => document.removeEventListener("copy", onCopy);
-  }, [settings.copyRefs, books]);
+  }, [settings.copyRefs, settings.exportFonts, books]);
   // Domyślny ciemny kolor tekstu zamieniamy w ciemnym motywie na jasny (kolory wybrane przez użytkownika zostają)
   const txtColor = (c: string) => (dark && c.toLowerCase() === "#1d2330" ? "#e3e7ee" : c);
   // Po starcie odczytaj, które panele boczne są widoczne
@@ -1252,6 +1264,21 @@ function AppInner() {
     }
   }
 
+  // Strzałki ‹ › przeskakują o werset (poza układami "Rozdział" i "Ciągły"), « » o rozdział
+  const byVerse = !apoMode && mode !== "chapter" && mode !== "continuous";
+  function nextVerse() {
+    if (verse < verseCount) setVerse(verse + 1);
+    else nextChapter();
+  }
+  async function prevVerse() {
+    if (verse > 1) { setVerse(verse - 1); return; }
+    if (chapter > 1 && dbRef.current) {
+      const r = await dbRef.current.select<{ m: number }[]>("SELECT MAX(verse) AS m FROM verses WHERE book_id = $1 AND chapter = $2", [bookId, chapter - 1]);
+      setChapter(chapter - 1);
+      setVerse(r[0]?.m ?? 1);
+    } else prevChapter();
+  }
+
   function nextChapter() {
     if (chapter < chapterCount) {
       setChapter(chapter + 1);
@@ -1418,7 +1445,7 @@ function AppInner() {
         <button className={`railbtn ${searchOpen ? "on" : ""}`} onClick={() => { togglePanel(searchRef); }} title="Panel wyszukiwania"><Ico n="search" size={20} /><span>Szukaj</span></button>
         <button className={`railbtn ${przOpen ? "on" : ""}`} onClick={() => setPrzOpen(true)} title={`Przekłady (${bibleCount}): ` + bibleActive.map((t) => t.name).join(", ")}><Ico n="check" size={20} /><span>Przekłady</span></button>
         <button className={`railbtn ${ribbonTab === "dict" && ribbonOpen ? "on" : ""}`} onClick={() => pickRibbonTab("dict")} title="Słowniki i komentarze"><Ico n="dict" size={20} /><span>Słowniki</span></button>
-        <button className="railbtn" onClick={() => setOnomOpen({ imie: null })} title="Onomastykon: imiona i nazwy biblijne"><Ico n="user" size={20} /><span>Imiona</span></button>
+        <button className="railbtn" onClick={() => setOnomOpen({ imie: null })} title="Onomastykon: imiona i nazwy biblijne"><Ico n="user" size={20} /><span>Onomastykon</span></button>
         {apoList.length > 0 && (
           <button className={`railbtn ${apoMode ? "on" : ""}`} onClick={() => setBibOpen(true)} title="Biblioteka (apokryfy)"><Ico n="scroll" size={20} /><span>Biblioteka</span></button>
         )}
@@ -1906,13 +1933,17 @@ function AppInner() {
                 </div>
               )}
               <span className="navbox" role="group" aria-label="Nawigacja po tekście">
-                <button className="iconbtn" onClick={prevChapter} aria-label="Poprzedni rozdział" title="Poprzedni rozdział">‹</button>
+                <button className="iconbtn" onClick={prevChapter} aria-label="Poprzedni rozdział" title="Poprzedni rozdział">«</button>
+                <button className="iconbtn" onClick={byVerse ? prevVerse : prevChapter} aria-label={byVerse ? "Poprzedni werset" : "Poprzedni rozdział"} title={byVerse ? "Poprzedni werset" : "Poprzedni rozdział"}>‹</button>
                 {singleWork ? (
                   <span className="navname" title="Przekład zawiera jedno dzieło">{book?.name_pl}</span>
                 ) : (
-                  <button className="navpick" onClick={() => setWyborOpen(true)} title="Wybierz księgę, rozdział i werset" aria-label="Wybierz księgę, rozdział i werset">
-                    <b>{book?.short_pl}</b> {chapter}:{verse} <span aria-hidden="true">▾</span>
-                  </button>
+                  <span className="navpick3" role="group" aria-label="Wybór miejsca">
+                    <button className="navpick" onClick={() => setWyborOpen("book")} title="Wybierz księgę"><b>{book?.short_pl}</b></button>
+                    <button className="navpick" onClick={() => setWyborOpen("chapter")} title="Wybierz rozdział">{chapter}</button>
+                    <span className="navcolon">:</span>
+                    <button className="navpick" onClick={() => setWyborOpen("verse")} title="Wybierz werset">{verse}</button>
+                  </span>
                 )}
                 {singleWork && (
                   <>
@@ -1942,7 +1973,8 @@ function AppInner() {
                 </select>
                   </>
                 )}
-                <button className="iconbtn" onClick={nextChapter} aria-label="Następny rozdział" title="Następny rozdział">›</button>
+                <button className="iconbtn" onClick={byVerse ? nextVerse : nextChapter} aria-label={byVerse ? "Następny werset" : "Następny rozdział"} title={byVerse ? "Następny werset" : "Następny rozdział"}>›</button>
+                <button className="iconbtn" onClick={nextChapter} aria-label="Następny rozdział" title="Następny rozdział">»</button>
               </span>
               {!apoMode && (
                 <span className="modebox" role="group" aria-label="Układ tekstu">
@@ -2297,21 +2329,26 @@ function AppInner() {
         <Pomoce onClose={() => setPomoceOpen(null)}
           grupy={pomoceOpen === "mapy" ? ["Mapy"] : ["Modele 3D", "Tabele", "Kursy"]}
           tytul={pomoceOpen === "mapy" ? "Mapy" : "Dodatki"}
-          onPaczki={pomoceOpen === "dodatki" ? () => { setRibbonTab("pkg"); setRibbonOpen(true); } : undefined} />
+          paczki={pomoceOpen === "dodatki" ? {
+            install: () => { setRibbonTab("pkg"); setRibbonOpen(true); installPackageFlow(); },
+            multi: () => { setRibbonTab("pkg"); setRibbonOpen(true); startMulti(); },
+            manage: () => { setRibbonTab("pkg"); setRibbonOpen(true); },
+          } : undefined} />
       )}
       {bibOpen && (
         <Biblioteka list={apoList} currentId={apoId} langNames={LANG_NAMES}
           onOpen={(id) => enterApo(id)} onExit={exitApo} onClose={() => setBibOpen(false)} />
       )}
       {wyborOpen && (
-        <WyborMiejsca db={dbRef.current} books={shownBooks} bookId={bookId} chapter={chapter} verse={verse} psaId={psaId}
-          onClose={() => setWyborOpen(false)}
-          onPick={(b2, c2, v2) => { setBookId(b2); setChapter(c2); setVerse(v2); setWyborOpen(false); }} />
+        <WyborMiejsca start={wyborOpen} db={dbRef.current} books={shownBooks} bookId={bookId} chapter={chapter} verse={verse} psaId={psaId}
+          onClose={() => setWyborOpen(null)}
+          onPick={(b2, c2, v2) => { setBookId(b2); setChapter(c2); setVerse(v2); setWyborOpen(null); }} />
       )}
       {przOpen && (
         <PrzekladyMenedzer translations={translations.filter((t) => !apoTrIds.includes(t.id))} privIds={privIds}
           active={active.filter((id) => !apoTrIds.includes(id))} langNames={LANG_NAMES}
           onClose={() => setPrzOpen(false)}
+          onPaczka={() => { setPrzOpen(false); setRibbonTab("pkg"); setRibbonOpen(true); installPackageFlow(); }}
           onChange={(ids) => { if (apoId != null) exitApo(); ids.filter((id) => !active.includes(id)).forEach(bumpUsage); setActive(ids.length ? ids : active); }} />
       )}
       {onomOpen && (

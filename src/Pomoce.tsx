@@ -39,10 +39,10 @@ function loadPins(): string[] {
 }
 const GROUP_TITLE: Record<Group, string> = { "Mapy": "Mapy", "Modele 3D": "Modele 3D", "Tabele": "Tabele i zestawienia", "Kursy": "Kursy" };
 
-type PomoceProps = { onClose: () => void; grupy?: Group[]; tytul?: string; onPaczki?: () => void };
+type PomoceProps = { onClose: () => void; grupy?: Group[]; tytul?: string; paczki?: { install: () => void; multi: () => void; manage: () => void } };
 
 // Centrum dodatków: karty z grupami (mapy, modele 3D, tabele, kursy), przypinanie gwiazdką, podgląd w tym samym oknie
-export default function Pomoce({ onClose, grupy = ["Mapy", "Modele 3D", "Tabele", "Kursy"], tytul = "Pomoce", onPaczki }: PomoceProps) {
+export default function Pomoce({ onClose, grupy = ["Mapy", "Modele 3D", "Tabele", "Kursy"], tytul = "Pomoce", paczki }: PomoceProps) {
   const [id, setId] = useState<string | null>(null);
   const [pins, setPins] = useState<string[]>(loadPins);
   useEffect(() => { try { localStorage.setItem(PIN_KEY, JSON.stringify(pins)); } catch { /* bez pamięci */ } }, [pins]);
@@ -121,13 +121,21 @@ export default function Pomoce({ onClose, grupy = ["Mapy", "Modele 3D", "Tabele"
                     </div>
                   </div>
                 ))}
-                {onPaczki && (
+                {paczki && (
                   <div>
                     <h3>Paczki i moduły</h3>
                     <div className="hubgrid">
-                      <div className="hubcard" role="button" tabIndex={0} onClick={() => { onClose(); onPaczki(); }}>
-                        <strong>Instalacja i tworzenie paczek</strong>
-                        <span className="muted small">Dodawanie przekładów, słowników i komentarzy z plików oraz własnych paczek.</span>
+                      <div className="hubcard" role="button" tabIndex={0} onClick={() => { onClose(); paczki.install(); }}>
+                        <strong>Zainstaluj paczkę…</strong>
+                        <span className="muted small">Przekład, słownik lub komentarz z pliku .scrmod.</span>
+                      </div>
+                      <div className="hubcard" role="button" tabIndex={0} onClick={() => { onClose(); paczki.multi(); }}>
+                        <strong>Zainstaluj wiele paczek…</strong>
+                        <span className="muted small">Wszystkie paczki z wybranego folderu naraz.</span>
+                      </div>
+                      <div className="hubcard" role="button" tabIndex={0} onClick={() => { onClose(); paczki.manage(); }}>
+                        <strong>Zainstalowane i własne paczki</strong>
+                        <span className="muted small">Lista zainstalowanych przekładów (usuwanie) i tworzenie własnych paczek.</span>
                       </div>
                     </div>
                   </div>
