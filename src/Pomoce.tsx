@@ -101,6 +101,25 @@ export default function Pomoce({ onClose, grupy = ["Mapy", "Modele 3D", "Tabele"
           <div className="pomoce-main">
             {item == null && (
               <div className="pomoce-hub">
+                {paczki && (
+                  <div>
+                    <h3>Paczki i moduły</h3>
+                    <div className="hubgrid">
+                      <div className="hubcard" role="button" tabIndex={0} onClick={() => { onClose(); paczki.install(); }}>
+                        <strong>Zainstaluj paczkę…</strong>
+                        <span className="muted small">Przekład, słownik lub komentarz z pliku .scrmod.</span>
+                      </div>
+                      <div className="hubcard" role="button" tabIndex={0} onClick={() => { onClose(); paczki.multi(); }}>
+                        <strong>Zainstaluj wiele paczek…</strong>
+                        <span className="muted small">Wszystkie paczki z wybranego folderu naraz.</span>
+                      </div>
+                      <div className="hubcard" role="button" tabIndex={0} onClick={() => { onClose(); paczki.manage(); }}>
+                        <strong>Zainstalowane i własne paczki</strong>
+                        <span className="muted small">Lista zainstalowanych przekładów (usuwanie) i tworzenie własnych paczek.</span>
+                      </div>
+                    </div>
+                  </div>
+                )}
                 {pins.some((x) => visible.some((i) => i.id === x)) && (
                   <>
                     <h3>Przypięte</h3>
@@ -121,25 +140,6 @@ export default function Pomoce({ onClose, grupy = ["Mapy", "Modele 3D", "Tabele"
                     </div>
                   </div>
                 ))}
-                {paczki && (
-                  <div>
-                    <h3>Paczki i moduły</h3>
-                    <div className="hubgrid">
-                      <div className="hubcard" role="button" tabIndex={0} onClick={() => { onClose(); paczki.install(); }}>
-                        <strong>Zainstaluj paczkę…</strong>
-                        <span className="muted small">Przekład, słownik lub komentarz z pliku .scrmod.</span>
-                      </div>
-                      <div className="hubcard" role="button" tabIndex={0} onClick={() => { onClose(); paczki.multi(); }}>
-                        <strong>Zainstaluj wiele paczek…</strong>
-                        <span className="muted small">Wszystkie paczki z wybranego folderu naraz.</span>
-                      </div>
-                      <div className="hubcard" role="button" tabIndex={0} onClick={() => { onClose(); paczki.manage(); }}>
-                        <strong>Zainstalowane i własne paczki</strong>
-                        <span className="muted small">Lista zainstalowanych przekładów (usuwanie) i tworzenie własnych paczek.</span>
-                      </div>
-                    </div>
-                  </div>
-                )}
               </div>
             )}
             {item && <div className="pomoce-bar">

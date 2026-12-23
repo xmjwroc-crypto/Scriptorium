@@ -4,6 +4,15 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "3.0.3",
+    data: "2026-12-23",
+    punkty: [
+      "Słowniki i komentarze oraz Paczki otwierają się teraz jako okna w nowym stylu (bez starej wstążki).",
+      "Dodatki: instalacja paczek jest na górze przeglądu.",
+      "Kopiowanie działa z całego programu (także z wyników wyszukiwania i komentarzy), z czcionkami z Ustawień; w Ustawieniach jest przycisk „Skopiuj próbkę do schowka” do sprawdzenia wklejania w Wordzie.",
+    ],
+  },
+  {
     wersja: "3.0.2",
     data: "2026-12-23",
     punkty: [

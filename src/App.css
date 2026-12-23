@@ -804,3 +804,13 @@ table.lic tr.editing { background: var(--surface2); }
 .przfootl { display: flex; align-items: center; gap: 12px; min-width: 0; }
 .przrow.chk .przname { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .przrow.act span:not(.grip) { min-width: 0; }
+
+/* Słowniki i Paczki jako okna (3.0) */
+.modal.slowniki { width: min(920px, 95vw); max-height: 86vh; }
+.dlgbody { padding: 8px 22px 20px; overflow: auto; display: flex; flex-direction: column; gap: 20px; }
+.dlgbody .rgroup { gap: 8px; padding-top: 10px; border-top: 1px solid var(--line); }
+.dlgbody .rgroup:first-child { border-top: 0; }
+.dlgbody .rgtitle strong { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.dlgbody .dictlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 6px 22px; }
+.dlgbody .bgroup { padding-top: 10px; border-top: 1px solid var(--line); }
+.dlgbody .bgroup-right { order: 0; }
