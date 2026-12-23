@@ -644,3 +644,8 @@ table.lic tr.editing { background: var(--surface2); }
 .onom-ref { color: var(--green, #2b6a4f); cursor: pointer; }
 .onom-ref:hover { text-decoration: underline; }
 .onom-zrodlo { margin-top: 22px; border-top: 1px solid var(--border, #d9dde3); padding-top: 8px; }
+
+.onom-rodzaj { display: flex; gap: 4px; }
+.onom-rodzaj button { flex: 1; border: 1px solid var(--border, #c9ced6); background: transparent; color: inherit; border-radius: 5px; padding: 3px 4px; font: inherit; font-size: 13px; cursor: pointer; }
+.onom-rodzaj button.on { background: var(--accent-soft, rgba(43,106,79,.16)); font-weight: 600; }
+.onom-d { color: var(--muted, #7a828e); font-weight: 400; font-size: .85em; }

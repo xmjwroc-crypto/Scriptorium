@@ -3,7 +3,12 @@
 export type Nosiciel = { o: string; t: string; r: string };   // o: opis, t: odnośnik po polsku (Wj 4,14), r: kod BibleWorks (Exo.4.14)
 export type Imie = {
   id: string;
+  t: "o" | "m";                 // osoba / miejscowość
   pl: string;
+  en: string;                   // nazwa angielska (do wyszukiwania)
+  k?: 1;                        // klikalne w tekście: tylko najważniejsze osoby, nigdy miejscowości (te otwierają mapę)
+  p?: 1;                        // polska forma przybliżona (transliteracja)
+  d?: string;                   // rozróżnik, gdy kilka haseł ma tę samą polską nazwę
   heb: string[];
   gr: string[];
   strong: string[];
@@ -68,7 +73,7 @@ export function wczytajOnomastykon(): Promise<Onomastykon> {
       })
       .then((lista) => {
         const formy = new Map<string, Imie>();
-        for (const h of lista) for (const f of odmiany(h.pl)) if (!formy.has(f.toLowerCase())) formy.set(f.toLowerCase(), h);
+        for (const h of lista) if (h.k) for (const f of odmiany(h.pl)) if (!formy.has(f.toLowerCase())) formy.set(f.toLowerCase(), h);
         return { lista, formy };
       });
     cache.catch(() => { cache = null; });
@@ -76,7 +81,7 @@ export function wczytajOnomastykon(): Promise<Onomastykon> {
   return cache;
 }
 
-/** Imię z onomastykonu odpowiadające słowu z tekstu (z uwzględnieniem odmiany); słowo musi zaczynać się wielką literą. */
+/** Imię z onomastykonu (tylko najważniejsze osoby, k=1) odpowiadające słowu z tekstu (z uwzględnieniem odmiany); słowo musi zaczynać się wielką literą. */
 export function znajdzImie(slowo: string, o: Onomastykon): Imie | null {
   if (!/^\p{Lu}/u.test(slowo)) return null;
   return o.formy.get(slowo.toLowerCase()) ?? null;
@@ -91,7 +96,7 @@ export function szukajImion(q: string, lista: Imie[]): Imie[] {
     const n = prosty(h.pl);
     if (n.startsWith(p)) a.push(h);
     else if (n.includes(p)) b.push(h);
-    else if (prosty(h.zn).includes(p) || h.heb.some((x) => x.includes(q)) || h.gr.some((x) => x.includes(q))) c.push(h);
+    else if (prosty(h.en).startsWith(p) || prosty(h.zn).includes(p) || h.heb.some((x) => x.includes(q)) || h.gr.some((x) => x.includes(q))) c.push(h);
   }
   return [...a, ...b, ...c];
 }
