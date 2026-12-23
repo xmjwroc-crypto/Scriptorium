@@ -8,6 +8,7 @@ export const CO_NOWEGO: Wydanie[] = [
     data: "2026-12-23",
     punkty: [
       "Kopiowanie: rozmiar czcionki z Ustawień działa także dla hebrajskiego w Wordzie (Word czyta dla pism od prawej osobny rozmiar „dla złożonych pism”).",
+      "Kopiowanie: zaznaczenie wewnątrz jednego wersetu greckiego lub hebrajskiego dostaje czcionkę i rozmiar swojego pisma (wcześniej brało ustawienia polskiego tekstu).",
     ],
   },
   {
