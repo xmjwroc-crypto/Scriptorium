@@ -3,7 +3,8 @@ import Miary from "./MiaryPanel";
 import Kurs from "./Kurs";
 import { KalendarzBiblijny, SwietaZydowskie } from "./KalendarzZydowski";
 
-type Item = { id: string; group: "Mapy" | "Modele 3D" | "Tabele" | "Kursy"; title: string; sub: string; src: string };
+type Group = "Mapy" | "Modele 3D" | "Tabele" | "Kursy";
+type Item = { id: string; group: Group; title: string; sub: string; src: string };
 
 // Pliki leżą w public/pomoce/ (kopiowane do aplikacji przy budowaniu)
 const ITEMS: Item[] = [
@@ -32,14 +33,27 @@ const ZOOMS: { label: string; v: number | "fit" }[] = [
   { label: "Dopasuj", v: "fit" }, { label: "100%", v: 1 }, { label: "150%", v: 1.5 }, { label: "200%", v: 2 }, { label: "300%", v: 3 },
 ];
 
-export default function Pomoce({ onClose }: { onClose: () => void }) {
-  const [id, setId] = useState(ITEMS[0].id);
+const PIN_KEY = "biblia.przypiete";
+function loadPins(): string[] {
+  try { const v = JSON.parse(localStorage.getItem(PIN_KEY) ?? "[]"); return Array.isArray(v) ? v.filter((x) => typeof x === "string") : []; } catch { return []; }
+}
+const GROUP_TITLE: Record<Group, string> = { "Mapy": "Mapy", "Modele 3D": "Modele 3D", "Tabele": "Tabele i zestawienia", "Kursy": "Kursy" };
+
+type PomoceProps = { onClose: () => void; grupy?: Group[]; tytul?: string; onPaczki?: () => void };
+
+// Centrum dodatków: karty z grupami (mapy, modele 3D, tabele, kursy), przypinanie gwiazdką, podgląd w tym samym oknie
+export default function Pomoce({ onClose, grupy = ["Mapy", "Modele 3D", "Tabele", "Kursy"], tytul = "Pomoce", onPaczki }: PomoceProps) {
+  const [id, setId] = useState<string | null>(null);
+  const [pins, setPins] = useState<string[]>(loadPins);
+  useEffect(() => { try { localStorage.setItem(PIN_KEY, JSON.stringify(pins)); } catch { /* bez pamięci */ } }, [pins]);
+  const togglePin = (x: string) => setPins((p) => (p.includes(x) ? p.filter((y) => y !== x) : [...p, x]));
+  const visible = ITEMS.filter((i) => grupy.includes(i.group));
   const [zoom, setZoom] = useState<number | "fit">("fit");
   const [nat, setNat] = useState<{ w: number; h: number } | null>(null);
-  const item = ITEMS.find((i) => i.id === id)!;
-  const isModel = item.group === "Modele 3D";
-  const isTable = item.group === "Tabele";
-  const isKurs = item.group === "Kursy";
+  const item = ITEMS.find((i) => i.id === id) ?? null;
+  const isModel = item?.group === "Modele 3D";
+  const isTable = item?.group === "Tabele";
+  const isKurs = item?.group === "Kursy";
   const scroller = useRef<HTMLDivElement>(null);
   const drag = useRef<{ x: number; y: number; sl: number; st: number } | null>(null);
 
@@ -69,14 +83,15 @@ export default function Pomoce({ onClose }: { onClose: () => void }) {
     <div className="modal-back" onMouseDown={(e) => { if (e.target === e.currentTarget) onClose(); }}>
       <div className="modal pomoce" role="dialog" aria-label="Pomoce">
         <div className="modal-head">
-          <strong>Pomoce</strong>
+          <strong>{tytul}</strong>
           <button className="btn" onClick={onClose}>Zamknij</button>
         </div>
         <div className="modal-body">
           <nav className="modal-nav pomoce-nav">
-            {(["Mapy", "Modele 3D", "Tabele", "Kursy"] as const).map((g) => (
+            <button className={`navitem ${id == null ? "on" : ""}`} onClick={() => setId(null)}>★ Przegląd</button>
+            {grupy.map((g) => (
               <div key={g}>
-                <div className="pomoce-group">{g}</div>
+                <div className="pomoce-group">{GROUP_TITLE[g]}</div>
                 {ITEMS.filter((i) => i.group === g).map((i) => (
                   <button key={i.id} className={`navitem ${i.id === id ? "on" : ""}`} onClick={() => pick(i)}>{i.title}</button>
                 ))}
@@ -84,11 +99,47 @@ export default function Pomoce({ onClose }: { onClose: () => void }) {
             ))}
           </nav>
           <div className="pomoce-main">
-            <div className="pomoce-bar">
+            {item == null && (
+              <div className="pomoce-hub">
+                {pins.some((x) => visible.some((i) => i.id === x)) && (
+                  <>
+                    <h3>Przypięte</h3>
+                    <div className="hubgrid">
+                      {pins.map((x) => visible.find((i) => i.id === x)).filter((i): i is Item => !!i).map((i) => (
+                        <Card key={i.id} i={i} pinned onOpen={() => pick(i)} onPin={() => togglePin(i.id)} />
+                      ))}
+                    </div>
+                  </>
+                )}
+                {grupy.map((g) => (
+                  <div key={g}>
+                    <h3>{GROUP_TITLE[g]}</h3>
+                    <div className="hubgrid">
+                      {ITEMS.filter((i) => i.group === g).map((i) => (
+                        <Card key={i.id} i={i} pinned={pins.includes(i.id)} onOpen={() => pick(i)} onPin={() => togglePin(i.id)} />
+                      ))}
+                    </div>
+                  </div>
+                ))}
+                {onPaczki && (
+                  <div>
+                    <h3>Paczki i moduły</h3>
+                    <div className="hubgrid">
+                      <div className="hubcard" role="button" tabIndex={0} onClick={() => { onClose(); onPaczki(); }}>
+                        <strong>Instalacja i tworzenie paczek</strong>
+                        <span className="muted small">Dodawanie przekładów, słowników i komentarzy z plików oraz własnych paczek.</span>
+                      </div>
+                    </div>
+                  </div>
+                )}
+              </div>
+            )}
+            {item && <div className="pomoce-bar">
               <div>
                 <strong>{item.title}</strong>
                 <div className="muted small">{item.sub}</div>
               </div>
+              <button className={`btn ${pins.includes(item.id) ? "on" : ""}`} onClick={() => togglePin(item.id)} title="Przypnij do przeglądu">{pins.includes(item.id) ? "★ Przypięte" : "☆ Przypnij"}</button>
               {!isModel && !isTable && !isKurs && (
                 <div className="pomoce-zoom">
                   {ZOOMS.map((z) => (
@@ -96,14 +147,14 @@ export default function Pomoce({ onClose }: { onClose: () => void }) {
                   ))}
                 </div>
               )}
-            </div>
-            {isKurs ? (
+            </div>}
+            {item && isKurs ? (
               <Kurs key={item.id} id={item.id === "kurs-gr" ? "grecki" : item.id === "kurs-ar" ? "aramejski" : "hebrajski"} />
-            ) : isTable ? (
+            ) : item && isTable ? (
               <div className="pomoce-scroll">{item.id === "kalendarz" ? <KalendarzBiblijny /> : item.id === "swieta" ? <SwietaZydowskie /> : <Miary />}</div>
-            ) : isModel ? (
+            ) : item && isModel ? (
               <iframe key={item.id} className="pomoce-frame" src={item.src} title={item.title} onLoad={onFrameLoad} />
-            ) : (
+            ) : item ? (
               <div
                 ref={scroller}
                 className={`pomoce-img ${zoom === "fit" ? "fit" : "zoomed"}`}
@@ -130,10 +181,21 @@ export default function Pomoce({ onClose }: { onClose: () => void }) {
                   onLoad={(e) => setNat({ w: e.currentTarget.naturalWidth, h: e.currentTarget.naturalHeight })}
                 />
               </div>
-            )}
+            ) : null}
           </div>
         </div>
       </div>
+    </div>
+  );
+}
+
+function Card({ i, pinned, onOpen, onPin }: { i: Item; pinned: boolean; onOpen: () => void; onPin: () => void }) {
+  return (
+    <div className="hubcard" role="button" tabIndex={0} onClick={onOpen} onKeyDown={(e) => e.key === "Enter" && onOpen()}>
+      <button className={`hubpin ${pinned ? "on" : ""}`} aria-label={pinned ? "Odepnij" : "Przypnij"} title={pinned ? "Odepnij" : "Przypnij"}
+        onClick={(e) => { e.stopPropagation(); onPin(); }}>{pinned ? "★" : "☆"}</button>
+      <strong>{i.title}</strong>
+      <span className="muted small">{i.sub}</span>
     </div>
   );
 }

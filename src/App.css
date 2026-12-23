@@ -758,3 +758,13 @@ table.lic tr.editing { background: var(--surface2); }
 .bibopen span { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--text); }
 .bibmove { max-width: 170px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); font-size: 12px; padding: 3px; }
 .bibrow.drag { opacity: .4; }
+
+/* Centrum dodatków (3.0) */
+.pomoce-hub { padding: 6px 22px 22px; overflow: auto; flex: 1; }
+.pomoce-hub h3 { margin: 18px 0 10px; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.hubgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+.hubcard { position: relative; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); padding: 14px 40px 14px 14px; cursor: pointer; display: flex; flex-direction: column; gap: 6px; }
+.hubcard:hover { border-color: var(--line-strong); background: var(--surface2); }
+.hubcard strong { font-family: "Source Serif 4", Georgia, serif; font-size: 15px; }
+.hubpin { position: absolute; top: 8px; right: 8px; border: 0; background: none; color: var(--muted); font-size: 18px; cursor: pointer; line-height: 1; }
+.hubpin.on { color: var(--accent); }
