@@ -20,6 +20,18 @@ export type Settings = {
   panels: Record<PanelKey, PanelFont>; // czcionka okien wyszukiwania i analizy
   zoom: number; // mnożnik rozmiaru tekstu w oknie tekstu (przyciski A− / A+)
   theme: Theme; // motyw: jasny, ciemny albo zgodny z systemem
+  paper: Paper; // tło okna tekstu w jasnym motywie
+  copyRefs: boolean; // kopiowanie zaznaczonego tekstu z odnośnikiem (Mt 1,3-5) na końcu
+};
+
+export type Paper = "none" | "paper" | "parchment" | "papyrus" | "sepia" | "grey";
+export const PAPER_LABELS: Record<Paper, string> = {
+  none: "Standardowe (białe)",
+  paper: "Papier jasny",
+  parchment: "Pergamin",
+  papyrus: "Papirus",
+  sepia: "Sepia",
+  grey: "Szare",
 };
 
 export type Theme = "light" | "dark" | "auto";
@@ -52,6 +64,8 @@ export const DEFAULTS: Settings = {
   },
   zoom: 1,
   theme: "light",
+  paper: "none",
+  copyRefs: false,
 };
 
 export const FONT_SUGGESTIONS: Record<Script, string[]> = {
@@ -86,6 +100,8 @@ export function loadSettings(): Settings {
       },
       zoom: typeof s.zoom === "number" ? s.zoom : 1,
       theme: s.theme === "dark" || s.theme === "auto" ? s.theme : "light",
+      paper: s.paper in PAPER_LABELS ? s.paper : "none",
+      copyRefs: s.copyRefs === true,
     };
   } catch {
     return DEFAULTS;

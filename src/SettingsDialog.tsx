@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import FontPicker from "./FontPicker";
 import {
-  DEFAULTS, FONT_SUGGESTIONS, PANEL_LABELS, SCRIPT_LABELS, THEME_LABELS,
-  type PanelKey, type Script, type Settings, type Theme,
+  DEFAULTS, FONT_SUGGESTIONS, PANEL_LABELS, PAPER_LABELS, SCRIPT_LABELS, THEME_LABELS,
+  type PanelKey, type Paper, type Script, type Settings, type Theme,
 } from "./settings";
 
 const SCRIPTS: Script[] = ["lat", "grc", "he"];
@@ -61,6 +61,35 @@ export default function SettingsDialog({ settings, onChange, onClose, cssFont }:
                   <option key={k} value={k}>{THEME_LABELS[k]}</option>
                 ))}
               </select>
+            </p>
+            <h3>Tło okna tekstu</h3>
+            <p>
+              <select
+                className="btn"
+                value={settings.paper}
+                onChange={(e) => onChange({ ...settings, paper: e.target.value as Paper })}
+                aria-label="Tło okna tekstu"
+              >
+                {(Object.keys(PAPER_LABELS) as Paper[]).map((k) => (
+                  <option key={k} value={k}>{PAPER_LABELS[k]}</option>
+                ))}
+              </select>
+            </p>
+            <p className="muted small">Tło działa w jasnym motywie; w ciemnym okno tekstu zostaje ciemne.</p>
+            <h3>Kopiowanie</h3>
+            <p>
+              <label>
+                <input
+                  type="checkbox"
+                  checked={settings.copyRefs}
+                  onChange={(e) => onChange({ ...settings, copyRefs: e.target.checked })}
+                />{" "}
+                Kopiuj z referencjami
+              </label>
+            </p>
+            <p className="muted small">
+              Po zaznaczeniu werset lub fragment skopiowany z okna tekstu dostanie na końcu odnośnik w formacie polskim,
+              np. „(Mt 1,3-5)”.
             </p>
             <h3>Czcionki w oknie tekstu</h3>
             <table className="settings-table">

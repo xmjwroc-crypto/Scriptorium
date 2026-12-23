@@ -330,6 +330,37 @@ function AppInner() {
   useEffect(() => {
     document.documentElement.dataset.theme = dark ? "dark" : "light";
   }, [dark]);
+  useEffect(() => {
+    document.documentElement.dataset.paper = settings.paper;
+  }, [settings.paper]);
+  // Kopiowanie z referencjami: do skopiowanego tekstu z okna czytania dopisujemy odnośnik, np. (Mt 1,3-5)
+  useEffect(() => {
+    if (!settings.copyRefs) return;
+    const onCopy = (e: ClipboardEvent) => {
+      const sel = window.getSelection();
+      const body = bodyRef.current;
+      if (!sel || sel.isCollapsed || !sel.rangeCount || !body || !e.clipboardData) return;
+      const range = sel.getRangeAt(0);
+      const els = Array.from(body.querySelectorAll<HTMLElement>("[data-bw][data-ch][data-v]")).filter((el) => range.intersectsNode(el));
+      if (!els.length) return;
+      const bw = els[0].dataset.bw;
+      const b = books.find((x) => x.bw === bw);
+      if (!b) return;
+      const pts = els.filter((el) => el.dataset.bw === bw).map((el) => [Number(el.dataset.ch), Number(el.dataset.v)] as const);
+      pts.sort((x, y) => x[0] - y[0] || x[1] - y[1]);
+      const [c1, v1] = pts[0];
+      const [c2, v2] = pts[pts.length - 1];
+      const ref = c1 === c2 ? (v1 === v2 ? `${b.short_pl} ${c1},${v1}` : `${b.short_pl} ${c1},${v1}-${v2}`) : `${b.short_pl} ${c1},${v1}-${c2},${v2}`;
+      const box = document.createElement("div");
+      box.appendChild(range.cloneContents());
+      const html = `${box.innerHTML} (${ref})`;
+      e.clipboardData.setData("text/plain", `${sel.toString().replace(/\s+$/, "")} (${ref})`);
+      e.clipboardData.setData("text/html", html);
+      e.preventDefault();
+    };
+    document.addEventListener("copy", onCopy);
+    return () => document.removeEventListener("copy", onCopy);
+  }, [settings.copyRefs, books]);
   // Domyślny ciemny kolor tekstu zamieniamy w ciemnym motywie na jasny (kolory wybrane przez użytkownika zostają)
   const txtColor = (c: string) => (dark && c.toLowerCase() === "#1d2330" ? "#e3e7ee" : c);
   // Po starcie odczytaj, które panele boczne są widoczne
@@ -1920,7 +1951,7 @@ function AppInner() {
                   title="Zwiększ czcionkę" aria-label="Zwiększ czcionkę">+</button>
               </span>
             </h2>
-            <div className="panel-body" ref={bodyRef} onDoubleClick={onTextDblClick}>
+            <div className="panel-body paper-bg" ref={bodyRef} onDoubleClick={onTextDblClick}>
               {error && <p className="error">{error}</p>}
 
               {apoMode && primary && (

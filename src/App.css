@@ -649,3 +649,15 @@ table.lic tr.editing { background: var(--surface2); }
 .onom-rodzaj button { flex: 1; border: 1px solid var(--border, #c9ced6); background: transparent; color: inherit; border-radius: 5px; padding: 3px 4px; font: inherit; font-size: 13px; cursor: pointer; }
 .onom-rodzaj button.on { background: var(--accent-soft, rgba(43,106,79,.16)); font-weight: 600; }
 .onom-d { color: var(--muted, #7a828e); font-weight: 400; font-size: .85em; }
+
+/* Tło okna tekstu (ustawienia → Tło okna tekstu); tylko w jasnym motywie */
+[data-theme="light"][data-paper="paper"] .paper-bg { background: #fbf8f0; }
+[data-theme="light"][data-paper="parchment"] .paper-bg { background: radial-gradient(ellipse at center, #f7ecd2 0%, #ecd9ad 100%); }
+[data-theme="light"][data-paper="papyrus"] .paper-bg {
+  background:
+    repeating-linear-gradient(0deg, rgba(110, 80, 25, .06) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(90deg, rgba(110, 80, 25, .035) 0 1px, transparent 1px 9px),
+    linear-gradient(135deg, #ecdcae 0%, #e0cb92 55%, #e9d8a6 100%);
+}
+[data-theme="light"][data-paper="sepia"] .paper-bg { background: #f1e5cc; }
+[data-theme="light"][data-paper="grey"] .paper-bg { background: #e9eaec; }
