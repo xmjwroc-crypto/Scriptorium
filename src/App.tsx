@@ -12,6 +12,8 @@ import { CO_NOWEGO, wydaniaDoPokazania, type Wydanie } from "./dziennikZmian";
 import { getVersion } from "@tauri-apps/api/app";
 import Pomoce from "./Pomoce";
 import Miejsca from "./Miejsca";
+import Onomastykon from "./Onomastykon";
+import { wczytajOnomastykon, znajdzImie, type Imie } from "./onomastykonDane";
 import Synopsa from "./Synopsa";
 import { znajdz, bwToOb, type Miejsce, type NazwyPl, type Podklad, type Wynik } from "./miejscaDane";
 import ErrorBoundary from "./ErrorBoundary";
@@ -276,6 +278,7 @@ function AppInner() {
     }).catch(() => { /* ignoruj */ });
   }, [ready]);
   const [pomoceOpen, setPomoceOpen] = useState(false);
+  const [onomOpen, setOnomOpen] = useState<{ imie: Imie | null } | null>(null);
   const [mapaMiejsca, setMapaMiejsca] = useState<{ slowo: string; w: Wynik } | null>(null);
   const miejscaRef = useRef<{ lista: Miejsce[]; podklad: Podklad | null; nazwy: NazwyPl } | null>(null);
   const [aboutDict, setAboutDict] = useState<string | null>(null);
@@ -851,9 +854,10 @@ function AppInner() {
     // nazwa geograficzna? -> okno z mapą (dane offline, wczytywane przy pierwszym użyciu)
     const vh = el?.closest("[data-v]") as HTMLElement | null;
     const ob = vh?.dataset.bw ? bwToOb(vh.dataset.bw) : undefined;
-    if (vh && ob && /^\p{Lu}/u.test(word)) {
-      const osis = `${ob}.${vh.dataset.ch}.${vh.dataset.v}`;
-      void otworzMape(word, osis); // mapa otwiera się równolegle ze zwykłym wyszukiwaniem poniżej
+    if (/^\p{Lu}/u.test(word)) {
+      // nazwa geograficzna -> mapa; w przeciwnym razie imię -> onomastykon (oba równolegle ze zwykłym wyszukiwaniem poniżej)
+      const osis = vh && ob ? `${ob}.${vh.dataset.ch}.${vh.dataset.v}` : null;
+      void otworzNazwe(word, osis);
     }
     searchRef.current?.expand();
     setSearchOpen(true);
@@ -862,7 +866,16 @@ function AppInner() {
     runSearch(word, trId, false);
   }
 
-  async function otworzMape(word: string, osis: string) {
+  async function otworzNazwe(word: string, osis: string | null) {
+    if (osis && (await otworzMape(word, osis))) return;
+    try {
+      const o = await wczytajOnomastykon();
+      const h = znajdzImie(word, o);
+      if (h) setOnomOpen({ imie: h });
+    } catch { /* brak danych onomastykonu – samo wyszukiwanie działa niezależnie */ }
+  }
+
+  async function otworzMape(word: string, osis: string): Promise<boolean> {
     try {
       if (!miejscaRef.current) {
         const [l, p, n] = await Promise.all([
@@ -873,8 +886,9 @@ function AppInner() {
         miejscaRef.current = { lista: l, podklad: p, nazwy: n };
       }
       const w = znajdz(word, osis, miejscaRef.current.lista, miejscaRef.current.nazwy);
-      if (w) setMapaMiejsca({ slowo: word, w });
+      if (w) { setMapaMiejsca({ slowo: word, w }); return true; }
     } catch { /* brak danych mapy – samo wyszukiwanie działa niezależnie */ }
+    return false;
   }
 
   function openHit(h: Hit) {
@@ -1370,6 +1384,7 @@ function AppInner() {
             <Ico n="dict" /> Słowniki i komentarze
           </button>
           <button className="tab" onClick={() => setPomoceOpen(true)}><Ico n="map" /> Pomoce</button>
+          <button className="tab" onClick={() => setOnomOpen({ imie: null })}><Ico n="dict" /> Onomastykon</button>
           <button className="tab" onClick={() => setSettingsOpen(true)}><Ico n="gear" /> Ustawienia</button>
           <button className="tab" onClick={() => { setAboutDict(null); setAboutOpen(true); }}>O programie</button>
           <button className="tab" onClick={() => getVersion().then((v) => setNowosci({ wersja: v, wydania: CO_NOWEGO.slice(0, 3) })).catch(() => setNowosci({ wersja: "", wydania: CO_NOWEGO.slice(0, 3) }))}>Co nowego</button>
@@ -2173,6 +2188,20 @@ function AppInner() {
       )}
       {nowosci && <CoNowego wersja={nowosci.wersja} wydania={nowosci.wydania} onClose={() => setNowosci(null)} />}
       {pomoceOpen && <Pomoce onClose={() => setPomoceOpen(false)} />}
+      {onomOpen && (
+        <Onomastykon
+          poczatkowe={onomOpen.imie}
+          onClose={() => setOnomOpen(null)}
+          onOpenRef={(bw, ch, v) => {
+            const b = books.find((x) => x.bw === bw);
+            if (!b) return;
+            if (apoId != null) setApoId(null);
+            setBookId(b.id); setChapter(ch); setVerse(v);
+            if (mode === "chapter") setMode("verse");
+            setOnomOpen(null);
+          }}
+        />
+      )}
       {mapaMiejsca && miejscaRef.current && (
         <Miejsca
           slowo={mapaMiejsca.slowo}
