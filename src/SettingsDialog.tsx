@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import FontPicker from "./FontPicker";
 import {
-  DEFAULTS, FONT_SUGGESTIONS, PANEL_LABELS, PAPER_LABELS, SCRIPT_LABELS, THEME_LABELS,
+  cssFamily, DEFAULTS, FONT_SUGGESTIONS, PANEL_LABELS, PAPER_LABELS, SCRIPT_LABELS, THEME_LABELS,
   type PanelKey, type Paper, type Script, type Settings, type Theme,
 } from "./settings";
 
@@ -21,6 +21,7 @@ type Props = {
 };
 
 export default function SettingsDialog({ settings, onChange, onClose, cssFont }: Props) {
+  const [testMsg, setTestMsg] = useState("");
   const [section, setSection] = useState<"look">("look");
 
   useEffect(() => {
@@ -178,6 +179,19 @@ export default function SettingsDialog({ settings, onChange, onClose, cssFont }:
                 ))}
               </tbody>
             </table>
+            <p>
+              <button className="btn" onClick={async () => {
+                const fam = (sc: Script, f: string) => cssFamily(f, sc === "he" ? '"Scriptorium Hebrew", serif' : sc === "grc" ? '"Scriptorium Greek", serif' : "serif").replace(/"/g, "'");
+                const st = (sc: Script) => `font-family:${fam(sc, settings.exportFonts[sc].family)};font-size:${settings.exportFonts[sc].size}pt`;
+                const html = `<meta charset="utf-8"><p><span style="${st("lat")}">Na początku było Słowo. </span><span style="${st("grc")}">Ἐν ἀρχῇ ἦν ὁ λόγος. </span><span dir="rtl" style="${st("he")}">בְּרֵאשִׁית בָּרָא אֱלֹהִים</span></p>`;
+                const text = "Na początku było Słowo. Ἐν ἀρχῇ ἦν ὁ λόγος. בְּרֵאשִׁית בָּרָא אֱלֹהִים";
+                try {
+                  await navigator.clipboard.write([new ClipboardItem({ "text/html": new Blob([html], { type: "text/html" }), "text/plain": new Blob([text], { type: "text/plain" }) })]);
+                  setTestMsg("Skopiowano próbkę. Wklej ją do Worda (Ctrl+V).");
+                } catch (e) { setTestMsg("Nie udało się skopiować próbki: " + String(e)); }
+              }}>Skopiuj próbkę do schowka</button>{" "}
+              <span className="muted small">{testMsg}</span>
+            </p>
             <p className="muted small">
               Te czcionki i rozmiary są używane przy kopiowaniu tekstu z okna czytania (np. do Worda): grecki, hebrajski
               i polski mogą mieć różne kroje. Tekst jest zawsze w standardzie <strong>Unicode (UTF-8)</strong>, bez dawnych

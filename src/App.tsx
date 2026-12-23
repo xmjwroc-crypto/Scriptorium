@@ -14,6 +14,7 @@ import Pomoce from "./Pomoce";
 import WyborMiejsca from "./WyborMiejsca";
 import PrzekladyMenedzer from "./PrzekladyMenedzer";
 import Biblioteka from "./Biblioteka";
+import { zawartoscSchowka } from "./kopiuj";
 import Miejsca from "./Miejsca";
 import Onomastykon from "./Onomastykon";
 import { wczytajOnomastykon, znajdzImie, type Imie } from "./onomastykonDane";
@@ -375,45 +376,32 @@ function AppInner() {
   useEffect(() => {
     document.documentElement.dataset.paper = settings.paper;
   }, [settings.paper]);
-  // Kopiowanie z okna czytania: czcionki i rozmiary z Ustawień ("Czcionki do eksportu") oraz,
+  // Kopiowanie tekstu z programu: czcionki i rozmiary z Ustawień ("Czcionki do eksportu") oraz,
   // gdy włączono "Kopiuj z referencjami", odnośnik na końcu, np. (Mt 1,3-5)
   useEffect(() => {
     const onCopy = (e: ClipboardEvent) => {
       const sel = window.getSelection();
-      const body = bodyRef.current;
-      if (!sel || sel.isCollapsed || !sel.rangeCount || !body || !e.clipboardData) return;
+      if (!sel || sel.isCollapsed || !sel.rangeCount || !e.clipboardData) return;
+      const ae = document.activeElement as HTMLElement | null;
+      if (ae && (ae.tagName === "INPUT" || ae.tagName === "TEXTAREA" || ae.isContentEditable)) return; // pola tekstowe kopiują po staremu
       const range = sel.getRangeAt(0);
-      if (!body.contains(range.commonAncestorContainer)) return;
-      let ref = "";
-      if (settings.copyRefs) {
-        const els = Array.from(body.querySelectorAll<HTMLElement>("[data-bw][data-ch][data-v]")).filter((el) => range.intersectsNode(el));
-        const bw = els[0]?.dataset.bw;
-        const b = books.find((x) => x.bw === bw);
-        if (b) {
-          const pts = els.filter((el) => el.dataset.bw === bw).map((el) => [Number(el.dataset.ch), Number(el.dataset.v)] as const);
-          pts.sort((x, y) => x[0] - y[0] || x[1] - y[1]);
-          const [c1, v1] = pts[0];
-          const [c2, v2] = pts[pts.length - 1];
-          ref = c1 === c2 ? (v1 === v2 ? `${b.short_pl} ${c1},${v1}` : `${b.short_pl} ${c1},${v1}-${v2}`) : `${b.short_pl} ${c1},${v1}-${c2},${v2}`;
-        }
-      }
-      const ex = settings.exportFonts;
-      const css = (sc: Script) => `font-family:${cssFamily(ex[sc].family, fallbackOf(sc)).replace(/"/g, "'")};font-size:${ex[sc].size}pt`;
-      const box = document.createElement("div");
-      box.appendChild(range.cloneContents());
-      box.querySelectorAll<HTMLElement>('[class*="txt-"], .vnum, .vhead, .tag').forEach((el) => {
-        const c = el.className.toString();
-        const sc: Script = c.includes("txt-grc") ? "grc" : c.includes("txt-he") ? "he" : "lat";
-        el.setAttribute("style", css(sc));
-        el.removeAttribute("class");
-      });
-      const plain = sel.toString().replace(/\s+$/, "");
-      e.clipboardData.setData("text/plain", ref ? `${plain} (${ref})` : plain);
-      e.clipboardData.setData("text/html", `<div style="${css("lat")}">${box.innerHTML}${ref ? ` (${ref})` : ""}</div>`);
-      e.preventDefault();
+      const anc = range.commonAncestorContainer;
+      const el = (anc.nodeType === 1 ? anc : anc.parentElement) as HTMLElement | null;
+      if (!el || !el.closest(".app")) return;
+      try {
+        const out = zawartoscSchowka(el.closest(".panel-body") ?? document.body, range, sel.toString(), {
+          fonty: settings.exportFonts,
+          odnosnik: settings.copyRefs,
+          skrot: (bw) => books.find((x) => x.bw === bw)?.short_pl,
+          rodzina: (sc, fam) => cssFamily(fam, fallbackOf(sc)),
+        });
+        e.clipboardData.setData("text/plain", out.text);
+        e.clipboardData.setData("text/html", out.html);
+        e.preventDefault();
+      } catch { /* w razie błędu działa zwykłe kopiowanie */ }
     };
-    document.addEventListener("copy", onCopy);
-    return () => document.removeEventListener("copy", onCopy);
+    document.addEventListener("copy", onCopy, true);
+    return () => document.removeEventListener("copy", onCopy, true);
   }, [settings.copyRefs, settings.exportFonts, books]);
   // Domyślny ciemny kolor tekstu zamieniamy w ciemnym motywie na jasny (kolory wybrane przez użytkownika zostają)
   const txtColor = (c: string) => (dark && c.toLowerCase() === "#1d2330" ? "#e3e7ee" : c);
@@ -1639,7 +1627,10 @@ function AppInner() {
         )}
 
         {ribbonOpen && ribbonTab === "pkg" && (
-          <div className="belt belt-pkg">
+          <div className="modal-back" onMouseDown={(e) => e.target === e.currentTarget && setRibbonOpen(false)}>
+            <div className="modal slowniki" role="dialog" aria-modal="true" aria-label="Paczki">
+              <div className="modal-head"><strong>Paczki</strong><button className="btn" onClick={() => setRibbonOpen(false)} aria-label="Zamknij">✕</button></div>
+              <div className="dlgbody">
             <div className="bgroup">
               <div className="bbody">
                 <button className="bigbtn" onClick={installPackageFlow} disabled={pkgBusy}>
@@ -1692,11 +1683,16 @@ function AppInner() {
               </div>
               <div className="bcaption">z pliku RTF</div>
             </div>
+              </div>
+            </div>
           </div>
         )}
 
         {ribbonOpen && ribbonTab === "dict" && (
-          <div className="belt belt-dict">
+          <div className="modal-back" onMouseDown={(e) => e.target === e.currentTarget && setRibbonOpen(false)}>
+            <div className="modal slowniki" role="dialog" aria-modal="true" aria-label="Słowniki i komentarze">
+              <div className="modal-head"><strong>Słowniki i komentarze</strong><button className="btn" onClick={() => setRibbonOpen(false)} aria-label="Zamknij">✕</button></div>
+              <div className="dlgbody">
             <div className="rgroup">
               <div className="rgtitle"><strong>Słowniki w analizie morfologicznej</strong></div>
               {dicts.length === 0 && (
@@ -1733,6 +1729,8 @@ function AppInner() {
                     <span>{c.name}</span>
                   </label>
                 ))}
+              </div>
+            </div>
               </div>
             </div>
           </div>
