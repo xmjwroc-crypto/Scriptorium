@@ -9,8 +9,11 @@ export type KopiujOpcje = {
   rodzina: (sc: Pisma, family: string) => string; // lista czcionek w CSS z rezerwą
 };
 
-const stylDla = (o: KopiujOpcje, sc: Pisma) =>
-  `font-family:${o.rodzina(sc, o.fonty[sc].family).replace(/"/g, "'")};font-size:${o.fonty[sc].size}pt`;
+// Styl inline. Word dla pism pisanych od prawej (hebrajski, arabski) czyta rozmiar i krój z osobnych właściwości
+// "dla złożonych pism" (mso-bidi-*), więc podajemy je obok zwykłych.
+export const stylCss = (family: string, size: number) =>
+  `font-family:${family};font-size:${size}pt;mso-bidi-font-family:${family};mso-bidi-font-size:${size}pt;mso-ansi-font-size:${size}pt`;
+const stylDla = (o: KopiujOpcje, sc: Pisma) => stylCss(o.rodzina(sc, o.fonty[sc].family).replace(/"/g, "'"), o.fonty[sc].size);
 
 export function odnosnikZZakresu(root: ParentNode, range: Range, o: KopiujOpcje): string {
   const els = Array.from(root.querySelectorAll<HTMLElement>("[data-bw][data-ch][data-v]")).filter((el) => range.intersectsNode(el));
