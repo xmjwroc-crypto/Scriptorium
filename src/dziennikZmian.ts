@@ -4,6 +4,14 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "2.5.0",
+    data: "2026-12-23",
+    punkty: [
+      "Nowy Onomastykon (zakładka na górnym pasku): ok. 2700 imion i nazw miejscowości biblijnych z polskimi znaczeniami (Hitchcock, 1869), formami hebrajskimi i greckimi, numerami Stronga i odnośnikami do wersetów. Wyszukiwarka, układ alfabetyczny, filtr osoby / miejsca.",
+      "Dwukrotne kliknięcie najważniejszych imion w polskim tekście (np. Jezus, Paweł, Mojżesz, także w odmianie) otwiera ich hasło w onomastykonie. Miejscowości nadal otwierają mapę.",
+    ],
+  },
+  {
     wersja: "2.4.3",
     data: "2026-12-22",
     punkty: [
