@@ -11,6 +11,8 @@ import CoNowego from "./CoNowego";
 import { CO_NOWEGO, wydaniaDoPokazania, type Wydanie } from "./dziennikZmian";
 import { getVersion } from "@tauri-apps/api/app";
 import Pomoce from "./Pomoce";
+import WyborMiejsca from "./WyborMiejsca";
+import PrzekladyMenedzer from "./PrzekladyMenedzer";
 import Miejsca from "./Miejsca";
 import Onomastykon from "./Onomastykon";
 import { wczytajOnomastykon, znajdzImie, type Imie } from "./onomastykonDane";
@@ -294,6 +296,8 @@ function AppInner() {
     }).catch(() => { /* ignoruj */ });
   }, [ready]);
   const [pomoceOpen, setPomoceOpen] = useState(false);
+  const [wyborOpen, setWyborOpen] = useState(false);
+  const [przOpen, setPrzOpen] = useState(false);
   const [onomOpen, setOnomOpen] = useState<{ imie: Imie | null } | null>(null);
   const [mapaMiejsca, setMapaMiejsca] = useState<{ slowo: string; w: Wynik } | null>(null);
   const miejscaRef = useRef<{ lista: Miejsce[]; podklad: Podklad | null; nazwy: NazwyPl } | null>(null);
@@ -1530,6 +1534,14 @@ function AppInner() {
                 </div>
               </div>
               <div className="bgroup">
+                <div className="bgtitle"><Ico n="check" size={14} /> Aktywne</div>
+                <div className="bbody">
+                  <button className="bigbtn" onClick={() => setPrzOpen(true)} title="Kolejność przekładów i zestawy">
+                    <span className="biglabel">Kolejność i zestawy…</span>
+                  </button>
+                </div>
+              </div>
+              <div className="bgroup">
                 <div className="bgtitle"><Ico n="globe" size={14} /> Języki</div>
                 <div className="bbody langrow">
                   {langGroups.map(([lang, list]) => {
@@ -1899,12 +1911,12 @@ function AppInner() {
                 {singleWork ? (
                   <span className="navname" title="Przekład zawiera jedno dzieło">{book?.name_pl}</span>
                 ) : (
-                  <select className="navsel navbook" value={bookId} onChange={(e) => selectBook(Number(e.target.value))} aria-label="Księga">
-                    {shownBooks.map((b) => (
-                      <option key={b.id} value={b.id}>{b.name_pl}</option>
-                    ))}
-                  </select>
+                  <button className="navpick" onClick={() => setWyborOpen(true)} title="Wybierz księgę, rozdział i werset" aria-label="Wybierz księgę, rozdział i werset">
+                    <b>{book?.short_pl}</b> {chapter}:{verse} <span aria-hidden="true">▾</span>
+                  </button>
                 )}
+                {singleWork && (
+                  <>
                 <select
                   className="navsel"
                   value={chapter}
@@ -1929,6 +1941,8 @@ function AppInner() {
                     <option key={n} value={n}>{n}</option>
                   ))}
                 </select>
+                  </>
+                )}
                 <button className="iconbtn" onClick={nextChapter} aria-label="Następny rozdział" title="Następny rozdział">›</button>
               </span>
               {!apoMode && (
@@ -2242,6 +2256,7 @@ function AppInner() {
             {t.code}
           </button>
         ))}
+        <button className="sbtn sbmanage" onClick={() => setPrzOpen(true)} title="Kolejność przekładów i zestawy">⚙ Kolejność i zestawy</button>
       </div>
 
       {tip && (
@@ -2270,6 +2285,17 @@ function AppInner() {
       )}
       {nowosci && <CoNowego wersja={nowosci.wersja} wydania={nowosci.wydania} onClose={() => setNowosci(null)} />}
       {pomoceOpen && <Pomoce onClose={() => setPomoceOpen(false)} />}
+      {wyborOpen && (
+        <WyborMiejsca db={dbRef.current} books={shownBooks} bookId={bookId} chapter={chapter} verse={verse} psaId={psaId}
+          onClose={() => setWyborOpen(false)}
+          onPick={(b2, c2, v2) => { setBookId(b2); setChapter(c2); setVerse(v2); setWyborOpen(false); }} />
+      )}
+      {przOpen && (
+        <PrzekladyMenedzer translations={translations.filter((t) => !apoTrIds.includes(t.id))}
+          active={active.filter((id) => !apoTrIds.includes(id))} langNames={LANG_NAMES}
+          onClose={() => setPrzOpen(false)}
+          onChange={(ids) => { if (apoId != null) exitApo(); setActive(ids.length ? ids : active); }} />
+      )}
       {onomOpen && (
         <Onomastykon
           poczatkowe={onomOpen.imie}
