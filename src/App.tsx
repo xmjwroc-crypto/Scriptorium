@@ -30,6 +30,8 @@ import MultiImport from "./MultiImport";
 import { GREEK_MAP, HEBREW_MAP, toScript } from "./translit";
 import { cssFamily, loadSettings, saveSettings, ZOOM_MAX, ZOOM_MIN, type Script, type Settings } from "./settings";
 import { wczytajOstatnie, zapiszOstatnie, dodajOstatnie, type Pozycja } from "./historia";
+import { otworz as otworzNotatki, wpisyKsiegi, wszystkie as wszystkieNotatki, zapisz as zapiszNotatke, eksportuj as eksportujNotatki, importuj as importujNotatki, klucz as kluczW, pusty as pustyWpis, type Wpis, type Kolor } from "./notatki";
+import { Znaczniki, MenuWersetu, EdytorNotatki, NotatkiDialog } from "./NotatkiOkno";
 import "@fontsource/source-serif-4/latin-400.css";
 import "@fontsource/source-serif-4/latin-600.css";
 import "@fontsource/source-serif-4/latin-700.css";
@@ -107,6 +109,7 @@ type Tip = { x: number; y: number; tr: Translation; tok: Token };
 
 // Proste ikony (piktogramy) wstążki
 const ICONS: Record<string, string> = {
+  note: "M4 20l1-4L16 5l3 3L8 19zM14 7l3 3",
   home: "M3 11l9-7 9 7M5 10v10h5v-6h4v6h5V10",
   user: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0",
   search: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5",
@@ -359,6 +362,15 @@ function AppInner() {
   const [ostatnie, setOstatnie] = useState<Pozycja[]>(() => wczytajOstatnie());
   const [histMenu, setHistMenu] = useState(false);
   const histMenuRef = useRef<HTMLDivElement>(null);
+  // Notatki, zakładki i podkreślenia (osobny plik notatki.db)
+  const dbPathRef = useRef("");
+  const [wpisy, setWpisy] = useState<Record<string, Wpis>>({});
+  const [vmenu, setVmenu] = useState<{ ch: number; v: number; x: number; y: number } | null>(null);
+  const [vnote, setVnote] = useState<{ ch: number; v: number } | null>(null);
+  const [notOpen, setNotOpen] = useState(false);
+  const [notList, setNotList] = useState<Wpis[]>([]);
+  const [notMsg, setNotMsg] = useState("");
+  const [notVer, setNotVer] = useState(0);
 
   // Menu "Widok" (przełączniki paneli bocznych)
   const [settings, setSettings] = useState<Settings>(loadSettings);
@@ -502,6 +514,7 @@ function AppInner() {
     async function init() {
       try {
         const path = (await getDbPath()).replace(/\\/g, "/");
+        dbPathRef.current = path;
         const db = await Database.load("sqlite:" + path);
         dbRef.current = db;
         // po aktualizacji programu: przenieś przekłady i słowniki doinstalowane przez użytkownika do nowej bazy
@@ -1365,6 +1378,61 @@ function AppInner() {
     return () => window.removeEventListener("keydown", onKey);
   });
 
+  // --- Notatki, zakładki i podkreślenia ---
+  const curBw = books.find((b) => b.id === bookId)?.bw ?? "";
+  useEffect(() => {
+    setVmenu(null);
+    setVnote(null);
+  }, [bookId]);
+  useEffect(() => {
+    if (!ready || apoId != null || !curBw || !dbPathRef.current) return;
+    let stale = false;
+    otworzNotatki(dbPathRef.current)
+      .then((db) => wpisyKsiegi(db, curBw))
+      .then((l) => { if (!stale) setWpisy(Object.fromEntries(l.map((w) => [kluczW(w.chapter, w.verse), w]))); })
+      .catch(() => { if (!stale) setWpisy({}); });
+    return () => { stale = true; };
+  }, [ready, apoId, curBw, notVer]);
+  const wpisW = (ch: number, v: number): Wpis | undefined => wpisy[kluczW(ch, v)];
+  const hlClass = (ch: number, v: number) => { const c = wpisy[kluczW(ch, v)]?.color; return c ? `hl-${c}` : ""; };
+  async function zmienW(ch: number, v: number, patch: Partial<Pick<Wpis, "color" | "bookmark" | "note">>) {
+    const base: Wpis = wpisW(ch, v) ?? { bw: curBw, chapter: ch, verse: v, color: "", bookmark: false, note: "", updated: "" };
+    const w: Wpis = { ...base, ...patch, bw: curBw, updated: new Date().toISOString() };
+    setWpisy((m) => {
+      const n = { ...m };
+      if (pustyWpis(w)) delete n[kluczW(ch, v)]; else n[kluczW(ch, v)] = w;
+      return n;
+    });
+    try { await zapiszNotatke(await otworzNotatki(dbPathRef.current), w); }
+    catch (e) { setError("Nie udało się zapisać notatki: " + String(e)); }
+  }
+  function otworzMenuW(e: React.MouseEvent, ch: number, v: number) {
+    const r = (e.currentTarget as HTMLElement).getBoundingClientRect();
+    setVmenu({ ch, v, x: r.left, y: r.bottom + 4 });
+  }
+  const numerW = (ch: number, v: number) => (
+    <>
+      <sup className="vnum clk" role="button" tabIndex={0} title="Kolor, zakładka, notatka"
+        onClick={(e) => otworzMenuW(e, ch, v)}
+        onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); otworzMenuW(e as unknown as React.MouseEvent, ch, v); } }}>{v}</sup>
+      <Znaczniki w={wpisW(ch, v)} />
+    </>
+  );
+  const naglowekW = (ch: number, v: number) => (
+    <div className="vhead">
+      <button className="vref" onClick={(e) => otworzMenuW(e, ch, v)} title="Kolor, zakładka, notatka">{book?.short_pl} {ch}:{v}</button>
+      <Znaczniki w={wpisW(ch, v)} />
+    </div>
+  );
+  async function odswiezListeNotatek() {
+    try { setNotList(await wszystkieNotatki(await otworzNotatki(dbPathRef.current))); } catch (e) { setNotMsg("Nie można wczytać notatek: " + String(e)); }
+  }
+  async function otworzNotatki_() {
+    setNotMsg("");
+    setNotOpen(true);
+    await odswiezListeNotatek();
+  }
+
   const book = books.find((b) => b.id === bookId);
   const range = (n: number) => Array.from({ length: n }, (_, i) => i + 1);
   const verseNumbers = [...new Set(rows.map((r) => r.verse))].sort((a, b) => a - b);
@@ -1530,6 +1598,7 @@ function AppInner() {
         <button className={`railbtn ${przOpen ? "on" : ""}`} onClick={() => setPrzOpen(true)} title={`Przekłady (${bibleCount}): ` + bibleActive.map((t) => t.name).join(", ")}><Ico n="check" size={20} /><span>Przekłady</span></button>
         <button className={`railbtn ${ribbonTab === "dict" && ribbonOpen ? "on" : ""}`} onClick={() => pickRibbonTab("dict")} title="Słowniki i komentarze"><Ico n="dict" size={20} /><span>Słowniki</span></button>
         <button className="railbtn" onClick={() => setOnomOpen({ imie: null })} title="Onomastykon: imiona i nazwy biblijne"><Ico n="user" size={20} /><span>Onomastykon</span></button>
+        <button className={`railbtn ${notOpen ? "on" : ""}`} onClick={otworzNotatki_} title="Notatki i zakładki"><Ico n="note" size={20} /><span>Notatki</span></button>
         {apoList.length > 0 && (
           <button className={`railbtn ${apoMode ? "on" : ""}`} onClick={() => setBibOpen(true)} title="Biblioteka (apokryfy)"><Ico n="scroll" size={20} /><span>Biblioteka</span></button>
         )}
@@ -2222,13 +2291,17 @@ function AppInner() {
                 </div>
               )}
 
-              {!apoMode && mode === "verse" &&
-                shownTr.map((t) => (
-                  <div className="line" key={t.id}>
-                    <span className="tag">{t.code}</span>
-                    {renderVerse(t, verse) ?? <span className="muted">— brak wersetu w tym przekładzie</span>}
-                  </div>
-                ))}
+              {!apoMode && mode === "verse" && (
+                <div className={`vblock ${hlClass(chapter, verse)}`}>
+                  {naglowekW(chapter, verse)}
+                  {shownTr.map((t) => (
+                    <div className="line" key={t.id}>
+                      <span className="tag">{t.code}</span>
+                      {renderVerse(t, verse) ?? <span className="muted">— brak wersetu w tym przekładzie</span>}
+                    </div>
+                  ))}
+                </div>
+              )}
 
               {!apoMode && mode === "chapter" && primary && (
                 <>
@@ -2237,8 +2310,8 @@ function AppInner() {
                     {rows
                       .filter((r) => r.translation_id === primary.id)
                       .map((r) => (
-                        <span key={r.verse}>
-                          <sup className="vnum">{r.verse}</sup>
+                        <span key={r.verse} className={hlClass(chapter, r.verse)}>
+                          {numerW(chapter, r.verse)}
                           {renderVerse(primary, r.verse)}{" "}
                         </span>
                       ))}
@@ -2257,8 +2330,8 @@ function AppInner() {
                         <h3 className="apoch">{book?.name_pl} {ch}</h3>
                         <p dir={primary.lang === "he" ? "rtl" : "ltr"} data-tr={primary.id} className={`chapter txt-${primary.lang}`}>
                           {chRows.map((r) => (
-                            <span key={r.verse} id={`cv-${ch}-${r.verse}`}>
-                              <sup className="vnum">{r.verse}</sup>
+                            <span key={r.verse} id={`cv-${ch}-${r.verse}`} className={hlClass(ch, r.verse)}>
+                              {numerW(ch, r.verse)}
                               {renderVerse(primary, r.verse, ch)}{" "}
                             </span>
                           ))}
@@ -2284,8 +2357,8 @@ function AppInner() {
                       {cols.map((t) => <div key={t.id} title={t.name}><b>{t.code}</b> <span className="muted">{t.name}</span></div>)}
                     </div>
                     {verseNumbers.map((n) => (
-                      <div className={`vblock ${n === verse ? "sel" : ""}`} id={`v-${n}`} key={n}>
-                        <div className="vhead">{book?.short_pl} {chapter}:{n}</div>
+                      <div className={`vblock ${n === verse ? "sel" : ""} ${hlClass(chapter, n)}`} id={`v-${n}`} key={n}>
+                        {naglowekW(chapter, n)}
                         <div className="colgrid" style={gt}>
                           {cols.map((t) => (
                             <div className="colcell" key={t.id}>{renderVerse(t, n) ?? <span className="muted">—</span>}</div>
@@ -2299,8 +2372,8 @@ function AppInner() {
 
               {!apoMode && mode === "parallel" &&
                 verseNumbers.map((n) => (
-                  <div className={`vblock ${n === verse ? "sel" : ""}`} id={`v-${n}`} key={n}>
-                    <div className="vhead">{book?.short_pl} {chapter}:{n}</div>
+                  <div className={`vblock ${n === verse ? "sel" : ""} ${hlClass(chapter, n)}`} id={`v-${n}`} key={n}>
+                    {naglowekW(chapter, n)}
                     {shownTr.map((t) => (
                       <div className="line" key={t.id}>
                         <span className="tag">{t.code}</span>
@@ -2328,6 +2401,10 @@ function AppInner() {
           <section className="panel p-an">
             <h2>Analiza słowa</h2>
             <div className="panel-body">
+              {vnote && (
+                <EdytorNotatki key={`${curBw}-${vnote.ch}-${vnote.v}`} etykieta={`${book?.short_pl} ${vnote.ch},${vnote.v}`}
+                  w={wpisW(vnote.ch, vnote.v)} onSave={(t) => zmienW(vnote.ch, vnote.v, { note: t.trim() ? t : "" })} onClose={() => setVnote(null)} />
+              )}
               {!sel && (
                 <p className="muted">
                   Kliknij słowo hebrajskie lub greckie (przekłady OSHB i SBLGNT), a pojawi się tu jego analiza.
@@ -2486,6 +2563,35 @@ function AppInner() {
       {bibOpen && (
         <Biblioteka list={apoList} currentId={apoId} langNames={LANG_NAMES}
           onOpen={(id) => enterApo(id)} onExit={exitApo} onClose={() => setBibOpen(false)} />
+      )}
+      {vmenu && (
+        <MenuWersetu x={vmenu.x} y={vmenu.y} etykieta={`${book?.short_pl} ${vmenu.ch},${vmenu.v}`} w={wpisW(vmenu.ch, vmenu.v)}
+          onColor={(c: Kolor | "") => zmienW(vmenu.ch, vmenu.v, { color: c })}
+          onBookmark={() => zmienW(vmenu.ch, vmenu.v, { bookmark: !wpisW(vmenu.ch, vmenu.v)?.bookmark })}
+          onNote={() => { setVnote({ ch: vmenu.ch, v: vmenu.v }); setVmenu(null); if (!analysisOpen) analysisRef.current?.expand(); }}
+          onClose={() => setVmenu(null)} />
+      )}
+      {notOpen && (
+        <NotatkiDialog wpisy={notList} books={books} msg={notMsg} onClose={() => setNotOpen(false)}
+          onGo={(w) => {
+            const b = books.find((x) => x.bw === w.bw);
+            if (b) { setBookId(b.id); setChapter(w.chapter); setVerse(w.verse); }
+            setNotOpen(false);
+          }}
+          onDelete={async (w) => {
+            try { await zapiszNotatke(await otworzNotatki(dbPathRef.current), { ...w, color: "", bookmark: false, note: "" }); setNotVer((n) => n + 1); await odswiezListeNotatek(); }
+            catch (e) { setNotMsg("Nie udało się usunąć: " + String(e)); }
+          }}
+          onExport={async () => {
+            try { const pth = await eksportujNotatki(await otworzNotatki(dbPathRef.current)); if (pth) setNotMsg("Zapisano: " + pth); }
+            catch (e) { setNotMsg("Błąd eksportu: " + String(e)); }
+          }}
+          onImport={async () => {
+            try {
+              const n = await importujNotatki(await otworzNotatki(dbPathRef.current));
+              if (n != null) { setNotMsg(`Wczytano wpisów: ${n}.`); setNotVer((x) => x + 1); await odswiezListeNotatek(); }
+            } catch (e) { setNotMsg(String(e instanceof Error ? e.message : e)); }
+          }} />
       )}
       {wyborOpen && (
         <WyborMiejsca start={wyborOpen} db={dbRef.current} books={shownBooks} bookId={bookId} chapter={chapter} verse={verse} psaId={psaId}

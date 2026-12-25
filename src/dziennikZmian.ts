@@ -4,6 +4,15 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "3.1.0",
+    data: "2026-12-26",
+    punkty: [
+      "Notatki, zakładki i podkreślenia: kliknij numer wersetu (lub jego odnośnik), żeby zaznaczyć go jednym z czterech kolorów, dodać zakładkę albo własną notatkę. Notatka otwiera się w panelu po prawej.",
+      "Nowe okno „Notatki” w pasku bocznym: wszystkie notatki, zakładki i podkreślenia z wyszukiwaniem, filtrami i przejściem do wersetu.",
+      "Notatki są zapisane na twoim komputerze w osobnym pliku notatki.db (aktualizacje programu go nie ruszają, nie trafia do instalatora ani paczek). Eksport i import do pliku JSON pozwalają przenieść je na inny komputer.",
+    ],
+  },
+  {
     wersja: "3.0.6",
     data: "2026-12-26",
     punkty: [
