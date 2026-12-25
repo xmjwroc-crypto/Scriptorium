@@ -81,6 +81,8 @@ type Session = {
   chapter?: number;
   verse?: number;
   mode?: Mode;
+  cols?: string[];         // kody przekładów w kolejnych kolumnach (układ Kolumny)
+  colN?: number;           // liczba kolumn (2 albo 3)
   apo?: string | null;     // kod otwartego apokryfu (jeśli czytasz apokryf)
 };
 const SESSION_KEY = "biblia.session";
@@ -275,6 +277,8 @@ function AppInner() {
   const [gIds, setGIds] = useState<number[]>([]);   // przekłady z numeracją psalmów grecko-wulgatową (LXX, Wujek, Wulgata)
   const [verseCount, setVerseCount] = useState(1);
   const [mode, setMode] = useState<Mode>(SESSION.mode ?? "parallel");
+  const [colCodes, setColCodes] = useState<string[]>(SESSION.cols ?? []);
+  const [colN, setColN] = useState<number>(SESSION.colN === 2 ? 2 : 3);
   const [rows, setRows] = useState<Row[]>([]);
   const [tokens, setTokens] = useState<Token[]>([]);
   const lexCache = useRef<Record<string, LexEntry | null>>({});
@@ -555,9 +559,11 @@ function AppInner() {
       chapter,
       verse,
       mode,
+      cols: colCodes,
+      colN,
       apo: apoId != null ? code(apoId) ?? null : null,
     });
-  }, [ready, translations, active, primaryId, bookId, chapter, verse, mode, apoId]);
+  }, [ready, translations, active, primaryId, bookId, chapter, verse, mode, apoId, colCodes, colN]);
 
   const psaId = books.find((b) => b.bw === PSA_BW)?.id ?? null;
 
@@ -1284,6 +1290,14 @@ function AppInner() {
   // W widoku wersetu i równoległym przekłady idą w kolejności ustawionej przez użytkownika;
   // przekład wiodący (pasek dolny) dotyczy widoku "Cały rozdział"
   const shownTr = activeTr;
+  // Układ Kolumny: przekład w każdej kolumnie wybiera użytkownik (domyślnie kolejne z aktywnych)
+  const colsSel: Translation[] = [];
+  for (let i = 0; i < colN; i++) {
+    const t = shownTr.find((x) => x.code === colCodes[i]) ?? shownTr.find((x) => !colsSel.includes(x));
+    if (t) colsSel.push(t);
+  }
+  const setColTr = (i: number, code: string) =>
+    setColCodes((c) => { const a = colsSel.map((t, k) => c[k] ?? t.code); a[i] = code; return a; });
 
   // Tekst ciągły: początek wyświetlania, przewijanie do wybranego miejsca i śledzenie rozdziału
   const continuous = mode === "continuous" && !apoMode;
@@ -1975,7 +1989,7 @@ function AppInner() {
                 <button className="iconbtn" onClick={nextChapter} aria-label="Następny rozdział" title="Następny rozdział">»</button>
               </span>
               {!apoMode && (
-                <span className="modebox" role="group" aria-label="Układ tekstu">
+                <span className="modebox layoutbox" role="group" aria-label="Układ tekstu">
                   {([
                     ["parallel", "Pod sobą: werset pod wersetem we wszystkich przekładach", "Pod sobą",
                       <svg key="p" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><rect x="4" y="4" width="16" height="7" rx="1.5" /><rect x="4" y="13" width="16" height="7" rx="1.5" /></svg>],
@@ -1998,6 +2012,20 @@ function AppInner() {
                     >
                       {icon}<span>{short}</span>
                     </button>
+                  ))}
+                </span>
+              )}
+              {!apoMode && mode === "columns" && (
+                <span className="colpick" role="group" aria-label="Przekłady w kolumnach">
+                  <span className="modebox">
+                    {[2, 3].map((n) => (
+                      <button key={n} className={`modeseg ${colN === n ? "on" : ""}`} aria-pressed={colN === n} onClick={() => setColN(n)} title={`${n} kolumny`}><span>{n} kol.</span></button>
+                    ))}
+                  </span>
+                  {colsSel.map((t, i) => (
+                    <select key={i} className="navsel colsel" value={t.code} onChange={(e) => setColTr(i, e.target.value)} aria-label={`Przekład w kolumnie ${i + 1}`} title={`Kolumna ${i + 1}: ${t.name}`}>
+                      {shownTr.map((x) => <option key={x.id} value={x.code}>{x.code}</option>)}
+                    </select>
                   ))}
                 </span>
               )}
@@ -2124,11 +2152,10 @@ function AppInner() {
               )}
 
               {!apoMode && mode === "columns" && (() => {
-                const cols = shownTr.slice(0, 3);
+                const cols = colsSel;
                 const gt = { "--n": cols.length } as React.CSSProperties;
                 return (
                   <div className="colsview">
-                    {shownTr.length > 3 && <p className="muted small">Kolumny pokazują pierwsze 3 przekłady z {shownTr.length}; pozostałe są w układzie „Pod sobą”.</p>}
                     {cols.length < 2 && <p className="muted small">Włącz co najmniej dwa przekłady, aby porównać je w kolumnach.</p>}
                     <div className="colgrid colhead" style={gt}>
                       {cols.map((t) => <div key={t.id} title={t.name}><b>{t.code}</b> <span className="muted">{t.name}</span></div>)}
