@@ -74,7 +74,7 @@ function loadList(key: string): string[] | null {
 function saveList(key: string, v: string[]) {
   try { localStorage.setItem(key, JSON.stringify(v)); } catch { /* brak dostępu do pamięci */ }
 }
-type Hit = { book_id: number; chapter: number; verse: number; text: string };
+type Hit = { book_id: number; chapter: number; verse: number; text: string; slowa?: string };
 type Mode = "verse" | "chapter" | "parallel" | "columns" | "continuous";
 
 // Zapamiętanie stanu między uruchomieniami: wybrane przekłady, miejsce w tekście i tryb widoku
@@ -497,6 +497,9 @@ function AppInner() {
   const [query, setQuery] = useState("");
   const [searchTr, setSearchTr] = useState<number | null>(null);
   const [prefix, setPrefix] = useState(false);
+  const [szukTryb, setSzukTryb] = useState<"tekst" | "lemat">("tekst");
+  const [lemQ, setLemQ] = useState("");
+  const [morfQ, setMorfQ] = useState("");
   const [hits, setHits] = useState<Hit[]>([]);
   const [hitTotal, setHitTotal] = useState<number | null>(null);
   const [terms, setTerms] = useState<string[]>([]);
@@ -895,6 +898,54 @@ function AppInner() {
     }
     return m;
   }, [tokens]);
+
+  // Wyszukiwanie po lemacie / numerze Stronga / początku kodu morfologii (przekłady ze znacznikami: OSHB, SBLGNT)
+  async function runSearchLemat() {
+    const db = dbRef.current;
+    const trId = searchTr;
+    const lem = lemQ.trim();
+    const morf = morfQ.trim();
+    if (!db || trId == null || (!lem && !morf)) return;
+    if (!searchTrObj?.has_tokens) { setError("Wybrany przekład nie ma rozbioru słów. Wybierz OSHB (hebrajski) albo SBLGNT (grecki)."); return; }
+    setBusy(true);
+    setError("");
+    try {
+      const where: string[] = ["t.translation_id = $1"];
+      const args: unknown[] = [trId];
+      if (lem) {
+        const m = lem.match(/^([HhGg]?)(\d+[a-z]?)$/);
+        if (m) {
+          const lit = m[1].toUpperCase() || (searchTrObj.lang === "he" ? "H" : "G");
+          args.push(lit + m[2]);
+          where.push(`(t.strong = $${args.length} OR t.strong GLOB $${args.length} || '[a-z]')`);
+        } else {
+          args.push(lem);
+          where.push(`t.lemma = $${args.length}`);
+        }
+      }
+      if (morf) {
+        args.push(morf + "%");
+        where.push(`t.morph LIKE $${args.length}`);
+      }
+      const from = `FROM tokens t
+                    JOIN verses v ON v.translation_id = t.translation_id AND v.book_id = t.book_id AND v.chapter = t.chapter AND v.verse = t.verse
+                    JOIN books b ON b.id = v.book_id
+                    WHERE ${where.join(" AND ")}`;
+      const count = await db.select<{ n: number }[]>(
+        `SELECT COUNT(*) AS n FROM (SELECT 1 ${from} GROUP BY v.id)`, args);
+      const list = await db.select<Hit[]>(
+        `SELECT v.book_id, v.chapter, v.verse, v.text, GROUP_CONCAT(t.text, ' ') AS slowa ${from}
+         GROUP BY v.id ORDER BY b.ord, v.chapter, v.verse LIMIT ${MAX_HITS}`, args);
+      setHitPrefix(false);
+      setTerms([]);
+      setHitTotal(count[0]?.n ?? 0);
+      setHits(list);
+    } catch (e) {
+      setError("Błąd wyszukiwania: " + String(e));
+    } finally {
+      setBusy(false);
+    }
+  }
 
   async function runSearch(q: string = query, trId: number | null = searchTr, usePrefix: boolean = prefix) {
     const db = dbRef.current;
@@ -1974,7 +2025,23 @@ function AppInner() {
                   ))}
                 </select>
               </div>
-              <div className="search-row suggwrap">
+              <div className="search-row">
+                <button className={`btn ${szukTryb === "tekst" ? "on" : ""}`} onClick={() => setSzukTryb("tekst")}>Słowo</button>
+                <button className={`btn ${szukTryb === "lemat" ? "on" : ""}`} onClick={() => setSzukTryb("lemat")} title="Strong, lemat i morfologia (OSHB, SBLGNT)">Strong / lemat / morfologia</button>
+              </div>
+              {szukTryb === "lemat" && (
+                <div className="lemblok">
+                  <input value={lemQ} placeholder="Strong (np. G3056, H430) lub lemat" aria-label="Strong lub lemat"
+                    className={`txt-${searchTrObj?.lang ?? ""}`} dir={searchTrObj?.lang === "he" ? "rtl" : "ltr"}
+                    onChange={(e) => setLemQ(/^[HhGg]?\d*[a-z]?$/.test(e.target.value) ? e.target.value : toScript(searchTrObj?.lang, e.target.value))}
+                    onKeyDown={(e) => e.key === "Enter" && runSearchLemat()} />
+                  <input value={morfQ} placeholder="Początek kodu morfologii (np. V-, HVq)" aria-label="Kod morfologii"
+                    onChange={(e) => setMorfQ(e.target.value)} onKeyDown={(e) => e.key === "Enter" && runSearchLemat()} />
+                  <button className="btn on" onClick={runSearchLemat} disabled={busy}>{busy ? "…" : "Szukaj"}</button>
+                  <p className="muted small">Wystarczy jedno pole. Gdy wypełnisz oba, wyszukane zostaną słowa spełniające oba warunki naraz. Kody morfologii: SBLGNT (np. „V-” czasownik) i OSHB (np. „HVq” czasownik w Qal).</p>
+                </div>
+              )}
+              <div className="search-row suggwrap" style={szukTryb === "lemat" ? { display: "none" } : undefined}>
                 <input
                   className={`txt-${searchTrObj?.lang ?? ""}`}
                   value={query}
@@ -2067,6 +2134,7 @@ function AppInner() {
                     <div dir={searchTrObj?.lang === "he" ? "rtl" : "ltr"} className={`hit-text txt-${searchTrObj?.lang}`}>
                       {highlight(h.text, terms, hitPrefix)}
                     </div>
+                    {h.slowa && <div className={`hit-slowa txt-${searchTrObj?.lang}`} dir={searchTrObj?.lang === "he" ? "rtl" : "ltr"}>{h.slowa}</div>}
                   </button>
                 );
               })}
