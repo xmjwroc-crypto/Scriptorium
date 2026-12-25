@@ -3,7 +3,7 @@ import type Database from "@tauri-apps/plugin-sql";
 
 // Synopsa czterech ewangelii: perykopy ułożone w kolumny Mt | Mk | Łk | J.
 // Podział na perykopy: wg S. Snela, „Komparatywna cytata Ewangelii” (Wrocław 2016).
-type Item = [string, number, number, number, number]; // księga (kod BW), rozdz. od, w. od, rozdz. do, w. do (999 = do końca)
+export type Item = [string, number, number, number, number]; // księga (kod BW), rozdz. od, w. od, rozdz. do, w. do (999 = do końca)
 export type Peryk = { n: number; t: string; r: Item[]; p: number; s?: string; c?: string };
 type Book = { id: number; bw: string; short_pl: string };
 type Translation = { id: number; code: string; name: string; lang: string };
@@ -17,7 +17,7 @@ const KOL: { bw: string; abbr: string; nazwa: string }[] = [
 ];
 const KEY = "biblia.synopsa";
 
-function fmt(items: Item[]): string {
+export function fmt(items: Item[]): string {
   return items
     .map(([, c1, v1, c2, v2]) => {
       if (v2 === 999) return c1 === c2 ? `${c1}` : `${c1}-${c2}`;
@@ -26,7 +26,7 @@ function fmt(items: Item[]): string {
     })
     .join("; ");
 }
-const zawiera = (p: Peryk, bw: string, ch: number, v: number) =>
+export const zawiera = (p: Peryk, bw: string, ch: number, v: number) =>
   p.r.some(([b, c1, v1, c2, v2]) => b === bw && (ch > c1 || (ch === c1 && v >= v1)) && (ch < c2 || (ch === c2 && v <= v2)));
 
 type Props = {

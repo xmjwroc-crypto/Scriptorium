@@ -10,7 +10,7 @@ type Miesiac = {
   uwagi: string;
 };
 
-const MIESIACE: Miesiac[] = [
+export const MIESIACE: Miesiac[] = [
   { rel: 1, cyw: 7, stary: "Abib (Wj 13,4; Pwt 16,1)", nazwa: "Nisan (Ne 2,1; Est 3,7)", dni: "30", wspolczesny: "marzec – kwiecień", uwagi: "Początek roku religijnego. 14 Pascha, 15–21 Przaśniki. Dojrzewanie jęczmienia, „późny deszcz”." },
   { rel: 2, cyw: 8, stary: "Ziw (1 Krl 6,1.37)", nazwa: "Ijjar", dni: "29", wspolczesny: "kwiecień – maj", uwagi: "Żniwa jęczmienia. Miesiąc rozpoczęcia budowy świątyni Salomona." },
   { rel: 3, cyw: 9, stary: "—", nazwa: "Siwan (Est 8,9)", dni: "30", wspolczesny: "maj – czerwiec", uwagi: "Żniwa pszenicy. 6 Siwan – Szawuot (Pięćdziesiątnica)." },

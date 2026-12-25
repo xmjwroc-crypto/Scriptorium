@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import Miary from "./MiaryPanel";
 import Kurs from "./Kurs";
 import { KalendarzBiblijny, SwietaZydowskie } from "./KalendarzZydowski";
+import { OsCzasu } from "./OsCzasu";
+import { KalendarzKolowy } from "./KalendarzKolowy";
 
 type Group = "Mapy" | "Modele 3D" | "Tabele" | "Kursy";
 type Item = { id: string; group: Group; title: string; sub: string; src: string };
@@ -26,6 +28,8 @@ const ITEMS: Item[] = [
   { id: "kurs-ar", group: "Kursy", title: "Aramejski biblijny", sub: "Kurs na podstawie K. Martiego, Kurzgefasste Grammatik der biblisch-aram\u00e4ischen Sprache (t\u0142umaczenie, \u0107wiczenia, quizy)", src: "" },
   { id: "miary", group: "Tabele", title: "Miary, wagi i monety", sub: "Tabele z odpowiednikami współczesnymi i przelicznik (np. „2 talenty”)", src: "" },
   { id: "kalendarz", group: "Tabele", title: "Kalendarz biblijny", sub: "Miesiące żydowskie (religijny i cywilny rok) z odpowiednikami w kalendarzu współczesnym", src: "" },
+  { id: "os", group: "Tabele", title: "Oś czasu", sub: "Interaktywna oś epok biblijnych z wydarzeniami; przełącznik chronologii Wyjścia (wczesna / późna)", src: "" },
+  { id: "kolo", group: "Tabele", title: "Kalendarz kołowy", sub: "Dwanaście miesięcy na kole: pory roku i święta; kliknij miesiąc po szczegóły", src: "" },
   { id: "swieta", group: "Tabele", title: "Święta żydowskie", sub: "Nazwa, tłumaczenie, data, funkcja i sposób obchodu; z zaznaczeniem świąt pielgrzymkowych", src: "" },
 ];
 
@@ -159,7 +163,7 @@ export default function Pomoce({ onClose, grupy = ["Mapy", "Modele 3D", "Tabele"
             {item && isKurs ? (
               <Kurs key={item.id} id={item.id === "kurs-gr" ? "grecki" : item.id === "kurs-ar" ? "aramejski" : "hebrajski"} />
             ) : item && isTable ? (
-              <div className="pomoce-scroll">{item.id === "kalendarz" ? <KalendarzBiblijny /> : item.id === "swieta" ? <SwietaZydowskie /> : <Miary />}</div>
+              <div className="pomoce-scroll">{item.id === "kalendarz" ? <KalendarzBiblijny /> : item.id === "swieta" ? <SwietaZydowskie /> : item.id === "os" ? <OsCzasu /> : item.id === "kolo" ? <KalendarzKolowy /> : <Miary />}</div>
             ) : item && isModel ? (
               <iframe key={item.id} className="pomoce-frame" src={item.src} title={item.title} onLoad={onFrameLoad} />
             ) : item ? (

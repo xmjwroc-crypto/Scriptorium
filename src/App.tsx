@@ -18,7 +18,7 @@ import { zawartoscSchowka } from "./kopiuj";
 import Miejsca from "./Miejsca";
 import Onomastykon from "./Onomastykon";
 import { wczytajOnomastykon, znajdzImie, type Imie } from "./onomastykonDane";
-import Synopsa from "./Synopsa";
+import Synopsa, { zawiera as perykZawiera, fmt as perykFmt, type Peryk } from "./Synopsa";
 import { znajdz, bwToOb, type Miejsce, type NazwyPl, type Podklad, type Wynik } from "./miejscaDane";
 import ErrorBoundary from "./ErrorBoundary";
 import { UpdateBanner } from "./Updater";
@@ -31,6 +31,7 @@ import { GREEK_MAP, HEBREW_MAP, toScript } from "./translit";
 import { cssFamily, loadSettings, saveSettings, ZOOM_MAX, ZOOM_MIN, type Script, type Settings } from "./settings";
 import { wczytajOstatnie, zapiszOstatnie, dodajOstatnie, type Pozycja } from "./historia";
 import { otworz as otworzNotatki, wpisyKsiegi, wszystkie as wszystkieNotatki, zapisz as zapiszNotatke, eksportuj as eksportujNotatki, importuj as importujNotatki, klucz as kluczW, pusty as pustyWpis, type Wpis, type Kolor } from "./notatki";
+import PlanyOkno from "./PlanyOkno";
 import { Znaczniki, MenuWersetu, EdytorNotatki, NotatkiDialog } from "./NotatkiOkno";
 import "@fontsource/source-serif-4/latin-400.css";
 import "@fontsource/source-serif-4/latin-600.css";
@@ -73,7 +74,7 @@ function loadList(key: string): string[] | null {
 function saveList(key: string, v: string[]) {
   try { localStorage.setItem(key, JSON.stringify(v)); } catch { /* brak dostępu do pamięci */ }
 }
-type Hit = { book_id: number; chapter: number; verse: number; text: string };
+type Hit = { book_id: number; chapter: number; verse: number; text: string; slowa?: string };
 type Mode = "verse" | "chapter" | "parallel" | "columns" | "continuous";
 
 // Zapamiętanie stanu między uruchomieniami: wybrane przekłady, miejsce w tekście i tryb widoku
@@ -110,6 +111,7 @@ type Tip = { x: number; y: number; tr: Translation; tok: Token };
 // Proste ikony (piktogramy) wstążki
 const ICONS: Record<string, string> = {
   note: "M4 20l1-4L16 5l3 3L8 19zM14 7l3 3",
+  plan: "M5 4h14v16H5zM9 9h6M9 13h6M9 17h3",
   home: "M3 11l9-7 9 7M5 10v10h5v-6h4v6h5V10",
   user: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0",
   search: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5",
@@ -368,6 +370,25 @@ function AppInner() {
   const [vmenu, setVmenu] = useState<{ ch: number; v: number; x: number; y: number } | null>(null);
   const [vnote, setVnote] = useState<{ ch: number; v: number } | null>(null);
   const [notOpen, setNotOpen] = useState(false);
+  const [planyOpen, setPlanyOpen] = useState(false);
+  // Paralele ewangeliczne (z danych Synopsy): dla bieżącego wersetu w jednej z czterech ewangelii
+  const [synDane, setSynDane] = useState<Peryk[] | null>(null);
+  const synLadowano = useRef(false);
+  useEffect(() => {
+    if (synLadowano.current) return;
+    const bw = books.find((b) => b.id === bookId)?.bw;
+    if (!bw || !["Mat", "Mar", "Luk", "Joh"].includes(bw)) return;
+    synLadowano.current = true;
+    fetch("/synopsa/synopsa.json").then((r) => r.json() as Promise<Peryk[]>).then(setSynDane).catch(() => { synLadowano.current = false; });
+  }, [bookId, books]);
+  const [rozdzialy, setRozdzialy] = useState<Record<number, number>>({});
+  async function otworzPlany() {
+    try {
+      const r = await dbRef.current?.select<{ book_id: number; m: number }[]>("SELECT book_id, MAX(chapter) AS m FROM verses WHERE chapter <= 150 GROUP BY book_id") ?? [];
+      setRozdzialy(Object.fromEntries(r.map((x) => [x.book_id, x.m])));
+    } catch { /* plan pokaże brak rozdziałów */ }
+    setPlanyOpen(true);
+  }
   const [notList, setNotList] = useState<Wpis[]>([]);
   const [notMsg, setNotMsg] = useState("");
   const [notVer, setNotVer] = useState(0);
@@ -476,6 +497,9 @@ function AppInner() {
   const [query, setQuery] = useState("");
   const [searchTr, setSearchTr] = useState<number | null>(null);
   const [prefix, setPrefix] = useState(false);
+  const [szukTryb, setSzukTryb] = useState<"tekst" | "lemat">("tekst");
+  const [lemQ, setLemQ] = useState("");
+  const [morfQ, setMorfQ] = useState("");
   const [hits, setHits] = useState<Hit[]>([]);
   const [hitTotal, setHitTotal] = useState<number | null>(null);
   const [terms, setTerms] = useState<string[]>([]);
@@ -874,6 +898,54 @@ function AppInner() {
     }
     return m;
   }, [tokens]);
+
+  // Wyszukiwanie po lemacie / numerze Stronga / początku kodu morfologii (przekłady ze znacznikami: OSHB, SBLGNT)
+  async function runSearchLemat() {
+    const db = dbRef.current;
+    const trId = searchTr;
+    const lem = lemQ.trim();
+    const morf = morfQ.trim();
+    if (!db || trId == null || (!lem && !morf)) return;
+    if (!searchTrObj?.has_tokens) { setError("Wybrany przekład nie ma rozbioru słów. Wybierz OSHB (hebrajski) albo SBLGNT (grecki)."); return; }
+    setBusy(true);
+    setError("");
+    try {
+      const where: string[] = ["t.translation_id = $1"];
+      const args: unknown[] = [trId];
+      if (lem) {
+        const m = lem.match(/^([HhGg]?)(\d+[a-z]?)$/);
+        if (m) {
+          const lit = m[1].toUpperCase() || (searchTrObj.lang === "he" ? "H" : "G");
+          args.push(lit + m[2]);
+          where.push(`(t.strong = $${args.length} OR t.strong GLOB $${args.length} || '[a-z]')`);
+        } else {
+          args.push(lem);
+          where.push(`t.lemma = $${args.length}`);
+        }
+      }
+      if (morf) {
+        args.push(morf + "%");
+        where.push(`t.morph LIKE $${args.length}`);
+      }
+      const from = `FROM tokens t
+                    JOIN verses v ON v.translation_id = t.translation_id AND v.book_id = t.book_id AND v.chapter = t.chapter AND v.verse = t.verse
+                    JOIN books b ON b.id = v.book_id
+                    WHERE ${where.join(" AND ")}`;
+      const count = await db.select<{ n: number }[]>(
+        `SELECT COUNT(*) AS n FROM (SELECT 1 ${from} GROUP BY v.id)`, args);
+      const list = await db.select<Hit[]>(
+        `SELECT v.book_id, v.chapter, v.verse, v.text, GROUP_CONCAT(t.text, ' ') AS slowa ${from}
+         GROUP BY v.id ORDER BY b.ord, v.chapter, v.verse LIMIT ${MAX_HITS}`, args);
+      setHitPrefix(false);
+      setTerms([]);
+      setHitTotal(count[0]?.n ?? 0);
+      setHits(list);
+    } catch (e) {
+      setError("Błąd wyszukiwania: " + String(e));
+    } finally {
+      setBusy(false);
+    }
+  }
 
   async function runSearch(q: string = query, trId: number | null = searchTr, usePrefix: boolean = prefix) {
     const db = dbRef.current;
@@ -1598,6 +1670,7 @@ function AppInner() {
         <button className={`railbtn ${przOpen ? "on" : ""}`} onClick={() => setPrzOpen(true)} title={`Przekłady (${bibleCount}): ` + bibleActive.map((t) => t.name).join(", ")}><Ico n="check" size={20} /><span>Przekłady</span></button>
         <button className={`railbtn ${ribbonTab === "dict" && ribbonOpen ? "on" : ""}`} onClick={() => pickRibbonTab("dict")} title="Słowniki i komentarze"><Ico n="dict" size={20} /><span>Słowniki</span></button>
         <button className="railbtn" onClick={() => setOnomOpen({ imie: null })} title="Onomastykon: imiona i nazwy biblijne"><Ico n="user" size={20} /><span>Onomastykon</span></button>
+        <button className={`railbtn ${planyOpen ? "on" : ""}`} onClick={otworzPlany} title="Plany czytania"><Ico n="plan" size={20} /><span>Plany</span></button>
         <button className={`railbtn ${notOpen ? "on" : ""}`} onClick={otworzNotatki_} title="Notatki i zakładki"><Ico n="note" size={20} /><span>Notatki</span></button>
         {apoList.length > 0 && (
           <button className={`railbtn ${apoMode ? "on" : ""}`} onClick={() => setBibOpen(true)} title="Biblioteka (apokryfy)"><Ico n="scroll" size={20} /><span>Biblioteka</span></button>
@@ -1952,7 +2025,23 @@ function AppInner() {
                   ))}
                 </select>
               </div>
-              <div className="search-row suggwrap">
+              <div className="search-row">
+                <button className={`btn ${szukTryb === "tekst" ? "on" : ""}`} onClick={() => setSzukTryb("tekst")}>Słowo</button>
+                <button className={`btn ${szukTryb === "lemat" ? "on" : ""}`} onClick={() => setSzukTryb("lemat")} title="Strong, lemat i morfologia (OSHB, SBLGNT)">Strong / lemat / morfologia</button>
+              </div>
+              {szukTryb === "lemat" && (
+                <div className="lemblok">
+                  <input value={lemQ} placeholder="Strong (np. G3056, H430) lub lemat" aria-label="Strong lub lemat"
+                    className={`txt-${searchTrObj?.lang ?? ""}`} dir={searchTrObj?.lang === "he" ? "rtl" : "ltr"}
+                    onChange={(e) => setLemQ(/^[HhGg]?\d*[a-z]?$/.test(e.target.value) ? e.target.value : toScript(searchTrObj?.lang, e.target.value))}
+                    onKeyDown={(e) => e.key === "Enter" && runSearchLemat()} />
+                  <input value={morfQ} placeholder="Początek kodu morfologii (np. V-, HVq)" aria-label="Kod morfologii"
+                    onChange={(e) => setMorfQ(e.target.value)} onKeyDown={(e) => e.key === "Enter" && runSearchLemat()} />
+                  <button className="btn on" onClick={runSearchLemat} disabled={busy}>{busy ? "…" : "Szukaj"}</button>
+                  <p className="muted small">Wystarczy jedno pole. Gdy wypełnisz oba, wyszukane zostaną słowa spełniające oba warunki naraz. Kody morfologii: SBLGNT (np. „V-” czasownik) i OSHB (np. „HVq” czasownik w Qal).</p>
+                </div>
+              )}
+              <div className="search-row suggwrap" style={szukTryb === "lemat" ? { display: "none" } : undefined}>
                 <input
                   className={`txt-${searchTrObj?.lang ?? ""}`}
                   value={query}
@@ -2010,6 +2099,27 @@ function AppInner() {
                 </p>
               )}
             </div>
+            {(() => {
+              const bw = books.find((b) => b.id === bookId)?.bw ?? "";
+              const per = synDane?.find((p) => perykZawiera(p, bw, chapter, verse));
+              const inne = per ? per.r.filter((x) => x[0] !== bw) : [];
+              if (!per || inne.length === 0) return null;
+              return (
+                <div className="paralele">
+                  <div className="paralele-t">Paralele ewangeliczne: {per.t}</div>
+                  {inne.map((x) => {
+                    const b = books.find((y) => y.bw === x[0]);
+                    if (!b) return null;
+                    return (
+                      <button key={`${x[0]}-${x[1]}-${x[2]}`} className="ntgo"
+                        onClick={() => { setBookId(b.id); setChapter(x[1]); setVerse(x[2]); }}>
+                        {b.short_pl} {perykFmt([x])}
+                      </button>
+                    );
+                  })}
+                </div>
+              );
+            })()}
             <div className="hits">
               {hits.map((h) => {
                 const b = books.find((x) => x.id === h.book_id);
@@ -2024,6 +2134,7 @@ function AppInner() {
                     <div dir={searchTrObj?.lang === "he" ? "rtl" : "ltr"} className={`hit-text txt-${searchTrObj?.lang}`}>
                       {highlight(h.text, terms, hitPrefix)}
                     </div>
+                    {h.slowa && <div className={`hit-slowa txt-${searchTrObj?.lang}`} dir={searchTrObj?.lang === "he" ? "rtl" : "ltr"}>{h.slowa}</div>}
                   </button>
                 );
               })}
@@ -2570,6 +2681,10 @@ function AppInner() {
           onBookmark={() => zmienW(vmenu.ch, vmenu.v, { bookmark: !wpisW(vmenu.ch, vmenu.v)?.bookmark })}
           onNote={() => { setVnote({ ch: vmenu.ch, v: vmenu.v }); setVmenu(null); if (!analysisOpen) analysisRef.current?.expand(); }}
           onClose={() => setVmenu(null)} />
+      )}
+      {planyOpen && (
+        <PlanyOkno books={books} rozdzialy={rozdzialy} onClose={() => setPlanyOpen(false)}
+          onGo={(r) => { setBookId(r.bookId); setChapter(r.chapter); setVerse(1); }} />
       )}
       {notOpen && (
         <NotatkiDialog wpisy={notList} books={books} msg={notMsg} onClose={() => setNotOpen(false)}

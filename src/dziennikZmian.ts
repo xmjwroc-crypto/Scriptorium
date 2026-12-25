@@ -4,6 +4,17 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "3.2.0",
+    data: "2026-12-26",
+    punkty: [
+      "Oś czasu w Dodatkach: dziesięć epok biblijnych w kolorach, od patriarchów po czasy Jezusa i Kościoła, ze skalą nieliniową. Przełącznik chronologii Wyjścia (wczesna 1446, późna ok. 1260). Kliknięcie daty pokazuje, co działo się wokół niej.",
+      "Kalendarz kołowy w Dodatkach: dwanaście miesięcy na kole, z porami roku i świętami.",
+      "Plany czytania (przycisk „Plany”): cała Biblia w roku, Nowy Testament w 90 dni, cztery Ewangelie, Psalmy, Pięcioksiąg. Postęp zapisuje się na twoim komputerze.",
+      "Paralele ewangeliczne w panelu wyszukiwania: przy wersecie z Mt, Mk, Łk lub J pokazują odpowiadające mu miejsca w pozostałych ewangeliach (według Synopsy).",
+      "Wyszukiwanie po numerze Stronga, lemacie i kodzie morfologii (w OSHB i SBLGNT): przycisk „Strong / lemat / morfologia” w panelu wyszukiwania.",
+    ],
+  },
+  {
     wersja: "3.1.0",
     data: "2026-12-26",
     punkty: [
