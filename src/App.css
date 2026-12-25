@@ -834,3 +834,11 @@ table.lic tr.editing { background: var(--surface2); }
   .railbtn span { display: none; }
   .railbtn { padding: 10px 0; }
 }
+
+/* 3.0.6: historia miejsc (wstecz / dalej / ostatnio czytane) */
+.histbox { display: flex; align-items: center; gap: 4px; }
+.iconbtn:disabled { opacity: .4; cursor: default; }
+.iconbtn:disabled:hover { background: var(--surface); }
+.histitem { width: 100%; background: none; border: 0; color: inherit; text-align: left; font-family: inherit; }
+.histclear { color: var(--muted); border-top: 1px solid var(--line); margin-top: 4px; }
+.histmenu { width: 220px; }

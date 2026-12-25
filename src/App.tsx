@@ -29,6 +29,7 @@ import { finishMigration, getDbPath, installDictPackage, installPackage, migrate
 import MultiImport from "./MultiImport";
 import { GREEK_MAP, HEBREW_MAP, toScript } from "./translit";
 import { cssFamily, loadSettings, saveSettings, ZOOM_MAX, ZOOM_MIN, type Script, type Settings } from "./settings";
+import { wczytajOstatnie, zapiszOstatnie, dodajOstatnie, type Pozycja } from "./historia";
 import "@fontsource/source-serif-4/latin-400.css";
 import "@fontsource/source-serif-4/latin-600.css";
 import "@fontsource/source-serif-4/latin-700.css";
@@ -352,6 +353,12 @@ function AppInner() {
   const [sysDark, setSysDark] = useState(() => window.matchMedia?.("(prefers-color-scheme: dark)").matches ?? false);
   const [pickMenu, setPickMenu] = useState(false);
   const pickRef = useRef<HTMLDivElement>(null);
+  // Historia miejsc: wstecz/dalej w obrębie sesji oraz lista ostatnio czytanych rozdziałów
+  const histRef = useRef<{ stack: Pozycja[]; idx: number; skip: boolean }>({ stack: [], idx: -1, skip: false });
+  const [, setHistTick] = useState(0);
+  const [ostatnie, setOstatnie] = useState<Pozycja[]>(() => wczytajOstatnie());
+  const [histMenu, setHistMenu] = useState(false);
+  const histMenuRef = useRef<HTMLDivElement>(null);
 
   // Menu "Widok" (przełączniki paneli bocznych)
   const [settings, setSettings] = useState<Settings>(loadSettings);
@@ -821,6 +828,20 @@ function AppInner() {
       document.removeEventListener("keydown", onKey);
     };
   }, [pickMenu]);
+  useEffect(() => {
+    if (!histMenu) return;
+    const onDown = (e: globalThis.MouseEvent) => {
+      if (histMenuRef.current && !histMenuRef.current.contains(e.target as Node)) setHistMenu(false);
+    };
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setHistMenu(false);
+    document.addEventListener("mousedown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [histMenu]);
+
 
   // 5. W układzie równoległym przewiń do wybranego wersetu
   useEffect(() => {
@@ -1282,6 +1303,67 @@ function AppInner() {
       if (i >= 0 && i < shownBooks.length - 1) selectBook(shownBooks[i + 1].id);
     }
   }
+
+  // Historia: nowy wpis powstaje przy zmianie księgi lub rozdziału (przesunięcie o werset tylko aktualizuje bieżący wpis)
+  useEffect(() => {
+    if (!ready || apoId != null) return;
+    const h = histRef.current;
+    const cur: Pozycja = { bookId, chapter, verse };
+    if (h.skip) {
+      h.skip = false;
+      if (h.idx >= 0) h.stack[h.idx] = cur;
+      return;
+    }
+    const top = h.stack[h.idx];
+    if (top && top.bookId === cur.bookId && top.chapter === cur.chapter) {
+      h.stack[h.idx] = cur;
+    } else {
+      h.stack = h.stack.slice(0, h.idx + 1);
+      h.stack.push(cur);
+      if (h.stack.length > 50) h.stack.shift();
+      h.idx = h.stack.length - 1;
+    }
+    setOstatnie((l) => {
+      const n = dodajOstatnie(l, cur);
+      zapiszOstatnie(n);
+      return n;
+    });
+    setHistTick((t) => t + 1);
+  }, [ready, apoId, bookId, chapter, verse]);
+
+  function goHist(delta: number) {
+    const h = histRef.current;
+    const i = h.idx + delta;
+    if (i < 0 || i >= h.stack.length) return;
+    const m = h.stack[i];
+    h.idx = i;
+    if (m.bookId !== bookId || m.chapter !== chapter || m.verse !== verse) h.skip = true;
+    setBookId(m.bookId);
+    setChapter(m.chapter);
+    setVerse(m.verse);
+    setHistTick((t) => t + 1);
+  }
+  function goMiejsce(m: Pozycja) {
+    setBookId(m.bookId);
+    setChapter(m.chapter);
+    setVerse(m.verse);
+    setHistMenu(false);
+  }
+  const canBack = histRef.current.idx > 0;
+  const canFwd = histRef.current.idx >= 0 && histRef.current.idx < histRef.current.stack.length - 1;
+  // Alt+← / Alt+→ jak w przeglądarce (nie w polach tekstowych)
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (!e.altKey || e.ctrlKey || e.metaKey || apoId != null) return;
+      if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.tagName === "SELECT" || t.isContentEditable)) return;
+      e.preventDefault();
+      goHist(e.key === "ArrowLeft" ? -1 : 1);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  });
 
   const book = books.find((b) => b.id === bookId);
   const range = (n: number) => Array.from({ length: n }, (_, i) => i + 1);
@@ -1943,6 +2025,47 @@ function AppInner() {
                     </div>
                   )}
                 </div>
+              )}
+              {!apoMode && (
+                <span className="histbox" role="group" aria-label="Historia miejsc">
+                  <button className="iconbtn" onClick={() => goHist(-1)} disabled={!canBack} aria-label="Wstecz" title="Wstecz (Alt+←)">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" /></svg>
+                  </button>
+                  <button className="iconbtn" onClick={() => goHist(1)} disabled={!canFwd} aria-label="Dalej" title="Dalej (Alt+→)">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+                  </button>
+                  <div className="pickwrap" ref={histMenuRef}>
+                    <button
+                      className={`iconbtn ${histMenu ? "on" : ""}`}
+                      onClick={() => setHistMenu((v) => !v)}
+                      aria-expanded={histMenu}
+                      aria-haspopup="true"
+                      aria-label="Ostatnio czytane"
+                      title="Ostatnio czytane"
+                    >
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="M12 7.5V12l3 2" /></svg>
+                      <span className="caret">▾</span>
+                    </button>
+                    {histMenu && (
+                      <div className="pickmenu histmenu" role="menu" aria-label="Ostatnio czytane">
+                        <div className="pickhead">Ostatnio czytane</div>
+                        {ostatnie.length === 0 ? (
+                          <div className="pickitem muted">Brak historii</div>
+                        ) : (
+                          ostatnie.map((m) => (
+                            <button key={`${m.bookId}-${m.chapter}`} className="pickitem histitem" role="menuitem" onClick={() => goMiejsce(m)}>
+                              <span className="trcode">{books.find((b) => b.id === m.bookId)?.short_pl ?? m.bookId}</span>
+                              <span className="trname">{m.chapter},{m.verse}</span>
+                            </button>
+                          ))
+                        )}
+                        {ostatnie.length > 0 && (
+                          <button className="pickitem histitem histclear" onClick={() => { setOstatnie([]); zapiszOstatnie([]); setHistMenu(false); }}>Wyczyść listę</button>
+                        )}
+                      </div>
+                    )}
+                  </div>
+                </span>
               )}
               <span className="navbox" role="group" aria-label="Nawigacja po tekście">
                 <button className="iconbtn" onClick={prevChapter} aria-label="Poprzedni rozdział" title="Poprzedni rozdział">«</button>

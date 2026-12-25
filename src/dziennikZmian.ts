@@ -4,6 +4,14 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "3.0.6",
+    data: "2026-12-26",
+    punkty: [
+      "Historia miejsc: przyciski Wstecz i Dalej (także Alt+← i Alt+→) oraz lista „Ostatnio czytane” obok wyboru księgi.",
+      "Ustawienia: podpowiedź, jak ustawić Worda, żeby po wklejeniu zachował czcionkę i rozmiar z programu.",
+    ],
+  },
+  {
     wersja: "3.0.5",
     data: "2026-12-25",
     punkty: [

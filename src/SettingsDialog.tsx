@@ -162,6 +162,11 @@ export default function SettingsDialog({ settings, onChange, onClose, cssFont }:
             </p>
 
             <h3>Czcionki do eksportu</h3>
+            <p className="muted small">
+              Jeśli Word po wklejeniu ignoruje czcionkę lub rozmiar, ustaw w nim: Plik → Opcje → Zaawansowane →
+              Wycinanie, kopiowanie i wklejanie → „Wklejanie z innych programów”: Zachowaj formatowanie źródłowe
+              (w „Ustawieniach…” odznacz „Dopasuj formatowanie wklejanych fragmentów i punktorów do dokumentu”).
+            </p>
             <table className="settings-table">
               <thead><tr><th>Pismo</th><th>Czcionka</th><th>Rozmiar (pt)</th></tr></thead>
               <tbody>
