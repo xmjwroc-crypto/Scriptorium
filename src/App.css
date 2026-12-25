@@ -842,3 +842,41 @@ table.lic tr.editing { background: var(--surface2); }
 .histitem { width: 100%; background: none; border: 0; color: inherit; text-align: left; font-family: inherit; }
 .histclear { color: var(--muted); border-top: 1px solid var(--line); margin-top: 4px; }
 .histmenu { width: 220px; }
+
+/* 3.1.0: notatki, zakładki, podkreślenia */
+:root { --hl-y: #fbe5a0; --hl-g: #cde9c6; --hl-b: #cfe0f7; --hl-p: #f6d3de; }
+[data-theme="dark"] { --hl-y: #5a4a12; --hl-g: #224a2c; --hl-b: #23405f; --hl-p: #5a2c3d; }
+.hl-y { background: var(--hl-y); } .hl-g { background: var(--hl-g); } .hl-b { background: var(--hl-b); } .hl-p { background: var(--hl-p); }
+span.hl-y, span.hl-g, span.hl-b, span.hl-p { border-radius: 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.vnum.clk { cursor: pointer; border-radius: 4px; }
+.vnum.clk:hover, .vnum.clk:focus-visible { background: var(--active); outline: 1px solid var(--line-strong); }
+.vref { background: none; border: 0; padding: 0; margin: 0; font: inherit; font-weight: 600; color: var(--muted); cursor: pointer; text-decoration: underline dotted; }
+.vref:hover { color: var(--accent); }
+.vhead { display: flex; align-items: center; gap: 8px; }
+.ntmarks { display: inline-flex; align-items: center; gap: 3px; margin: 0 4px; color: var(--accent); vertical-align: middle; }
+.ntmenu { position: fixed; z-index: 300; width: 300px; box-sizing: border-box; background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+          box-shadow: 0 10px 30px rgba(0,0,0,.25); padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; }
+.nthead { font-size: 12px; font-weight: 600; color: var(--muted); }
+.ntcolors { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ntdot { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--line-strong); cursor: pointer; padding: 0; }
+.ntdot.sm { width: 22px; height: 22px; }
+.ntdot.on { outline: 3px solid var(--accent); outline-offset: 1px; }
+.ntdot.static { display: inline-block; cursor: default; }
+.ntrow { display: flex; gap: 8px; } .ntrow .btn { flex: 1; }
+.nted { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; margin-bottom: 14px; background: var(--surface2); }
+.ntedhead { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.ntarea { width: 100%; box-sizing: border-box; min-height: 120px; resize: vertical; font: inherit; line-height: 1.5; padding: 8px 10px;
+          border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--text); }
+.ntdlg { width: min(900px, 94vw); }
+.ntbody { overflow: auto; }
+.nttools { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
+.nttools .wybor-q { flex: 1; min-width: 200px; }
+.ntmsg { color: var(--accent); }
+.ntgroup { margin-bottom: 12px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.nttitle { background: var(--surface2); padding: 6px 12px; font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.ntrowitem { display: flex; align-items: center; gap: 10px; padding: 6px 12px; border-top: 1px solid var(--line); }
+.ntgo { flex: 1; min-width: 0; display: flex; gap: 14px; align-items: baseline; text-align: left; background: none; border: 0; color: var(--text); font: inherit; cursor: pointer; padding: 4px 0; }
+.ntgo b { flex: none; width: 90px; color: var(--accent); }
+.ntnote { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); }
+.ntflags { display: flex; align-items: center; gap: 6px; }
+.ntfoot { padding: 8px 16px 12px; margin: 0; }

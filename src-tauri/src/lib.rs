@@ -207,6 +207,37 @@ async fn pick_save_scrmod(app: AppHandle, name: String, allowed: State<'_, Allow
     Ok(path)
 }
 
+/// Okno zapisu pliku z notatkami (.json).
+#[tauri::command]
+async fn pick_save_notatki(app: AppHandle, name: String, allowed: State<'_, Allowed>) -> Result<Option<String>, String> {
+    let f = app
+        .dialog()
+        .file()
+        .add_filter("Notatki Scriptorium", &["json"])
+        .set_file_name(&name)
+        .blocking_save_file();
+    let path = f.and_then(|f| f.into_path().ok()).map(|p| p.to_string_lossy().to_string());
+    if let Some(p) = &path {
+        allowed.add(p);
+    }
+    Ok(path)
+}
+
+/// Okno wyboru pliku z notatkami (.json).
+#[tauri::command]
+async fn pick_notatki(app: AppHandle, allowed: State<'_, Allowed>) -> Result<Option<String>, String> {
+    let file = app
+        .dialog()
+        .file()
+        .add_filter("Notatki Scriptorium", &["json"])
+        .blocking_pick_file();
+    let path = file.and_then(|f| f.into_path().ok()).map(|p| p.to_string_lossy().to_string());
+    if let Some(p) = &path {
+        allowed.add(p);
+    }
+    Ok(path)
+}
+
 /// Surowe bajty pliku (np. RTF).
 #[tauri::command]
 async fn read_bytes(path: String, allowed: State<'_, Allowed>) -> Result<tauri::ipc::Response, String> {
@@ -332,7 +363,7 @@ pub fn run() {
         .plugin(tauri_plugin_dialog::init())
         .plugin(tauri_plugin_updater::Builder::new().build())
         .plugin(tauri_plugin_process::init())
-        .invoke_handler(tauri::generate_handler![get_db_path, pending_migration, finish_migration, delete_app_data, pick_scrmod, pick_scrmod_folder, pick_scrmod_files, read_scrmod_head, pick_scrdict, read_scrmod, pick_rtf, pick_save_scrmod, read_bytes, write_file])
+        .invoke_handler(tauri::generate_handler![get_db_path, pending_migration, finish_migration, delete_app_data, pick_scrmod, pick_scrmod_folder, pick_scrmod_files, read_scrmod_head, pick_scrdict, read_scrmod, pick_rtf, pick_save_scrmod, pick_save_notatki, pick_notatki, read_bytes, write_file])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");
 }
