@@ -914,3 +914,5 @@ span.hl-y, span.hl-g, span.hl-b, span.hl-p { border-radius: 4px; box-decoration-
 .plan-dzien.ok { opacity: .6; }
 .plan-dzien.dzis { background: var(--active); border-radius: 6px; }
 .plan-dzis { font-size: 11px; color: var(--accent); font-weight: 600; }
+.paralele { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 8px 10px; margin: 0 8px 8px; background: var(--surface2); border: 1px solid var(--line); border-radius: 6px; font-size: 12px; }
+.paralele-t { flex: 1 0 100%; font-weight: 600; color: var(--muted); overflow-wrap: anywhere; }

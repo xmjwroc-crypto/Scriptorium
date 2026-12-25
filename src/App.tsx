@@ -18,7 +18,7 @@ import { zawartoscSchowka } from "./kopiuj";
 import Miejsca from "./Miejsca";
 import Onomastykon from "./Onomastykon";
 import { wczytajOnomastykon, znajdzImie, type Imie } from "./onomastykonDane";
-import Synopsa from "./Synopsa";
+import Synopsa, { zawiera as perykZawiera, fmt as perykFmt, type Peryk } from "./Synopsa";
 import { znajdz, bwToOb, type Miejsce, type NazwyPl, type Podklad, type Wynik } from "./miejscaDane";
 import ErrorBoundary from "./ErrorBoundary";
 import { UpdateBanner } from "./Updater";
@@ -371,6 +371,16 @@ function AppInner() {
   const [vnote, setVnote] = useState<{ ch: number; v: number } | null>(null);
   const [notOpen, setNotOpen] = useState(false);
   const [planyOpen, setPlanyOpen] = useState(false);
+  // Paralele ewangeliczne (z danych Synopsy): dla bieżącego wersetu w jednej z czterech ewangelii
+  const [synDane, setSynDane] = useState<Peryk[] | null>(null);
+  const synLadowano = useRef(false);
+  useEffect(() => {
+    if (synLadowano.current) return;
+    const bw = books.find((b) => b.id === bookId)?.bw;
+    if (!bw || !["Mat", "Mar", "Luk", "Joh"].includes(bw)) return;
+    synLadowano.current = true;
+    fetch("/synopsa/synopsa.json").then((r) => r.json() as Promise<Peryk[]>).then(setSynDane).catch(() => { synLadowano.current = false; });
+  }, [bookId, books]);
   const [rozdzialy, setRozdzialy] = useState<Record<number, number>>({});
   async function otworzPlany() {
     try {
@@ -2022,6 +2032,27 @@ function AppInner() {
                 </p>
               )}
             </div>
+            {(() => {
+              const bw = books.find((b) => b.id === bookId)?.bw ?? "";
+              const per = synDane?.find((p) => perykZawiera(p, bw, chapter, verse));
+              const inne = per ? per.r.filter((x) => x[0] !== bw) : [];
+              if (!per || inne.length === 0) return null;
+              return (
+                <div className="paralele">
+                  <div className="paralele-t">Paralele ewangeliczne: {per.t}</div>
+                  {inne.map((x) => {
+                    const b = books.find((y) => y.bw === x[0]);
+                    if (!b) return null;
+                    return (
+                      <button key={`${x[0]}-${x[1]}-${x[2]}`} className="ntgo"
+                        onClick={() => { setBookId(b.id); setChapter(x[1]); setVerse(x[2]); }}>
+                        {b.short_pl} {perykFmt([x])}
+                      </button>
+                    );
+                  })}
+                </div>
+              );
+            })()}
             <div className="hits">
               {hits.map((h) => {
                 const b = books.find((x) => x.id === h.book_id);
