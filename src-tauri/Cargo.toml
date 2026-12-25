@@ -1,6 +1,6 @@
 [package]
 name = "biblia-studio"
-version = "3.0.4"
+version = "3.0.5"
 description = "Scriptorium - program do studiowania Biblii"
 authors = ["ks. Marcin Januszkiewicz"]
 edition = "2021"

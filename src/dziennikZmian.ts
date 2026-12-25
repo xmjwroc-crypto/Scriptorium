@@ -4,6 +4,14 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "3.0.5",
+    data: "2026-12-25",
+    punkty: [
+      "Układ Kolumny: przekład w każdej kolumnie wybierasz w górnym pasku (listy Kolumna 1, 2, 3) oraz liczbę kolumn (2 lub 3).",
+      "Wąskie okna: pasek narzędzi zawija się zamiast ucinać przyciski, przy małym oknie etykiety układów zamieniają się w ikony, a pasek boczny chowa podpisy przy niskim oknie.",
+    ],
+  },
+  {
     wersja: "3.0.4",
     data: "2026-12-23",
     punkty: [

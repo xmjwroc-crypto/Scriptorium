@@ -814,3 +814,23 @@ table.lic tr.editing { background: var(--surface2); }
 .dlgbody .dictlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 6px 22px; }
 .dlgbody .bgroup { padding-top: 10px; border-top: 1px solid var(--line); }
 .dlgbody .bgroup-right { order: 0; }
+
+/* Wąskie okna: pasek narzędzi zawija się zamiast ucinać przyciski (3.0.5) */
+.panel { min-width: 0; }
+.phead { flex-wrap: wrap; row-gap: 6px; container-type: inline-size; }
+.phead > * { flex: none; }
+.modeseg, .navpick, .navsel { white-space: nowrap; }
+.colpick { display: inline-flex; align-items: center; gap: 6px; }
+.colsel { min-width: 64px; }
+@container (max-width: 980px) {
+  .layoutbox .modeseg span { display: none; }
+  .layoutbox .modeseg { padding: 6px 9px; }
+}
+.topbar { flex-wrap: wrap; row-gap: 4px; }
+@media (max-width: 1000px) { .topsearch { width: 220px; } .topbtn { padding: 6px 7px; } }
+.rail { overflow-y: auto; scrollbar-width: none; }
+.rail::-webkit-scrollbar { display: none; }
+@media (max-height: 720px) {
+  .railbtn span { display: none; }
+  .railbtn { padding: 10px 0; }
+}
