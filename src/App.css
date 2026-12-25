@@ -910,3 +910,7 @@ span.hl-y, span.hl-g, span.hl-b, span.hl-p { border-radius: 4px; box-decoration-
 .kk { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; }
 .kk-svg { width: min(420px, 100%); flex: 0 0 auto; }
 .kk-opis { flex: 1 1 260px; min-width: 240px; border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; background: var(--surface); overflow-wrap: anywhere; }
+.plan-dzien { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 6px 4px; border-bottom: 1px solid var(--line); font-size: 13px; }
+.plan-dzien.ok { opacity: .6; }
+.plan-dzien.dzis { background: var(--active); border-radius: 6px; }
+.plan-dzis { font-size: 11px; color: var(--accent); font-weight: 600; }

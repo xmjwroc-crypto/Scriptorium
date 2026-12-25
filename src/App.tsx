@@ -31,6 +31,7 @@ import { GREEK_MAP, HEBREW_MAP, toScript } from "./translit";
 import { cssFamily, loadSettings, saveSettings, ZOOM_MAX, ZOOM_MIN, type Script, type Settings } from "./settings";
 import { wczytajOstatnie, zapiszOstatnie, dodajOstatnie, type Pozycja } from "./historia";
 import { otworz as otworzNotatki, wpisyKsiegi, wszystkie as wszystkieNotatki, zapisz as zapiszNotatke, eksportuj as eksportujNotatki, importuj as importujNotatki, klucz as kluczW, pusty as pustyWpis, type Wpis, type Kolor } from "./notatki";
+import PlanyOkno from "./PlanyOkno";
 import { Znaczniki, MenuWersetu, EdytorNotatki, NotatkiDialog } from "./NotatkiOkno";
 import "@fontsource/source-serif-4/latin-400.css";
 import "@fontsource/source-serif-4/latin-600.css";
@@ -110,6 +111,7 @@ type Tip = { x: number; y: number; tr: Translation; tok: Token };
 // Proste ikony (piktogramy) wstążki
 const ICONS: Record<string, string> = {
   note: "M4 20l1-4L16 5l3 3L8 19zM14 7l3 3",
+  plan: "M5 4h14v16H5zM9 9h6M9 13h6M9 17h3",
   home: "M3 11l9-7 9 7M5 10v10h5v-6h4v6h5V10",
   user: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0",
   search: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5",
@@ -368,6 +370,15 @@ function AppInner() {
   const [vmenu, setVmenu] = useState<{ ch: number; v: number; x: number; y: number } | null>(null);
   const [vnote, setVnote] = useState<{ ch: number; v: number } | null>(null);
   const [notOpen, setNotOpen] = useState(false);
+  const [planyOpen, setPlanyOpen] = useState(false);
+  const [rozdzialy, setRozdzialy] = useState<Record<number, number>>({});
+  async function otworzPlany() {
+    try {
+      const r = await dbRef.current?.select<{ book_id: number; m: number }[]>("SELECT book_id, MAX(chapter) AS m FROM verses WHERE chapter <= 150 GROUP BY book_id") ?? [];
+      setRozdzialy(Object.fromEntries(r.map((x) => [x.book_id, x.m])));
+    } catch { /* plan pokaże brak rozdziałów */ }
+    setPlanyOpen(true);
+  }
   const [notList, setNotList] = useState<Wpis[]>([]);
   const [notMsg, setNotMsg] = useState("");
   const [notVer, setNotVer] = useState(0);
@@ -1598,6 +1609,7 @@ function AppInner() {
         <button className={`railbtn ${przOpen ? "on" : ""}`} onClick={() => setPrzOpen(true)} title={`Przekłady (${bibleCount}): ` + bibleActive.map((t) => t.name).join(", ")}><Ico n="check" size={20} /><span>Przekłady</span></button>
         <button className={`railbtn ${ribbonTab === "dict" && ribbonOpen ? "on" : ""}`} onClick={() => pickRibbonTab("dict")} title="Słowniki i komentarze"><Ico n="dict" size={20} /><span>Słowniki</span></button>
         <button className="railbtn" onClick={() => setOnomOpen({ imie: null })} title="Onomastykon: imiona i nazwy biblijne"><Ico n="user" size={20} /><span>Onomastykon</span></button>
+        <button className={`railbtn ${planyOpen ? "on" : ""}`} onClick={otworzPlany} title="Plany czytania"><Ico n="plan" size={20} /><span>Plany</span></button>
         <button className={`railbtn ${notOpen ? "on" : ""}`} onClick={otworzNotatki_} title="Notatki i zakładki"><Ico n="note" size={20} /><span>Notatki</span></button>
         {apoList.length > 0 && (
           <button className={`railbtn ${apoMode ? "on" : ""}`} onClick={() => setBibOpen(true)} title="Biblioteka (apokryfy)"><Ico n="scroll" size={20} /><span>Biblioteka</span></button>
@@ -2570,6 +2582,10 @@ function AppInner() {
           onBookmark={() => zmienW(vmenu.ch, vmenu.v, { bookmark: !wpisW(vmenu.ch, vmenu.v)?.bookmark })}
           onNote={() => { setVnote({ ch: vmenu.ch, v: vmenu.v }); setVmenu(null); if (!analysisOpen) analysisRef.current?.expand(); }}
           onClose={() => setVmenu(null)} />
+      )}
+      {planyOpen && (
+        <PlanyOkno books={books} rozdzialy={rozdzialy} onClose={() => setPlanyOpen(false)}
+          onGo={(r) => { setBookId(r.bookId); setChapter(r.chapter); setVerse(1); }} />
       )}
       {notOpen && (
         <NotatkiDialog wpisy={notList} books={books} msg={notMsg} onClose={() => setNotOpen(false)}
