@@ -3,3 +3,6 @@
 ## 2026-12-26, sesja 1: Jan Chryzostom, Księga Rodzaju (chryzostom-rdz)
 Przetłumaczono 62 z 377 komentarzy (ok. 135 tys. znaków źródła); sesja zatrzymana wcześniej niż limit 200–250 tys. z powodu rozmiaru kontekstu. Repo było już sklonowane w katalogu roboczym (add_repo pominięto).
 Uwagi: źródło ma znaczniki stron w nawiasach (np. „(100a)”) i drobne artefakty OCR (80376: „16”, „''”; 80353: „'” po „ryzyko”; „carne”, „l hey”) – znaczniki zachowano, artefakty przeniesiono dosłownie lub pominięto bez śladu; 80455 „Hioba” (źródło: „in the case of Job”) przetłumaczone dosłownie. Komentarze 80373, 80375, 80381, 80361, 80368 są fragmentami dłuższych – tłumaczone spójnie z pełnymi. Numeracja Ps jak w źródle.
+
+## 2026-12-26, sesja 2: Jan Chryzostom, Księga Rodzaju (chryzostom-rdz)
+Dodano 18 komentarzy (razem 80 z 377), ok. 80 tys. znaków źródła; zatrzymano wcześniej niż limit z powodu rozmiaru kontekstu. 80436 jest identyczny z 80460 (to samo tłumaczenie). Źródło ma artefakty: „17” w 80462, urwane „Like a / doctor” w 80468 (zachowano podział wiersza), doklejona linia na końcu 80468.
