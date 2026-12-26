@@ -19,3 +19,13 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 - the Catholic faith -> wiara katolicka
 - Gospel -> Ewangelia
 - heaven and earth -> niebo i ziemia
+
+## Dopisane w sesji 1 (Chryzostom, Rdz)
+- considerateness / condescension (Chryzostom: synkatabasis) -> względność (łaskawa względność Boga wobec ludzkich ograniczeń); trzymać się tego słowa w całej jednostce
+- loving kindness (of God) -> łaskawość / miłość do ludzi (filanthropia); kindness -> łaskawość, dobroć
+- Sacred Scripture -> Pismo Święte; Holy Writ -> Pismo Święte
+- helpmate (Rdz 2,18) -> pomoc (podobna do niego)
+- Only-Begotten -> Jednorodzony; irrational (animals) -> nierozumne (zwierzęta); rational being -> istota rozumna
+- Paradise / garden -> raj / ogród; garden of delights -> ogród rozkoszy
+- indifference / sloth (rhathymia) -> opieszałość / niedbałość
+- Biblia: cytaty tłumaczone przez autora, numery wg przyjętego w źródle (Ps wg LXX/Wulgaty zachowane jak w źródle)
