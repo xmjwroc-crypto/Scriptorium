@@ -341,6 +341,9 @@ function AppInner() {
   const [pkgMsg, setPkgMsg] = useState("");
   const [pkgFrac, setPkgFrac] = useState(0);
   const [delId, setDelId] = useState<number | null>(null); // przekład czekający na potwierdzenie usunięcia
+  const [wielo, setWielo] = useState(false);          // tryb zaznaczania wielu paczek do usunięcia
+  const [zazn, setZazn] = useState<number[]>([]);
+  const [delWielo, setDelWielo] = useState(false);   // czeka na potwierdzenie usunięcia zaznaczonych
   const [ribbonOpen, setRibbonOpen] = useState(false);
   const [topQ, setTopQ] = useState("");
   const topSearchRef = useRef<HTMLInputElement>(null);
@@ -1319,6 +1322,32 @@ function AppInner() {
     }
   }
 
+  async function removePackagesFlow(ids: number[]) {
+    const db = dbRef.current;
+    if (!db || ids.length === 0) return;
+    setDelWielo(false);
+    let usuniete = 0;
+    try {
+      for (const id of ids) {
+        if (apoId === id) exitApo();
+        const kodU = translations.find((t) => t.id === id)?.code;
+        if (kodU) oznaczUsuniety(kodU);
+        await removeTranslation(db, id);
+        if (primaryId === id) setPrimaryId(null);
+        usuniete++;
+      }
+      setActive((a) => (a.filter((x) => !ids.includes(x)).length ? a.filter((x) => !ids.includes(x)) : a));
+      const { tr } = await loadCatalog(db);
+      setSearchTr((cur) => (cur != null && ids.includes(cur) ? tr[0]?.id ?? null : cur));
+      setPkgMsg(`Usunięto przekłady: ${usuniete}.`);
+    } catch (e) {
+      await loadCatalog(db);
+      setPkgMsg(`Usunięto ${usuniete} z ${ids.length}. Błąd: ${String(e)}`);
+    }
+    setZazn([]);
+    setWielo(false);
+  }
+
   function bumpUsage(id: number) {
     const code = translations.find((t) => t.id === id)?.code;
     if (code) setUsage((u) => ({ ...u, [code]: (u[code] ?? 0) + 1 }));
@@ -1908,12 +1937,27 @@ function AppInner() {
               )}
             </div>
             <div className="rgroup">
-              <div className="rgtitle"><strong>Zainstalowane przekłady</strong><span className="muted small">{translations.length}</span></div>
+              <div className="rgtitle"><strong>Zainstalowane przekłady</strong><span className="muted small">{translations.length}</span>
+                <button className="rgall" onClick={() => { setWielo((w) => !w); setZazn([]); setDelWielo(false); setDelId(null); }}>{wielo ? "Anuluj zaznaczanie" : "Zaznacz kilka"}</button>
+                {wielo && <button className="rgall" onClick={() => setZazn(zazn.length === translations.length ? [] : translations.map((t) => t.id))}>{zazn.length === translations.length ? "Odznacz wszystkie" : "Zaznacz wszystkie"}</button>}
+              </div>
+              {wielo && (
+                <div className="pkgmulti">
+                  {delWielo ? (
+                    <span className="pkgconfirm">Usunąć {zazn.length} {zazn.length === 1 ? "przekład" : "przekł."}? <button className="rgall" onClick={() => removePackagesFlow(zazn)}>tak</button> <button className="rgall" onClick={() => setDelWielo(false)}>nie</button></span>
+                  ) : (
+                    <button className="btn" disabled={zazn.length === 0 || pkgBusy} onClick={() => setDelWielo(true)}>Usuń zaznaczone ({zazn.length})</button>
+                  )}
+                </div>
+              )}
               <div className="chips">
                 {translations.map((t) => (
                   <span key={t.id} className="chip pkgchip" title={t.name}>
+                    {wielo && <input type="checkbox" checked={zazn.includes(t.id)} aria-label={`Zaznacz ${t.code}`} onChange={() => setZazn((z) => (z.includes(t.id) ? z.filter((x) => x !== t.id) : [...z, t.id]))} />}
                     <span className="chipcode">{t.code}</span>
-                    {delId === t.id ? (
+                    {wielo ? (
+                      <span className="chipname">{t.name}</span>
+                    ) : delId === t.id ? (
                       <span className="pkgconfirm">
                         usunąć?{" "}
                         <button className="rgall" onClick={() => removePackageFlow(t.id)}>tak</button>{" "}
