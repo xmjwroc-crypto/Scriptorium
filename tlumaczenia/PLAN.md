@@ -29,7 +29,7 @@ Oryginał w programie zostaje bez zmian. Nigdy nie mieszamy: jednostka jest dost
    `python3 tools/tlum_przygotuj.py --db /tmp/base.db --id <id>`.
 4. Tłumacz kolejne komentarze, których jeszcze nie ma w `pl.jsonl` (w kolejności ze źródła), partiami po ok. 15–25 komentarzy.
    Po każdej partii: dopisz do `pl.jsonl`, uruchom `python3 tools/tlum_sprawdz.py` (musi dać kod 0), `git add -A`, commit i `git push origin tlumaczenia`.
-5. Pracuj do wykorzystania ok. 200–250 tys. znaków tekstu źródłowego albo do końca jednostki (co nastąpi wcześniej). Nie zaczynaj komentarza, którego nie zdążysz skończyć.
+5. Pracuj do wykorzystania tyle, ile pozwala kontekst (w praktyce ok. 80–130 tys. znaków; to normalne, nie przerywaj wcześniej bez potrzeby) tekstu źródłowego albo do końca jednostki (co nastąpi wcześniej). Nie zaczynaj komentarza, którego nie zdążysz skończyć.
    Gdy jednostka się skończy, a limit sesji pozwala, przejdź do następnej.
 6. Dopisz 2–4 linie do `DZIENNIK.md` (data, jednostka, ile komentarzy, uwagi), commit i push.
 6b. Zwiększ `sesje_wykonane` w `STATUS.json` o 1, uruchom `python3 tools/tlum_sprawdz.py` (wypisuje linię POSTEP z szacunkiem pozostałych sesji), commit i push.
