@@ -33,6 +33,7 @@ import { wczytajOstatnie, zapiszOstatnie, dodajOstatnie, type Pozycja } from "./
 import { otworz as otworzNotatki, wpisyKsiegi, wszystkie as wszystkieNotatki, zapisz as zapiszNotatke, eksportuj as eksportujNotatki, importuj as importujNotatki, klucz as kluczW, pusty as pustyWpis, type Wpis, type Kolor } from "./notatki";
 import PlanyOkno from "./PlanyOkno";
 import { wczytajNazwy, zapiszNazwy } from "./nazwy";
+import { uzupelnijBgAp22, zainstalujWbudowane, oznaczUsuniety } from "./poprawki";
 import { Znaczniki, MenuWersetu, EdytorNotatki, NotatkiDialog } from "./NotatkiOkno";
 import "@fontsource/source-serif-4/latin-400.css";
 import "@fontsource/source-serif-4/latin-600.css";
@@ -555,6 +556,7 @@ function AppInner() {
         dbPathRef.current = path;
         const db = await Database.load("sqlite:" + path);
         dbRef.current = db;
+        await uzupelnijBgAp22(db);
         // po aktualizacji programu: przenieś przekłady i słowniki doinstalowane przez użytkownika do nowej bazy
         try {
           const pend = await pendingMigration();
@@ -567,6 +569,7 @@ function AppInner() {
           // stara baza zostaje na dysku - przenoszenie zostanie ponowione przy następnym uruchomieniu
           setMigError("Nie udało się przenieść Twoich przekładów i słowników ze starej bazy: " + String(e) + " Dane nie zostały usunięte; program spróbuje ponownie przy następnym uruchomieniu.");
         }
+        await zainstalujWbudowane(db, (msg, frac) => setMig({ msg, frac }));
         setMig(null);
         const { tr, apoIds } = await loadCatalog(db);
         const apoSaved = tr.find((t) => t.code === SESSION.apo && apoIds.includes(t.id));
@@ -1303,6 +1306,8 @@ function AppInner() {
     setDelId(null);
     try {
       if (apoId === id) exitApo();
+      const kodU = translations.find((t) => t.id === id)?.code;
+      if (kodU) oznaczUsuniety(kodU);
       await removeTranslation(db, id);
       if (primaryId === id) setPrimaryId(null);
       setActive((a) => (a.filter((x) => x !== id).length ? a.filter((x) => x !== id) : a));
