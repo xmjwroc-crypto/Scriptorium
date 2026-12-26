@@ -32,7 +32,8 @@ Oryginał w programie zostaje bez zmian. Nigdy nie mieszamy: jednostka jest dost
 5. Pracuj do wykorzystania ok. 200–250 tys. znaków tekstu źródłowego albo do końca jednostki (co nastąpi wcześniej). Nie zaczynaj komentarza, którego nie zdążysz skończyć.
    Gdy jednostka się skończy, a limit sesji pozwala, przejdź do następnej.
 6. Dopisz 2–4 linie do `DZIENNIK.md` (data, jednostka, ile komentarzy, uwagi), commit i push.
-7. Wyślij użytkownikowi krótką wiadomość po polsku (SendUserMessage): „Sesja tłumaczeń: <jednostka>, przetłumaczono X z Y komentarzy (łącznie N sesji). Następna: ...”.
+6b. Zwiększ `sesje_wykonane` w `STATUS.json` o 1, uruchom `python3 tools/tlum_sprawdz.py` (wypisuje linię POSTEP z szacunkiem pozostałych sesji), commit i push.
+7. Wyślij użytkownikowi krótką wiadomość po polsku (SendUserMessage): „Sesja tłumaczeń: <jednostka>, przetłumaczono X z Y komentarzy Sesja N z ok. X” (N = `sesje_wykonane`, X = wykonane + `sesje_pozostalo_szac`; po polsku, np. „Sesja 2 z ok. 32, zostało ok. 30”), plus jednostka, liczba komentarzy i co dalej.
 8. Gdy WSZYSTKIE jednostki w `STATUS.json` mają stan „gotowa”: wyślij wiadomość „Praca nad tłumaczeniem komentarzy jest zakończona”, usuń zadanie cykliczne
    (list_triggers, potem delete_trigger zadania „Tłumaczenie komentarzy”) i nic więcej nie uruchamiaj.
 

@@ -38,6 +38,17 @@ def main():
         u["przetlumaczone"] = len(widziane)
         u["stan"] = "gotowa" if zr and len(widziane) == len(zr) else ("w toku" if widziane else "oczekuje")
         print(f"{u['id']}: {u['przetlumaczone']}/{u['razem']} ({u['stan']})")
+    dl = 0
+    for u in st["jednostki"]:
+        d = os.path.join(ROOT, "jednostki", u["id"])
+        zr = {r["id"]: r for r in wczytaj(os.path.join(d, "zrodlo.jsonl"))}
+        zrobione = sum(len(zr[r["id"]]["text"]) for r in wczytaj(os.path.join(d, "pl.jsonl")) if r.get("id") in zr)
+        u["znaki_zrobione"] = zrobione
+        dl += max(u["znaki_szac"] - zrobione, 0) if u["stan"] != "gotowa" else 0
+    razem = sum(u["znaki_szac"] for u in st["jednostki"])
+    na = st.get("znaki_na_sesje", 225000)
+    st["sesje_pozostalo_szac"] = -(-dl // na)
+    print(f"POSTEP: pozostalo ok. {dl} znak. = ok. {st['sesje_pozostalo_szac']} sesji; wykonanych sesji: {st.get('sesje_wykonane', 0)}; razem ok. {st.get('sesje_wykonane', 0) + st['sesje_pozostalo_szac']}")
     json.dump(st, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     sys.exit(1 if bledy else 0)
 

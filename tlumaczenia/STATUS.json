@@ -10,7 +10,9 @@
    ],
    "razem": 377,
    "przetlumaczone": 0,
-   "stan": "oczekuje"
+   "stan": "oczekuje",
+   "znaki_szac": 560000,
+   "znaki_zrobione": 0
   },
   {
    "id": "augustyn-rdz",
@@ -21,7 +23,9 @@
    ],
    "razem": 0,
    "przetlumaczone": 0,
-   "stan": "oczekuje"
+   "stan": "oczekuje",
+   "znaki_szac": 1000000,
+   "znaki_zrobione": 0
   },
   {
    "id": "hieronim-rdz",
@@ -32,7 +36,9 @@
    ],
    "razem": 0,
    "przetlumaczone": 0,
-   "stan": "oczekuje"
+   "stan": "oczekuje",
+   "znaki_szac": 340000,
+   "znaki_zrobione": 0
   },
   {
    "id": "tomasz-rdz",
@@ -43,7 +49,9 @@
    ],
    "razem": 0,
    "przetlumaczone": 0,
-   "stan": "oczekuje"
+   "stan": "oczekuje",
+   "znaki_szac": 160000,
+   "znaki_zrobione": 0
   },
   {
    "id": "ambrozy-rdz",
@@ -54,7 +62,9 @@
    ],
    "razem": 0,
    "przetlumaczone": 0,
-   "stan": "oczekuje"
+   "stan": "oczekuje",
+   "znaki_szac": 1410000,
+   "znaki_zrobione": 0
   },
   {
    "id": "orygenes-rdz",
@@ -65,7 +75,9 @@
    ],
    "razem": 0,
    "przetlumaczone": 0,
-   "stan": "oczekuje"
+   "stan": "oczekuje",
+   "znaki_szac": 450000,
+   "znaki_zrobione": 0
   },
   {
    "id": "chryzostom-wj-pwt",
@@ -79,7 +91,9 @@
    ],
    "razem": 0,
    "przetlumaczone": 0,
-   "stan": "oczekuje"
+   "stan": "oczekuje",
+   "znaki_szac": 70000,
+   "znaki_zrobione": 0
   },
   {
    "id": "augustyn-wj-pwt",
@@ -93,7 +107,9 @@
    ],
    "razem": 0,
    "przetlumaczone": 0,
-   "stan": "oczekuje"
+   "stan": "oczekuje",
+   "znaki_szac": 440000,
+   "znaki_zrobione": 0
   },
   {
    "id": "hieronim-wj-pwt",
@@ -107,7 +123,9 @@
    ],
    "razem": 0,
    "przetlumaczone": 0,
-   "stan": "oczekuje"
+   "stan": "oczekuje",
+   "znaki_szac": 240000,
+   "znaki_zrobione": 0
   },
   {
    "id": "tomasz-wj-pwt",
@@ -121,7 +139,9 @@
    ],
    "razem": 0,
    "przetlumaczone": 0,
-   "stan": "oczekuje"
+   "stan": "oczekuje",
+   "znaki_szac": 370000,
+   "znaki_zrobione": 0
   },
   {
    "id": "ambrozy-wj-pwt",
@@ -135,7 +155,9 @@
    ],
    "razem": 0,
    "przetlumaczone": 0,
-   "stan": "oczekuje"
+   "stan": "oczekuje",
+   "znaki_szac": 390000,
+   "znaki_zrobione": 0
   },
   {
    "id": "orygenes-wj-pwt",
@@ -149,7 +171,12 @@
    ],
    "razem": 0,
    "przetlumaczone": 0,
-   "stan": "oczekuje"
+   "stan": "oczekuje",
+   "znaki_szac": 1740000,
+   "znaki_zrobione": 0
   }
- ]
+ ],
+ "znaki_na_sesje": 225000,
+ "sesje_wykonane": 0,
+ "sesje_pozostalo_szac": 32
 }
