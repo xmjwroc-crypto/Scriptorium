@@ -6,3 +6,6 @@ Uwagi: źródło ma znaczniki stron w nawiasach (np. „(100a)”) i drobne arte
 
 ## 2026-12-26, sesja 2: Jan Chryzostom, Księga Rodzaju (chryzostom-rdz)
 Dodano 22 komentarze (razem 84 z 377), ok. 75 tys. znaków źródła; zatrzymano wcześniej niż limit z powodu rozmiaru kontekstu. 80436 jest identyczny z 80460 (to samo tłumaczenie). Źródło ma artefakty: „17” w 80462, urwane „Like a / doctor” w 80468 (zachowano podział wiersza), doklejona linia na końcu 80468.
+
+## 2026-12-26, sesja 3: Jan Chryzostom, Księga Rodzaju (chryzostom-rdz)
+Dodano 13 komentarzy (Rdz 3,16-24), ok. 34 tys. znaków; razem 97 z 377. Sesja zatrzymana wcześniej (rozmiar kontekstu). Fragmenty duplikujące inne komentarze (80440=80359, 80441, 80443) tłumaczone spójnie.
