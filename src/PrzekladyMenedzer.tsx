@@ -22,6 +22,9 @@ type Props = {
   onChange: (ids: number[]) => void;
   onClose: () => void;
   onPaczka?: () => void;
+  onMaker?: () => void;
+  wlasne?: Record<string, string>;
+  onRename?: (code: string, nazwa: string | null) => void;
 };
 
 type Filtr = "all" | "pl" | "strong" | "moje";
@@ -33,7 +36,9 @@ const GRUPY: { id: string; nazwa: string; ok: (t: Tr) => boolean }[] = [
 ];
 
 // Okno "Przekłady": dostępne z polami wyboru (po lewej), kolejność wyświetlania i zestawy (po prawej)
-export default function PrzekladyMenedzer({ translations, privIds, active, langNames, onChange, onClose, onPaczka }: Props) {
+export default function PrzekladyMenedzer({ translations, privIds, active, langNames, onChange, onClose, onPaczka, onMaker, wlasne = {}, onRename }: Props) {
+  const [edytId, setEdytId] = useState<number | null>(null);
+  const [edytVal, setEdytVal] = useState("");
   const [q, setQ] = useState("");
   const [filtr, setFiltr] = useState<Filtr>("all");
   const [draft, setDraft] = useState<number[]>(active);
@@ -125,10 +130,26 @@ export default function PrzekladyMenedzer({ translations, privIds, active, langN
                   <div className="przlang">{g.nazwa}</div>
                   {g.list.map((t) => {
                     const on = draft.includes(t.id);
+                    if (edytId === t.id) {
+                      const zapisz_ = () => { onRename?.(t.code, edytVal); setEdytId(null); };
+                      return (
+                        <div key={t.id} className="przrow chk">
+                          <input className="wybor-q" autoFocus value={edytVal} placeholder="Własna nazwa (puste = nazwa z paczki)"
+                            onChange={(e) => setEdytVal(e.target.value)}
+                            onKeyDown={(e) => { if (e.key === "Enter") zapisz_(); else if (e.key === "Escape") { e.stopPropagation(); setEdytId(null); } }} />
+                          <button className="btn" onClick={zapisz_}>OK</button>
+                          <b className="przcode">{t.code}</b>
+                        </div>
+                      );
+                    }
                     return (
                       <label key={t.id} className="przrow chk">
                         <input type="checkbox" checked={on} onChange={() => toggle(t.id)} />
                         <span className="przname">{t.name}</span>
+                        {onRename && (
+                          <button className="mini" title={wlasne[t.code] ? "Zmień własną nazwę" : "Nadaj własną nazwę"} aria-label={`Zmień nazwę ${t.code}`}
+                            onClick={(e) => { e.preventDefault(); e.stopPropagation(); setEdytId(t.id); setEdytVal(t.name); }}>✎</button>
+                        )}
                         {!!t.has_tokens && <em className="przbadge strong">Strong · morf.</em>}
                         {isPriv(t) && <em className="przbadge">prywatny</em>}
                         <b className="przcode">{t.code}</b>
@@ -178,6 +199,7 @@ export default function PrzekladyMenedzer({ translations, privIds, active, langN
         <div className="przfoot">
           <span className="przfootl">
             {onPaczka && <button className="btn" onClick={onPaczka}>＋ Dodaj paczkę…</button>}
+            {onMaker && <button className="btn" onClick={onMaker}>Stwórz paczkę z pliku…</button>}
             <span className="muted small">Tekst oryginalny jest na górze tylko wtedy, gdy ustawisz go jako pierwszy.</span></span>
           <span>
             <button className="btn" onClick={onClose}>Anuluj</button>{" "}

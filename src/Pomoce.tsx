@@ -43,7 +43,7 @@ function loadPins(): string[] {
 }
 const GROUP_TITLE: Record<Group, string> = { "Mapy": "Mapy", "Modele 3D": "Modele 3D", "Tabele": "Tabele i zestawienia", "Kursy": "Kursy" };
 
-type PomoceProps = { onClose: () => void; grupy?: Group[]; tytul?: string; paczki?: { install: () => void; multi: () => void; manage: () => void } };
+type PomoceProps = { onClose: () => void; grupy?: Group[]; tytul?: string; paczki?: { install: () => void; multi: () => void; manage: () => void; maker: () => void } };
 
 // Centrum dodatków: karty z grupami (mapy, modele 3D, tabele, kursy), przypinanie gwiazdką, podgląd w tym samym oknie
 export default function Pomoce({ onClose, grupy = ["Mapy", "Modele 3D", "Tabele", "Kursy"], tytul = "Pomoce", paczki }: PomoceProps) {
@@ -116,6 +116,10 @@ export default function Pomoce({ onClose, grupy = ["Mapy", "Modele 3D", "Tabele"
                       <div className="hubcard" role="button" tabIndex={0} onClick={() => { onClose(); paczki.multi(); }}>
                         <strong>Zainstaluj wiele paczek…</strong>
                         <span className="muted small">Wszystkie paczki z wybranego folderu naraz.</span>
+                      </div>
+                      <div className="hubcard" role="button" tabIndex={0} onClick={() => { onClose(); paczki.maker(); }}>
+                        <strong>Stwórz własną paczkę z pliku…</strong>
+                        <span className="muted small">Z eksportu BibleWorks (RTF): nadasz nazwę, skrót i język, a program zrobi paczkę w naszym formacie.</span>
                       </div>
                       <div className="hubcard" role="button" tabIndex={0} onClick={() => { onClose(); paczki.manage(); }}>
                         <strong>Zainstalowane i własne paczki</strong>

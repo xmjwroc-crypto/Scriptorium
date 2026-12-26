@@ -32,6 +32,7 @@ import { cssFamily, loadSettings, saveSettings, ZOOM_MAX, ZOOM_MIN, type Script,
 import { wczytajOstatnie, zapiszOstatnie, dodajOstatnie, type Pozycja } from "./historia";
 import { otworz as otworzNotatki, wpisyKsiegi, wszystkie as wszystkieNotatki, zapisz as zapiszNotatke, eksportuj as eksportujNotatki, importuj as importujNotatki, klucz as kluczW, pusty as pustyWpis, type Wpis, type Kolor } from "./notatki";
 import PlanyOkno from "./PlanyOkno";
+import { wczytajNazwy, zapiszNazwy } from "./nazwy";
 import { Znaczniki, MenuWersetu, EdytorNotatki, NotatkiDialog } from "./NotatkiOkno";
 import "@fontsource/source-serif-4/latin-400.css";
 import "@fontsource/source-serif-4/latin-600.css";
@@ -371,6 +372,18 @@ function AppInner() {
   const [vnote, setVnote] = useState<{ ch: number; v: number } | null>(null);
   const [notOpen, setNotOpen] = useState(false);
   const [planyOpen, setPlanyOpen] = useState(false);
+  const [nazwyWl, setNazwyWl] = useState<Record<string, string>>(wczytajNazwy);
+  const nazwyRef = useRef(nazwyWl);
+  nazwyRef.current = nazwyWl;
+  function zmienNazwe(code: string, nowa: string | null) {
+    const n = { ...nazwyWl };
+    if (nowa && nowa.trim()) n[code] = nowa.trim(); else delete n[code];
+    zapiszNazwy(n);
+    setNazwyWl(n);
+    // oryginalną nazwę z bazy odczytamy ponownie przy najbliższym wczytaniu; teraz podmieniamy tylko wyświetlaną
+    setTranslations((l) => l.map((t) => (t.code === code ? { ...t, name: nowa && nowa.trim() ? nowa.trim() : (nazwyOrg.current[code] ?? t.name) } : t)));
+  }
+  const nazwyOrg = useRef<Record<string, string>>({});
   // Paralele ewangeliczne (z danych Synopsy): dla bieżącego wersetu w jednej z czterech ewangelii
   const [synDane, setSynDane] = useState<Peryk[] | null>(null);
   const synLadowano = useRef(false);
@@ -516,7 +529,8 @@ function AppInner() {
     const tr = await db.select<Translation[]>(
       "SELECT id, code, name, lang, has_tokens FROM translations ORDER BY id"
     );
-    setTranslations(tr);
+    nazwyOrg.current = Object.fromEntries(tr.map((t) => [t.code, t.name]));
+    setTranslations(tr.map((t) => (nazwyRef.current[t.code] ? { ...t, name: nazwyRef.current[t.code] } : t)));
     // które przekłady to apokryfy (mają księgi grupy AP)
     const apoMap: Record<number, number[]> = {};
     try {
@@ -2669,6 +2683,7 @@ function AppInner() {
             install: () => { setRibbonTab("pkg"); setRibbonOpen(true); installPackageFlow(); },
             multi: () => { setRibbonTab("pkg"); setRibbonOpen(true); startMulti(); },
             manage: () => { setRibbonTab("pkg"); setRibbonOpen(true); },
+            maker: () => setMakerOpen(true),
           } : undefined} />
       )}
       {bibOpen && (
@@ -2718,6 +2733,8 @@ function AppInner() {
           active={active.filter((id) => !apoTrIds.includes(id))} langNames={LANG_NAMES}
           onClose={() => setPrzOpen(false)}
           onPaczka={() => { setPrzOpen(false); setRibbonTab("pkg"); setRibbonOpen(true); installPackageFlow(); }}
+          onMaker={() => { setPrzOpen(false); setMakerOpen(true); }}
+          wlasne={nazwyWl} onRename={zmienNazwe}
           onChange={(ids) => { if (apoId != null) exitApo(); ids.filter((id) => !active.includes(id)).forEach(bumpUsage); setActive(ids.length ? ids : active); }} />
       )}
       {onomOpen && (
