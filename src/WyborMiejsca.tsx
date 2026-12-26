@@ -48,8 +48,15 @@ export default function WyborMiejsca({ start = "book", db, books, bookId, chapte
   const groups = useMemo(() => {
     const f = q.trim().toLowerCase();
     const list = f ? books.filter((x) => x.name_pl.toLowerCase().includes(f) || x.short_pl.toLowerCase().includes(f)) : books;
+    // warianty i dodatki umieszczamy obok księgi, do której należą (jak w Biblii katolickiej)
+    const KOTWICA: Record<string, [string, number]> = {
+      "Tb (S)": ["Tb", 0.1], "Joz (A)": ["Joz", 0.1], "Sdz (A)": ["Sdz", 0.1],
+      "Prolog Syr": ["Syr", -0.1], "Lst Jr": ["Ba", 0.1], "Zuz": ["Dn", 0.1], "Bel": ["Dn", 0.2],
+    };
+    const ordOf = (s: string) => books.findIndex((y) => y.short_pl === s);
+    const klucz = (x: Book) => { const a = KOTWICA[x.short_pl]; const i = a ? ordOf(a[0]) : -1; return i >= 0 ? i + a[1] : books.indexOf(x); };
     const m = new Map<string, Book[]>();
-    for (const x of list) {
+    for (const x of [...list].sort((p, q) => klucz(p) - klucz(q))) {
       const tst = x.testament === "DC" ? "OT" : x.testament; // księgi deuterokanoniczne należą do ST (jak w Biblii katolickiej)
       const k = tst && TEST[tst] ? tst : "AP";
       m.set(k, [...(m.get(k) ?? []), x]);
