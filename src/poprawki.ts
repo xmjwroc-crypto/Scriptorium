@@ -1,5 +1,6 @@
 // Poprawki danych w bazie, wykonywane przy starcie programu (bezpiecznie, tylko gdy czegoś brakuje).
 import type Database from "@tauri-apps/plugin-sql";
+import { installPkg, type Pkg } from "./modules";
 
 // Biblia Gdańska (1632): w bazie Ap 22 kończyło się na wersecie 5. Brakujące wersety 6–21 (tekst dostarczył autor programu).
 const BG_AP_22: [number, string][] = [
@@ -58,4 +59,34 @@ export async function uzupelnijBgAp22(db: Database): Promise<void> {
       } catch { /* bez tabeli words */ }
     }
   } catch { /* poprawka nieobowiązkowa: program działa dalej */ }
+}
+
+// Przekłady dołączone do programu (jako paczki w folderze public/pakiety). Instalują się przy pierwszym uruchomieniu,
+// chyba że użytkownik świadomie je usunął albo są już w bazie (np. w nowej bazie podstawowej).
+const WBUDOWANE = [{ code: "UBG", url: "/pakiety/UBG.json" }];
+const KEY_USUNIETE = "biblia.wbudowane.usuniete";
+
+function usuniete(): string[] {
+  try {
+    const v = JSON.parse(localStorage.getItem(KEY_USUNIETE) ?? "[]");
+    return Array.isArray(v) ? v.filter((x) => typeof x === "string") : [];
+  } catch { return []; }
+}
+
+export function oznaczUsuniety(code: string) {
+  if (!WBUDOWANE.some((w) => w.code === code)) return;
+  try { localStorage.setItem(KEY_USUNIETE, JSON.stringify([...new Set([...usuniete(), code])])); } catch { /* ignoruj */ }
+}
+
+export async function zainstalujWbudowane(db: Database, onProgress: (msg: string, frac: number) => void): Promise<void> {
+  for (const w of WBUDOWANE) {
+    if (usuniete().includes(w.code)) continue;
+    try {
+      const jest = await db.select<{ id: number }[]>("SELECT id FROM translations WHERE code = $1", [w.code]);
+      if (jest.length) continue;
+      onProgress(`Dodaję przekład ${w.code}…`, 0.02);
+      const pkg = (await fetch(w.url).then((r) => r.json())) as Pkg;
+      await installPkg(db, pkg, (m, f) => onProgress(`${w.code}: ${m}`, f));
+    } catch { /* spróbujemy ponownie przy następnym uruchomieniu */ }
+  }
 }
