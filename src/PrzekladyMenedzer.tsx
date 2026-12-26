@@ -27,7 +27,8 @@ type Props = {
 type Filtr = "all" | "pl" | "strong" | "moje";
 const GRUPY: { id: string; nazwa: string; ok: (t: Tr) => boolean }[] = [
   { id: "pl", nazwa: "Polskie", ok: (t) => t.lang === "pl" },
-  { id: "or", nazwa: "Oryginały", ok: (t) => t.lang === "grc" || t.lang === "he" || t.lang === "arc" },
+  { id: "he", nazwa: "Hebrajskie i aramejskie", ok: (t) => t.lang === "he" || t.lang === "arc" },
+  { id: "gr", nazwa: "Greckie", ok: (t) => t.lang === "grc" },
   { id: "la", nazwa: "Łacina i inne", ok: (t) => t.lang === "la" || t.lang === "syr" || t.lang === "cop" || t.lang === "cu" },
   { id: "en", nazwa: "Angielskie", ok: (t) => t.lang === "en" },
 ];
