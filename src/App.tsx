@@ -32,6 +32,7 @@ import { cssFamily, loadSettings, saveSettings, ZOOM_MAX, ZOOM_MIN, type Script,
 import { wczytajOstatnie, zapiszOstatnie, dodajOstatnie, type Pozycja } from "./historia";
 import { otworz as otworzNotatki, wpisyKsiegi, wszystkie as wszystkieNotatki, zapisz as zapiszNotatke, eksportuj as eksportujNotatki, importuj as importujNotatki, klucz as kluczW, pusty as pustyWpis, type Wpis, type Kolor } from "./notatki";
 import PlanyOkno from "./PlanyOkno";
+import { uzupelnijBgAp22 } from "./poprawki";
 import { Znaczniki, MenuWersetu, EdytorNotatki, NotatkiDialog } from "./NotatkiOkno";
 import "@fontsource/source-serif-4/latin-400.css";
 import "@fontsource/source-serif-4/latin-600.css";
@@ -541,6 +542,7 @@ function AppInner() {
         dbPathRef.current = path;
         const db = await Database.load("sqlite:" + path);
         dbRef.current = db;
+        await uzupelnijBgAp22(db);
         // po aktualizacji programu: przenieś przekłady i słowniki doinstalowane przez użytkownika do nowej bazy
         try {
           const pend = await pendingMigration();
