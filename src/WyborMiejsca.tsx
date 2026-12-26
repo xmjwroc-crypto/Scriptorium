@@ -15,7 +15,7 @@ type Props = {
   onClose: () => void;
 };
 
-const TEST: Record<string, string> = { OT: "Stary Testament", NT: "Nowy Testament", AP: "Księgi deuterokanoniczne i apokryfy" };
+const TEST: Record<string, string> = { OT: "Stary Testament", NT: "Nowy Testament", AP: "Apokryfy" };
 
 // Okno "Wybór miejsca": księga, rozdział i werset w jednym widoku (siatki liczb)
 export default function WyborMiejsca({ start = "book", db, books, bookId, chapter, verse, psaId, onPick, onClose }: Props) {
@@ -50,7 +50,8 @@ export default function WyborMiejsca({ start = "book", db, books, bookId, chapte
     const list = f ? books.filter((x) => x.name_pl.toLowerCase().includes(f) || x.short_pl.toLowerCase().includes(f)) : books;
     const m = new Map<string, Book[]>();
     for (const x of list) {
-      const k = x.testament && TEST[x.testament] ? x.testament : "AP";
+      const tst = x.testament === "DC" ? "OT" : x.testament; // księgi deuterokanoniczne należą do ST (jak w Biblii katolickiej)
+      const k = tst && TEST[tst] ? tst : "AP";
       m.set(k, [...(m.get(k) ?? []), x]);
     }
     return ["OT", "NT", "AP"].filter((k) => m.has(k)).map((k) => [k, m.get(k)!] as const);
