@@ -1,0 +1,155 @@
+{
+ "opis": "Kolejka jednostek tłumaczenia komentarzy. Kolejność = kolejność pracy. Stan aktualizuje tools/tlum_sprawdz.py.",
+ "jednostki": [
+  {
+   "id": "chryzostom-rdz",
+   "autor": "John Chrysostom",
+   "nazwa": "Jan Chryzostom, Księga Rodzaju",
+   "ksiegi": [
+    1
+   ],
+   "razem": 377,
+   "przetlumaczone": 0,
+   "stan": "oczekuje"
+  },
+  {
+   "id": "augustyn-rdz",
+   "autor": "Augustine of Hippo",
+   "nazwa": "Augustyn, Księga Rodzaju",
+   "ksiegi": [
+    1
+   ],
+   "razem": 0,
+   "przetlumaczone": 0,
+   "stan": "oczekuje"
+  },
+  {
+   "id": "hieronim-rdz",
+   "autor": "Jerome",
+   "nazwa": "Hieronim, Księga Rodzaju",
+   "ksiegi": [
+    1
+   ],
+   "razem": 0,
+   "przetlumaczone": 0,
+   "stan": "oczekuje"
+  },
+  {
+   "id": "tomasz-rdz",
+   "autor": "Thomas Aquinas",
+   "nazwa": "Tomasz z Akwinu, Księga Rodzaju",
+   "ksiegi": [
+    1
+   ],
+   "razem": 0,
+   "przetlumaczone": 0,
+   "stan": "oczekuje"
+  },
+  {
+   "id": "ambrozy-rdz",
+   "autor": "Ambrose of Milan",
+   "nazwa": "Ambroży, Księga Rodzaju",
+   "ksiegi": [
+    1
+   ],
+   "razem": 0,
+   "przetlumaczone": 0,
+   "stan": "oczekuje"
+  },
+  {
+   "id": "orygenes-rdz",
+   "autor": "Origen of Alexandria",
+   "nazwa": "Orygenes, Księga Rodzaju",
+   "ksiegi": [
+    1
+   ],
+   "razem": 0,
+   "przetlumaczone": 0,
+   "stan": "oczekuje"
+  },
+  {
+   "id": "chryzostom-wj-pwt",
+   "autor": "John Chrysostom",
+   "nazwa": "Jan Chryzostom, Księgi Wyjścia – Powtórzonego Prawa",
+   "ksiegi": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "razem": 0,
+   "przetlumaczone": 0,
+   "stan": "oczekuje"
+  },
+  {
+   "id": "augustyn-wj-pwt",
+   "autor": "Augustine of Hippo",
+   "nazwa": "Augustyn, Księgi Wyjścia – Powtórzonego Prawa",
+   "ksiegi": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "razem": 0,
+   "przetlumaczone": 0,
+   "stan": "oczekuje"
+  },
+  {
+   "id": "hieronim-wj-pwt",
+   "autor": "Jerome",
+   "nazwa": "Hieronim, Księgi Wyjścia – Powtórzonego Prawa",
+   "ksiegi": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "razem": 0,
+   "przetlumaczone": 0,
+   "stan": "oczekuje"
+  },
+  {
+   "id": "tomasz-wj-pwt",
+   "autor": "Thomas Aquinas",
+   "nazwa": "Tomasz z Akwinu, Księgi Wyjścia – Powtórzonego Prawa",
+   "ksiegi": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "razem": 0,
+   "przetlumaczone": 0,
+   "stan": "oczekuje"
+  },
+  {
+   "id": "ambrozy-wj-pwt",
+   "autor": "Ambrose of Milan",
+   "nazwa": "Ambroży, Księgi Wyjścia – Powtórzonego Prawa",
+   "ksiegi": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "razem": 0,
+   "przetlumaczone": 0,
+   "stan": "oczekuje"
+  },
+  {
+   "id": "orygenes-wj-pwt",
+   "autor": "Origen of Alexandria",
+   "nazwa": "Orygenes, Księgi Wyjścia – Powtórzonego Prawa",
+   "ksiegi": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "razem": 0,
+   "przetlumaczone": 0,
+   "stan": "oczekuje"
+  }
+ ]
+}

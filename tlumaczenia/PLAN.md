@@ -1,0 +1,45 @@
+# Tłumaczenie komentarzy biblijnych na polski: plan i procedura sesji
+
+Zlecający: ks. Marcin Januszkiewicz (rozmowa po polsku). Gałąź robocza: `tlumaczenia` (nigdy nie pushuj na `main`).
+Cel: przetłumaczyć angielskie komentarze Ojców Kościoła i autorów średniowiecznych (baza `comments`) na polski, jednostka po jednostce
+(autor x zakres ksiąg, patrz `STATUS.json`). Gotową jednostkę zamienia się potem w osobny zestaw „Autor – zakres (PL)”.
+Oryginał w programie zostaje bez zmian. Nigdy nie mieszamy: jednostka jest dostarczana tylko w całości.
+
+## Zasady tłumaczenia
+1. Tłumacz wiernie i pełnie. Niczego nie pomijaj, nie streszczaj i nie dopisuj od siebie (żadnych własnych objaśnień, przypisów ani ocen).
+2. Zachowaj strukturę: ta sama liczba akapitów (akapity oddzielone pustym wierszem), cytaty w cudzysłowach, numery rozdziałów i wersetów, nawiasy kwadratowe.
+3. Styl: rzeczowy, uroczysty, poprawna polszczyzna kościelna i teologiczna. Zwracaj uwagę na terminologię (patrz `GLOSARIUSZ.md`) i trzymaj się jej.
+4. Cytaty biblijne w tekście tłumacz sam, zgodnie z tym, jak cytuje autor (to tłumaczenie autora, nie wersja Biblii Tysiąclecia). Nie kopiuj tekstu Biblii Tysiąclecia ani innych chronionych przekładów.
+5. Imiona i tytuły dzieł w ustalonych polskich formach z glosariusza. Nowe, powtarzalne terminy dopisuj do glosariusza (z krótkim uzasadnieniem), żeby następne sesje tłumaczyły je tak samo.
+6. Fragmenty po łacinie lub grecku w tekście angielskim zostaw w oryginale i w razie potrzeby dodaj polskie znaczenie w nawiasie tylko, jeśli tekst angielski też je podaje. Nic nie wymyślaj.
+7. Jeśli tekst źródłowy jest ewidentnie uszkodzony lub niejasny, tłumacz dosłownie to, co jest, i zapisz numer komentarza oraz uwagę w `DZIENNIK.md` (nie w tłumaczeniu).
+
+## Pliki
+- `STATUS.json`: kolejka jednostek i postęp (aktualizuje `tools/tlum_sprawdz.py`).
+- `jednostki/<id>/zrodlo.jsonl`: tekst źródłowy (id, ref, author, work, text).
+- `jednostki/<id>/pl.jsonl`: tłumaczenia, jedna linia na komentarz: `{"id": 80254, "pl": "..."}` (dopisuj na końcu, bez duplikatów).
+- `GLOSARIUSZ.md`: ustalone terminy. `DZIENNIK.md`: krótki log sesji i uwagi o problemach.
+
+## Procedura jednej sesji (wykonuj samodzielnie, bez pytania użytkownika)
+1. Sklonuj/zsynchronizuj repozytorium, przejdź na gałąź `tlumaczenia` i `git pull`.
+2. Przeczytaj ten plik, `GLOSARIUSZ.md` i końcówkę `DZIENNIK.md`. Uruchom `python3 tools/tlum_sprawdz.py` (pokazuje postęp).
+3. Weź pierwszą jednostkę o stanie „w toku” albo „oczekuje” (w kolejności z `STATUS.json`). Jeśli nie ma pliku `zrodlo.jsonl` (razem = 0),
+   przygotuj go: pobierz bazę przez REST (`ID=$(gh api repos/xmjwroc-crypto/Scriptorium/releases/tags/data --jq '.assets[0].id')`,
+   potem `gh api -H "Accept: application/octet-stream" repos/xmjwroc-crypto/Scriptorium/releases/assets/$ID > /tmp/base.db`) i uruchom
+   `python3 tools/tlum_przygotuj.py --db /tmp/base.db --id <id>`.
+4. Tłumacz kolejne komentarze, których jeszcze nie ma w `pl.jsonl` (w kolejności ze źródła), partiami po ok. 15–25 komentarzy.
+   Po każdej partii: dopisz do `pl.jsonl`, uruchom `python3 tools/tlum_sprawdz.py` (musi dać kod 0), `git add -A`, commit i `git push origin tlumaczenia`.
+5. Pracuj do wykorzystania ok. 200–250 tys. znaków tekstu źródłowego albo do końca jednostki (co nastąpi wcześniej). Nie zaczynaj komentarza, którego nie zdążysz skończyć.
+   Gdy jednostka się skończy, a limit sesji pozwala, przejdź do następnej.
+6. Dopisz 2–4 linie do `DZIENNIK.md` (data, jednostka, ile komentarzy, uwagi), commit i push.
+7. Wyślij użytkownikowi krótką wiadomość po polsku (SendUserMessage): „Sesja tłumaczeń: <jednostka>, przetłumaczono X z Y komentarzy (łącznie N sesji). Następna: ...”.
+8. Gdy WSZYSTKIE jednostki w `STATUS.json` mają stan „gotowa”: wyślij wiadomość „Praca nad tłumaczeniem komentarzy jest zakończona”, usuń zadanie cykliczne
+   (list_triggers, potem delete_trigger zadania „Tłumaczenie komentarzy”) i nic więcej nie uruchamiaj.
+
+## Czego nie robić
+- Nie zmieniaj plików poza `tlumaczenia/` i `tools/tlum_*.py`, nie pushuj na `main`, nie modyfikuj bazy i wydań.
+- Nie pytaj użytkownika o decyzje (jest nieobecny). W razie wątpliwości wybierz rozsądnie, odnotuj w `DZIENNIK.md` i jedź dalej.
+- Nie fabrykuj treści i nie zgaduj fragmentów, których nie rozumiesz: tłumacz dosłownie.
+
+## Po zakończeniu (poza sesjami automatycznymi)
+Budowa zestawów „Autor – zakres (PL)” i obsługa ich w programie (osobna funkcja) zostanie wykonana z użytkownikiem w zwykłej rozmowie.
