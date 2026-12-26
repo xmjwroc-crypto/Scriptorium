@@ -4,6 +4,7 @@ import { invoke } from "@tauri-apps/api/core";
 import { getVersion } from "@tauri-apps/api/app";
 import { UpdateButton } from "./Updater";
 import { removeDict } from "./modules";
+import Przewodnik from "./Przewodnik";
 
 const APP_NAME = "Scriptorium";
 const APP_VERSION_FALLBACK = "?";   // właściwy numer program czyta z tauri.conf.json
@@ -26,6 +27,7 @@ type Props = {
 export default function AboutDialog({ db, focusDict, onClose, onDictsChanged }: Props) {
   const [appVersion, setAppVersion] = useState(APP_VERSION_FALLBACK);
   useEffect(() => { getVersion().then(setAppVersion).catch(() => { /* ignoruj */ }); }, []);
+  const [przewOpen, setPrzewOpen] = useState(false);
   const [wipe, setWipe] = useState(false);
   const [wipeErr, setWipeErr] = useState("");
   async function wipeAll() {
@@ -104,6 +106,7 @@ export default function AboutDialog({ db, focusDict, onClose, onDictsChanged }: 
         <div className="about-body">
           <h2 className="about-title">{APP_NAME} <span className="muted">wersja {appVersion}</span></h2>
           <UpdateButton />
+          <p><button className="btn on" onClick={() => setPrzewOpen(true)}>Przewodnik po programie</button></p>
           <p>
             Program do studiowania Biblii w językach oryginalnych i przekładach.<br />
             Autor programu: <strong>ks. Marcin Januszkiewicz</strong>, diecezja świdnicka.
@@ -246,6 +249,7 @@ export default function AboutDialog({ db, focusDict, onClose, onDictsChanged }: 
           )}
         </div>
       </div>
+      {przewOpen && <Przewodnik onClose={() => setPrzewOpen(false)} />}
     </div>
   );
 }

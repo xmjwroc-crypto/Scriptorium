@@ -4,6 +4,19 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "3.3.0",
+    data: "2026-12-26",
+    punkty: [
+      "Przewodnik po programie (O programie → Przewodnik po programie): krótki kurs z ilustracjami. Układy tekstu, Strong i morfologia, wyszukiwanie, dwukrotne kliknięcie słowa, notatki, kopiowanie do Worda, mapy i dodatki, własne paczki.",
+      "Nowy przekład: Uwspółcześniona Biblia Gdańska (UBG, © 2018 Fundacja Wrota Nadziei, licencja CC BY-ND 4.0). Dodaje się sama przy pierwszym uruchomieniu; możesz ją usunąć w oknie Paczki.",
+      "Biblia Gdańska: uzupełniono brakujące wersety Ap 22,6–21.",
+      "Własne nazwy przekładów: w oknie Przekłady kliknij ołówek ✎ przy przekładzie i wpisz krótszą nazwę. Pusta nazwa przywraca oryginalną.",
+      "Okno Przekłady: przekłady oryginalne podzielone na Hebrajskie i aramejskie oraz Greckie.",
+      "Stwórz własną paczkę z pliku RTF (eksport z BibleWorks): nowy kafelek w Dodatkach i przycisk w oknie Przekłady.",
+      "Usuwanie wielu paczek naraz: w oknie Paczki przycisk „Zaznacz kilka”.",
+    ],
+  },
+  {
     wersja: "3.2.0",
     data: "2026-12-26",
     punkty: [
