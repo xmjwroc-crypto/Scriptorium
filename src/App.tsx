@@ -114,6 +114,7 @@ type Tip = { x: number; y: number; tr: Translation; tok: Token };
 const ICONS: Record<string, string> = {
   note: "M4 20l1-4L16 5l3 3L8 19zM14 7l3 3",
   plan: "M5 4h14v16H5zM9 9h6M9 13h6M9 17h3",
+  syn: "M3 5h4v14H3zM9.5 5h4v14h-4zM16 5h4v14h-4z",
   home: "M3 11l9-7 9 7M5 10v10h5v-6h4v6h5V10",
   user: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0",
   search: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM21 21l-5-5",
@@ -1716,6 +1717,7 @@ function AppInner() {
         <button className={`railbtn ${!ribbonOpen && !apoMode ? "on" : ""}`} onClick={() => { if (apoMode) exitApo(); setRibbonOpen(false); }} title="Biblia"><Ico n="book" size={20} /><span>Biblia</span></button>
         <button className={`railbtn ${searchOpen ? "on" : ""}`} onClick={() => { togglePanel(searchRef); }} title="Panel wyszukiwania"><Ico n="search" size={20} /><span>Szukaj</span></button>
         <button className={`railbtn ${przOpen ? "on" : ""}`} onClick={() => setPrzOpen(true)} title={`Przekłady (${bibleCount}): ` + bibleActive.map((t) => t.name).join(", ")}><Ico n="check" size={20} /><span>Przekłady</span></button>
+        <button className={`railbtn ${synOpen ? "on" : ""}`} onClick={() => toggleSyn(!synOpen)} aria-pressed={synOpen} title="Synopsa: cztery ewangelie obok siebie (Mt | Mk | Łk | J)"><Ico n="syn" size={20} /><span>Synopsa</span></button>
         <button className={`railbtn ${ribbonTab === "dict" && ribbonOpen ? "on" : ""}`} onClick={() => pickRibbonTab("dict")} title="Słowniki i komentarze"><Ico n="dict" size={20} /><span>Słowniki</span></button>
         <button className="railbtn" onClick={() => setOnomOpen({ imie: null })} title="Onomastykon: imiona i nazwy biblijne"><Ico n="user" size={20} /><span>Onomastykon</span></button>
         <button className={`railbtn ${planyOpen ? "on" : ""}`} onClick={otworzPlany} title="Plany czytania"><Ico n="plan" size={20} /><span>Plany</span></button>
@@ -1745,8 +1747,6 @@ function AppInner() {
           <button className={`topbtn ${analysisOpen ? "on" : ""}`} onClick={() => togglePanel(analysisRef)} aria-pressed={analysisOpen} title="Panel analizy słowa">Analiza</button>
           <button className={`topbtn ${showComm ? "on" : ""}`} onClick={() => setCommOpen((o) => !o)} aria-pressed={showComm}
             title={commOn.length === 0 ? "Najpierw włącz zestaw komentarzy w Słownikach" : "Komentarze"}>Komentarze</button>
-          <button className={`topbtn ${synOpen ? "on" : ""}`} onClick={() => toggleSyn(!synOpen)} aria-pressed={synOpen}
-            title="Cztery ewangelie obok siebie (Mt | Mk | Łk | J)">Synopsa</button>
           <span className="topsep" />
           <button className="topbtn" onClick={() => getVersion().then((v) => setNowosci({ wersja: v, wydania: CO_NOWEGO.slice(0, 3) })).catch(() => setNowosci({ wersja: "", wydania: CO_NOWEGO.slice(0, 3) }))}>Co nowego</button>
           <button className="topbtn" onClick={() => { setAboutDict(null); setAboutOpen(true); }}>O programie</button>
