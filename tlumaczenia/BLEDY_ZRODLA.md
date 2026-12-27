@@ -28,3 +28,17 @@ Format: `id | ref | rodzaj | opis`.
 - 15148 | urwany | kończy się „…”
 - 15102, 15108 | niejasne |
 - 15057, 15056 | kolejność | 15057 przed 15056, jak w źródle
+- 15116 | inny | „Let us,” and not Let me, „make man”: słowa „Let me” bez cudzysłowu (w oryginale kursywa)
+- 15129 | niejasne | „advent of lowliness of our Lord Jesus Christ” (prawdopodobnie brak wyrazu, np. „in”)
+- 15127 | niejasne | bardzo długie, poszarpane zdanie o „division of Matthew the evangelist”
+- 15320 | urwane | cytat „God said, Let there be light…” otwarty, nigdy niezamknięty
+- 15319 | artefakt | nierówne cudzysłowy/apostrofy („My Father worketh hitherto.'”)
+- 15315 | niejasne | „(i.e., the same day repeated seven times, which number is also a perfect one…)”
+- 15146 | inny | brak zamknięcia cudzysłowu przy „Ye have sent unto my necessity?”; urwany cytat Flp 4,10 („…ye were also careful,” but…)
+- 15147 | niejasne | „peace.… We conclude”; „received in a certain immortal way”
+- 15163 | niejasne | „'It is not ye that see;' so whatever…” – poplątana składnia (przekład Pusey)
+- 15329 | urwany | kończy się „…”
+- 15338 | zły werset | przypisany do Rdz 2,22, treść o Maryi i słowie „niewiasta”
+- 15346, 15327 | duplikat | identyczny tekst (to samo tłumaczenie)
+- 15299, 15376 | duplikat | 15299 to początek 15376 (urwany po „…was sin”)
+- 15309 | zły werset | ref Rdz 2,19-23 tylko częściowo pasuje

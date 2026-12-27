@@ -30,3 +30,7 @@ Uwagi: 80290 źródło „Gen. xxii. 1, 2” (podano jako „Rdz 22,1-2”); 802
 Tryb z podagentami (add_repo niedostępne, repo już sklonowane). Chryzostom: dodano 148 komentarzy (ok. 152 tys. znaków) – jednostka gotowa. Augustyn: przygotowano źródło (680 komentarzy, ok. 995 tys. znaków), przetłumaczono 102 (ok. 162 tys. znaków).
 Uwagi Chryzostom: 80309 zabłąkany znacznik „3”; 80395 doklejony tytuł; 80411 urwane zdanie o Madianitach; 80404, 80421 niejasne zdania; 80478 (Hom. Mt 83) nie pasuje do Rdz 41,32; 80551 „Jacob says” zamiast Józefa (dosłownie); 80502/80504/80505/80513 sklejone zdania; 80472/80473/80481 drobne artefakty; 80389, 80349 starszy przekład angielski („thou”).
 Uwagi Augustyn: 15067 niejasne zdanie o formie; 15050, 15052, 15098 zniekształcone zdania; 15097 brak zamykającego cudzysłowu; 15148 urwany (kończy się „…”); 15102, 15108 niejasne; kolejność 15057 przed 15056 zachowana jak w źródle.
+
+## 2026-12-27, sesja 9: Augustyn, Księga Rodzaju (augustyn-rdz)
+Tryb z podagentami (6 paczek, add_repo niedostępne, repo już sklonowane). Dodano 117 komentarzy (ok. 189 tys. znaków), razem 219 z 680.
+Uwagi: błędy źródła dopisane do BLEDY_ZRODLA.md; ujednolicono „Noe”; duplikaty 15346=15327, 15299 jest początkiem 15376.
