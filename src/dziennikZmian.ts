@@ -4,6 +4,16 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "3.4.0",
+    data: "2026-12-27",
+    punkty: [
+      "Komentarze po polsku: pierwszy przetłumaczony autor, Jan Chryzostom do Księgi Rodzaju (377 komentarzy, tłumaczenie maszynowe). Dodaje się sam przy pierwszym uruchomieniu.",
+      "Nowy widok komentarzy: oryginał angielski po lewej, tłumaczenie polskie po prawej (w wąskim panelu kolumny układają się jedna pod drugą). Przełącznik „PL” w nagłówku panelu pozwala ukryć tłumaczenie.",
+      "Księgi deuterokanoniczne w oknie wyboru księgi należą do Starego Testamentu, jak w Biblii katolickiej. Warianty (Tb, Joz, Sdz z kodeksów, Prolog Syracha, List Jeremiasza, Zuzanna, Bel i Smok) stoją obok swoich ksiąg.",
+      "Synopsa przeniesiona z górnego paska na boczny pasek.",
+    ],
+  },
+  {
     wersja: "3.3.0",
     data: "2026-12-26",
     punkty: [

@@ -935,3 +935,10 @@ span.hl-y, span.hl-g, span.hl-b, span.hl-p { border-radius: 4px; box-decoration-
 @media (max-width: 760px) { .przew-body { flex-direction: column; } .przew-toc { flex: 0 0 auto; flex-direction: row; flex-wrap: wrap; max-height: 90px; } }
 .pkgmulti { margin: 6px 0; }
 .pkgchip input[type="checkbox"] { margin-right: 6px; }
+
+/* komentarze: oryginał angielski obok tłumaczenia polskiego (zawija się do jednej kolumny w wąskim panelu) */
+.comm-dwa { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px 22px; align-items: start; }
+.comm-pl { border-left: 2px solid var(--line); padding-left: 14px; }
+.comm-maszyn { font-size: .75em; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 2px; }
+.comm-dwa p { max-width: none; }
+.commpl-toggle { font-size: .85em; margin-right: 6px; cursor: pointer; }

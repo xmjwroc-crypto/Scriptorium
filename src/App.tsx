@@ -33,7 +33,7 @@ import { wczytajOstatnie, zapiszOstatnie, dodajOstatnie, type Pozycja } from "./
 import { otworz as otworzNotatki, wpisyKsiegi, wszystkie as wszystkieNotatki, zapisz as zapiszNotatke, eksportuj as eksportujNotatki, importuj as importujNotatki, klucz as kluczW, pusty as pustyWpis, type Wpis, type Kolor } from "./notatki";
 import PlanyOkno from "./PlanyOkno";
 import { wczytajNazwy, zapiszNazwy } from "./nazwy";
-import { uzupelnijBgAp22, zainstalujWbudowane, oznaczUsuniety } from "./poprawki";
+import { uzupelnijBgAp22, zainstalujWbudowane, zainstalujKomentarzePl, oznaczUsuniety } from "./poprawki";
 import { Znaczniki, MenuWersetu, EdytorNotatki, NotatkiDialog } from "./NotatkiOkno";
 import "@fontsource/source-serif-4/latin-400.css";
 import "@fontsource/source-serif-4/latin-600.css";
@@ -301,6 +301,8 @@ function AppInner() {
   const [comments, setComments] = useState<CommEntry[]>([]);
   const [commAuthor, setCommAuthor] = useState("");
   const [commOpen, setCommOpen] = useState(true);
+  const [commPl, setCommPl] = useState<Record<number, string>>({});
+  const [pokazPl, setPokazPl] = useState<boolean>(() => localStorage.getItem("biblia.komentarzePl") !== "0");
   const [aboutOpen, setAboutOpen] = useState(false);
   // „Co nowego”: po pierwszym uruchomieniu nowej wersji pokazujemy zmiany od ostatnio widzianej wersji
   const [nowosci, setNowosci] = useState<{ wersja: string; wydania: Wydanie[] } | null>(null);
@@ -574,6 +576,7 @@ function AppInner() {
           setMigError("Nie udało się przenieść Twoich przekładów i słowników ze starej bazy: " + String(e) + " Dane nie zostały usunięte; program spróbuje ponownie przy następnym uruchomieniu.");
         }
         await zainstalujWbudowane(db, (msg, frac) => setMig({ msg, frac }));
+        await zainstalujKomentarzePl(db, (msg, frac) => setMig({ msg, frac }));
         setMig(null);
         const { tr, apoIds } = await loadCatalog(db);
         const apoSaved = tr.find((t) => t.code === SESSION.apo && apoIds.includes(t.id));
@@ -839,7 +842,15 @@ function AppInner() {
        ORDER BY cset, author, (k2 - k1), id LIMIT 400`,
       [bookId, k]
     )
-      .then((r) => !cancelled && setComments(r))
+      .then(async (r) => {
+        if (cancelled) return;
+        setComments(r);
+        try {
+          const pl = r.length ? await db.select<{ cid: number; pl: string }[]>(
+            `SELECT cid, pl FROM comments_pl WHERE cid IN (${r.map((c) => c.id).join(",")})`) : [];
+          if (!cancelled) setCommPl(Object.fromEntries(pl.map((x) => [x.cid, x.pl])));
+        } catch { if (!cancelled) setCommPl({}); }
+      })
       .catch(() => !cancelled && setComments([]));
     return () => {
       cancelled = true;
@@ -2658,6 +2669,11 @@ function AppInner() {
                       {commAuthors.map((a) => <option key={a} value={a}>{a}</option>)}
                     </select>
                   )}
+                  {Object.keys(commPl).length > 0 && (
+                    <label className="commpl-toggle" title="Pokaż polskie tłumaczenie obok oryginału">
+                      <input type="checkbox" checked={pokazPl} onChange={(e) => { setPokazPl(e.target.checked); try { localStorage.setItem("biblia.komentarzePl", e.target.checked ? "1" : "0"); } catch { /* */ } }} /> PL
+                    </label>
+                  )}
                   <button className="mini" onClick={() => setCommOpen(false)} title="Ukryj panel komentarzy">✕</button>
                 </span>
               </h2>
@@ -2674,7 +2690,19 @@ function AppInner() {
                         <span className="commrange"> ({Math.floor(c.k1 / 1000)}:{c.k1 % 1000}–{Math.floor(c.k2 / 1000) === Math.floor(c.k1 / 1000) ? "" : Math.floor(c.k2 / 1000) + ":"}{c.k2 % 1000})</span>
                       ) : null}
                     </header>
-                    {c.text.split(/\n\s*\n/).map((para, i) => <p key={i}>{para.replace(/\s*\n\s*/g, " ")}</p>)}
+                    {pokazPl && commPl[c.id] ? (
+                      <div className="comm-dwa">
+                        <div className="comm-en" lang="en">
+                          {c.text.split(/\n\s*\n/).map((para, i) => <p key={i}>{para.replace(/\s*\n\s*/g, " ")}</p>)}
+                        </div>
+                        <div className="comm-pl" lang="pl">
+                          <div className="comm-maszyn">tłumaczenie maszynowe</div>
+                          {commPl[c.id].split(/\n\s*\n/).map((para, i) => <p key={i}>{para.replace(/\s*\n\s*/g, " ")}</p>)}
+                        </div>
+                      </div>
+                    ) : (
+                      c.text.split(/\n\s*\n/).map((para, i) => <p key={i}>{para.replace(/\s*\n\s*/g, " ")}</p>)
+                    )}
                   </article>
                 ))}
               </div>
