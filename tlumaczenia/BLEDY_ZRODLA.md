@@ -42,3 +42,30 @@ Format: `id | ref | rodzaj | opis`.
 - 15346, 15327 | duplikat | identyczny tekst (to samo tłumaczenie)
 - 15299, 15376 | duplikat | 15299 to początek 15376 (urwany po „…was sin”)
 - 15309 | zły werset | ref Rdz 2,19-23 tylko częściowo pasuje
+
+## augustyn-rdz, sesja 10
+- 15452 | artefakt OCR | „tractless” (zapewne „trackless”)
+- 15408 | inny | „and they eat together” (zamiast „ate”)
+- 15350, 15351 | zły werset (wątpliwe) | ref Rdz 2,25, tekst o liściach figowych (Rdz 3,7)
+- 15452 | zły werset (wątpliwe) | ref Rdz 3,5-6, kazanie o pokorze Chrystusa
+- 15476 | artefakt OCR | zbłąkana kropka na końcu („lie. .”); puste pole work
+- 15421 | urwane zdanie | „because not the serpent's food” (brak słów)
+- 15466 | inny | J 1,48 bez „Before Philip called thee”
+- 15458 | inny | ciężkie składniowo zdanie, tłumaczone dosłownie
+- 15434 | zły werset (wątpliwe) | Conf. 4.16 przypisane do Rdz 3,18-19
+- 15445 | zły werset (wątpliwe) | Conf. 13.15 przypisane do Rdz 3,21
+- 15539 | zły werset | ref Rdz 4,8, tekst o Rdz 4,1
+- 15530 | sklejone zdania | „accepted. so the faith”
+- 15509 | artefakt OCR | „ease” zamiast „case”
+- 15513 | artefakt OCR | „Strangers” wielką literą
+- 15534 | inny | „its reference” zamiast „turning” (Rdz 4,7)
+- 15512 | urwane zdanie | początek wyrwany z kontekstu (Sermon 201)
+- 15535 | duplikat | pierwszy akapit = końcówka 15532; w drugim zdaniu brak podmiotu
+- 15524 | zły werset | ref Rdz 4,25, tekst o Rdz 4,17 (15524 = początek 15519)
+- 15543 | zły werset | ref Rdz 5,2, tekst o Rdz 4,26 (= 15527)
+- 15520 | zły werset (wątpliwe) | ref Rdz 4,17, tekst o małżeństwach rodzeństwa
+- 15516 | inny | niespójne liczby pokoleń („eight… seven… ten”)
+- 15551 | inny | „170 years” (z kontekstu 162); 182 vs 167 w 15548
+- 15549 | artefakt OCR | „beget” zamiast „begat”
+- 15559 | zły werset (wątpliwe) | wstępny wywód, nie komentarz do Rdz 5,4
+- 15544 | inny | „CHRISTIAN LIFE 7” – luźne streszczenie

@@ -29,3 +29,6 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 - Paradise / garden -> raj / ogród; garden of delights -> ogród rozkoszy
 - indifference / sloth (rhathymia) -> opieszałość / niedbałość
 - Biblia: cytaty tłumaczone przez autora, numery wg przyjętego w źródle (Ps wg LXX/Wulgaty zachowane jak w źródle)
+
+## Dopisane w sesji 10 (Augustyn, Rdz)
+- city of God / earthly city -> miasto Boże / miasto ziemskie (niebieskie)

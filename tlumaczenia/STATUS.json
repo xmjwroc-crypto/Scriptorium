@@ -22,10 +22,10 @@
     1
    ],
    "razem": 680,
-   "przetlumaczone": 219,
+   "przetlumaczone": 356,
    "stan": "w toku",
    "znaki_szac": 1000000,
-   "znaki_zrobione": 351287
+   "znaki_zrobione": 538261
   },
   {
    "id": "hieronim-rdz",
@@ -177,6 +177,6 @@
   }
  ],
  "znaki_na_sesje": 150000,
- "sesje_wykonane": 9,
- "sesje_pozostalo_szac": 42
+ "sesje_wykonane": 10,
+ "sesje_pozostalo_szac": 41
 }

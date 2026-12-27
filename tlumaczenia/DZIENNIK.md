@@ -34,3 +34,7 @@ Uwagi Augustyn: 15067 niejasne zdanie o formie; 15050, 15052, 15098 zniekształc
 ## 2026-12-27, sesja 9: Augustyn, Księga Rodzaju (augustyn-rdz)
 Tryb z podagentami (6 paczek, add_repo niedostępne, repo już sklonowane). Dodano 117 komentarzy (ok. 189 tys. znaków), razem 219 z 680.
 Uwagi: błędy źródła dopisane do BLEDY_ZRODLA.md; ujednolicono „Noe”; duplikaty 15346=15327, 15299 jest początkiem 15376.
+
+## 2026-12-27, sesja 10: Augustyn, Księga Rodzaju (augustyn-rdz)
+Tryb z podagentami (6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 137 komentarzy (ok. 187 tys. znaków), razem 356 z 680.
+Uwagi: błędy źródła dopisane do BLEDY_ZRODLA.md; duplikaty 15524=początek 15519, 15543=15527, 15535 zawiera część 15532.
