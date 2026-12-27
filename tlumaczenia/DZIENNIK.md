@@ -9,3 +9,7 @@ Dodano 22 komentarze (razem 84 z 377), ok. 75 tys. znaków źródła; zatrzymano
 
 ## 2026-12-26, sesja 3: Jan Chryzostom, Księga Rodzaju (chryzostom-rdz)
 Dodano 13 komentarzy (Rdz 3,16-24), ok. 34 tys. znaków; razem 97 z 377. Sesja zatrzymana wcześniej (rozmiar kontekstu). Fragmenty duplikujące inne komentarze (80440=80359, 80441, 80443) tłumaczone spójnie.
+
+## 2026-12-27, sesja 4: Jan Chryzostom, Księga Rodzaju (chryzostom-rdz)
+Dodano 50 komentarzy (Rdz 3,24 – 10,10), razem 147 z 377; ok. 95 tys. znaków źródła. Repo było już sklonowane (add_repo niedostępne w tej sesji, pominięto).
+Uwagi: 80534 ma uszkodzony fragment („Aftthis case is fulfilled…'-~”) – przetłumaczono dosłownie; 80547 w źródle „Gen. vi. 9” (powinno być iv, 9) – numer zachowano; 80563=80533, 80530=80522, 80536 jest częścią 80538 (tłumaczone spójnie); 80564 i 80194/80195 poza kolejnością ref – wykonano w kolejności źródła.
