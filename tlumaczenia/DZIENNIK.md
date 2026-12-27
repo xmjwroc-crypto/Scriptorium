@@ -25,3 +25,8 @@ Uwagi: 80246 źródło „ch. vii. 5” i „Gen. xviii. 3” (numeracja jak w �
 ## 2026-12-27, sesja 7: Jan Chryzostom, Księga Rodzaju (chryzostom-rdz)
 Dodano 14 komentarzy (Rdz 21,12 – 24,4), razem 229 z 377; ok. 30 tys. znaków źródła (sesja krótka ze względu na rozmiar kontekstu).
 Uwagi: 80290 źródło „Gen. xxii. 1, 2” (podano jako „Rdz 22,1-2”); 80290 zawiera w nawiasach „(Psalmista)”, „(Filipa)” – zachowano; 80286 cytat „Through the devil's envy…” oddany dosłownie; 80301 „thigh/loins” bez zmian znaczenia.
+
+## 2026-12-27, sesja 8: Jan Chryzostom, Księga Rodzaju (ukończona, 377/377) i Augustyn, Księga Rodzaju (augustyn-rdz)
+Tryb z podagentami (add_repo niedostępne, repo już sklonowane). Chryzostom: dodano 148 komentarzy (ok. 152 tys. znaków) – jednostka gotowa. Augustyn: przygotowano źródło (680 komentarzy, ok. 995 tys. znaków), przetłumaczono 102 (ok. 162 tys. znaków).
+Uwagi Chryzostom: 80309 zabłąkany znacznik „3”; 80395 doklejony tytuł; 80411 urwane zdanie o Madianitach; 80404, 80421 niejasne zdania; 80478 (Hom. Mt 83) nie pasuje do Rdz 41,32; 80551 „Jacob says” zamiast Józefa (dosłownie); 80502/80504/80505/80513 sklejone zdania; 80472/80473/80481 drobne artefakty; 80389, 80349 starszy przekład angielski („thou”).
+Uwagi Augustyn: 15067 niejasne zdanie o formie; 15050, 15052, 15098 zniekształcone zdania; 15097 brak zamykającego cudzysłowu; 15148 urwany (kończy się „…”); 15102, 15108 niejasne; kolejność 15057 przed 15056 zachowana jak w źródle.
