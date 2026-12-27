@@ -9,10 +9,10 @@
     1
    ],
    "razem": 377,
-   "przetlumaczone": 120,
+   "przetlumaczone": 134,
    "stan": "w toku",
    "znaki_szac": 560000,
-   "znaki_zrobione": 279654
+   "znaki_zrobione": 293761
   },
   {
    "id": "augustyn-rdz",
@@ -178,5 +178,5 @@
  ],
  "znaki_na_sesje": 80000,
  "sesje_wykonane": 3,
- "sesje_pozostalo_szac": 87
+ "sesje_pozostalo_szac": 86
 }
