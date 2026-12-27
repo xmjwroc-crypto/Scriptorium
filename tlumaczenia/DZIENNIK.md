@@ -13,3 +13,7 @@ Dodano 13 komentarzy (Rdz 3,16-24), ok. 34 tys. znaków; razem 97 z 377. Sesja z
 ## 2026-12-27, sesja 4: Jan Chryzostom, Księga Rodzaju (chryzostom-rdz)
 Dodano 50 komentarzy (Rdz 3,24 – 10,10), razem 147 z 377; ok. 95 tys. znaków źródła. Repo było już sklonowane (add_repo niedostępne w tej sesji, pominięto).
 Uwagi: 80534 ma uszkodzony fragment („Aftthis case is fulfilled…'-~”) – przetłumaczono dosłownie; 80547 w źródle „Gen. vi. 9” (powinno być iv, 9) – numer zachowano; 80563=80533, 80530=80522, 80536 jest częścią 80538 (tłumaczone spójnie); 80564 i 80194/80195 poza kolejnością ref – wykonano w kolejności źródła.
+
+## 2026-12-27, sesja 5: Jan Chryzostom, Księga Rodzaju (chryzostom-rdz)
+Dodano 36 komentarzy (Rdz 11,2 – 15,1), razem 183 z 377; ok. 45 tys. znaków źródła (sesja krótsza ze względu na rozmiar kontekstu). Repo było już sklonowane (add_repo niedostępne, pominięto).
+Uwagi: 80217=80207 (identyczny tekst, to samo tłumaczenie); 80199 to krótki fragment (Rdz 11,31); 80223 i 80226 – źródło z cudzysłowami pojedynczymi (oddano jako ‚…’); 80206 źródło ma sklejone zdania („virtue.Do you see”); 80223 w źródle „did not clearly to the Levites” (brak czasownika) – tłumaczone dosłownie.
