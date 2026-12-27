@@ -21,3 +21,7 @@ Uwagi: 80217=80207 (identyczny tekst, to samo tłumaczenie); 80199 to krótki fr
 ## 2026-12-27, sesja 6: Jan Chryzostom, Księga Rodzaju (chryzostom-rdz)
 Dodano 32 komentarze (Rdz 15,2 – 21,11), razem 215 z 377; ok. 45 tys. znaków źródła (sesja krótsza ze względu na rozmiar kontekstu). Repo było już sklonowane (add_repo niedostępne, pominięto).
 Uwagi: 80246 źródło „ch. vii. 5” i „Gen. xviii. 3” (numeracja jak w źródle, tłumaczone jako „rozdz. 7,5”, „Rdz 18,3”); 80241 zawiera niejasne „(to Him)” – przetłumaczono dosłownie; 80248/80249 źródło bez cudzysłowów pojedynczych – zachowano podwójne; 80282 „parity of esteem” oddano dosłownie.
+
+## 2026-12-27, sesja 7: Jan Chryzostom, Księga Rodzaju (chryzostom-rdz)
+Dodano 14 komentarzy (Rdz 21,12 – 24,4), razem 229 z 377; ok. 30 tys. znaków źródła (sesja krótka ze względu na rozmiar kontekstu).
+Uwagi: 80290 źródło „Gen. xxii. 1, 2” (podano jako „Rdz 22,1-2”); 80290 zawiera w nawiasach „(Psalmista)”, „(Filipa)” – zachowano; 80286 cytat „Through the devil's envy…” oddany dosłownie; 80301 „thigh/loins” bez zmian znaczenia.
