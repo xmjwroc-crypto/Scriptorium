@@ -17,3 +17,7 @@ Uwagi: 80534 ma uszkodzony fragment („Aftthis case is fulfilled…'-~”) – 
 ## 2026-12-27, sesja 5: Jan Chryzostom, Księga Rodzaju (chryzostom-rdz)
 Dodano 36 komentarzy (Rdz 11,2 – 15,1), razem 183 z 377; ok. 45 tys. znaków źródła (sesja krótsza ze względu na rozmiar kontekstu). Repo było już sklonowane (add_repo niedostępne, pominięto).
 Uwagi: 80217=80207 (identyczny tekst, to samo tłumaczenie); 80199 to krótki fragment (Rdz 11,31); 80223 i 80226 – źródło z cudzysłowami pojedynczymi (oddano jako ‚…’); 80206 źródło ma sklejone zdania („virtue.Do you see”); 80223 w źródle „did not clearly to the Levites” (brak czasownika) – tłumaczone dosłownie.
+
+## 2026-12-27, sesja 6: Jan Chryzostom, Księga Rodzaju (chryzostom-rdz)
+Dodano 32 komentarze (Rdz 15,2 – 21,11), razem 215 z 377; ok. 45 tys. znaków źródła (sesja krótsza ze względu na rozmiar kontekstu). Repo było już sklonowane (add_repo niedostępne, pominięto).
+Uwagi: 80246 źródło „ch. vii. 5” i „Gen. xviii. 3” (numeracja jak w źródle, tłumaczone jako „rozdz. 7,5”, „Rdz 18,3”); 80241 zawiera niejasne „(to Him)” – przetłumaczono dosłownie; 80248/80249 źródło bez cudzysłowów pojedynczych – zachowano podwójne; 80282 „parity of esteem” oddano dosłownie.
