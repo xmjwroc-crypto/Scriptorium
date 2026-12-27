@@ -21,11 +21,11 @@
    "ksiegi": [
     1
    ],
-   "razem": 0,
-   "przetlumaczone": 0,
-   "stan": "oczekuje",
+   "razem": 680,
+   "przetlumaczone": 102,
+   "stan": "w toku",
    "znaki_szac": 1000000,
-   "znaki_zrobione": 0
+   "znaki_zrobione": 162390
   },
   {
    "id": "hieronim-rdz",
@@ -178,5 +178,5 @@
  ],
  "znaki_na_sesje": 150000,
  "sesje_wykonane": 7,
- "sesje_pozostalo_szac": 45
+ "sesje_pozostalo_szac": 43
 }
