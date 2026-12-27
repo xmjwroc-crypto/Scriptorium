@@ -12,7 +12,7 @@ Oryginał w programie zostaje bez zmian. Nigdy nie mieszamy: jednostka jest dost
 4. Cytaty biblijne w tekście tłumacz sam, zgodnie z tym, jak cytuje autor (to tłumaczenie autora, nie wersja Biblii Tysiąclecia). Nie kopiuj tekstu Biblii Tysiąclecia ani innych chronionych przekładów.
 5. Imiona i tytuły dzieł w ustalonych polskich formach z glosariusza. Nowe, powtarzalne terminy dopisuj do glosariusza (z krótkim uzasadnieniem), żeby następne sesje tłumaczyły je tak samo.
 6. Fragmenty po łacinie lub grecku w tekście angielskim zostaw w oryginale i w razie potrzeby dodaj polskie znaczenie w nawiasie tylko, jeśli tekst angielski też je podaje. Nic nie wymyślaj.
-7. Jeśli tekst źródłowy jest ewidentnie uszkodzony lub niejasny, tłumacz dosłownie to, co jest, i zapisz numer komentarza oraz uwagę w `DZIENNIK.md` (nie w tłumaczeniu).
+7. Jeśli tekst źródłowy jest ewidentnie uszkodzony lub niejasny, tłumacz dosłownie to, co jest, i zapisz każdy taki przypadek w osobnym pliku `BLEDY_ZRODLA.md` (nie w tłumaczeniu i nie tylko w dzienniku): jednostka, id komentarza, ref, rodzaj błędu (artefakt OCR / urwane zdanie / sklejone zdania / zły werset / inny) i krótki opis z cytatem kilku słów. Użytkownik przejrzy ten plik później. Podagentom przekaż tę zasadę: mają zwrócić listę takich przypadków, a sesja główna dopisuje je do pliku.
 
 ## Pliki
 - `STATUS.json`: kolejka jednostek i postęp (aktualizuje `tools/tlum_sprawdz.py`).
