@@ -37,6 +37,19 @@ Oryginał w programie zostaje bez zmian. Nigdy nie mieszamy: jednostka jest dost
 8. Gdy WSZYSTKIE jednostki w `STATUS.json` mają stan „gotowa”: wyślij wiadomość „Praca nad tłumaczeniem komentarzy jest zakończona”, usuń zadanie cykliczne
    (list_triggers, potem delete_trigger zadania „Tłumaczenie komentarzy”) i nic więcej nie uruchamiaj.
 
+
+## WAŻNE: tryb pracy z podagentami (obowiązuje od sesji 8)
+Dotychczasowe sesje tłumaczyły samodzielnie i kończyły się po 30–45 tys. znaków (kontekst zapełniał się źródłem i tłumaczeniem). Dlatego:
+1. W sesji NIE tłumacz samodzielnie. Wybierz kolejne nieprzetłumaczone komentarze (w kolejności ze źródła), podziel je na 5–6 paczek po ok. 30–35 tys. znaków źródła
+   (nie dziel komentarza na pół) i zapisz każdą paczkę jako osobny plik wejściowy `/tmp/wej_K.jsonl` (z `zrodlo.jsonl`).
+2. Uruchom równolegle podagentów (narzędzie Agent, jedna wiadomość z kilkoma wywołaniami, typ general-purpose). Każdy podagent dostaje: ścieżkę do `/tmp/wej_K.jsonl`,
+   ścieżkę wyjściową `/tmp/wyj_K.jsonl`, treść sekcji „Zasady tłumaczenia” i `GLOSARIUSZ.md` (ma je przeczytać z repozytorium) i ma przetłumaczyć WSZYSTKIE komentarze z pliku
+   wejściowego do pliku wyjściowego w formacie `{"id":..., "pl":"..."}` (jedna linia na komentarz, nic nie pomijać, nie streszczać), po czym odpowiedzieć jednym zdaniem. Sam nie pushuje.
+3. Gdy podagenci skończą: złącz pliki wyjściowe w kolejności paczek, dopisz do `pl.jsonl`, uruchom `tools/tlum_sprawdz.py` (kod 0 wymagany; błędne komentarze popraw lub oddaj ponownie podagentowi), commit i push.
+4. Powtarzaj pętlę (kolejne 5–6 podagentów), dopóki starcza kontekstu sesji (sam kontekst głównej sesji rośnie bardzo wolno, bo tłumaczenia go nie zapełniają).
+   Cel: co najmniej 150 tys. znaków źródła na sesję.
+5. Jeśli narzędzie Agent jest niedostępne, tłumacz samodzielnie jak dotąd i odnotuj to w dzienniku.
+
 ## Czego nie robić
 - Nie zmieniaj plików poza `tlumaczenia/` i `tools/tlum_*.py`, nie pushuj na `main`, nie modyfikuj bazy i wydań.
 - Nie pytaj użytkownika o decyzje (jest nieobecny). W razie wątpliwości wybierz rozsądnie, odnotuj w `DZIENNIK.md` i jedź dalej.
