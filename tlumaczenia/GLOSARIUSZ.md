@@ -32,3 +32,6 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 
 ## Dopisane w sesji 10 (Augustyn, Rdz)
 - city of God / earthly city -> miasto Boże / miasto ziemskie (niebieskie)
+
+## Dopisane w sesji 11 (Augustyn, Rdz)
+- Leah -> Lia; Rachel -> Rachela (imiona patriarchalne w formie ustalonej)

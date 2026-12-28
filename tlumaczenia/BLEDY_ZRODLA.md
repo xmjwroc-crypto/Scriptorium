@@ -91,3 +91,30 @@ Format: `id | ref | rodzaj | opis`.
 - 14978 | artefakt OCR | „test” zamiast „lest”
 - 14997, 15002 | artefakt OCR | „oat of” zamiast „out”
 - 15013 | urwane zdanie / artefakt OCR | „resurrection on the third day. which we call…”; „use again” zamiast „rise again”
+- 15037 | urwane zdanie | kończy się bez kropki „…eternal fire”
+- 15034, 15035, 15039 | inny (duplikat/zły werset) | 15034 akapit 1 = akapit 3 z 15030; 15035 = 15033 (List 95); 15039 = 15029
+- 15266 | sklejone zdania | „sacrament.Isaac”
+- 15269 | sklejone zdania | „guile”?First of all”, wielokropki
+- 15270, 15267 | urwane zdanie | „figurative sense.… Every”; „two peoples.… But”
+- 15272 | inny | niezbalansowane cudzysłowy
+- 15273 | zły werset | podsumowanie zarzutów Fausta, nie Rdz 27,40
+- 15259, 15258 | zły werset (duplikat) | ten sam tekst (Miasto Boże XVI,36) pod 26,5 i 26,24
+- 15274 | inny | niejasne „Take notice what it is whereby Christ is preached”
+- 15188 | artefakt OCR | „test” zamiast „lest”; niezręczne zdanie „in the authority she had…”
+- 15194 | inny | niedomknięty cudzysłów „The world is perishing…”
+- 15186, 15189 | inny (duplikat) | 15186 = dwa ostatnie akapity 15189
+- 15045 | inny | urwany początek („a third type in Lot…”)
+- 15206 | artefakt OCR | „in a. bush”
+- 15220 | urwane zdanie | „Together with me, long after the world to come…” (jak 14980)
+- 15215, 15217 | inny | błąd gramatyczny „opponent says”; niejasne wtrącenie „Does the seduced multitude favour me?”
+- 15198 | inny | podpis „Tractates on John 12” prawdopodobnie błędny
+- 15192, 15225, 15228 | inny (duplikat) | powtórzenia Miasta Bożego XVI,32
+- 15201, 15213 | inny | wielokropki / ucięcie („hast polluted His Testament.…”)
+- 15221 | zły werset | Miasto Boże XIX,22 przypisane luźno do Rdz 22,18
+- 15280 | urwane zdanie | wielokropki w cytacie Ps 120
+- 15286 | artefakt OCR | zbędny cudzysłów; „Thou shall”
+- 15290 | artefakt OCR | „bodliy”
+- 15282, 15283, 15288 | zły werset (możliwy) | luźny związek z Rdz 28,14 / 28,18 / 29,23-30,9
+- 15234, 15247 | sklejone zdania | „come?Marriage”; „quiet.One”
+- 15231, 15241, 15239 | inny | cudzysłowy / interpunkcja
+- 15245 | inny | niejasna składnia („He makes to differ who—…”), „calleb”

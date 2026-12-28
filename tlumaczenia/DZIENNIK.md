@@ -38,3 +38,7 @@ Uwagi: błędy źródła dopisane do BLEDY_ZRODLA.md; ujednolicono „Noe”; du
 ## 2026-12-27, sesja 10: Augustyn, Księga Rodzaju (augustyn-rdz)
 Tryb z podagentami (6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 137 komentarzy (ok. 187 tys. znaków), razem 356 z 680.
 Uwagi: błędy źródła dopisane do BLEDY_ZRODLA.md; duplikaty 15524=początek 15519, 15543=15527, 15535 zawiera część 15532.
+
+## 2026-12-28, sesja 11: Augustyn, Księga Rodzaju (augustyn-rdz)
+Tryb z podagentami (2 rundy po 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 267 komentarzy (ok. 380 tys. znaków), razem 623 z 680.
+Uwagi: błędy źródła dopisane do BLEDY_ZRODLA.md; dopisano Lia/Rachela do glosariusza; liczne duplikaty (15186⊂15189, 15258=15259, 15035=15033, 15039=15029).
