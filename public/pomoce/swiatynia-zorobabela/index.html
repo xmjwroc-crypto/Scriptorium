@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Świątynia Zorobabela w 3D</title>
+<link rel="stylesheet" href="zorobabel.css">
+</head>
+<body>
+<header class="top">
+  <h1>Świątynia Zorobabela</h1>
+  <p>Druga Świątynia przed Herodem, ok. 516 r. p.n.e. – I w. p.n.e. · przeciągnij, by obracać, kółkiem lub dwoma palcami przybliżaj</p>
+</header>
+<main class="app">
+  <div id="view"><div id="load">Wczytywanie modelu…</div><div id="pins"></div></div>
+  <aside>
+    <section id="info" aria-live="polite">
+      <h2>Wybierz miejsce</h2>
+      <p>Kliknij numer na modelu, element budowli albo pozycję z listy. „Przekrój” zdejmuje dach i południową ścianę, odsłaniając skromne wnętrze.</p>
+    </section>
+    <div class="ctl">
+      <button id="cut" type="button" aria-pressed="false">Przekrój</button>
+      <button id="tags" type="button" aria-pressed="true">Numery</button>
+      <button id="spin" type="button" aria-pressed="false">Obracaj</button>
+      <button id="home" type="button">Widok ogólny</button>
+      <label class="time">Pora dnia <input id="tod" type="range" min="0" max="1" step="0.01" value="0.3"> <output id="todv"></output></label>
+    </div>
+    <ol id="list"></ol>
+    <p class="note">Rekonstrukcja bardzo przybliżona: Biblia nie opisuje budowli Zorobabela (Ezr 3–6; Ag 1–2; Za 1–8). Podaje tylko dekret Cyrusa (60 × 60 łokci, Ezr 6,3–4) i kilka wzmianek, więc układ i wymiary przyjęto jak w Pierwszej Świątyni (1 Krl 6–7), pomijając jej złoto, kolumny, morze z brązu i Arkę. Elementy przypuszczalne są oznaczone w opisach. Nie zachowały się żadne ruiny tej budowli.</p>
+  </aside>
+</main>
+
+<script src="../swiatynia/three.min.js"></script>
+<script src="../swiatynia/OrbitControls.js"></script>
+<script src="zorobabel.js"></script>
+</body>
+</html>
