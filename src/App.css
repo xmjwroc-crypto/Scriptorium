@@ -942,3 +942,13 @@ span.hl-y, span.hl-g, span.hl-b, span.hl-p { border-radius: 4px; box-decoration-
 .comm-maszyn { font-size: .75em; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 2px; }
 .comm-dwa p { max-width: none; }
 .commpl-toggle { font-size: .85em; margin-right: 6px; cursor: pointer; }
+
+/* fiszki */
+.fiszki { padding: 14px 18px; max-width: 720px; }
+.fiszki-pasek { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 8px; }
+.fiszki-pasek input[type=number] { width: 56px; }
+.fiszki-karta { margin: 14px 0; padding: 22px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface2); text-align: center; cursor: pointer; min-height: 200px; }
+.fiszki-lekcja { font-size: .8em; color: var(--muted); }
+.fiszki-przod { font-size: 2.4em; margin: 18px 0; }
+.fiszki-tyl { font-size: 1.15em; display: grid; gap: 6px; }
+.fiszki-przyciski { display: flex; gap: 12px; justify-content: center; margin-top: 12px; }

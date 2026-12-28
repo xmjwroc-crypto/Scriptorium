@@ -4,6 +4,7 @@ import Kurs from "./Kurs";
 import { KalendarzBiblijny, SwietaZydowskie } from "./KalendarzZydowski";
 import { OsCzasu } from "./OsCzasu";
 import { KalendarzKolowy } from "./KalendarzKolowy";
+import { Fiszki } from "./Fiszki";
 
 type Group = "Mapy" | "Modele 3D" | "Tabele" | "Kursy";
 type Item = { id: string; group: Group; title: string; sub: string; src: string };
@@ -26,6 +27,7 @@ const ITEMS: Item[] = [
   { id: "kurs-heb", group: "Kursy", title: "Hebrajski biblijny", sub: "Kurs na podstawie A. B. Davidsona, An Introductory Hebrew Grammar (tłumaczenie, ćwiczenia, quizy)", src: "" },
   { id: "kurs-gr", group: "Kursy", title: "Grecki Nowego Testamentu", sub: "Kurs na podstawie J. G. Machena, New Testament Greek for Beginners (tłumaczenie, ćwiczenia, quizy)", src: "" },
   { id: "kurs-ar", group: "Kursy", title: "Aramejski biblijny", sub: "Kurs na podstawie K. Martiego, Kurzgefasste Grammatik der biblisch-aram\u00e4ischen Sprache (t\u0142umaczenie, \u0107wiczenia, quizy)", src: "" },
+  { id: "fiszki", group: "Kursy", title: "Fiszki: słownictwo hebrajskie i greckie", sub: "Nauka słówek z powtórkami (system Leitnera): hebrajski wg Lambdina, grecki NT wg Piwowara; z aplikacji Biblos", src: "" },
   { id: "miary", group: "Tabele", title: "Miary, wagi i monety", sub: "Tabele z odpowiednikami współczesnymi i przelicznik (np. „2 talenty”)", src: "" },
   { id: "kalendarz", group: "Tabele", title: "Kalendarz biblijny", sub: "Miesiące żydowskie (religijny i cywilny rok) z odpowiednikami w kalendarzu współczesnym", src: "" },
   { id: "os", group: "Tabele", title: "Oś czasu", sub: "Interaktywna oś epok biblijnych z wydarzeniami; przełącznik chronologii Wyjścia (wczesna / późna)", src: "" },
@@ -167,7 +169,7 @@ export default function Pomoce({ onClose, grupy = ["Mapy", "Modele 3D", "Tabele"
             {item && isKurs ? (
               <Kurs key={item.id} id={item.id === "kurs-gr" ? "grecki" : item.id === "kurs-ar" ? "aramejski" : "hebrajski"} />
             ) : item && isTable ? (
-              <div className="pomoce-scroll">{item.id === "kalendarz" ? <KalendarzBiblijny /> : item.id === "swieta" ? <SwietaZydowskie /> : item.id === "os" ? <OsCzasu /> : item.id === "kolo" ? <KalendarzKolowy /> : <Miary />}</div>
+              <div className="pomoce-scroll">{item.id === "kalendarz" ? <KalendarzBiblijny /> : item.id === "swieta" ? <SwietaZydowskie /> : item.id === "os" ? <OsCzasu /> : item.id === "kolo" ? <KalendarzKolowy /> : item.id === "fiszki" ? <Fiszki /> : <Miary />}</div>
             ) : item && isModel ? (
               <iframe key={item.id} className="pomoce-frame" src={item.src} title={item.title} onLoad={onFrameLoad} />
             ) : item ? (
