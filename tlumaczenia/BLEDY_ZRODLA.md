@@ -282,3 +282,35 @@ Format: `id | ref | rodzaj | opis`.
 - ambrozy-rdz: 1810 | Rdz 16,2 | inny (niejasne) | "so as to believe the later" - niejasne sformułowanie
 - ambrozy-rdz: 1824 | Rdz 17,15 | urwane zdanie / artefakt OCR | Wyjaśnienie imienia Sara zawiera luki oznaczone kropkami: "my power or my sovereignty . . . . beginning or of a king . . . ." (brak części tekstu).
 - ambrozy-rdz: 1842 | Rdz 18,2-32 | urwane zdanie / sklejone zdania | Zdanie "...set out its banquet for those who desire it," kończy się przecinkiem i pustym wierszem, po czym następuje "then, besides, that it know nothing but..." (składnia bez głównego członu; brak ciągłości).
+
+### Sesja 18, runda 2 (ambrozy-rdz)
+- ambrozy-rdz: 1836 | Rdz 18,11 | zły werset | komentarz o Józefie i „Dothaim” (Rdz 37) oraz o Sarze; przypisany do Rdz 18,11, a obejmuje też Rdz 37,17
+- ambrozy-rdz: 1840 | Rdz 18,17-18 | sklejone zdania | zdanie przerwane pustym wierszem: „...inheritance of posterity,” / „while the offence of sins is set forth.” (urwanie/niepotrzebny podział akapitu; zdanie ostatnie dotyczy Sodomy, brak spójności)
+- ambrozy-rdz: 1863 | Rdz 19,17 | inny | tekst identyczny z 1867 (Rdz 19,26): „Let him who cannot fly like an eagle flutter like a sparrow...” (duplikat pod dwoma wersetami)
+- ambrozy-rdz: 1864 | Rdz 19,17 | inny | tekst identyczny z 1868 (Rdz 19,26): „If then any man hath begun to be an inhabitant of that heavenly city...” (duplikat)
+- ambrozy-rdz: 1947 | Rdz 21,1-2 | inny | tekst identyczny z 1953 (Rdz 21,6): „In treating of his father we have already set out sufficiently...” (duplikat)
+- ambrozy-rdz: 1861 | Rdz 19,12-16 | sklejone zdania | „since they, deprived of the company of husbands, sought intercourse with their drunken father” – zdanie wtrącone z Rdz 19,30-36, składnia niejasna
+- ambrozy-rdz: 1963 | Rdz 22,13 | inny (zdublowany tekst) | komentarz identyczny słowo w słowo z 1975 (Rdz 22,7-8): "Again, in art there are principally required, a cause, a subject, and an end..."
+- ambrozy-rdz: 1951 | Rdz 21,12 | inny (możliwy błąd tekstu) | "inheritance of virtues rather than that of mercy" - "mercy" wygląda na zniekształcone słowo (por. kontekst dziedziczenia)
+- ambrozy-rdz: 1973 | Rdz 22,6 | inny (niejasne zdanie) | "the victim of devotion that is first to be the bearer of a devout ministry"; także "Thus, alone, he says: and I am not alone"
+- ambrozy-rdz: 1978 | Rdz 23,2-19 | sklejone zdania | "And Abraham rose up he says from the dead" - wtrącenie "he says" bez cudzysłowu/rozdzielenia
+- ambrozy-rdz: 1984 | Rdz 24,2 | sklejone zdania | "To Abraham were spoken says the Apostle the promises" - wtrącenie bez znaków interpunkcyjnych
+- ambrozy-rdz: 1987 | Rdz 24,3-4 | sklejone zdania | "Who is one's neighbour? He who showed he says mercy" i "from God he says a wife is prepared" - wtrącenia bez interpunkcji
+- ambrozy-rdz: 1989 | Rdz 24,5-8 | sklejone zdania | "Take heed to yourself he says that you do not take my son back there" - wtrącenie bez interpunkcji
+- ambrozy-rdz: 1992 | Rdz 24,60 | zły werset | tekst identyczny z komentarzem 1985 (Rdz 24,22: „Such was Isaac when he was awaiting Rebecca's coming...”), nie dotyczy Rdz 24,60 (błogosławieństwo Rebeki)
+- ambrozy-rdz: 1996 | Rdz 24,63 | sklejone zdania | ostatni akapit „Such was Isaac when he was awaiting Rebecca's coming, preparing himself for a spiritual union.” to urwany początek kolejnego fragmentu (por. 1985), doklejony na końcu
+- ambrozy-rdz: 1997 | Rdz 24,63 | inny | zdanie niespójne składniowo: „this conversing with you with the words of an old man ... I prefer, I say, to uttering in a more vehement style things no longer adapted...”; tekst grecki „αδολεσχῆσαι” w źródle bez „ῆ” normalizacji, możliwe zniekształcenie przekładu
+- ambrozy-rdz: 2011 | Rdz 27,20 | inny | tekst identyczny z 2016 (List 8, 11-12); poprawny ref także 27,3-4 / 27,20 — duplikat; początek „These words too of Isaac you have in Genesis” bez kontekstu poprzedzającego
+- ambrozy-rdz: 2016 | Rdz 27,3-4 | inny | urywek zaczyna się od „These words too of Isaac...” (bez wcześniejszego kontekstu); cytowane słowa „How is it that thou hast found it so quickly” to Rdz 27,20, nie 27,3-4 (duplikat 2011)
+- ambrozy-rdz: 2007 | Rdz 26,15-33 | inny | w tekście „or even Jacob, as we find in the Gospel” (ewentualny błąd w oryginale lub przekładzie; Jakub i studnia w Ewangelii wg Jana 4)
+- ambrozy-rdz: 2028 | Rdz 27,43-28,2 | inny / sklejone zdania | „Whoever has looked he says on a woman to lust after her” (urwany cytat Mt 5,28, brak ciągłości składni)
+- ambrozy-rdz: 2028 | Rdz 27,43-28,2 | inny | „Batuel ... in hymns or oracles ... as has been written before us” (niejasne zdanie, prawdopodobnie zniekształcone)
+- ambrozy-rdz: 2029 | Rdz 27,43-28,2 | inny | „But Laban had worse sons, that is, a name more tolerable than his works” (niejasne zdanie)
+- ambrozy-rdz: 2020 | Rdz 27,39-40 | inny | „Good food too is faith... pleasant food is faith” (powtórzenie „faith”, możliwa zniekształcona lekcja)
+- ambrozy-rdz: 2020 | Rdz 27,39-40 | inny | „Isaac signifies good” (urwana myśl; brak „laughter” w oryginale)
+- ambrozy-rdz: 2033 | Rdz 28,12-13 | zły werset | tekst o śnie Jakuba odnosi się do Rdz 28,12-15, ref zawęża do 12-13 (drobna)
+- ambrozy-rdz: 2083 | Rdz 30,14-17 | urwane zdanie | komentarz kończy się na „and so the Church says:” bez przytoczonej wypowiedzi
+- ambrozy-rdz: 2101 | Rdz 32,25 | inny (duplikat/ucięcie) | tekst identyczny z początkiem komentarza 2092 („Instructed, then, by these disciplines of patience...”), urwany po „sacred mystery”
+- ambrozy-rdz: 2092 | Rdz 31,33-35 | zły werset | tekst Ucieczki od świata 4 dotyczy w większości Rdz 30-32 (trzoda, zdrętwienie biodra), a nie Rdz 31,33-35; wspólny tekst z 2101
+- ambrozy-rdz: 2102 | Rdz 32,25 | zły werset | „the ladder from earth to heaven” odnosi się do Rdz 28,12; przy Rdz 32,25 tylko wzmianka o biodrze
+- ambrozy-rdz: 2093 | Rdz 31,34-35 | inny (brak kontekstu) | „because she sat while her father stood” - brak wyjaśnienia, o kim mowa („she”)
