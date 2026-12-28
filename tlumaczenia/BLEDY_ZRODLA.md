@@ -227,3 +227,16 @@ Format: `id | ref | rodzaj | opis`.
 1916, Rdz 1,26, inny (niejasne): "Both, therefore, do not have one person, but one substance." - prawdopodobnie błąd przekładu angielskiego.
 1913 | Rdz 1,26-27 | inny (nawiasy/cudzysłowy) | w pierwszym akapicie zamykający cudzysłów „hearts!’” bez odpowiadającego otwarcia (cytat/zdanie z „Is it true that the flesh...” bez początku)
 1927, Rdz 1,27, literówka/urwane słowo: "you not see how much they need" (brak "do" - "you do not see"); przetłumaczono zgodnie ze sensem.
+1928, Rdz 1,27, inny (literówki/składnia): "a image of a mind"; "why are not the eyes not set"; "hath exalteth me"; "easily find then and as readily feel".
+2041, Rdz 2,10-14, inny: "The third age lies in the period of the Law of Moses and in the time of the other Apostles" - wypaczone.
+2043, Rdz 2,11-12, zły werset/przypisanie: "Daniel says of the wise: If you sleep among the midst of the lots" - to Ps 68, nie Daniel.
+2047, Rdz 2,14, urwane zdanie: "it is not known from the places from which it flows, that is to say, it is not known in part"; ponadto sklejone zdania: "The opposition has been well established between wisdom and malice, fortitude and irascibility".
+2049, inny: "Asylas" zamiast Aquila.
+2051, inny: nawias "[is quite unworthy]" - wstawka tłumacza, zachowana.
+2052/2053, inny: ten sam fragment (Rdz 2,16-17) w dwóch przekładach angielskich (duplikat treściowy).
+2054, Rdz 2,17-3,7, urwane zdanie: "that [she] had not yet [come into being who] first transgressed" - tłumaczone dosłownie z nawiasami.
+2055, inny: "where God has planted a tree of life He has also planted a tree of life in the midst of Paradise" - zepsuta logika; "Apelles in his thirty-eighth volume" - nazwa zniekształcona.
+2056, urwane zdanie: "...makes for perfection . . . A little child is not, like a grown-up..."; literówka "that that obedience".
+2161, inny (niejasne): "whose breast is between its legs"; 2167: "Esau, who had before he sold birthright..." niejasne zdanie; 2171: niejasny podmiot "He himself did not have such serious faults".
+2186, 2193, inny (niejasne): "Cupidity had been at first responsible..."; "tree of wisdom born of a virgin".
+2192, Rdz 3,7, urwane zdanie: "Well, just as by way of an inner and deeper knowledge they were able to realize, not that they were without garments..." - brak członu głównego.
