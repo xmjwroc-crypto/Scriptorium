@@ -258,3 +258,27 @@ Format: `id | ref | rodzaj | opis`.
 2362, sklejone zdania: "(For those who (Matt. 22:30) do not take wives…".
 2364, 2367, 2373, 2377, 2378, urwane/niejasne zdania (wielokropki, brak orzeczenia).
 2368, inny: powtórzenie pierwszego zdania 2367. 2379, zły werset: powtarza 2366 (Rdz 6,3), przypisany do Rdz 8,7-11.
+
+### Sesja 18 (ambrozy-rdz)
+- ambrozy-rdz: 2385 | Rdz 9,27 | inny (dziwne/zniekształcone słowo) | „going backward, one may say, to Bologna” - nietypowe „Bologna” w kontekście okrycia nagości ojca; prawdopodobnie zniekształcenie źródła
+- ambrozy-rdz: 1736 | Rdz 12,1 | urwane zdanie (opuszczenie) | „how he should rule and govern himself . . . . Abraham is brought in” - wielokropek oznacza lukę w tekście
+- ambrozy-rdz: 1745 | Rdz 12,2 | urwane zdanie (opuszczenie) | „so that . . . . . we die to sin, we are reborn to God” - luka w tekście, zdanie niedokończone/niespójne
+- ambrozy-rdz: 1751 | Rdz 12,7 | artefakt OCR / luka | „as also the s . . . . . ticarum houses” - urwane słowo i luka
+- ambrozy-rdz: 1752 | Rdz 12,8 | artefakt OCR / zły wyraz | „Bethlehem is by the sea, † aggeę (Aggai) on the east” - zniekształcona transliteracja ze znakiem †; także „Bethlehem” zamiast „Bethel” w kontekście Rdz 12,8
+- ambrozy-rdz: 1735 | Rdz 12,1 | inny (zdanie niejasne) | „yet to look also at the outward traces ... is an advance in virtue” / „in order to teach ... those whose office this is” - składnia niejasna; tłumaczone dosłownie
+- ambrozy-rdz: 2386 | Rdz 9,5-6 | inny (zła etykieta dzieła) | work: „On Noah and the Ark, 26.94” - numer zamiast tytułu rozdziału; sama treść nie wydaje się uszkodzona
+- ambrozy-rdz: 1775 | Rdz 14,14-15 | inny (elipsa/ucięcie cytatu) | tekst zawiera „home-born servants . . . . as far as Hobah” – wielokropek w miejscu opuszczonego fragmentu cytatu.
+- ambrozy-rdz: 1784 | Rdz 14,18 | urwane zdanie (brak wcześniejszego kontekstu) | komentarz zaczyna się od „So, lest any one should say this, we will take great pains…” – „this” odnosi się do poprzedzającego, nieobecnego fragmentu.
+- ambrozy-rdz: 1782 | Rdz 14,18 | urwane zdanie (brak kontekstu) | początek „Let no man, therefore, when he beholds an order of human establishment…” – „therefore” nawiązuje do nieobecnego poprzednika.
+- ambrozy-rdz: 1759 | Rdz 13,13 | inny (niejasne zdanie) | „Very many are the more hidden the more wicked they are” – składnia niejasna (brak rzeczownika przy „very many”).
+- ambrozy-rdz: 1806 | Rdz 15,9 | inny (zniekształcony termin grecki) | „Hence many think that it is called ἀφορμήν, because ὁρμή means impulse” – związek nazwy z koza/zmysłami niejasny, prawdopodobnie zniekształcone lub wypadłe słowo (por. αἴξ/ἀίσσειν); także „the Sufficient One” w cytacie Ez (Szaddaj) tłumaczone dosłownie.
+- ambrozy-rdz: 1791 | Rdz 15,12-16 | sklejone zdania / urwane zdanie | „every kingdom divided will easily be destroyed — chastity dedicated to the Trinity would also be a victim, after that sacrifice: of the heifer, for labours...; the oracle testifies that the sons of Abraham would still be in the land of affliction” – brak łączności składniowej, kilka zdań zlanych w jedno, brak orzeczenia i końca zdania.
+- ambrozy-rdz: 1794 | Rdz 15,14 | inny (niejasne zdanie) | „For neither do we allow trees to be cut down and perish whose bearing has burst forth for us around their first fruits...” – składnia i sens fragmentu niejasne (prawdopodobnie zepsuty przekład).
+- ambrozy-rdz: 1793 | Rdz 15,13 | inny (niejasne zdanie) | „all things shall be yours which strangers claim for themselves” – sens niejasny, możliwy zaburzony tekst.
+- ambrozy-rdz: 1799 | Rdz 15,19-21 | urwane zdanie | "whose fathers . . . . and from which fathers Christ according to the flesh" - opuszczony fragment (kropki w źródle)
+- ambrozy-rdz: 1833 | Rdz 17,9-14 | inny (elipsa w cytacie) | "and say unto them: . . Whatsoever man there be" - pominięty fragment cytatu Kpł 17
+- ambrozy-rdz: 1833 | Rdz 17,9-14 | inny (zły werset / inny tekst) | komentarz z Listu 72 w starej wiktoriańskiej angielszczyźnie (thou/ye), nie z "On Abraham"; tekst o obrzezaniu pasuje do Rdz 17,9-14, ale jest to cytat o prozelitach z Kpł 17, nie Rdz
+- ambrozy-rdz: 1831 | Rdz 17,4-6 | inny (niejasne) | "the chosen father of sound" - dziwna etymologia ("ojciec dźwięku"), prawdopodobnie zniekształcenie
+- ambrozy-rdz: 1810 | Rdz 16,2 | inny (niejasne) | "so as to believe the later" - niejasne sformułowanie
+- ambrozy-rdz: 1824 | Rdz 17,15 | urwane zdanie / artefakt OCR | Wyjaśnienie imienia Sara zawiera luki oznaczone kropkami: "my power or my sovereignty . . . . beginning or of a king . . . ." (brak części tekstu).
+- ambrozy-rdz: 1842 | Rdz 18,2-32 | urwane zdanie / sklejone zdania | Zdanie "...set out its banquet for those who desire it," kończy się przecinkiem i pustym wierszem, po czym następuje "then, besides, that it know nothing but..." (składnia bez głównego członu; brak ciągłości).
