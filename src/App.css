@@ -983,3 +983,4 @@ span.hl-y, span.hl-g, span.hl-b, span.hl-p { border-radius: 4px; box-decoration-
 .stat-n { text-align: right; font-variant-numeric: tabular-nums; }
 .stat-por { display: flex; flex-wrap: wrap; gap: 8px; }
 .stat-por > div { border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px; display: flex; gap: 8px; }
+.ntpad { padding: 10px 22px 18px; }

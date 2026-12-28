@@ -85,7 +85,7 @@ export default function StatystykiOkno({ books, translations, startTr, zapytaj, 
     <div className="modal-back" onMouseDown={(e) => e.target === e.currentTarget && onClose()}>
       <div className="modal ntdlg" role="dialog" aria-modal="true" aria-label="Statystyka słownictwa">
         <div className="modal-head"><span>Statystyka słownictwa</span><button className="btn" onClick={onClose}>Zamknij</button></div>
-        <div className="ntbody">
+        <div className="ntbody ntpad">
           <div className="nttools">
             <select value={tryb} onChange={(e) => { setTryb(e.target.value as "slowo" | "strong"); setWyn(null); }} aria-label="Tryb">
               <option value="slowo">Słowo w przekładzie</option>

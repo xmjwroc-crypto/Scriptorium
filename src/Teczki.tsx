@@ -54,7 +54,7 @@ export default function TeczkiOkno({ books, biezace, tekst, onGo, onClose }: Pro
     <div className="modal-back" onMouseDown={(e) => e.target === e.currentTarget && onClose()}>
       <div className="modal ntdlg" role="dialog" aria-modal="true" aria-label="Teczki kazań">
         <div className="modal-head"><span>Teczki kazań i homilii</span><button className="btn" onClick={onClose}>Zamknij</button></div>
-        <div className="ntbody teczki">
+        <div className="ntbody ntpad teczki">
           <div className="nttools">
             <button className="btn on" onClick={nowa}>Nowa teczka</button>
             {lista.length > 0 && (

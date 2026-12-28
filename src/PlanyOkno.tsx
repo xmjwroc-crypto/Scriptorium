@@ -57,7 +57,7 @@ export default function PlanyOkno({ books, rozdzialy, onGo, onClose }: Props) {
           <span>Plany czytania</span>
           <button className="btn" onClick={onClose}>Zamknij</button>
         </div>
-        <div className="ntbody">
+        <div className="ntbody ntpad">
           <div className="nttools">
             <select value={planId} onChange={(e) => setPlanId(e.target.value)} aria-label="Plan">
               {wszystkie.map((x) => <option key={x.id} value={x.id}>{x.nazwa}</option>)}
