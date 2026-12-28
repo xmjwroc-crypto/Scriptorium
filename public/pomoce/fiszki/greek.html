@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Biblos – Grecki Nowy Testament</title>
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#f5e6d3">
+	<meta name="color-scheme" content="light only">
+
+<link rel="stylesheet" href="greek.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>GRECKI NOWY TESTAMENT</h1>
+    </header>
+
+    <div id="bookScreen" class="screen active">
+        <h2>Wybierz podręcznik</h2>
+        <div class="grid" id="bookGrid"></div>
+        </div>
+
+    <div id="modeScreen" class="screen">
+        <h2 id="bookTitle">Podręcznik: ...</h2>
+        <div class="grid">
+            <div class="card-btn" data-act="openMode('learn')">
+                <div class="icon">📚</div>
+                Nauka nowej lekcji
+            </div>
+            <div class="card-btn" data-act="openMode('review')">
+                <div class="icon">🔄</div>
+                Powtórka klasyczna
+            </div>
+            <div class="card-btn" id="quizBtn" data-act="openMode('quiz')">
+                <div class="icon">❓</div>
+                Quiz
+            </div>
+            <div class="card-btn" data-act="openMode('archive')">
+                <div class="icon">📦</div>
+                Archiwum
+            </div>
+            <div class="card-btn" data-act="openMode('stats')">
+                <div class="icon">📊</div>
+                Statystyki
+            </div>
+        </div>
+        <div class="review-info">
+            Słowa do powtórki dziś: <strong id="reviewCount">0</strong> ✨
+        </div>
+        <button class="btn-back" data-act="backToBooks()">Powrót</button>
+    </div>
+
+     <div id="lessonScreen" class="screen">
+        <h2>Nauka – <span id="currentBookName">...</span></h2>
+        <div style="margin: 20px 0;">
+            <div class="card-btn intro-btn" data-act="showScreen('introMenu')">
+                <div class="icon">📖</div>Wprowadzenie do alfabetu greckiego
+            </div>
+        </div>
+        <div class="grid" id="lessonGrid"></div>
+        <button class="btn-back" data-act="backToMode()">Powrót</button>
+    </div>
+
+   <div id="introMenuScreen" class="screen">
+    <h2>Wprowadzenie do alfabetu greckiego</h2>
+			<div class="grid">
+<div class="card-btn" data-act="showScreen('introText')">
+            <div class="icon">📜</div>Wprowadzenie tekstowe </div>
+			
+<div class="card-btn" data-act="startAlphabetLearning()">
+            <div class="icon">🔠</div>Nauka alfabetu </div>
+			
+<div class="card-btn" data-act="startcwiczenia()">
+			<div class="icon">✍️</div>Ćwiczenia </div>
+			</div>
+    <button class="btn-back" data-act="backToLessons()">Powrót do lekcji</button>
+</div>
+    <div id="introTextScreen" class="screen">
+        <h2>Wprowadzenie</h2>
+        <div class="intro-text">
+<section class="greek-lesson">
+
+<link rel="stylesheet" href="greek.css">
+
+<h1>Wprowadzenie do fonetyki języka greckiego (koiné)</h1>
+
+<p>
+Greka koiné jest językiem Nowego Testamentu oraz wielu tekstów wczesnochrześcijańskich.
+Jej zapis opiera się na alfabecie greckim, który – w przeciwieństwie do hebrajskiego –
+zawiera zarówno spółgłoski, jak i samogłoski. W tej lekcji poznasz alfabet,
+zasady czytania samogłosek, dyftongi oraz podstawowe znaki fonetyczne,
+takie jak przydech i akcent.
+</p>
+
+<h2>Alfabet grecki</h2>
+
+<p>
+Alfabet grecki składa się z <strong>24 liter</strong> i zapisywany jest
+<strong>od lewej do prawej</strong>. Każda litera ma ustaloną nazwę oraz wymowę,
+która w grece koiné różni się nieco od współczesnej greki.
+</p>
+
+<table>
+<thead>
+<tr>
+<th>Litera</th>
+<th>Nazwa</th>
+<th>Wymowa przybliżona</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Α α</td><td>alfa</td><td>a</td></tr>
+<tr><td>Β β</td><td>beta</td><td>b</td></tr>
+<tr><td>Γ γ</td><td>gamma</td><td>g / nosowe n</td></tr>
+<tr><td>Δ δ</td><td>delta</td><td>d</td></tr>
+<tr><td>Ε ε</td><td>epsilon</td><td>e (krótkie)</td></tr>
+<tr><td>Ζ ζ</td><td>zeta</td><td>z</td></tr>
+<tr><td>Η η</td><td>eta</td><td>e (długie)</td></tr>
+<tr><td>Θ θ</td><td>theta</td><td>th</td></tr>
+<tr><td>Ι ι</td><td>jota</td><td>i</td></tr>
+<tr><td>Κ κ</td><td>kappa</td><td>k</td></tr>
+<tr><td>Λ λ</td><td>lambda</td><td>l</td></tr>
+<tr><td>Μ μ</td><td>my</td><td>m</td></tr>
+<tr><td>Ν ν</td><td>ny</td><td>n</td></tr>
+<tr><td>Ξ ξ</td><td>ksi</td><td>ks</td></tr>
+<tr><td>Ο ο</td><td>omikron</td><td>o (krótkie)</td></tr>
+<tr><td>Π π</td><td>pi</td><td>p</td></tr>
+<tr><td>Ρ ρ</td><td>rho</td><td>r</td></tr>
+<tr><td>Σ σ/ς</td><td>sigma</td><td>s</td></tr>
+<tr><td>Τ τ</td><td>tau</td><td>t</td></tr>
+<tr><td>Υ υ</td><td>ypsilon</td><td>u / y</td></tr>
+<tr><td>Φ φ</td><td>phi</td><td>ph</td></tr>
+<tr><td>Χ χ</td><td>chi</td><td>ch</td></tr>
+<tr><td>Ψ ψ</td><td>psi</td><td>ps</td></tr>
+<tr><td>Ω ω</td><td>omega</td><td>o (długie)</td></tr>
+</tbody>
+</table>
+
+<h2>Gamma przed κ, χ, γ, ξ</h2>
+
+<p>
+Litera <strong>gamma (γ)</strong> zmienia swoją wymowę, gdy stoi przed
+<strong>κ, χ, γ lub ξ</strong>. W takiej pozycji czytana jest
+<strong>jak nosowe „n”</strong>.
+</p>
+
+<div class="example">
+ἄγγελος <em>angelos</em> – anioł<br>
+ἐκκλησία <em>ekklēsia</em> – zgromadzenie
+</div>
+
+<h2>Samogłoski: krótkie i długie</h2>
+
+<p>
+W grece koiné samogłoski dzielą się na <strong>krótkie</strong> i
+<strong>długie</strong>. Długość samogłoski ma znaczenie dla akcentu
+i rytmu wyrazu.
+</p>
+
+<table>
+<thead>
+<tr>
+<th>Samogłoski krótkie</th>
+<th>Samogłoski długie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ε (epsilon)<br>ο (omikron)</td>
+<td>η (eta)<br>ω (omega)</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Samogłoski <strong>α, ι, υ</strong> mogą być zarówno krótkie, jak i długie,
+w zależności od kontekstu.
+</p>
+
+<h2>Dyftongi</h2>
+
+<p>
+<strong>Dyftong</strong> to połączenie dwóch samogłosek czytanych razem
+jako jeden dźwięk.
+</p>
+
+<table>
+<thead>
+<tr>
+<th>Dyftong</th>
+<th>Czytamy jako</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>αι</td><td>aj</td></tr>
+<tr><td>ει</td><td>ej</td></tr>
+<tr><td>οι</td><td>oj</td></tr>
+<tr><td>αυ</td><td>au</td></tr>
+<tr><td>ευ</td><td>eu</td></tr>
+<tr><td>ου</td><td>u</td></tr>
+</tbody>
+</table>
+
+<h2>Przydech</h2>
+
+<p>
+Na początku wyrazu samogłoski oraz litera <strong>rho</strong> mogą mieć
+<strong>przydech</strong>, czyli znak określający obecność lub brak dźwięku „h”.
+</p>
+
+<p>
+Wyróżniamy:
+<strong>przydech łagodny</strong> (brak „h”) oraz
+<strong>przydech mocny</strong> (czytamy „h”).
+</p>
+
+<div class="example">
+ἀνθρωπος <em>anthrōpos</em> – człowiek<br>
+ὁ λόγος <em>ho logos</em> – słowo
+</div>
+
+<h2>Akcent</h2>
+
+<p>
+Greka koiné posiada <strong>akcent</strong>, który zaznaczany jest
+nad samogłoską. Akcent wskazuje, na którą sylabę pada nacisk głosu.
+</p>
+
+<p>
+Na etapie początkowym najważniejsze jest, aby:
+<strong>akcent czytać, ale nie analizować jeszcze reguł jego rozmieszczenia</strong>.
+</p>
+
+<div class="example">
+λόγος <em>lógos</em><br>
+ἀγαπή <em>agapē</em>
+</div>
+
+</section>
+        </div>
+        <button class="btn-back" data-act="showScreen('introMenu')">Powrót</button>
+    </div>
+    <div id="startcwiczeniaScreen" class="screen">
+        <h2>Ćwiczenia – transkrypcja</h2>
+        <div class="intro-text">
+        <div class="quiz-greek" id="exerciseWord"></div>
+		<input type="text" id="translitInput" placeholder="Wpisz transkrypcję (np. theos)" autocomplete="off" style="font-size:1.6rem; padding:16px; width:90%; max-width:420px; margin:20px auto; border:3px solid var(--primary); border-radius:16px; text-align:center; display:block;">
+		<button class="btn-check" data-act="checkTransliteration()" style="margin:20px auto; display:block;">Sprawdź</button>
+		<div id="exerciseFeedback" style="font-size:1.8rem; margin:20px 0; min-height:50px;"></div>
+		<button class="btn-back" data-act="showScreen('introMenu')">Powrót</button>
+        </div>
+    </div>
+    <div id="alphabetLearnScreen" class="screen">
+        <h2>Nauka alfabetu</h2>
+        <div class="flashcard" id="alphabetFlashcard"><div class="card-inner"><div class="card-front" id="alphabetFront"></div></div></div>
+        <div class="btn-group" style="flex-direction: row; justify-content: space-between; margin: 30px 0;">
+            <button class="btn-hard" data-act="prevLetter()">⬅️ Wstecz</button>
+            <button class="btn-know" data-act="nextLetter()">Dalej ➡️</button>
+        </div>
+        <button class="btn-back" data-act="showScreen('introMenu')">Powrót</button>
+    </div>
+    <div id="alphabetPracticeScreen" class="screen">
+        <h2>Ćwiczenia – wpisz polską wymowę słówka</h2>
+        <div class="quiz-hebrew" id="practiceWord"></div>
+        <input type="text" id="practiceInput" placeholder="Wpisz wymowę po polsku (np. szalom)" autocomplete="off">
+        <div id="practiceFeedback"></div>
+        <div class="big-text">Poprawne: <span id="practiceCorrect">0</span> / <span id="practiceTotal">0</span></div>
+        <button class="btn-back" data-act="showScreen('introMenu')">Powrót</button>
+    </div>
+    <div id="flashcardScreen" class="screen">
+        <h2 id="lessonTitle">Lekcja ...</h2>
+        <div class="flashcard" id="flashcard">
+            <div class="card-inner">
+                <div class="card-front" id="front"></div>
+                <div class="card-back" id="back"></div>
+            </div>
+        </div>
+
+        <div class="btn-group">
+            <button class="btn-check">SPRAWDŹ</button>
+            <button class="btn-know" id="btn-learn-master" style="display:none;">Umiem ✅</button>
+            <button class="btn-hard" id="btn-learn-notmaster" style="display:none;">Nie umiem 🔄</button>
+            <button class="btn-know" id="btn-master" style="display:none;">Umiem ✅</button>
+            <button class="btn-hard" id="btn-notmaster" style="display:none;">Nie umiem 🔄</button>
+            <button class="btn-archive" id="btn-archive" style="display:none;">Archiwum 📦</button>
+        </div>
+
+        <button class="btn-back" data-act="backToMode()">Zakończ sesję</button>
+    </div>
+
+    <div id="archiveScreen" class="screen">
+        <h2>Archiwum słów 📦</h2>
+        <p style="margin-bottom: 20px; font-size: 1.3rem;">Słowa przeniesione z powtórek. Możesz je przywrócić.</p>
+        <div class="archive-list" id="archiveList">
+            <div style="color: #aaa; font-style: italic;">Brak słów w archiwum</div>
+        </div>
+        <button class="btn-back" data-act="backToMode()">Powrót</button>
+    </div>
+
+    <div id="quizScreen" class="screen">
+        <h2>Quiz – 10 pytań ❓</h2>
+        <div class="review-info" id="quizProgress">Pytanie <span id="quizCurrent">1</span> z 10</div>
+        <div class="quiz-greek" id="quizGreek"></div>
+        <div class="quiz-options" id="quizOptions"></div>
+        <div class="big-text" id="quizSummary" style="display:none;"></div>
+        <button class="btn-back" data-act="backToMode()">Zakończ quiz</button>
+    </div>
+
+    <div id="statsScreen" class="screen">
+        <h2>Statystyki nauki 📊</h2>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-label">Wszystkie słowa w podręczniku</div>
+                <div class="stat-value" id="statTotalWords">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Ukończone lekcje</div>
+                <div class="stat-value" id="statCompletedLessons">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Słowa opanowane (w powtórkach)</div>
+                <div class="stat-value" id="statMastered">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Słowa w archiwum</div>
+                <div class="stat-value" id="statArchived">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Postęp całego kursu</div>
+                <div class="stat-value" id="statProgressPercent">0%</div>
+                <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Sesje powtórek</div>
+                <div class="stat-value" id="statReviewSessions">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Wynik quizów</div>
+                <div class="stat-value" id="statQuizCorrect">0 / 0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Dni aktywnej nauki</div>
+                <div class="stat-value" id="statActiveDays">0</div>
+            </div>
+        </div>
+        <button class="btn-back" data-act="backToMode()">Powrót</button>
+    </div>
+  
+
+</div>
+
+<script src="delegate.js"></script>
+<script src="greek.js"></script>
+
+</body>
+</html>

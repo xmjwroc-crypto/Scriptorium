@@ -4,7 +4,6 @@ import Kurs from "./Kurs";
 import { KalendarzBiblijny, SwietaZydowskie } from "./KalendarzZydowski";
 import { OsCzasu } from "./OsCzasu";
 import { KalendarzKolowy } from "./KalendarzKolowy";
-import { Fiszki } from "./Fiszki";
 import { Rodowody } from "./Rodowody";
 
 type Group = "Mapy" | "Modele 3D" | "Tabele" | "Kursy";
@@ -29,8 +28,9 @@ const ITEMS: Item[] = [
   { id: "arcykaplan", group: "Modele 3D", title: "Strój arcykapłana", sub: "Szaty z Wj 28: ubieranie warstwa po warstwie, pektorał z 12 kamieniami, Jom Kipur", src: "/pomoce/arcykaplan/index.html" },
   { id: "kurs-heb", group: "Kursy", title: "Hebrajski biblijny", sub: "Kurs na podstawie A. B. Davidsona, An Introductory Hebrew Grammar (tłumaczenie, ćwiczenia, quizy)", src: "" },
   { id: "kurs-gr", group: "Kursy", title: "Grecki Nowego Testamentu", sub: "Kurs na podstawie J. G. Machena, New Testament Greek for Beginners (tłumaczenie, ćwiczenia, quizy)", src: "" },
+  { id: "fiszki-heb", group: "Kursy", title: "Fiszki: hebrajski (Lambdin)", sub: "Słownictwo według lekcji z powtórkami (aplikacja Biblos): nauka lekcji, powtórka, quiz, archiwum, statystyki", src: "/pomoce/fiszki/hebrew.html" },
+  { id: "fiszki-gr", group: "Kursy", title: "Fiszki: grecki NT (Piwowar)", sub: "Słownictwo według lekcji z powtórkami (aplikacja Biblos): nauka lekcji, powtórka, quiz, archiwum, statystyki", src: "/pomoce/fiszki/greek.html" },
   { id: "kurs-ar", group: "Kursy", title: "Aramejski biblijny", sub: "Kurs na podstawie K. Martiego, Kurzgefasste Grammatik der biblisch-aram\u00e4ischen Sprache (t\u0142umaczenie, \u0107wiczenia, quizy)", src: "" },
-  { id: "fiszki", group: "Kursy", title: "Fiszki: słownictwo hebrajskie i greckie", sub: "Nauka słówek z powtórkami (system Leitnera): hebrajski wg Lambdina, grecki NT wg Piwowara; z aplikacji Biblos", src: "" },
   { id: "rodowody", group: "Tabele", title: "Rodowody (grafiki)", sub: "Od Adama do Abrahama, od Abrahama do Jezusa według Mt 1 (trzy razy czternaście pokoleń) i dwunastu synów Jakuba", src: "" },
   { id: "miary", group: "Tabele", title: "Miary, wagi i monety", sub: "Tabele z odpowiednikami współczesnymi i przelicznik (np. „2 talenty”)", src: "" },
   { id: "kalendarz", group: "Tabele", title: "Kalendarz biblijny", sub: "Miesiące żydowskie (religijny i cywilny rok) z odpowiednikami w kalendarzu współczesnym", src: "" },
@@ -61,9 +61,10 @@ export default function Pomoce({ onClose, grupy = ["Mapy", "Modele 3D", "Tabele"
   const [zoom, setZoom] = useState<number | "fit">("fit");
   const [nat, setNat] = useState<{ w: number; h: number } | null>(null);
   const item = ITEMS.find((i) => i.id === id) ?? null;
-  const isModel = item?.group === "Modele 3D";
+  const isFiszki = item?.group === "Kursy" && !!item.src; // fiszki (Biblos) to osobna strona w ramce
+  const isModel = item?.group === "Modele 3D" || isFiszki;
   const isTable = item?.group === "Tabele";
-  const isKurs = item?.group === "Kursy";
+  const isKurs = item?.group === "Kursy" && !isFiszki;
   const scroller = useRef<HTMLDivElement>(null);
   const drag = useRef<{ x: number; y: number; sl: number; st: number } | null>(null);
 
@@ -173,7 +174,7 @@ export default function Pomoce({ onClose, grupy = ["Mapy", "Modele 3D", "Tabele"
             {item && isKurs ? (
               <Kurs key={item.id} id={item.id === "kurs-gr" ? "grecki" : item.id === "kurs-ar" ? "aramejski" : "hebrajski"} />
             ) : item && isTable ? (
-              <div className="pomoce-scroll">{item.id === "kalendarz" ? <KalendarzBiblijny /> : item.id === "swieta" ? <SwietaZydowskie /> : item.id === "os" ? <OsCzasu /> : item.id === "kolo" ? <KalendarzKolowy /> : item.id === "fiszki" ? <Fiszki /> : item.id === "rodowody" ? <Rodowody /> : <Miary />}</div>
+              <div className="pomoce-scroll">{item.id === "kalendarz" ? <KalendarzBiblijny /> : item.id === "swieta" ? <SwietaZydowskie /> : item.id === "os" ? <OsCzasu /> : item.id === "kolo" ? <KalendarzKolowy /> : item.id === "rodowody" ? <Rodowody /> : <Miary />}</div>
             ) : item && isModel ? (
               <iframe key={item.id} className="pomoce-frame" src={item.src} title={item.title} onLoad={onFrameLoad} />
             ) : item ? (

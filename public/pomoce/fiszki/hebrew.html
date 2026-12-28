@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Biblos – Hebrajski biblijny</title>
+    <link rel="stylesheet" href="hebrew.css">
+</head>
+<body>
+<div class="container">
+    <header><h1>HEBRAJSKI BIBLIJNY</h1></header>
+
+    <div id="bookScreen" class="screen active">
+        <h2>Wybierz podręcznik</h2>
+        <div class="grid" id="bookGrid"></div>
+        </div>
+
+    <div id="modeScreen" class="screen">
+        <h2 id="bookTitle">Podręcznik: ...</h2>
+        <div class="grid">
+            <div class="card-btn" data-act="openMode('learn')"><div class="icon">📚</div>Nauka nowej lekcji</div>
+            <div class="card-btn" data-act="openMode('review')"><div class="icon">🔄</div>Powtórka klasyczna</div>
+            <div class="card-btn" id="quizBtn" data-act="openMode('quiz')"><div class="icon">❓</div>Quiz</div>
+            <div class="card-btn" data-act="openMode('archive')"><div class="icon">📦</div>Archiwum</div>
+            <div class="card-btn" data-act="openMode('stats')"><div class="icon">📊</div>Statystyki</div>
+        </div>
+        <div class="review-info">
+            Słowa przerobione (do powtórek i quizu): <strong id="reviewCount">0</strong> ✨
+        </div>
+        <button class="btn-back" data-act="backToBooks()">Powrót</button>
+    </div>
+
+    <div id="lessonScreen" class="screen">
+        <h2>Nauka – <span id="currentBookName">...</span></h2>
+        <div style="margin: 20px 0;">
+            <div class="card-btn intro-btn" data-act="showScreen('introMenu')">
+                <div class="icon">📖</div>Wprowadzenie do alfabetu hebrajskiego
+            </div>
+        </div>
+        <div class="grid" id="lessonGrid"></div>
+        <button class="btn-back" data-act="backToMode()">Powrót</button>
+    </div>
+
+    <div id="introMenuScreen" class="screen">
+        <h2>Wprowadzenie do alfabetu hebrajskiego</h2>
+        <div class="grid">
+            <div class="card-btn" data-act="showScreen('introText')"><div class="icon">📜</div>Wprowadzenie</div>
+            <div class="card-btn" data-act="startAlphabetLearn()"><div class="icon">🔤</div>Alfabet</div>
+            <div class="card-btn" data-act="startVowelsLearn()"><div class="icon">🔡</div>Samogłoski (niqqud)</div>
+            <div class="card-btn" data-act="startAlphabetPractice()"><div class="icon">✍️</div>Ćwiczenia</div>
+        </div>
+        <button class="btn-back" data-act="backToLessons()">Powrót</button>
+    </div>
+
+    <div id="introTextScreen" class="screen">
+        <h2>Wprowadzenie</h2>
+        <div class="intro-text">
+           <section class="hebrew-lesson">
+
+<link rel="stylesheet" href="hebrew.css">
+
+<h1>Wprowadzenie do fonetyki języka hebrajskiego biblijnego</h1>
+
+<p>
+Nauka języka hebrajskiego biblijnego rozpoczyna się od zapoznania się z jego zapisem
+i zasadami czytania. W tej lekcji omawiamy podstawowe elementy fonetyki:
+alfabet, samogłoski, sylaby oraz znaki pomocnicze, które ułatwiają poprawne czytanie tekstu.
+</p>
+
+<h2>Alfabet hebrajski</h2>
+
+<p>
+Alfabet hebrajski składa się z <strong>22 liter</strong> i zapisywany jest
+<strong>od prawej do lewej</strong>. Litery zapisują przede wszystkim spółgłoski.
+Samogłoski dodawane są w postaci znaków diakrytycznych.
+</p>
+<table style="width: 100%; border-collapse: collapse; margin: 20px 0;">
+        <thead>
+            <tr style="background-color: #f2f2f2;">
+                <th style="border: 1px solid #ddd; padding: 8px; text-align: center;">Litera</th>
+                <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Nazwa</th>
+                <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Wymowa (PL)</th>
+                <th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Uwagi</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>א</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Alef</td><td style="border: 1px solid #ddd; padding: 8px;">(niema)</td><td style="border: 1px solid #ddd; padding: 8px;">Stop krtaniowy</td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>ב</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Bet</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>b</strong> lub <strong>w</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Z kropką = <b>b</b>, bez = <b>w</b></td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>ג</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Gimel</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>g</strong></td><td style="border: 1px solid #ddd; padding: 8px;"></td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>ד</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Dalet</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>d</strong></td><td style="border: 1px solid #ddd; padding: 8px;"></td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>ה</strong></td><td style="border: 1px solid #ddd; padding: 8px;">He</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>h</strong></td><td style="border: 1px solid #ddd; padding: 8px;"></td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>ו</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Waw</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>w</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Jak polskie „woda”</td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>ז</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Zajin</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>z</strong></td><td style="border: 1px solid #ddd; padding: 8px;"></td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>ח</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Het</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>ch</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Twarde, gardłowe „ch”</td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>ט</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Tet</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>t</strong></td><td style="border: 1px solid #ddd; padding: 8px;"></td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>י</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Jod</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>j</strong></td><td style="border: 1px solid #ddd; padding: 8px;"></td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>כ</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Kaf</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>k</strong> lub <strong>ch</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Z kropką = <b>k</b>, bez = <b>ch</b></td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>ל</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Lamed</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>l</strong></td><td style="border: 1px solid #ddd; padding: 8px;"></td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>מ</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Mem</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>m</strong></td><td style="border: 1px solid #ddd; padding: 8px;"></td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>נ</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Nun</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>n</strong></td><td style="border: 1px solid #ddd; padding: 8px;"></td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>ס</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Samech</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>s</strong></td><td style="border: 1px solid #ddd; padding: 8px;"></td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>ע</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Ajin</td><td style="border: 1px solid #ddd; padding: 8px;">(niema)</td><td style="border: 1px solid #ddd; padding: 8px;">Głęboki dźwięk gardłowy</td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>פ</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Pe</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>p</strong> lub <strong>f</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Z kropką = <b>p</b>, bez = <b>f</b></td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>צ</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Cadi</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>c</strong></td><td style="border: 1px solid #ddd; padding: 8px;"></td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>ק</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Qof</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>k</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Tylnojęzykowe</td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>ר</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Resz</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>r</strong></td><td style="border: 1px solid #ddd; padding: 8px;"></td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>ש</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Szin/Sin</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>sz</strong> / <strong>s</strong></td><td style="border: 1px solid #ddd; padding: 8px;">שׁ = <b>sz</b>, שׂ = <b>s</b></td></tr>
+            <tr><td style="border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 1.2em;"><strong>ת</strong></td><td style="border: 1px solid #ddd; padding: 8px;">Taw</td><td style="border: 1px solid #ddd; padding: 8px;"><strong>t</strong></td><td style="border: 1px solid #ddd; padding: 8px;"></td></tr>
+        </tbody>
+    </table><!-- alfabet tabela – bez zmian -->
+
+<h2>Mater lectionis</h2>
+
+<p>
+W języku hebrajskim niektóre litery spółgłoskowe mogą pełnić dodatkową funkcję
+<strong>nośników samogłoski</strong>. Zjawisko to nazywa się
+<strong>mater lectionis</strong> („matka czytania”).
+</p>
+
+<p>
+Najczęściej w tej roli występują litery:
+<strong>ו (waw)</strong> oraz <strong>י (jod)</strong>.
+Pomagają one czytelnikowi rozpoznać samogłoskę, zwłaszcza w tekstach,
+w których zapis samogłoskowy jest uproszczony.
+</p>
+
+<div class="example">
+<strong>Przykłady:</strong><br>
+קוֹל <em>qol</em> – głos (ו jako nośnik <em>o</em>)<br>
+בֵּית <em>beit</em> – dom (י jako nośnik <em>e</em>)
+</div>
+<h2>Spółgłoski BeGaDKePaT i dagesz</h2>
+
+<p>
+Sześć liter alfabetu hebrajskiego:
+<strong>ב ג ד כ פ ת</strong> tworzy grupę nazywaną
+<strong>BeGaDKePaT</strong>. Litery te mogą być wymawiane na dwa sposoby:
+<strong>twardo</strong> lub <strong>miękko</strong>.
+</p>
+
+<p>
+O tym, jak dana litera jest czytana, decyduje znak zwany
+<strong>dagesz</strong>, czyli mała kropka umieszczona wewnątrz litery.
+</p>
+
+<table>
+<thead>
+<tr>
+<th>Litera</th>
+<th>Z dageszem</th>
+<th>Bez dageszu</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>ב</td><td>b</td><td>w</td></tr>
+<tr><td>כ</td><td>k</td><td>ch</td></tr>
+<tr><td>פ</td><td>p</td><td>f</td></tr>
+</tbody>
+</table>
+
+<p>
+W praktyce różnica słyszalna jest przede wszystkim w literach
+<strong>bet, kaf i pe</strong>. Pozostałe litery z tej grupy
+(gimel, dalet, taw) zachowują podobną wymowę niezależnie od dageszu.
+</p>
+
+<h3>Dagesz lene i dagesz forte</h3>
+
+<p>
+W hebrajskim rozróżnia się dwa rodzaje dageszu:
+</p>
+
+<p>
+<strong>Dagesz lene</strong> (słaby) wpływa na wymowę liter BeGaDKePaT
+i występuje zazwyczaj na początku sylaby.
+</p>
+
+<p>
+<strong>Dagesz forte</strong> (mocny) oznacza
+<strong>podwojenie spółgłoski</strong>. W czytaniu odczuwalne jest to jako
+krótkie „zatrzymanie” głosu.
+</p>
+
+<p>
+Dagesz forte <strong>nie występuje</strong> w literach:
+<strong>א ה ח ע ר</strong>.
+</p>
+
+<div class="example">
+<strong>Przykład:</strong><br>
+מִלָּה <em>millā</em> – słowo (podwojone ל)
+</div>
+
+<h2>Samogłoski i ich zapis przy spółgłosce</h2>
+
+<p>
+Samogłoski w hebrajskim zapisywane są <strong>przy spółgłosce</strong>.
+Dla ułatwienia w poniższej tabeli pokazano je na przykładzie litery
+<strong>bet (ב)</strong>, aby było jasne, gdzie samogłoska pojawia się w tekście.
+</p>
+
+<table>
+<thead>
+<tr>
+<th>Znak</th>
+<th>Nazwa</th>
+<th>Przykład</th>
+<th>Czytamy</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>ַ</td><td>patach</td><td>בַ</td><td>ba</td></tr>
+<tr><td>ָ</td><td>qames</td><td>בָ</td><td>ba / bo</td></tr>
+<tr><td>ִ</td><td>chireq</td><td>בִ</td><td>bi</td></tr>
+<tr><td>ֶ</td><td>segol</td><td>בֶ</td><td>be</td></tr>
+<tr><td>ֵ</td><td>cere</td><td>בֵ</td><td>be</td></tr>
+<tr><td>ֹ</td><td>cholem</td><td>בֹ</td><td>bo</td></tr>
+<tr><td>ֻ</td><td>qubuc</td><td>בֻ</td><td>bu</td></tr>
+<tr><td>וּ</td><td>szureq</td><td>בוּ</td><td>bu</td></tr>
+</tbody>
+</table>
+
+<h2>Sylaby otwarte i zamknięte</h2>
+
+<p>
+Hebrajskie wyrazy dzielą się na sylaby. Sylaba może być
+<strong>otwarta</strong> lub <strong>zamknięta</strong>.
+</p>
+
+<p>
+<strong>Sylaba otwarta</strong> kończy się samogłoską i bardzo często zawiera
+<strong>samogłoskę długą</strong>, np. cere lub cholem.
+</p>
+
+<div class="example">
+בָּא <em>ba</em><br>
+קוֹ <em>qo</em>
+</div>
+
+<p>
+<strong>Sylaba zamknięta</strong> kończy się spółgłoską i zazwyczaj zawiera
+<strong>samogłoskę krótką</strong>, np. patach lub segol.
+</p>
+
+<div class="example">
+מֶלֶךְ <em>me | lekh</em><br>
+בַּר <em>bar</em>
+</div>
+
+<h2>Meteg</h2>
+
+<p>
+<strong>Meteg</strong> to mała pionowa kreska umieszczona obok samogłoski.
+Wskazuje ona, że samogłoska powinna być czytana wyraźnie i nie ulega redukcji.
+</p>
+
+<p>
+Szczególnie ważny jest <strong>qames z meteg</strong>, który jednoznacznie
+czytamy jako <strong>a</strong>, a nie <strong>o</strong>.
+</p>
+
+<div class="example">
+כָּֽתַב <em>katav</em> – pisał
+</div>
+
+<h2>Maqqef</h2>
+
+<p>
+<strong>Maqqef (־)</strong> to krótka kreska łącząca dwa wyrazy.
+Powoduje ona, że czyta się je razem jako jedną jednostkę akcentową.
+</p>
+
+<div class="example">
+כָּל־הָאָרֶץ <em>kol-ha’arec</em><br>
+„cała ziemia”
+</div>
+
+</section>
+
+        </div>
+        <button class="btn-back" data-act="showScreen('introMenu')">Powrót</button>
+    </div>
+
+    <div id="alphabetLearnScreen" class="screen">
+        <h2>Nauka alfabetu</h2>
+        <div class="flashcard" id="alphabetFlashcard"><div class="card-inner"><div class="card-front" id="alphabetFront"></div></div></div>
+        <div class="btn-group" style="flex-direction: row; justify-content: space-between; margin: 30px 0;">
+            <button class="btn-hard" data-act="prevLetter()">⬅️ Wstecz</button>
+            <button class="btn-know" data-act="nextLetter()">Dalej ➡️</button>
+        </div>
+        <button class="btn-back" data-act="showScreen('introMenu')">Powrót</button>
+    </div>
+
+    <div id="vowelsLearnScreen" class="screen">
+        <h2>Nauka samogłosek</h2>
+        <div class="flashcard" id="vowelsFlashcard"><div class="card-inner"><div class="card-front" id="vowelsFront"></div></div></div>
+        <div class="btn-group" style="flex-direction: row; justify-content: space-between; margin: 30px 0;">
+            <button class="btn-hard" data-act="prevVowel()">⬅️ Wstecz</button>
+            <button class="btn-know" data-act="nextVowel()">Dalej ➡️</button>
+        </div>
+        <button class="btn-back" data-act="showScreen('introMenu')">Powrót</button>
+    </div>
+
+    <div id="alphabetPracticeScreen" class="screen">
+        <h2>Ćwiczenia – wpisz polską wymowę słówka</h2>
+        <div class="quiz-hebrew" id="practiceWord"></div>
+        <input type="text" id="practiceInput" placeholder="Wpisz wymowę po polsku (np. szalom)" autocomplete="off">
+        <div id="practiceFeedback"></div>
+        <div class="big-text">Poprawne: <span id="practiceCorrect">0</span> / <span id="practiceTotal">0</span></div>
+        <button class="btn-back" data-act="showScreen('introMenu')">Powrót</button>
+    </div>
+
+    <div id="flashcardScreen" class="screen">
+        <h2 id="lessonTitle">Lekcja ...</h2>
+        <div class="flashcard" id="flashcard">
+            <div class="card-inner">
+                <div class="card-front" id="front"></div>
+                <div class="card-back" id="back"></div>
+            </div>
+        </div>
+        <div class="btn-group">
+            <button class="btn-check">SPRAWDŹ</button>
+            <button class="btn-know" id="btn-learn-master" style="display:none;">Umiem ✅</button>
+            <button class="btn-hard" id="btn-learn-notmaster" style="display:none;">Nie umiem 🔄</button>
+            <button class="btn-know" id="btn-master" style="display:none;">Umiem ✅</button>
+            <button class="btn-hard" id="btn-notmaster" style="display:none;">Nie umiem 🔄</button>
+            <button class="btn-archive" id="btn-archive" style="display:none;">Archiwum 📦</button>
+        </div>
+        <button class="btn-back" data-act="backToMode()">Zakończ sesję</button>
+    </div>
+
+    <div id="archiveScreen" class="screen">
+        <h2>Archiwum słów 📦</h2>
+        <div class="archive-list" id="archiveList"></div>
+        <button class="btn-back" data-act="backToMode()">Powrót</button>
+    </div>
+
+    <div id="quizScreen" class="screen">
+        <h2>Quiz – 10 pytań ❓</h2>
+        <div class="review-info" id="quizProgress">Pytanie <span id="quizCurrent">1</span> z 10</div>
+        <div class="quiz-hebrew" id="quizHebrew"></div>
+        <div class="quiz-options" id="quizOptions"></div>
+        <div class="big-text" id="quizSummary" style="display:none;"></div>
+        <button class="btn-back" data-act="backToMode()">Zakończ quiz</button>
+    </div>
+
+   <div id="statsScreen" class="screen">
+    <h2>Statystyki nauki 📊</h2>
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div class="stat-label">Wszystkie słowa w podręczniku</div>
+            <div class="stat-value" id="statTotalWords">0</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Ukończone lekcje</div>
+            <div class="stat-value" id="statCompletedLessons">0</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Słowa przerobione (w powtórkach)</div>
+            <div class="stat-value" id="statMastered">0</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Słowa w archiwum</div>
+            <div class="stat-value" id="statArchived">0</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Postęp całego kursu</div>
+            <div class="stat-value" id="statProgressPercent">0%</div>
+            <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Sesje powtórek</div>
+            <div class="stat-value" id="statReviewSessions">0</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Wynik quizów</div>
+            <div class="stat-value" id="statQuizCorrect">0 / 0</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Dni aktywnej nauki</div>
+            <div class="stat-value" id="statActiveDays">0</div>
+        </div>
+    </div>
+    <button class="btn-back" data-act="backToMode()">Powrót</button>
+</div>
+</div>
+<script src="delegate.js"></script>
+<script src="hebrew.js"></script>
+</body>
+</html>
+

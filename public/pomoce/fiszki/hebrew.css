@@ -1,0 +1,362 @@
+
+        :root {
+            --bg-gradient: linear-gradient(135deg, #f5f2eb 0%, #e8dcd1 50%, #d6c9b8 100%);
+            --card-bg: rgba(255, 255, 255, 0.92);
+            --accent: #b8860b;
+            --primary: #2c5f7d;
+            --success: #27ae60;
+            --warning: #f39c12;
+            --text: #2c3e50;
+            --shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: var(--bg-gradient);
+            background-attachment: fixed;
+            color: var(--text);
+            min-height: 100vh;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+        }
+        .container {
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+        header {
+            background: linear-gradient(90deg, var(--primary), #3e7a9e);
+            padding: 8px 15px;   
+            text-align: center;
+            color: white;
+        }
+        h1 { font-size: 1.5rem; letter-spacing: 2px; }
+
+        .screen { display: none; padding: 20px 15px; text-align: center; flex: 1; flex-direction: column; }
+        .screen.active { display: flex !important; }
+
+        .grid { display: flex; flex-direction: column; gap: 16px; margin: 20px 0; flex: 1; }
+
+        .card-btn {
+            padding: 24px 16px;
+            background: white;
+            border-radius: 18px;
+            cursor: pointer;
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary);
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            border: 2px solid transparent;
+        }
+        .card-btn:hover, .card-btn:active {
+            transform: translateY(-8px);
+            box-shadow: 0 18px 40px rgba(0,0,0,0.2);
+            border-color: var(--accent);
+            background: #fffdf7;
+        }
+        .card-btn .icon { font-size: 2.8rem; display: block; margin-bottom: 10px; }
+        .card-btn.disabled { opacity: 0.5; cursor: not-allowed; }
+
+        .pronounce-btn {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            background: transparent;
+            border: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+            padding: 6px;
+            border-radius: 10px;
+        }
+        .pronounce-btn:hover { background: rgba(44,95,125,0.15); }
+
+        .flashcard {
+            width: 90vw;
+            max-width: 420px;
+            height: 40vh;
+            max-height: 420px;
+            margin: 20px auto;
+            perspective: 1200px;
+            align-self: center;
+        }
+        .card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transform-style: preserve-3d;
+            transition: transform 0.8s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+        }
+        .card-front, .card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            background: white;
+            color: #1a1a1a;
+            border-radius: 20px;
+            padding: 20px 20px 20px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+            box-shadow: var(--shadow);
+            font-family: "Cardo", "SBL Hebrew", "David", "Ezra SIL", serif !important;
+            direction: rtl;
+            text-align: center;
+        }
+        .card-back {
+            background: linear-gradient(135deg, #f0e6d2, #e0d4c0);
+            color: #3e2723;
+            transform: rotateY(180deg);
+            direction: ltr;
+        }
+        .flipped .card-inner { transform: rotateY(180deg); }
+
+        .card-front > div:first-of-type {
+            font-size: clamp(2.8rem, 9.5vw, 5rem);   /* większy hebrajski */
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+
+       .card-front .hebrew-translit {
+            font-size: clamp(2.6rem, 6vw, 4rem) !important;  /* bardzo duża transliteracja */
+            margin-top: 10px;
+            opacity: 0.9;
+            font-style: italic;           
+            color: #2c5f7d;               
+        }
+        
+       .card-back > div {
+    font-size: clamp(1.4rem, 5.5vw, 2.2rem) !important;   /* ← proponowana wartość */
+    font-weight: 700;
+    padding: 20px;
+    margin: auto 0;
+    color: var(--primary);
+}
+
+        .btn-group { display: flex; flex-direction: column; gap: 10px; margin: 20px 0 30px 0; align-items: center; }
+        button {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 20px;
+            font-size: 1.25rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            min-width: 130px;
+        }
+        .btn-check { background: var(--primary); color: white; font-size: 1.5rem; padding: 14px 44px; }
+        .btn-know { background: var(--success); color: white; }
+        .btn-hard { background: var(--warning); color: white; }
+        .btn-archive { background: #95a5a6; color: white; }
+        .btn-back { background: #7f8c8d; color: white; padding: 11px 32px; font-size: 1.15rem; }
+        button:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(0,0,0,0.2); }
+
+        .review-info { margin: 15px 0; font-size: 1.3rem; color: var(--primary); font-weight: 600; }
+
+        .intro-text { font-size: 1.4rem; line-height: 1.8; padding: 20px; text-align: left; background: white; border-radius: 18px; box-shadow: 0 6px 16px rgba(0,0,0,0.08); margin: 20px 0; flex: 1; overflow-y: auto; }
+
+        .intro-btn {
+            background: linear-gradient(135deg, #ffffff, #f0f8ff) !important;
+            border: 2px solid var(--primary) !important;
+            font-size: 1.5rem !important;
+            padding: 20px !important;
+        }
+
+        .big-text { font-size: 1.8rem; font-weight: bold; margin: 20px 0; color: var(--primary); }
+        .quiz-hebrew { font-size: clamp(4rem, 12vw, 7rem); margin: 40px 0; font-weight: bold; }
+        .quiz-option {
+            padding: 16px;
+            margin: 10px 0;
+            background: white;
+            border-radius: 16px;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .quiz-option:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
+        .quiz-option.correct { background: #d5f5e3; border: 3px solid var(--success); }
+        .quiz-option.wrong { background: #fadbd8; border: 3px solid #e74c3c; }
+#completionModal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    z-index: 1000;
+}
+
+#completionModal.show {
+    display: block;
+}
+
+.modal-overlay {
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(8px);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.3s ease;
+}
+
+.modal-content {
+    background: white;
+    border-radius: 24px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+    max-width: 90%;
+    animation: scaleIn 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+
+.modal-icon {
+    font-size: 4.5rem;
+    margin-bottom: 10px;
+}
+
+.modal-content h3 {
+    font-size: 1.8rem;
+    color: var(--primary);
+    margin: 10px 0;
+}
+
+.modal-content p {
+    color: #444;
+    margin: 8px 0;
+}
+
+.modal-btn {
+    margin-top: 20px;
+    background: var(--success);
+    min-width: 160px;
+    padding: 14px 30px !important;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+    from { transform: scale(0.7); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+    .stats-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        margin: 20px 0;
+        flex: 1;
+    }
+    .stat-card {
+        background: white;
+        padding: 20px;
+        border-radius: 18px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+    .stat-value { 
+        font-size: 2.4rem; 
+        font-weight: bold; 
+        color: var(--accent); 
+        margin: 8px 0; 
+    }
+    .stat-label { 
+        font-size: 1.2rem; 
+        opacity: 0.9; 
+    }
+    .progress-bar { 
+        height: 20px; 
+        background: #e0e0e0; 
+        border-radius: 10px; 
+        overflow: hidden; 
+        margin: 15px 0; 
+    }
+    .progress-fill { 
+        height: 100%; 
+        background: linear-gradient(90deg, var(--success), #2ecc71); 
+        width: 0%; 
+        transition: width 1.2s ease; 
+    }
+
+    @media (min-width: 768px) {
+        .stats-grid { 
+            flex-direction: row; 
+            flex-wrap: wrap; 
+            justify-content: center; 
+        }
+        .stat-card {
+            flex: 1;
+            min-width: 280px;
+            max-width: 360px;
+        }
+    }
+    
+.hebrew-lesson {
+  max-width: 960px;
+  margin: 3rem auto;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #222;
+  line-height: 1.75;
+}
+
+.hebrew-lesson h1 {
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 3px solid #e2e6ea;
+  padding-bottom: 0.5rem;
+}
+
+.hebrew-lesson h2 {
+  font-size: 1.6rem;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  color: #243a5e;
+}
+
+.hebrew-lesson p {
+  margin: 1rem 0;
+  text-align: justify;
+}
+
+.hebrew-lesson table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.95rem;
+}
+
+.hebrew-lesson th,
+.hebrew-lesson td {
+  border: 1px solid #dcdfe3;
+  padding: 0.6rem 0.8rem;
+}
+
+.hebrew-lesson th {
+  background-color: #f2f5f8;
+  font-weight: 600;
+}
+
+.hebrew-lesson tr:nth-child(even) td {
+  background-color: #fafbfc;
+}
+
+.hebrew-lesson strong {
+  color: #243a5e;
+}
+
+.example {
+  background: #f5f7fa;
+  border-left: 4px solid #3f6fb6;
+  padding: 1rem 1.2rem;
+  margin: 1.5rem 0;
+}

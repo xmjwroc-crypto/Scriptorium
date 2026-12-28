@@ -4,6 +4,14 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "3.6.1",
+    data: "2026-12-29",
+    punkty: [
+      "Fiszki ze słownictwa hebrajskiego (T. Lambdin) i greckiego NT (A. Piwowar) z aplikacji Biblos: Pomoce → Kursy. Nauka według lekcji, powtórki, quiz, archiwum i statystyki. Słownictwo w wersji poprawionej.",
+      "Okna Odnośniki krzyżowe, Statystyki, Teczki i Plany czytania: poprawione marginesy i wygląd pól, tekst nie dotyka już krawędzi.",
+    ],
+  },
+  {
     wersja: "3.6.0",
     data: "2026-12-28",
     punkty: [
@@ -11,7 +19,6 @@ export const CO_NOWEGO: Wydanie[] = [
       "Statystyka słownictwa (przycisk „Statystyki”): ile razy słowo, numer Stronga lub lemat występuje w poszczególnych księgach (wykres), i w którym przekładzie najczęściej.",
       "Plany czytania: własne plany z dowolnym zakresem ksiąg i liczbą dni oraz przypomnienie o dzisiejszym czytaniu przy starcie programu.",
       "Teczki kazań i homilii (przycisk „Teczki”): konspekt i miejsca biblijne do jednego tematu, z kopiowaniem razem z tekstem wersetów.",
-      "Fiszki ze słownictwa hebrajskiego i greckiego (Pomoce → Kursy), z powtórkami w systemie Leitnera; słówka z aplikacji Biblos (hebrajski wg T. Lambdina, grecki NT wg A. Piwowara).",
       "Rodowody w formie grafik (Pomoce → Tabele): od Adama do Abrahama, od Abrahama do Jezusa według Mt 1 i dwunastu synów Jakuba.",
       "Dwa nowe modele 3D: Świątynia Salomona i Świątynia Zorobabela. Razem z Namiotem Spotkania i Świątynią Heroda tworzą komplet.",
     ],

@@ -82,7 +82,7 @@ export default function OdnosnikiOkno({ books, biezace, teksty, onGo, onClose }:
           <span>Odnośniki krzyżowe: {books.find((b) => b.id === biezace.bookId)?.short_pl} {biezace.chapter},{biezace.verse}</span>
           <button className="btn" onClick={onClose}>Zamknij</button>
         </div>
-        <div className="ntbody">
+        <div className="ntbody ntpad">
           {blad && <p>Nie udało się wczytać odnośników.</p>}
           {!dane && !blad && <p className="muted">Wczytywanie odnośników…</p>}
           {dane && (
