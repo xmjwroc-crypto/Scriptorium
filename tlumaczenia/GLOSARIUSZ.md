@@ -35,3 +35,6 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 
 ## Dopisane w sesji 11 (Augustyn, Rdz)
 - Leah -> Lia; Rachel -> Rachela (imiona patriarchalne w formie ustalonej)
+
+## Dopisane w sesji 17 (Ambroży, Rdz)
+- Chanaanite -> Chananejczyk; Isaias -> Izajasz; first-fruits -> pierwociny; first-born -> pierworodny; Levite -> Lewita

@@ -240,3 +240,21 @@ Format: `id | ref | rodzaj | opis`.
 2161, inny (niejasne): "whose breast is between its legs"; 2167: "Esau, who had before he sold birthright..." niejasne zdanie; 2171: niejasny podmiot "He himself did not have such serious faults".
 2186, 2193, inny (niejasne): "Cupidity had been at first responsible..."; "tree of wisdom born of a virgin".
 2192, Rdz 3,7, urwane zdanie: "Well, just as by way of an inner and deeper knowledge they were able to realize, not that they were without garments..." - brak członu głównego.
+
+## Sesja 17 (ambrozy-rdz, id 2170–2378)
+2176, sklejone zdania/niejasny sens: "man died, but Christ found resurrection...", "the living life of the body, when it came to the font".
+2179, urwane zdanie: "The soul, hearing Open to me and a head full of dew..." brak orzeczenia.
+2181, 2182, inny: niemal identyczny początek (powtórzenie z dwóch dzieł).
+2332, zły werset: komentarz do Rdz 4,2 zawiera wywód o Izaaku i Mojżeszu ("Isaac was gathered to his kin").
+2333, zły werset/sklejone zdania: od Rdz 4,2 przechodzi do Iz 7,14-16; "For before the child know to refuse the evil...".
+2334, inny: literówka "These who are harmed by gluttony"; kropka zamiast dwukropka przed cytatem.
+2335, inny: "an intestate witness having no need of another's testimony".
+2338, urwane zdanie/sklejone: "Perhaps until they do come..." (brak poprzednika); "For our conversion is to them...".
+2339, 2340, inny, niejasne: "The Word of God is not... something achieved"; fragment o pierwocinach duszy i ciała.
+2343, literówka: "Whatsoever shall be born thee"; "if thou doth not change it".
+2345, 2346, niejasne: "Wherefore they have no part in what belongs to the crown..."; "That man was unwilling to be cured" (brak poprzednika).
+2349, 2352, inny: niejasna składnia; "divide equally" zamiast "divide rightly".
+2329, inny: wtręt "the Prophets were late in accompanying the Jewish people into captivity".
+2362, sklejone zdania: "(For those who (Matt. 22:30) do not take wives…".
+2364, 2367, 2373, 2377, 2378, urwane/niejasne zdania (wielokropki, brak orzeczenia).
+2368, inny: powtórzenie pierwszego zdania 2367. 2379, zły werset: powtarza 2366 (Rdz 6,3), przypisany do Rdz 8,7-11.
