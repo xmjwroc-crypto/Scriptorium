@@ -211,3 +211,19 @@ Format: `id | ref | rodzaj | opis`.
 - 1895 | zły werset | dotyczy całego dnia czwartego (1,14-19); urwane „the Gentile race had already come into the fold”; „fourteenth day”
 - 1900 | inny | „God's' gift”, „it is creeps”, „defilment”, „No sooner… that”; „Stephen… in the Gospel”; niejasne nazwy ryb; sklejone homilie (małżeństwo/cudzołóstwo pod Rdz 1,20)
 - 1901 | zły werset | pod Rdz 1,20 także Jonasz i Piotr; dziwne nazwy ryb; urwane zakończenie „more than it was to the Ninevites”; kilka partii sklejonych
+
+## Ambroży, Księga Rodzaju (ambrozy-rdz) – sesja 15
+1902 | Rdz 1,20 | urwane/zepsute zdanie | akapit o bocianie: „a title which these birds have without exception merited has been bestowed by decree of the Senate on scarcely a single emperor” (niegramatyczne, sklejone zdanie)
+1902 | Rdz 1,20 | inny (brak interpunkcji) | „three races of living creatures those of the earth, the air, and the water—is not open to doubt” (brak myślnika/przecinka na początku wtrącenia)
+1902 | Rdz 1,20 | literówka | „The second elements which fishes and birds also share” (liczba mnoga zamiast pojedynczej); „the stork... 'father sick unto death'” bez zaznaczonego źródła cytatu
+1904 | Rdz 1,20 | zły kontekst / sklejone zdania | ostatni akapit sprzed końca: po cytacie Mt 15,32 zdanie „Mary took note of these words on the occasion when she declined to make preparations for a meal” (zapewne Marta, Łk 10) oraz „more exacting than the triduum” - tekst wygląda na sklejony z innym fragmentem (koniec ósmej homilii / początek dziewiątej).
+1905 | Rdz 1,20 | urwane zdanie (brak początku) | tekst zaczyna się nagle: „But why do you say that you dip in water?” - brak kontekstu, fragment wyjęty ze środka.
+1903 | Rdz 1,20 | niejasne zdanie | „Rather, she does not acknowledge them to be such, but considers them to be base-born.” - podmiot niejasny (w oryginale chodzi o ptaka φενη i podrzucone pisklęta).
+1911 | Rdz 1,24 | literówka/artefakt | "Far more conviction is gained form the observation" ("form" zamiast "from")
+1911 | Rdz 1,24 | literówka | "For example, then they sense the coming of northerly winds" ("then" zamiast "when")
+1908, Rdz 1,24-25, inny (liczba): "Geometers estimate it to be 180 stadia" - obwód ziemi 180 stadiów jest nieprawdopodobny (zapewne brak "tysięcy"); przetłumaczono dosłownie.
+1908, Rdz 1,24-25, inny (niejasne zdanie): "If, in one instance, you make an error the spectators are censorious; in the other, the audience." - zdanie urwane/niejasne.
+1908, Rdz 1,24-25, inny (składnia): "Does man presume to offer that in the way of knowledge what God has sealed" - zdanie niegramatyczne.
+1916, Rdz 1,26, inny (niejasne): "Both, therefore, do not have one person, but one substance." - prawdopodobnie błąd przekładu angielskiego.
+1913 | Rdz 1,26-27 | inny (nawiasy/cudzysłowy) | w pierwszym akapicie zamykający cudzysłów „hearts!’” bez odpowiadającego otwarcia (cytat/zdanie z „Is it true that the flesh...” bez początku)
+1927, Rdz 1,27, literówka/urwane słowo: "you not see how much they need" (brak "do" - "you do not see"); przetłumaczono zgodnie ze sensem.
