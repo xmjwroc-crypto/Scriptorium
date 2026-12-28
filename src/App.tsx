@@ -33,6 +33,7 @@ import { wczytajOstatnie, zapiszOstatnie, dodajOstatnie, type Pozycja } from "./
 import { otworz as otworzNotatki, wpisyKsiegi, wszystkie as wszystkieNotatki, zapisz as zapiszNotatke, eksportuj as eksportujNotatki, importuj as importujNotatki, klucz as kluczW, pusty as pustyWpis, type Wpis, type Kolor } from "./notatki";
 import PlanyOkno from "./PlanyOkno";
 import TeczkiOkno, { type MiejsceT } from "./Teczki";
+import OdnosnikiOkno from "./Odnosniki";
 import { wczytajNazwy, zapiszNazwy } from "./nazwy";
 import { uzupelnijBgAp22, zainstalujWbudowane, zainstalujKomentarzePl, oznaczUsuniety } from "./poprawki";
 import { Znaczniki, MenuWersetu, EdytorNotatki, NotatkiDialog } from "./NotatkiOkno";
@@ -115,6 +116,7 @@ type Tip = { x: number; y: number; tr: Translation; tok: Token };
 const ICONS: Record<string, string> = {
   note: "M4 20l1-4L16 5l3 3L8 19zM14 7l3 3",
   folder: "M3 7h6l2 2h10v10H3z",
+  link: "M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1",
   plan: "M5 4h14v16H5zM9 9h6M9 13h6M9 17h3",
   syn: "M3 5h4v14H3zM9.5 5h4v14h-4zM16 5h4v14h-4z",
   home: "M3 11l9-7 9 7M5 10v10h5v-6h4v6h5V10",
@@ -382,6 +384,7 @@ function AppInner() {
   const [notOpen, setNotOpen] = useState(false);
   const [planyOpen, setPlanyOpen] = useState(false);
   const [teczkiOpen, setTeczkiOpen] = useState(false);
+  const [odnOpen, setOdnOpen] = useState(false);
   const [nazwyWl, setNazwyWl] = useState<Record<string, string>>(wczytajNazwy);
   const nazwyRef = useRef(nazwyWl);
   nazwyRef.current = nazwyWl;
@@ -1576,6 +1579,16 @@ function AppInner() {
       [primary.id, m.bookId, m.chapter, m.v1, m.v2]);
     return r.map((x) => x.text).join(" ");
   }
+  async function tekstyWersetow(klucze: number[]): Promise<Record<number, string>> {
+    const db = dbRef.current;
+    if (!db || !primary) return {};
+    const uniq = [...new Set(klucze)];
+    const cond = uniq.map((k) => `(book_id = ${Math.floor(k / 1000000)} AND chapter = ${Math.floor((k % 1000000) / 1000)} AND verse = ${k % 1000})`).join(" OR ");
+    if (!cond) return {};
+    const r = await db.select<{ book_id: number; chapter: number; verse: number; text: string }[]>(
+      `SELECT book_id, chapter, verse, text FROM verses WHERE translation_id = $1 AND (${cond})`, [primary.id]);
+    return Object.fromEntries(r.map((x) => [x.book_id * 1000000 + x.chapter * 1000 + x.verse, x.text]));
+  }
   const book = books.find((b) => b.id === bookId);
   const range = (n: number) => Array.from({ length: n }, (_, i) => i + 1);
   const verseNumbers = [...new Set(rows.map((r) => r.verse))].sort((a, b) => a - b);
@@ -1743,6 +1756,7 @@ function AppInner() {
         <button className={`railbtn ${ribbonTab === "dict" && ribbonOpen ? "on" : ""}`} onClick={() => pickRibbonTab("dict")} title="Słowniki i komentarze"><Ico n="dict" size={20} /><span>Słowniki</span></button>
         <button className="railbtn" onClick={() => setOnomOpen({ imie: null })} title="Onomastykon: imiona i nazwy biblijne"><Ico n="user" size={20} /><span>Onomastykon</span></button>
         <button className={`railbtn ${planyOpen ? "on" : ""}`} onClick={otworzPlany} title="Plany czytania"><Ico n="plan" size={20} /><span>Plany</span></button>
+        <button className={`railbtn ${odnOpen ? "on" : ""}`} onClick={() => setOdnOpen(true)} title="Odnośniki krzyżowe do bieżącego wersetu"><Ico n="link" size={20} /><span>Odnośniki</span></button>
         <button className={`railbtn ${teczkiOpen ? "on" : ""}`} onClick={() => setTeczkiOpen(true)} title="Teczki kazań i homilii"><Ico n="folder" size={20} /><span>Teczki</span></button>
         <button className={`railbtn ${notOpen ? "on" : ""}`} onClick={otworzNotatki_} title="Notatki i zakładki"><Ico n="note" size={20} /><span>Notatki</span></button>
         {apoList.length > 0 && (
@@ -2789,6 +2803,10 @@ function AppInner() {
       {planyOpen && (
         <PlanyOkno books={books} rozdzialy={rozdzialy} onClose={() => setPlanyOpen(false)}
           onGo={(r) => { setBookId(r.bookId); setChapter(r.chapter); setVerse(1); }} />
+      )}
+      {odnOpen && (
+        <OdnosnikiOkno books={books} biezace={{ bookId, chapter, verse }} teksty={tekstyWersetow} onClose={() => setOdnOpen(false)}
+          onGo={(b, c, v) => { setBookId(b); setChapter(c); setVerse(v); }} />
       )}
       {teczkiOpen && (
         <TeczkiOkno books={books} biezace={{ bookId, chapter, verse }} tekst={tekstMiejsca} onClose={() => setTeczkiOpen(false)}

@@ -961,3 +961,8 @@ span.hl-y, span.hl-g, span.hl-b, span.hl-p { border-radius: 4px; box-decoration-
 /* rodowody */
 .rodowody { padding: 14px 18px; max-width: 1180px; }
 .rod-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+
+/* odnośniki krzyżowe */
+.odn-wiersz { display: grid; grid-template-columns: 110px 34px 1fr; gap: 8px; align-items: baseline; padding: 3px 0; border-bottom: 1px solid var(--line); }
+.odn-glosy { font-size: .8em; color: var(--muted); text-align: right; }
+.odn-tekst { font-size: .95em; }
