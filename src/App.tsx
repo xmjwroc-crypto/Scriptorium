@@ -32,6 +32,7 @@ import { cssFamily, loadSettings, saveSettings, ZOOM_MAX, ZOOM_MIN, type Script,
 import { wczytajOstatnie, zapiszOstatnie, dodajOstatnie, type Pozycja } from "./historia";
 import { otworz as otworzNotatki, wpisyKsiegi, wszystkie as wszystkieNotatki, zapisz as zapiszNotatke, eksportuj as eksportujNotatki, importuj as importujNotatki, klucz as kluczW, pusty as pustyWpis, type Wpis, type Kolor } from "./notatki";
 import PlanyOkno from "./PlanyOkno";
+import TeczkiOkno, { type MiejsceT } from "./Teczki";
 import { wczytajNazwy, zapiszNazwy } from "./nazwy";
 import { uzupelnijBgAp22, zainstalujWbudowane, zainstalujKomentarzePl, oznaczUsuniety } from "./poprawki";
 import { Znaczniki, MenuWersetu, EdytorNotatki, NotatkiDialog } from "./NotatkiOkno";
@@ -113,6 +114,7 @@ type Tip = { x: number; y: number; tr: Translation; tok: Token };
 // Proste ikony (piktogramy) wstążki
 const ICONS: Record<string, string> = {
   note: "M4 20l1-4L16 5l3 3L8 19zM14 7l3 3",
+  folder: "M3 7h6l2 2h10v10H3z",
   plan: "M5 4h14v16H5zM9 9h6M9 13h6M9 17h3",
   syn: "M3 5h4v14H3zM9.5 5h4v14h-4zM16 5h4v14h-4z",
   home: "M3 11l9-7 9 7M5 10v10h5v-6h4v6h5V10",
@@ -379,6 +381,7 @@ function AppInner() {
   const [vnote, setVnote] = useState<{ ch: number; v: number } | null>(null);
   const [notOpen, setNotOpen] = useState(false);
   const [planyOpen, setPlanyOpen] = useState(false);
+  const [teczkiOpen, setTeczkiOpen] = useState(false);
   const [nazwyWl, setNazwyWl] = useState<Record<string, string>>(wczytajNazwy);
   const nazwyRef = useRef(nazwyWl);
   nazwyRef.current = nazwyWl;
@@ -1565,6 +1568,14 @@ function AppInner() {
     await odswiezListeNotatek();
   }
 
+  async function tekstMiejsca(m: MiejsceT): Promise<string> {
+    const db = dbRef.current;
+    if (!db || !primary) return "";
+    const r = await db.select<{ verse: number; text: string }[]>(
+      "SELECT verse, text FROM verses WHERE translation_id = $1 AND book_id = $2 AND chapter = $3 AND verse BETWEEN $4 AND $5 ORDER BY verse",
+      [primary.id, m.bookId, m.chapter, m.v1, m.v2]);
+    return r.map((x) => x.text).join(" ");
+  }
   const book = books.find((b) => b.id === bookId);
   const range = (n: number) => Array.from({ length: n }, (_, i) => i + 1);
   const verseNumbers = [...new Set(rows.map((r) => r.verse))].sort((a, b) => a - b);
@@ -1732,6 +1743,7 @@ function AppInner() {
         <button className={`railbtn ${ribbonTab === "dict" && ribbonOpen ? "on" : ""}`} onClick={() => pickRibbonTab("dict")} title="Słowniki i komentarze"><Ico n="dict" size={20} /><span>Słowniki</span></button>
         <button className="railbtn" onClick={() => setOnomOpen({ imie: null })} title="Onomastykon: imiona i nazwy biblijne"><Ico n="user" size={20} /><span>Onomastykon</span></button>
         <button className={`railbtn ${planyOpen ? "on" : ""}`} onClick={otworzPlany} title="Plany czytania"><Ico n="plan" size={20} /><span>Plany</span></button>
+        <button className={`railbtn ${teczkiOpen ? "on" : ""}`} onClick={() => setTeczkiOpen(true)} title="Teczki kazań i homilii"><Ico n="folder" size={20} /><span>Teczki</span></button>
         <button className={`railbtn ${notOpen ? "on" : ""}`} onClick={otworzNotatki_} title="Notatki i zakładki"><Ico n="note" size={20} /><span>Notatki</span></button>
         {apoList.length > 0 && (
           <button className={`railbtn ${apoMode ? "on" : ""}`} onClick={() => setBibOpen(true)} title="Biblioteka (apokryfy)"><Ico n="scroll" size={20} /><span>Biblioteka</span></button>
@@ -2777,6 +2789,10 @@ function AppInner() {
       {planyOpen && (
         <PlanyOkno books={books} rozdzialy={rozdzialy} onClose={() => setPlanyOpen(false)}
           onGo={(r) => { setBookId(r.bookId); setChapter(r.chapter); setVerse(1); }} />
+      )}
+      {teczkiOpen && (
+        <TeczkiOkno books={books} biezace={{ bookId, chapter, verse }} tekst={tekstMiejsca} onClose={() => setTeczkiOpen(false)}
+          onGo={(m) => { setBookId(m.bookId); setChapter(m.chapter); setVerse(m.v1); }} />
       )}
       {notOpen && (
         <NotatkiDialog wpisy={notList} books={books} msg={notMsg} onClose={() => setNotOpen(false)}
