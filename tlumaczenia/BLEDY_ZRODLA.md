@@ -183,3 +183,20 @@ Format: `id | ref | rodzaj | opis`.
 - 115729 | zły werset | „Eccles. 36:6” (Syr) i „Eccles. 1:10” (Koh) – przetłumaczono jako Eklezjastyk / Eklezjastes
 - 115670 | zły werset | „Jn. 7:20 … not of Moses, but of his fathers” (powinno być J 7,22; zachowano 7,20)
 - 115720, 115721, 115690 | artefakt | odsyłacze „[*Q[66], A[1]]”, „[*Gen. ad lit. ii, 1]”, „(A[1])” zachowane
+
+## ambrozy-rdz (sesja 14, runda 1)
+- 1875 | inny | powtórzenia fragmentów („because of his love of justice” x2; „where a body did not exist”), sklejone zdanie po cytacie Wj 12,2, niejasne zdania („because He is holy”, „Worker is brought before us”)
+- 1876 | inny | „heaven, fire, water, and earth” (zamiast air); „One again”; niezamknięty cudzysłów po „grounded?”; niejasne zdania o majestacie i pierworództwie
+- 1877, 1878 | inny | niejasne zdania („For the One being impassible…”, „For they were not who at some time began”); 1878 urwane zdanie „from whom all beginning… springs.”
+- 1874 | zły werset | tekst z „O Duchu Świętym” ks. 2 (wstęp) pod Rdz 1,1-4; kolejność id poza porządkiem
+- 1896 | OCR/inny | „Austide”, „Marcio”, „oarage”; urwane/sklejone zdania („Preceded by the statement…”, „hedge some spot…”, „Or why was a place closed…”)
+- 1897, 1898 | inny | „Manicheus”; „he” małą literą o Duchu; krótkie cytaty z innych dzieł niż 1896
+- 1931, 1932, 1933, 1934 | inny | nawias kwadratowy edytora; 1932 zaczyna się od cytatu Rdz 1,2; 1933 przekręcone zdania o pochwale światła; 1934 „The beginning of day closes up night's exit”
+- 1935 | inny | „one days does”; „age of the world” (zapewne day); cytat Syr 23,25 bez cudzysłowu
+- 1939 | zły werset/inny | pierwszy akapit podsumowuje dzień pierwszy; „matter is unformed” (zapewne uncreated); „five constellations” (zapewne planets); wiele niejasnych zdań
+- 1936 | inny | liczne niejasne zdania o wodzie i ogniu („Phasis River”, „co-operating agent”)
+- 1937 | zły werset | ekscerpt z Commentaries on the Twelve Davidic Psalms (Ps 76,17) pod Rdz 1,6-7
+- 1938, 1940 | inny | 1940 niejasne „plenitude of His grace”, „Him they call to judgment”; „As I hear, so do I judge” (J 5,30) bez cudzysłowu; 1938 „winged ones of heaven”
+- 1943 | inny | niezamknięty cudzysłów Ps 114; podwójne przeczenia („did not serve as a check”, „also not guide”); „Beneficent are the woods”; „Hence, God created day and night…”; ref tylko 1,9 mimo treści o 1,10
+- 1941, 1942, 1879 | inny | kolejność ref/id niemonotoniczna; 1942 niejasne zdanie wstępne; 1879 „biding-place”
+- 1885 | inny | „so say”; spacja przed myślnikiem; cytat Dz 17 urwany; „Photinus”

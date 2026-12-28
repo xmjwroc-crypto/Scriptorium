@@ -60,11 +60,11 @@
    "ksiegi": [
     1
    ],
-   "razem": 0,
-   "przetlumaczone": 0,
-   "stan": "oczekuje",
+   "razem": 655,
+   "przetlumaczone": 24,
+   "stan": "w toku",
    "znaki_szac": 1410000,
-   "znaki_zrobione": 0
+   "znaki_zrobione": 160229
   },
   {
    "id": "orygenes-rdz",
@@ -178,5 +178,5 @@
  ],
  "znaki_na_sesje": 150000,
  "sesje_wykonane": 13,
- "sesje_pozostalo_szac": 35
+ "sesje_pozostalo_szac": 33
 }
