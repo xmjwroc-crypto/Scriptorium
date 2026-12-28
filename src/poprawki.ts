@@ -94,7 +94,9 @@ export async function zainstalujWbudowane(db: Database, onProgress: (msg: string
 
 // Tłumaczenia komentarzy na polski (tłumaczenie maszynowe), dołączone do programu. Zapisane w tabeli comments_pl
 // (cid = id komentarza angielskiego); oryginał w tabeli comments nie jest zmieniany.
-const KOMENTARZE_PL = [{ zestaw: "chryzostom-rdz", url: "/pakiety/komentarze_chryzostom_rdz.json" }];
+const KOMENTARZE_PL = ["chryzostom-rdz", "augustyn-rdz", "hieronim-rdz", "tomasz-rdz"].map((zestaw) => ({
+  zestaw, url: `/pakiety/komentarze_${zestaw.replace(/-/g, "_")}.json`,
+}));
 
 export async function zainstalujKomentarzePl(db: Database, onProgress?: (msg: string, frac: number) => void): Promise<void> {
   try {
@@ -103,7 +105,7 @@ export async function zainstalujKomentarzePl(db: Database, onProgress?: (msg: st
       const ma = await db.select<{ n: number }[]>("SELECT COUNT(*) AS n FROM comments_pl WHERE zestaw = $1", [k.zestaw]);
       if ((ma[0]?.n ?? 0) > 0) continue;
       const pak = (await fetch(k.url).then((r) => r.json())) as {
-        autor: string; ksiega: number; nazwa: string; wpisy: { k1: number; k2: number; t: string; pl: string }[];
+        autor: string; nazwa: string; wpisy: { b: number; k1: number; k2: number; t: string; pl: string }[];
       };
       let i = 0;
       for (const w of pak.wpisy) {
@@ -111,7 +113,7 @@ export async function zainstalujKomentarzePl(db: Database, onProgress?: (msg: st
         if (i % 40 === 0) onProgress?.("Instaluję tłumaczenie komentarzy: " + pak.nazwa, i / pak.wpisy.length);
         const r = await db.select<{ id: number }[]>(
           "SELECT id FROM comments WHERE author = $1 AND book_id = $2 AND k1 = $3 AND k2 = $4 AND substr(text, 1, 50) = $5 LIMIT 1",
-          [pak.autor, pak.ksiega, w.k1, w.k2, w.t]);
+          [pak.autor, w.b, w.k1, w.k2, w.t]);
         if (r[0]) await db.execute("INSERT OR REPLACE INTO comments_pl(cid, pl, zestaw) VALUES ($1, $2, $3)", [r[0].id, w.pl, k.zestaw]);
       }
     }
