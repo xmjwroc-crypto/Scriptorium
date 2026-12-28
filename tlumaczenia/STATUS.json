@@ -61,10 +61,10 @@
     1
    ],
    "razem": 655,
-   "przetlumaczone": 24,
+   "przetlumaczone": 40,
    "stan": "w toku",
    "znaki_szac": 1410000,
-   "znaki_zrobione": 160229
+   "znaki_zrobione": 320455
   },
   {
    "id": "orygenes-rdz",
@@ -177,6 +177,6 @@
   }
  ],
  "znaki_na_sesje": 150000,
- "sesje_wykonane": 13,
- "sesje_pozostalo_szac": 33
+ "sesje_wykonane": 14,
+ "sesje_pozostalo_szac": 32
 }

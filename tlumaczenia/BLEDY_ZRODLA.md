@@ -200,3 +200,14 @@ Format: `id | ref | rodzaj | opis`.
 - 1943 | inny | niezamknięty cudzysłów Ps 114; podwójne przeczenia („did not serve as a check”, „also not guide”); „Beneficent are the woods”; „Hence, God created day and night…”; ref tylko 1,9 mimo treści o 1,10
 - 1941, 1942, 1879 | inny | kolejność ref/id niemonotoniczna; 1942 niejasne zdanie wstępne; 1879 „biding-place”
 - 1885 | inny | „so say”; spacja przed myślnikiem; cytat Dz 17 urwany; „Photinus”
+
+## ambrozy-rdz (sesja 14, runda 2)
+- 1881 | inny | niezamknięty cudzysłów w cytacie Mt 13; 1880 i 1881 ten sam ref i podobny tekst (Hexaemeron dzień 3)
+- 1882, 1884 | inny | 1884 kończy się doksologią całej homilii; „vine of Sorech” (Wulgata)
+- 1888 | inny | urwane zdanie „when he emptied himself…”; „Thou hast foundeth”; niejasne „gifts of God are seen to be preferred”
+- 1890 | inny | urwane zdanie o wielorybie; „Blindness converted Paul… struck by a viper” (sklejone fakty); „destines”; begot/begat
+- 1891 | inny | niejasne „Why not rather whom [my soul] loves?”, „like a foster-child”
+- 1893, 1894 | inny | „as the same time”; „It is you who undergoes”; zmiana rodzaju/adresata (księżyc); niejasne „He who was brought down…”
+- 1895 | zły werset | dotyczy całego dnia czwartego (1,14-19); urwane „the Gentile race had already come into the fold”; „fourteenth day”
+- 1900 | inny | „God's' gift”, „it is creeps”, „defilment”, „No sooner… that”; „Stephen… in the Gospel”; niejasne nazwy ryb; sklejone homilie (małżeństwo/cudzołóstwo pod Rdz 1,20)
+- 1901 | zły werset | pod Rdz 1,20 także Jonasz i Piotr; dziwne nazwy ryb; urwane zakończenie „more than it was to the Ninevites”; kilka partii sklejonych

@@ -47,3 +47,6 @@ Przygotowano źródło (498 komentarzy, ok. 340 tys. znaków). Tryb z podagentam
 
 ## 2026-12-28, sesja 13: Tomasz z Akwinu, Księga Rodzaju (tomasz-rdz) – jednostka ukończona (83/83)
 Przygotowano źródło (83 komentarze, ok. 162 tys. znaków), 6 podagentów w jednej rundzie (add_repo niedostępne, repo już sklonowane). Błędy źródła w BLEDY_ZRODLA.md. Jeden podagent przypadkiem uruchomił cudzy skrypt i nadpisał wyj_1 – zweryfikowano (id, akapity, treść OK). Następna: ambrozy-rdz (wymaga przygotowania źródła).
+
+## 2026-12-28, sesja 14: Ambroży, Księga Rodzaju (ambrozy-rdz)
+Przygotowano źródło (655 komentarzy, ok. 1,41 mln znaków; add_repo niedostępne, repo już sklonowane). Tryb z podagentami: 2 rundy po 6 paczek, razem 24+16 = 40 komentarzy (ok. 330 tys. znaków; komentarze Ambrożego są bardzo długie). Błędy źródła w BLEDY_ZRODLA.md. Podagent przy 1896 dodał „[która jest]” w nawiasie (zepsuty cytat Iz 18) – do ewentualnego przeglądu.
