@@ -22,7 +22,7 @@ const BG_AP_22: [number, string][] = [
   [21, "Łaska Pana naszego, Jezusa Chrystusa, niech będzie z wami wszystkimi. Amen."]
 ];
 
-function norm(s: string): string {
+export function norm(s: string): string {
   return s
     .replace(/æ/g, "ae").replace(/Æ/g, "AE").replace(/œ/g, "oe").replace(/Œ/g, "OE")
     .replace(/ł/g, "l").replace(/Ł/g, "L")

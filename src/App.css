@@ -972,3 +972,14 @@ span.hl-y, span.hl-g, span.hl-b, span.hl-p { border-radius: 4px; box-decoration-
 .plan-przyp { display: block; margin: 6px 0; font-size: .92em; }
 .plan-toast { position: fixed; right: 16px; bottom: 54px; z-index: 40; background: var(--surface2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; box-shadow: 0 4px 18px rgba(0,0,0,.25); max-width: 320px; }
 .plan-toast .mini { float: right; }
+
+/* statystyka słownictwa */
+.stat-wykres { display: grid; gap: 2px; margin: 8px 0; }
+.stat-slup { display: grid; grid-template-columns: 60px 1fr 52px; gap: 8px; align-items: center; background: none; border: 0; padding: 1px 0; cursor: pointer; text-align: left; color: inherit; }
+.stat-slup:hover { background: var(--surface2); }
+.stat-ks { font-size: .9em; }
+.stat-pasek { height: 12px; background: var(--surface2); border-radius: 6px; overflow: hidden; display: block; }
+.stat-pasek > span { display: block; height: 100%; background: var(--accent, #3b6ea8); border-radius: 6px; }
+.stat-n { text-align: right; font-variant-numeric: tabular-nums; }
+.stat-por { display: flex; flex-wrap: wrap; gap: 8px; }
+.stat-por > div { border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px; display: flex; gap: 8px; }

@@ -35,6 +35,7 @@ import PlanyOkno from "./PlanyOkno";
 import { dzisiejszeCzytania } from "./plany";
 import TeczkiOkno, { type MiejsceT } from "./Teczki";
 import OdnosnikiOkno from "./Odnosniki";
+import StatystykiOkno from "./Statystyki";
 import { wczytajNazwy, zapiszNazwy } from "./nazwy";
 import { uzupelnijBgAp22, zainstalujWbudowane, zainstalujKomentarzePl, oznaczUsuniety } from "./poprawki";
 import { Znaczniki, MenuWersetu, EdytorNotatki, NotatkiDialog } from "./NotatkiOkno";
@@ -117,6 +118,7 @@ type Tip = { x: number; y: number; tr: Translation; tok: Token };
 const ICONS: Record<string, string> = {
   note: "M4 20l1-4L16 5l3 3L8 19zM14 7l3 3",
   folder: "M3 7h6l2 2h10v10H3z",
+  chart: "M4 20V10M10 20V4M16 20v-8M22 20H2",
   link: "M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1",
   plan: "M5 4h14v16H5zM9 9h6M9 13h6M9 17h3",
   syn: "M3 5h4v14H3zM9.5 5h4v14h-4zM16 5h4v14h-4z",
@@ -386,6 +388,7 @@ function AppInner() {
   const [planyOpen, setPlanyOpen] = useState(false);
   const [teczkiOpen, setTeczkiOpen] = useState(false);
   const [odnOpen, setOdnOpen] = useState(false);
+  const [statOpen, setStatOpen] = useState(false);
   const [przyp, setPrzyp] = useState<{ plan: string; dzien: number; ref: { bookId: number; chapter: number }[] }[]>([]);
   const przypRaz = useRef(false);
   const [nazwyWl, setNazwyWl] = useState<Record<string, string>>(wczytajNazwy);
@@ -1769,6 +1772,7 @@ function AppInner() {
         <button className={`railbtn ${ribbonTab === "dict" && ribbonOpen ? "on" : ""}`} onClick={() => pickRibbonTab("dict")} title="Słowniki i komentarze"><Ico n="dict" size={20} /><span>Słowniki</span></button>
         <button className="railbtn" onClick={() => setOnomOpen({ imie: null })} title="Onomastykon: imiona i nazwy biblijne"><Ico n="user" size={20} /><span>Onomastykon</span></button>
         <button className={`railbtn ${planyOpen ? "on" : ""}`} onClick={otworzPlany} title="Plany czytania"><Ico n="plan" size={20} /><span>Plany</span></button>
+        <button className={`railbtn ${statOpen ? "on" : ""}`} onClick={() => setStatOpen(true)} title="Statystyka słownictwa: słowo, Strong, lemat"><Ico n="chart" size={20} /><span>Statystyki</span></button>
         <button className={`railbtn ${odnOpen ? "on" : ""}`} onClick={() => setOdnOpen(true)} title="Odnośniki krzyżowe do bieżącego wersetu"><Ico n="link" size={20} /><span>Odnośniki</span></button>
         <button className={`railbtn ${teczkiOpen ? "on" : ""}`} onClick={() => setTeczkiOpen(true)} title="Teczki kazań i homilii"><Ico n="folder" size={20} /><span>Teczki</span></button>
         <button className={`railbtn ${notOpen ? "on" : ""}`} onClick={otworzNotatki_} title="Notatki i zakładki"><Ico n="note" size={20} /><span>Notatki</span></button>
@@ -2829,6 +2833,11 @@ function AppInner() {
       {planyOpen && (
         <PlanyOkno books={books} rozdzialy={rozdzialy} onClose={() => setPlanyOpen(false)}
           onGo={(r) => { setBookId(r.bookId); setChapter(r.chapter); setVerse(1); }} />
+      )}
+      {statOpen && (
+        <StatystykiOkno books={books} translations={translations} startTr={primary?.id ?? null}
+          zapytaj={async <T,>(sql: string, args?: unknown[]) => (await dbRef.current?.select<T[]>(sql, args)) ?? []}
+          onClose={() => setStatOpen(false)} onGo={(b, c, v) => { setBookId(b); setChapter(c); setVerse(v); }} />
       )}
       {odnOpen && (
         <OdnosnikiOkno books={books} biezace={{ bookId, chapter, verse }} teksty={tekstyWersetow} onClose={() => setOdnOpen(false)}
