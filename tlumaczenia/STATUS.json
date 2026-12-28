@@ -47,11 +47,11 @@
    "ksiegi": [
     1
    ],
-   "razem": 0,
-   "przetlumaczone": 0,
-   "stan": "oczekuje",
+   "razem": 83,
+   "przetlumaczone": 83,
+   "stan": "gotowa",
    "znaki_szac": 160000,
-   "znaki_zrobione": 0
+   "znaki_zrobione": 161925
   },
   {
    "id": "ambrozy-rdz",
@@ -177,6 +177,6 @@
   }
  ],
  "znaki_na_sesje": 150000,
- "sesje_wykonane": 12,
- "sesje_pozostalo_szac": 36
+ "sesje_wykonane": 13,
+ "sesje_pozostalo_szac": 35
 }

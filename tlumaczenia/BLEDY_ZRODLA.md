@@ -167,3 +167,19 @@ Format: `id | ref | rodzaj | opis`.
 - 67380 | urwane zdanie | początek od zaimka bez poprzednika (List 108)
 - 67391, 67392 | niejasne zdanie | „ἔκστασιν… Benjamin”; „bloodthirsty wolf… altar”
 - 67427 | zły werset | polemika z Wigilancjuszem pod Rdz 50,7-13
+
+## tomasz-rdz (sesja 13)
+- 115681 | artefakt OCR | „2) In the Son.”” bez cudzysłowu otwierającego; zamazany tytuł „Ep. ad ***. i, 2”
+- 115680 | sklejone zdania | powtórzony fragment „inasmuch as God wrought in some one of these days…”
+- 115684-115688 | urwane zdanie | zaczynają się od „Reply to Objection 1/2” bez zarzutów (wycinki Summy)
+- 115696 | sklejone zdania | „in this passage. primary matter is signified” (kropka zamiast przecinka)
+- 115707, 115715 | urwane zdanie | początek w środku wywodu („But in the first production…”; „Or else it can be said…”)
+- 115689=ostatni akapit 115721 | duplikat | ref Rdz 1,10 dotyczy raczej całego artykułu; 115690 powtórzenie „production of perfection of perfect species”; 115721 urwane zdanie o „Let the dry land appear.”
+- 115699 | urwane zdanie | „the formative power of is the influence of the heavenly bodies” (brak słowa)
+- 115694, 115695 | duplikat | fragmenty 115692 (odp. na zarzut 5 i 3, S.Th. I, q. 70, a. 1)
+- 115706, 115712, 115731, 115732, 115728, 115733, 115730, 115736, 115740, 115743, 115744 | urwane zdanie | „Reply to Objection…” bez zarzutu
+- 115735 | inny | „production of perfection of perfect species” (zniekształcone)
+- 115737 | literówka | „by not as to the soul” zamiast „but not”
+- 115729 | zły werset | „Eccles. 36:6” (Syr) i „Eccles. 1:10” (Koh) – przetłumaczono jako Eklezjastyk / Eklezjastes
+- 115670 | zły werset | „Jn. 7:20 … not of Moses, but of his fathers” (powinno być J 7,22; zachowano 7,20)
+- 115720, 115721, 115690 | artefakt | odsyłacze „[*Q[66], A[1]]”, „[*Gen. ad lit. ii, 1]”, „(A[1])” zachowane

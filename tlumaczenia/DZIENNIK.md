@@ -44,3 +44,6 @@ Tryb z podagentami (4 rundy; add_repo niedostępne, repo już sklonowane). Dodan
 
 ## 2026-12-28, sesja 12: Hieronim, Księga Rodzaju (hieronim-rdz) – jednostka ukończona (498/498)
 Przygotowano źródło (498 komentarzy, ok. 340 tys. znaków). Tryb z podagentami (2 rundy; add_repo niedostępne, repo już sklonowane). Dodano 498 komentarzy. Błędy źródła w BLEDY_ZRODLA.md (wiele „zły werset”: fragmenty Daniela, listów itd. pod Rdz; duplikaty). Następna: tomasz-rdz (wymaga przygotowania źródła).
+
+## 2026-12-28, sesja 13: Tomasz z Akwinu, Księga Rodzaju (tomasz-rdz) – jednostka ukończona (83/83)
+Przygotowano źródło (83 komentarze, ok. 162 tys. znaków), 6 podagentów w jednej rundzie (add_repo niedostępne, repo już sklonowane). Błędy źródła w BLEDY_ZRODLA.md. Jeden podagent przypadkiem uruchomił cudzy skrypt i nadpisał wyj_1 – zweryfikowano (id, akapity, treść OK). Następna: ambrozy-rdz (wymaga przygotowania źródła).
