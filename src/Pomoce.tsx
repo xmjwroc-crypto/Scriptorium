@@ -21,6 +21,7 @@ const ITEMS: Item[] = [
   { id: "pawel4", group: "Mapy", title: "Podróż Pawła do Rzymu", sub: "Z Cezarei przez Maltę do Rzymu (ok. 59–61 r. n.e.; Dz 27,1 – 28,16)", src: "/pomoce/mapy/podroz-pawla-rzym.jpg" },
   { id: "namiot", group: "Modele 3D", title: "Namiot Spotkania (Przybytek)", sub: "Interaktywny model 3D według Wj 25–40: okrycia, wnętrze w przekroju, Arka, obóz pokoleń, dzień i noc", src: "/pomoce/namiot/index.html" },
   { id: "ziemia", group: "Modele 3D", title: "Ziemia Święta w czasach Jezusa", sub: "Model terenu 3D: lot i spacer, wysokości, poziomice, regiony, szlaki z profilem i miejsca z Ewangelii", src: "/pomoce/ziemia/index.html" },
+  { id: "swiatynia-salomona", group: "Modele 3D", title: "Świątynia Salomona", sub: "Pierwsza Świątynia (X w. p.n.e.) wg 1 Krl 6–7 i 2 Krn 3–4: Jakin i Boaz, morze z brązu, Miejsce Najświętsze z cherubami i Arką, przekrój", src: "/pomoce/swiatynia-salomona/index.html" },
   { id: "swiatynia", group: "Modele 3D", title: "Świątynia Jerozolimska za Heroda", sub: "Interaktywny model 3D: obracanie, opisy miejsc, przekrój Przybytku", src: "/pomoce/swiatynia/index.html" },
   { id: "kafarnaum", group: "Modele 3D", title: "Dom z Kafarnaum", sub: "Galilejski dom z płaskim dachem; animacja uzdrowienia paralityka (Mk 2,1–12)", src: "/pomoce/kafarnaum/index.html" },
   { id: "arcykaplan", group: "Modele 3D", title: "Strój arcykapłana", sub: "Szaty z Wj 28: ubieranie warstwa po warstwie, pektorał z 12 kamieniami, Jom Kipur", src: "/pomoce/arcykaplan/index.html" },
