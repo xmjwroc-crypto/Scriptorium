@@ -4,6 +4,15 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "3.5.0",
+    data: "2026-12-28",
+    punkty: [
+      "Komentarze Ojców Kościoła po polsku: do Księgi Rodzaju dochodzą tłumaczenia trzech autorów: Augustyna z Hippony (680 komentarzy), Hieronima (498) i Tomasza z Akwinu (83). Razem z Janem Chryzostomem to ponad 1600 przetłumaczonych komentarzy. Tłumaczenie maszynowe, oryginał angielski zawsze obok.",
+      "Tłumaczenia instalują się same przy pierwszym uruchomieniu (kilkanaście sekund); przełącznik „PL” w nagłówku panelu komentarzy ukrywa je, jeśli ich nie chcesz.",
+      "Kolejne księgi i autorzy (Ambroży, Orygenes, Księgi Wyjścia – Powtórzonego Prawa) będą dochodzić w następnych aktualizacjach, gdy tłumaczenia zostaną ukończone.",
+    ],
+  },
+  {
     wersja: "3.4.0",
     data: "2026-12-27",
     punkty: [
