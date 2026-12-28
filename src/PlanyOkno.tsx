@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { PLANY, listaRozdzialow, podzielNaDni, wczytajPlany, zapiszPlany, type KsiegaInfo, type Ref, type Postep } from "./plany";
+import { PLANY, listaRozdzialow, podzielNaDni, wczytajPlany, zapiszPlany, wczytajWlasne, zapiszWlasne, type KsiegaInfo, type Ref, type Postep, type PlanWlasny } from "./plany";
 
 type Props = {
   books: KsiegaInfo[];
@@ -25,10 +25,26 @@ function zakresy(d: Ref[], nazwa: (id: number) => string): { tekst: string; pier
 export default function PlanyOkno({ books, rozdzialy, onGo, onClose }: Props) {
   const [planId, setPlanId] = useState(PLANY[0].id);
   const [wsz, setWsz] = useState(wczytajPlany);
+  const [wlasne, setWlasne] = useState<PlanWlasny[]>(wczytajWlasne);
+  const [nowy, setNowy] = useState(false);
+  const [nNazwa, setNNazwa] = useState("");
+  const [nOd, setNOd] = useState(books[0]?.id ?? 1);
+  const [nDo, setNDo] = useState(books[0]?.id ?? 1);
+  const [nDni, setNDni] = useState(30);
   useEffect(() => { zapiszPlany(wsz); }, [wsz]);
+  useEffect(() => { zapiszWlasne(wlasne); }, [wlasne]);
 
-  const plan = PLANY.find((p) => p.id === planId) ?? PLANY[0];
-  const dni = useMemo(() => podzielNaDni(listaRozdzialow(plan.id, books, rozdzialy), plan.dni), [plan, books, rozdzialy]);
+  const wszystkie = [...PLANY, ...wlasne];
+  const plan = wszystkie.find((p) => p.id === planId) ?? PLANY[0];
+  const dni = useMemo(() => podzielNaDni(listaRozdzialow(plan.id, books, rozdzialy, wlasne), plan.dni), [plan, books, rozdzialy, wlasne]);
+  const nazwaK = (id: number) => books.find((b) => b.id === id)?.short_pl ?? "?";
+  function dodajWlasny() {
+    const a = books.findIndex((b) => b.id === nOd), b = books.findIndex((x) => x.id === nDo);
+    if (a < 0 || b < a || nDni < 1) { alert("Zakres ksiąg jest błędny: księga początkowa musi być przed końcową."); return; }
+    const p: PlanWlasny = { id: "wl-" + Date.now(), nazwa: nNazwa.trim() || `${nazwaK(nOd)}${nDo !== nOd ? "–" + nazwaK(nDo) : ""} w ${nDni} dni`,
+      opis: `Własny plan: ${nazwaK(nOd)}${nDo !== nOd ? " – " + nazwaK(nDo) : ""}, ${nDni} dni.`, dni: nDni, od: nOd, do: nDo };
+    setWlasne((l) => [...l, p]); setPlanId(p.id); setNowy(false); setNNazwa("");
+  }
   const nazwa = (id: number) => books.find((b) => b.id === id)?.short_pl ?? "";
   const p: Postep | undefined = wsz[plan.id];
   const ustaw = (n: Postep | null) => setWsz((w) => { const c = { ...w }; if (n) c[plan.id] = n; else delete c[plan.id]; return c; });
@@ -44,12 +60,30 @@ export default function PlanyOkno({ books, rozdzialy, onGo, onClose }: Props) {
         <div className="ntbody">
           <div className="nttools">
             <select value={planId} onChange={(e) => setPlanId(e.target.value)} aria-label="Plan">
-              {PLANY.map((x) => <option key={x.id} value={x.id}>{x.nazwa}</option>)}
+              {wszystkie.map((x) => <option key={x.id} value={x.id}>{x.nazwa}</option>)}
             </select>
             {!p
               ? <button className="btn on" onClick={() => ustaw({ start: dzis(), done: [] })}>Rozpocznij plan od dziś</button>
               : <button className="btn" onClick={() => { if (confirm("Zresetować postęp tego planu?")) ustaw(null); }}>Resetuj plan</button>}
+            <button className="btn" onClick={() => setNowy((v) => !v)}>Własny plan…</button>
+            {plan.id.startsWith("wl-") && (
+              <button className="btn" onClick={() => { if (confirm(`Usunąć plan „${plan.nazwa}”?`)) { setWlasne((l) => l.filter((x) => x.id !== plan.id)); ustaw(null); setPlanId(PLANY[0].id); } }}>Usuń plan</button>
+            )}
           </div>
+          {nowy && (
+            <div className="nttools plan-nowy">
+              <input value={nNazwa} onChange={(e) => setNNazwa(e.target.value)} placeholder="Nazwa planu (opcjonalnie)" aria-label="Nazwa planu" />
+              <label>od księgi <select value={nOd} onChange={(e) => setNOd(+e.target.value)}>{books.map((b) => <option key={b.id} value={b.id}>{b.short_pl}</option>)}</select></label>
+              <label>do <select value={nDo} onChange={(e) => setNDo(+e.target.value)}>{books.map((b) => <option key={b.id} value={b.id}>{b.short_pl}</option>)}</select></label>
+              <label>dni <input type="number" min={1} max={1000} value={nDni} onChange={(e) => setNDni(Math.max(1, +e.target.value || 1))} style={{ width: 70 }} /></label>
+              <button className="btn on" onClick={dodajWlasny}>Utwórz plan</button>
+            </div>
+          )}
+          {p && (
+            <label className="plan-przyp">
+              <input type="checkbox" checked={!!p.przypomnij} onChange={(e) => ustaw({ ...p, przypomnij: e.target.checked })} /> Przypominaj o dzisiejszym czytaniu przy starcie programu
+            </label>
+          )}
           <p>{plan.opis} {dni.length > 0 ? `Dni: ${dni.length}.` : "Brak rozdziałów w bazie dla tego planu."}</p>
           {p && <p>Postęp: {p.done.length} z {dni.length} dni. Start: {p.start}.</p>}
           {dni.map((d, i) => {

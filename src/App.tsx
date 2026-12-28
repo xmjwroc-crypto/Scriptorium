@@ -32,6 +32,7 @@ import { cssFamily, loadSettings, saveSettings, ZOOM_MAX, ZOOM_MIN, type Script,
 import { wczytajOstatnie, zapiszOstatnie, dodajOstatnie, type Pozycja } from "./historia";
 import { otworz as otworzNotatki, wpisyKsiegi, wszystkie as wszystkieNotatki, zapisz as zapiszNotatke, eksportuj as eksportujNotatki, importuj as importujNotatki, klucz as kluczW, pusty as pustyWpis, type Wpis, type Kolor } from "./notatki";
 import PlanyOkno from "./PlanyOkno";
+import { dzisiejszeCzytania } from "./plany";
 import TeczkiOkno, { type MiejsceT } from "./Teczki";
 import OdnosnikiOkno from "./Odnosniki";
 import { wczytajNazwy, zapiszNazwy } from "./nazwy";
@@ -385,6 +386,8 @@ function AppInner() {
   const [planyOpen, setPlanyOpen] = useState(false);
   const [teczkiOpen, setTeczkiOpen] = useState(false);
   const [odnOpen, setOdnOpen] = useState(false);
+  const [przyp, setPrzyp] = useState<{ plan: string; dzien: number; ref: { bookId: number; chapter: number }[] }[]>([]);
+  const przypRaz = useRef(false);
   const [nazwyWl, setNazwyWl] = useState<Record<string, string>>(wczytajNazwy);
   const nazwyRef = useRef(nazwyWl);
   nazwyRef.current = nazwyWl;
@@ -408,6 +411,16 @@ function AppInner() {
     fetch("/synopsa/synopsa.json").then((r) => r.json() as Promise<Peryk[]>).then(setSynDane).catch(() => { synLadowano.current = false; });
   }, [bookId, books]);
   const [rozdzialy, setRozdzialy] = useState<Record<number, number>>({});
+  useEffect(() => {
+    // przypomnienie o dzisiejszym czytaniu (raz na uruchomienie, gdy księgi są już wczytane)
+    if (przypRaz.current || !ready || books.length === 0) return;
+    przypRaz.current = true;
+    const db = dbRef.current;
+    if (!db) return;
+    db.select<{ book_id: number; m: number }[]>("SELECT book_id, MAX(chapter) AS m FROM verses WHERE chapter <= 150 GROUP BY book_id")
+      .then((r) => setPrzyp(dzisiejszeCzytania(books, Object.fromEntries(r.map((x) => [x.book_id, x.m])))))
+      .catch(() => { /* bez przypomnienia */ });
+  }, [ready, books]);
   async function otworzPlany() {
     try {
       const r = await dbRef.current?.select<{ book_id: number; m: number }[]>("SELECT book_id, MAX(chapter) AS m FROM verses WHERE chapter <= 150 GROUP BY book_id") ?? [];
@@ -2799,6 +2812,19 @@ function AppInner() {
           onBookmark={() => zmienW(vmenu.ch, vmenu.v, { bookmark: !wpisW(vmenu.ch, vmenu.v)?.bookmark })}
           onNote={() => { setVnote({ ch: vmenu.ch, v: vmenu.v }); setVmenu(null); if (!analysisOpen) analysisRef.current?.expand(); }}
           onClose={() => setVmenu(null)} />
+      )}
+      {przyp.length > 0 && (
+        <div className="plan-toast" role="status">
+          <button className="mini" aria-label="Zamknij przypomnienie" onClick={() => setPrzyp([])}>✕</button>
+          <b>Dziś w planach czytania</b>
+          {przyp.map((x, i) => (
+            <div key={i}>{x.plan}, dzień {x.dzien}:{" "}
+              <button className="ntgo" onClick={() => { setBookId(x.ref[0].bookId); setChapter(x.ref[0].chapter); setVerse(1); setPrzyp([]); }}>
+                {books.find((b) => b.id === x.ref[0].bookId)?.short_pl} {x.ref[0].chapter}{x.ref.length > 1 ? `–${x.ref[x.ref.length - 1].chapter}` : ""}
+              </button>
+            </div>
+          ))}
+        </div>
       )}
       {planyOpen && (
         <PlanyOkno books={books} rozdzialy={rozdzialy} onClose={() => setPlanyOpen(false)}
