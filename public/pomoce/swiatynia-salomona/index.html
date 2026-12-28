@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Świątynia Salomona w 3D</title>
+<link rel="stylesheet" href="salomon.css">
+</head>
+<body>
+<header class="top">
+  <h1>Świątynia Salomona</h1>
+  <p>Pierwsza Świątynia w Jerozolimie, X w. – 586 r. p.n.e. · przeciągnij, by obracać, kółkiem lub dwoma palcami przybliżaj</p>
+</header>
+<main class="app">
+  <div id="view"><div id="load">Wczytywanie modelu…</div><div id="pins"></div></div>
+  <aside>
+    <section id="info" aria-live="polite">
+      <h2>Wybierz miejsce</h2>
+      <p>Kliknij numer na modelu, element budowli albo pozycję z listy. „Przekrój” zdejmuje dach i południową ścianę, odsłaniając złote wnętrze.</p>
+    </section>
+    <div class="ctl">
+      <button id="cut" type="button" aria-pressed="false">Przekrój</button>
+      <button id="tags" type="button" aria-pressed="true">Numery</button>
+      <button id="spin" type="button" aria-pressed="false">Obracaj</button>
+      <button id="home" type="button">Widok ogólny</button>
+      <label class="time">Pora dnia <input id="tod" type="range" min="0" max="1" step="0.01" value="0.3"> <output id="todv"></output></label>
+    </div>
+    <ol id="list"></ol>
+    <p class="note">Model w łokciach (1 łokieć ≈ 45–52 cm) według 1 Krl 6–7, 2 Krn 3–4 i — dla brakujących szczegółów — Ez 40–43 oraz współczesnych rekonstrukcji. Biblia nie podaje wielkości dziedzińców, kształtu ołtarza ani wyglądu cherubów; te elementy są przypuszczeniem. Nie zachowały się żadne ruiny tej świątyni.</p>
+  </aside>
+</main>
+
+<script src="../swiatynia/three.min.js"></script>
+<script src="../swiatynia/OrbitControls.js"></script>
+<script src="salomon.js"></script>
+</body>
+</html>

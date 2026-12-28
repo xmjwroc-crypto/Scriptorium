@@ -4,6 +4,8 @@ import Kurs from "./Kurs";
 import { KalendarzBiblijny, SwietaZydowskie } from "./KalendarzZydowski";
 import { OsCzasu } from "./OsCzasu";
 import { KalendarzKolowy } from "./KalendarzKolowy";
+import { Fiszki } from "./Fiszki";
+import { Rodowody } from "./Rodowody";
 
 type Group = "Mapy" | "Modele 3D" | "Tabele" | "Kursy";
 type Item = { id: string; group: Group; title: string; sub: string; src: string };
@@ -20,12 +22,16 @@ const ITEMS: Item[] = [
   { id: "pawel4", group: "Mapy", title: "Podróż Pawła do Rzymu", sub: "Z Cezarei przez Maltę do Rzymu (ok. 59–61 r. n.e.; Dz 27,1 – 28,16)", src: "/pomoce/mapy/podroz-pawla-rzym.jpg" },
   { id: "namiot", group: "Modele 3D", title: "Namiot Spotkania (Przybytek)", sub: "Interaktywny model 3D według Wj 25–40: okrycia, wnętrze w przekroju, Arka, obóz pokoleń, dzień i noc", src: "/pomoce/namiot/index.html" },
   { id: "ziemia", group: "Modele 3D", title: "Ziemia Święta w czasach Jezusa", sub: "Model terenu 3D: lot i spacer, wysokości, poziomice, regiony, szlaki z profilem i miejsca z Ewangelii", src: "/pomoce/ziemia/index.html" },
+  { id: "swiatynia-salomona", group: "Modele 3D", title: "Świątynia Salomona", sub: "Pierwsza Świątynia (X w. p.n.e.) wg 1 Krl 6–7 i 2 Krn 3–4: Jakin i Boaz, morze z brązu, Miejsce Najświętsze z cherubami i Arką, przekrój", src: "/pomoce/swiatynia-salomona/index.html" },
+  { id: "swiatynia-zorobabela", group: "Modele 3D", title: "Świątynia Zorobabela", sub: "Druga Świątynia po powrocie z niewoli (ok. 516 r. p.n.e.) wg Ezr 3–6, Ag 2: skromniejsza budowla bez Arki; elementy przypuszczalne oznaczone", src: "/pomoce/swiatynia-zorobabela/index.html" },
   { id: "swiatynia", group: "Modele 3D", title: "Świątynia Jerozolimska za Heroda", sub: "Interaktywny model 3D: obracanie, opisy miejsc, przekrój Przybytku", src: "/pomoce/swiatynia/index.html" },
   { id: "kafarnaum", group: "Modele 3D", title: "Dom z Kafarnaum", sub: "Galilejski dom z płaskim dachem; animacja uzdrowienia paralityka (Mk 2,1–12)", src: "/pomoce/kafarnaum/index.html" },
   { id: "arcykaplan", group: "Modele 3D", title: "Strój arcykapłana", sub: "Szaty z Wj 28: ubieranie warstwa po warstwie, pektorał z 12 kamieniami, Jom Kipur", src: "/pomoce/arcykaplan/index.html" },
   { id: "kurs-heb", group: "Kursy", title: "Hebrajski biblijny", sub: "Kurs na podstawie A. B. Davidsona, An Introductory Hebrew Grammar (tłumaczenie, ćwiczenia, quizy)", src: "" },
   { id: "kurs-gr", group: "Kursy", title: "Grecki Nowego Testamentu", sub: "Kurs na podstawie J. G. Machena, New Testament Greek for Beginners (tłumaczenie, ćwiczenia, quizy)", src: "" },
   { id: "kurs-ar", group: "Kursy", title: "Aramejski biblijny", sub: "Kurs na podstawie K. Martiego, Kurzgefasste Grammatik der biblisch-aram\u00e4ischen Sprache (t\u0142umaczenie, \u0107wiczenia, quizy)", src: "" },
+  { id: "fiszki", group: "Kursy", title: "Fiszki: słownictwo hebrajskie i greckie", sub: "Nauka słówek z powtórkami (system Leitnera): hebrajski wg Lambdina, grecki NT wg Piwowara; z aplikacji Biblos", src: "" },
+  { id: "rodowody", group: "Tabele", title: "Rodowody (grafiki)", sub: "Od Adama do Abrahama, od Abrahama do Jezusa według Mt 1 (trzy razy czternaście pokoleń) i dwunastu synów Jakuba", src: "" },
   { id: "miary", group: "Tabele", title: "Miary, wagi i monety", sub: "Tabele z odpowiednikami współczesnymi i przelicznik (np. „2 talenty”)", src: "" },
   { id: "kalendarz", group: "Tabele", title: "Kalendarz biblijny", sub: "Miesiące żydowskie (religijny i cywilny rok) z odpowiednikami w kalendarzu współczesnym", src: "" },
   { id: "os", group: "Tabele", title: "Oś czasu", sub: "Interaktywna oś epok biblijnych z wydarzeniami; przełącznik chronologii Wyjścia (wczesna / późna)", src: "" },
@@ -167,7 +173,7 @@ export default function Pomoce({ onClose, grupy = ["Mapy", "Modele 3D", "Tabele"
             {item && isKurs ? (
               <Kurs key={item.id} id={item.id === "kurs-gr" ? "grecki" : item.id === "kurs-ar" ? "aramejski" : "hebrajski"} />
             ) : item && isTable ? (
-              <div className="pomoce-scroll">{item.id === "kalendarz" ? <KalendarzBiblijny /> : item.id === "swieta" ? <SwietaZydowskie /> : item.id === "os" ? <OsCzasu /> : item.id === "kolo" ? <KalendarzKolowy /> : <Miary />}</div>
+              <div className="pomoce-scroll">{item.id === "kalendarz" ? <KalendarzBiblijny /> : item.id === "swieta" ? <SwietaZydowskie /> : item.id === "os" ? <OsCzasu /> : item.id === "kolo" ? <KalendarzKolowy /> : item.id === "fiszki" ? <Fiszki /> : item.id === "rodowody" ? <Rodowody /> : <Miary />}</div>
             ) : item && isModel ? (
               <iframe key={item.id} className="pomoce-frame" src={item.src} title={item.title} onLoad={onFrameLoad} />
             ) : item ? (
