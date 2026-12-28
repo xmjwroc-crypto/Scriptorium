@@ -59,3 +59,6 @@ Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowa
 
 ## 2026-12-28, sesja 17: Ambroży, Księga Rodzaju (ambrozy-rdz)
 Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 72 komentarze (ok. 185 tys. znaków), razem 220 z 655. Błędy źródła w BLEDY_ZRODLA.md (2170–2379); 2379 powtarza 2366, 2368 powtarza początek 2367.
+
+## 2026-12-28, sesja 18: Ambroży, Księga Rodzaju (ambrozy-rdz)
+Tryb z podagentami (2 rundy po 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 296 komentarzy (ok. 380 tys. znaków), razem 516 z 655. Błędy źródła w BLEDY_ZRODLA.md (2386, 1735–2037 itd.).
