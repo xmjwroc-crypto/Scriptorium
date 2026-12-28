@@ -152,3 +152,18 @@ Format: `id | ref | rodzaj | opis`.
 - 67066=67073 | zły werset / duplikat | Komentarz do Daniela 1,7 pod Rdz 17,15
 - 67065, 67071, 67077, 67078, 67083, 67129 | zły werset / urwany początek | fragmenty Daniela 8, listu 66, Ps 1 pod Rdz 17-22
 - 67118, 67119 | inny | fragment bez początku; 67119=67080 (Rdz 21,12 vs 18,11)
+
+## hieronim-rdz (sesja 12, runda 2)
+- 67151=67164 | zły werset / duplikat | Komentarz do Sofoniasza pod Rdz 25,17
+- 67179 | sklejone zdania | List 36, cytat z Hipolita: niedopasowane cudzysłowy, urwane zdania
+- 67154, 67141 | inny | skrócony List 123; zbitka dwóch cytatów (Wulgata i hebrajski)
+- 67183 | zły werset / inny | „(Genesis 17)” zamiast Rdz 27; niedomknięty cudzysłów; „consecrated to Moses in the Psalter”
+- 67186 | sklejone zdania | „efforts Look not upon Judas” (brak kropki)
+- 67188, 67196, 67202, 67207 | inny | błędy gramatyczne/interpunkcja; „served him another seven years”; cytat bez cudzysłowu
+- 67276 | inny | „Be faithful and multiply” zamiast „Be fruitful” (Rdz 1,28)
+- 67315, 67321, 67352, 67354 | zły werset | Abiszag; 1 Kor 7,1; Dn 2,48; Dn 1,7 pod Rdz 38,28; 39,12; 41,38; 41,45; w 67354 „Somtonphanec”
+- 67368, 67378 | inny / zły werset | komentarz o wolnej woli pod Rdz 46,3-4; tekst jak do Sof 1,8 pod Rdz 49,10
+- 67373, 67377 | niejasne / urwane zdanie | „metta… bed… staff”; „chabratha” bez orzeczenia
+- 67380 | urwane zdanie | początek od zaimka bez poprzednika (List 108)
+- 67391, 67392 | niejasne zdanie | „ἔκστασιν… Benjamin”; „bloodthirsty wolf… altar”
+- 67427 | zły werset | polemika z Wigilancjuszem pod Rdz 50,7-13

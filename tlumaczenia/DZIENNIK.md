@@ -41,3 +41,6 @@ Uwagi: błędy źródła dopisane do BLEDY_ZRODLA.md; duplikaty 15524=początek 
 
 ## 2026-12-28, sesja 11: Augustyn, Księga Rodzaju (augustyn-rdz) – jednostka ukończona (680/680)
 Tryb z podagentami (4 rundy; add_repo niedostępne, repo już sklonowane). Dodano 324 komentarze (ok. 450 tys. znaków). Błędy źródła w BLEDY_ZRODLA.md; glosariusz: Lia, Rachela. Duplikaty: 15186⊂15189, 15258=15259, 15035=15033, 15039=15029, 15402=15480. Następna: hieronim-rdz (wymaga przygotowania źródła).
+
+## 2026-12-28, sesja 12: Hieronim, Księga Rodzaju (hieronim-rdz) – jednostka ukończona (498/498)
+Przygotowano źródło (498 komentarzy, ok. 340 tys. znaków). Tryb z podagentami (2 rundy; add_repo niedostępne, repo już sklonowane). Dodano 498 komentarzy. Błędy źródła w BLEDY_ZRODLA.md (wiele „zły werset”: fragmenty Daniela, listów itd. pod Rdz; duplikaty). Następna: tomasz-rdz (wymaga przygotowania źródła).

@@ -35,10 +35,10 @@
     1
    ],
    "razem": 498,
-   "przetlumaczone": 278,
-   "stan": "w toku",
+   "przetlumaczone": 498,
+   "stan": "gotowa",
    "znaki_szac": 340000,
-   "znaki_zrobione": 196183
+   "znaki_zrobione": 339987
   },
   {
    "id": "tomasz-rdz",
@@ -177,6 +177,6 @@
   }
  ],
  "znaki_na_sesje": 150000,
- "sesje_wykonane": 11,
- "sesje_pozostalo_szac": 37
+ "sesje_wykonane": 12,
+ "sesje_pozostalo_szac": 36
 }
