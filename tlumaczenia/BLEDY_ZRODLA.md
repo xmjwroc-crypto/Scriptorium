@@ -118,3 +118,15 @@ Format: `id | ref | rodzaj | opis`.
 - 15234, 15247 | sklejone zdania | „come?Marriage”; „quiet.One”
 - 15231, 15241, 15239 | inny | cudzysłowy / interpunkcja
 - 15245 | inny | niejasna składnia („He makes to differ who—…”), „calleb”
+- 15383 | zły werset (duplikat) | tekst = 15382 (mandragory, Rdz 30,15-16), ref 30,22-24
+- 15381 | inny | „handmaids” zamiast żon; niejasne zdania („having on this occasion the arrangement…”, „consented to pay the debt…”)
+- 15393 | sklejone zdania | „us.So then”
+- 15391 | urwane zdanie | „descendants.…”
+- 15399 | zły werset (możliwy) | treść bliższa Rdz 33,3
+- 15395 | inny | zakres szerszy (Rdz 32,26-28)
+- 15498 | artefakt OCR / inny | „wine,and”; cytat Rdz 49 przybliżony
+- 15500 | inny | niespójne zdanie „Why is the word ego added?”
+- 15487 | sklejone zdania / inny | wielokropki „expected.…Although”, „meaning.…For”; niejasna składnia
+- 15406 | inny | „Black ink” wielką literą; 15407 „Selom”
+- 15402, 15480 | inny (duplikat) | ten sam tekst (Faustus 12,28) pod Rdz 37,28 i 41,40-44
+- 15496 | urwane zdanie | „Hence so many Churches of Judæa…” bez orzeczenia
