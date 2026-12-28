@@ -69,3 +69,25 @@ Format: `id | ref | rodzaj | opis`.
 - 15549 | artefakt OCR | „beget” zamiast „begat”
 - 15559 | zły werset (wątpliwe) | wstępny wywód, nie komentarz do Rdz 5,4
 - 15544 | inny | „CHRISTIAN LIFE 7” – luźne streszczenie
+- 15572 | sklejone zdania | „…effecting this impurity is so generally affirmed” – brak spójnika
+- 15562 | artefakt OCR | „thatChrist”, „apostlesays”
+- 15567 | artefakt OCR (domysł) | „fills” zamiast „fails”; przetłumaczono „zawodzi”, do sprawdzenia
+- 15564 | urwane zdanie | kończy się „it stands erect.…”
+- 15563 | inny | pierwszy akapit = całość 15580 (duplikat); 15561 „CHRISTIAN LIFE 13” – tytuł niejasny
+- 15590 | artefakt OCR | „hishope”
+- 15593 | inny | literówki „water off baptism”, „was, destroyed”
+- 15612 | artefakt OCR | „water,the incorruptible”
+- 15613 | urwane zdanie | „How long, To-morrow! To-morrow!?”, koniec „amendest not.…”
+- 15617 | inny | kropka w środku zdania „Christ. instead of”
+- 15629 | inny | „Israelities”
+- 15609, 15606, 15608 | zły werset (duplikat) | identyczne z 15582, 15598, początkiem 15599
+- 15622 | inny | zniekształcone zdanie „who do not unite with us in a common veiling…”
+- 15626 | artefakt OCR | „tile tents”
+- 14960 | zły werset | dotyczy Rdz 11,32–12,4, nie 11,1
+- 14951, 14953 | inny (duplikat) | ten sam tekst (Miasto Boże XVI,11)
+- 15624 | inny | „AGAINST JULIAN 6.25.82” wielkimi literami; cytaty bez oznaczenia Jr 32,18 / Wj 20,5
+- 14980 | urwane zdanie | „Together with me, long after the world to come…”
+- 14982 | zły werset (duplikat) | druga połowa Miasta Bożego XVI,16, początek jak koniec 14971; 14972 powtarza zdanie z 14971
+- 14978 | artefakt OCR | „test” zamiast „lest”
+- 14997, 15002 | artefakt OCR | „oat of” zamiast „out”
+- 15013 | urwane zdanie / artefakt OCR | „resurrection on the third day. which we call…”; „use again” zamiast „rise again”
