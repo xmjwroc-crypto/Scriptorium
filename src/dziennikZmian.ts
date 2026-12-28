@@ -4,6 +4,14 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "3.6.1",
+    data: "2026-12-29",
+    punkty: [
+      "Fiszki ze słownictwa hebrajskiego (T. Lambdin) i greckiego NT (A. Piwowar) z aplikacji Biblos: Pomoce → Kursy. Nauka według lekcji, powtórki, quiz, archiwum i statystyki. Słownictwo w wersji poprawionej.",
+      "Okna Odnośniki krzyżowe, Statystyki, Teczki i Plany czytania: poprawione marginesy i wygląd pól, tekst nie dotyka już krawędzi.",
+    ],
+  },
+  {
     wersja: "3.6.0",
     data: "2026-12-28",
     punkty: [
