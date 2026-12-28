@@ -957,3 +957,7 @@ span.hl-y, span.hl-g, span.hl-b, span.hl-p { border-radius: 4px; box-decoration-
 .teczki { display: grid; gap: 8px; }
 .teczka-nazwa { font-size: 1.15em; font-weight: 600; padding: 6px 8px; width: 100%; box-sizing: border-box; }
 .teczka-konspekt { width: 100%; box-sizing: border-box; font: inherit; padding: 8px; resize: vertical; }
+
+/* rodowody */
+.rodowody { padding: 14px 18px; max-width: 1180px; }
+.rod-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
