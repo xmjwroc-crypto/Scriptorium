@@ -130,3 +130,25 @@ Format: `id | ref | rodzaj | opis`.
 - 15406 | inny | „Black ink” wielką literą; 15407 „Selom”
 - 15402, 15480 | inny (duplikat) | ten sam tekst (Faustus 12,28) pod Rdz 37,28 i 41,40-44
 - 15496 | urwane zdanie | „Hence so many Churches of Judæa…” bez orzeczenia
+
+## hieronim-rdz (sesja 12, runda 1)
+- 67099 | inny | „[? - obscure]” oznaczone już w źródle; literówka „tranlated”; „Iberian dirges”
+- 67107, 67100 | urwane zdanie | zdania elipsne/wadliwa składnia („lest they should be compelled…”)
+- 67011, 67017 | zły werset | tekst luźno związany z Rdz 11,2-9 / 12,1 (wstęp z listu, przypowieść o synu marnotrawnym)
+- 67483 | artefakt OCR | „τὸ ζωτικὸν αἶτος” – błędna forma grecka
+- 67402 | zły werset | Przeciw Jowinianowi 1,29 (Rdz 1,27) pod Rdz 4,1
+- 67334=67231 | duplikat | List 123,12; brak kropki „in the spirit As there is one Eve”
+- 67410=67424 | duplikat | List 147,9
+- 67404 | niejasne zdanie / inny | cytat Rdz 4,13-14 podany dwa razy; „seventh generation from Lamech”; niejasne zdania o siedmiu pomstach
+- 67341, 67343, 67345, 67337 | niejasne zdanie | zniekształcone/urwane fragmenty
+- 67415, 67437, 67438 | inny | niejasne zdania i niespójne liczby (220 / 200 / 100 lat; „200… 700”)
+- 67447, 67448, 67450, 67457, 67458, 67461, 67471 | zły werset | tekst o Dn 9,2 / Ps 83 / zmartwychwstaniu / dziewictwie itd. pod Rdz 6,3; 7,2; 7,23; 8,7
+- 67454=67459, 67462=67440, 67463=67444 | duplikat | ten sam tekst pod różnymi refami
+- 67453, 67430 | urwane zdanie / inny | ucięty początek „[We see that]…”; 1 Krl 21
+- 67034 | artefakt OCR | „περάτής”
+- 67035 | zły werset | ref Rdz 14,14-16, tekst o Rdz 13,8-11; 12,4-5
+- 67038, 67040 | sklejone/uszkodzone zdania | List 73: „(Pameas)”, „ininterpretable”, brak zamknięcia cudzysłowu; list 73 §§1-6 pod Rdz 14,18-20
+- 67054 | inny | wstawka z „Wyznań” Augustyna (VII,17,27) w środku listu 36; niejasne „…since it is different”
+- 67066=67073 | zły werset / duplikat | Komentarz do Daniela 1,7 pod Rdz 17,15
+- 67065, 67071, 67077, 67078, 67083, 67129 | zły werset / urwany początek | fragmenty Daniela 8, listu 66, Ps 1 pod Rdz 17-22
+- 67118, 67119 | inny | fragment bez początku; 67119=67080 (Rdz 21,12 vs 18,11)
