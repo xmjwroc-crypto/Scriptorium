@@ -68,3 +68,6 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 
 ## Dopisane w sesji 23 (Ambroży, Wj–Pwt)
 - Sabellius -> Sabeliusz; Photius -> Focjusz; Famenoth -> Famenot; Pharmuthi -> Farmuti; Jesus Nave -> Jozue Nave (formy przyjęte przez podagentów)
+
+## Dopisane w sesji 23 (Orygenes, Wj–Pwt)
+- Rameses -> Ramses; Succoth -> Sokot; Pithom -> Pitom; Marcion -> Marcjon; Valentinus -> Walentyn; Othon, Epauleum, Magdolum, Beelsephon bez zmian (formy z Homilii o Księdze Wyjścia); Passover -> Pascha

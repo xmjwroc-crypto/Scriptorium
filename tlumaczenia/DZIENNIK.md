@@ -84,3 +84,5 @@ Przygotowano źródło (315 komentarzy, ok. 386 tys. znaków). Tryb z podagentam
 
 ## 2026-12-29, sesja 23: Ambroży, Wj–Pwt (ambrozy-wj-pwt) — jednostka GOTOWA
 Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 141 komentarzy (ok. 190 tys. znaków), razem 315 z 315. Błędy źródła w BLEDY_ZRODLA.md. Następna: orygenes-wj-pwt (wymaga tlum_przygotuj).
+
+## 2026-12-29, sesja 23 (cd.): Orygenes Wj–Pwt (orygenes-wj-pwt): przygotowano źródło (676 komentarzy, ok. 1,74 mln znaków); runda 1 (6 paczek) dodała 96 komentarzy. Błędy źródła w BLEDY_ZRODLA.md.

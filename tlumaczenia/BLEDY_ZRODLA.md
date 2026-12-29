@@ -551,3 +551,40 @@ Format: `id | ref | rodzaj | opis`.
 1353, Pwt 33,23, duplikat: ten sam tekst („The holy patriarch Naphtali was an abounding branch...”) w wersji nieco innego tłumaczenia powtarza się w 1354.
 1345, Pwt 33,12, inny: „his grace in me was not needy” (zapewne „nie była próżna”) przetłumaczone dosłownie.
 1352, Pwt 33,22, inny: „the rider rising again” (niejasne), przetłumaczone dosłownie jako „zmartwychwstającego jeźdźca”.
+
+## Sesja 23 (Orygenes, Wj–Pwt, runda 1)
+91129 | Wj 1,14 | inny | Fragment złożony z dwóch wyjątków sklejonych wielokropkiem: „…made them work with clay and brick. … And as this visible sun binds fast”; tłumaczone dosłownie z wielokropkiem.
+91133 | Wj 1,21 | inny | Niejasny podmiot: „he made houses for them” / „he acts as midwife to the offspring” (kontekst Ps 77 (78) nieobecny); tłumaczone dosłownie („zbudował im domy”).
+91168, Wj 2,2-10: inny (niejasne zdanie): "Yet what is it that she, among whom the law was both born and nursed, receives the wages of her nursing from the daughter of Pharaoh?" - składnia zepsuta/niejasna, przełożone dosłownie.
+91168, Wj 2,2-10: inny: końcowy cytat doksologii "To Him be glory and dominion unto the ages of ages. Amen." w cudzysłowie (nie jest cytatem właściwym).
+91203, Wj 3,6 (De Principiis 2.4.1): inny (niedomknięty cudzysłów): "I am God, and besides Me there is no God, acknowledges that very one" - brak zamknięcia cudzysłowu po "no God".
+91191, Wj 3,14-15: inny (niejasne zdanie): "The good God says this with respect of us also who pray that we may be part of His congregation." - sens niejasny, tłumaczone dosłownie.
+91201, Wj 3,6: zły werset (?): komentarz do Pieśni nad Pieśniami o Abrahamie, Izaaku i Jakubie; przy Wj 3,6 jedynie pośrednio ("Abraham ... Isaac ... Jacob"); zawiera elipsę "…" w źródle.
+91205, Wj 4,10: inny (zepsuta składnia): "Moses said: 'but I am ἄlogos' ... though the Latin has rendered it otherwise" - tekst nieczysty (przekład z łaciny Rufina), fragment grecki zachowany.
+91194, Wj 3,15: inny (niejasne): "But this is not ancestral to our servant and the prophets" - niejasne "ancestral"; "his servant" vs "our servant" (Mojżesz) niespójne.
+91199, Wj 3,3: inny (niedomknięty/niejasny odnośnik): "Having crossed over, then, I shall see what this great sight is" i dalej "this great sight" - różne wersje cytatu w tym samym komentarzu.
+91208 | Wj 4,11 | inny | Fragment zaczyna się od „Thus I understand also that which God says” (nawiązanie do nieobecnego poprzedniego zdania; początek wyrwany z kontekstu).
+91214 | Wj 4,24-26 | inny | Tekst Przeciw Celsusowi V,48 dotyczy Wj 4,24-26 tylko w części; zawiera wstawki tłumacza angielskiego w nawiasach, np. „(the power of) His unspeakable divinity”, „(by the apostle)” (przełożone dosłownie).
+91234 | Wj 8,8-9 | inny | Komentarz pochodzi z Orygenesa „O modlitwie” (Wj 8,8-9 tylko cytowane), nie z homilii; zawiera greckie transliteracje „euchomai”, „euche”; zdanie otwierające „The expression prayer is, however, employed in our usual sense” bez kontekstu.
+91229 | Wj 8,20-23 | inny | Początek „A similar way of speaking is that in Exodus…” odsyła do poprzedzającego, nieobecnego fragmentu (urwany kontekst); cytat Wj mieszany z Wj 32,7 („Go, descend quickly”).
+91232 | Wj 8,28 | urwane zdanie | Początek „And as if the sun, uttering a voice, were to say…” bez poprzedzającego wywodu (fragment wyjęty z środka). Ten sam ref 8,28 co 91231 (inny autor/dzieło fragmentu).
+91236 | Wj 9,27 | urwane zdanie | Początek „Consider too, whether God's reason…” bez kontekstu; zdanie „Rather it is that he needs more and more to be hardened” zależy od brakującego poprzednika.
+91032 | Wj 10,22-23 | sklejone zdania | Zaczyna się od „We say, lest perhaps also the 'palpable darkness'…” (urwany początek, składniowo niejasne), a ostatnie zdanie „Which everywhere illumines the whole Church of God in Christ” jest oderwane od poprzedniego; ponadto w cytacie „Moses stretched out his hand… and the rest” wtrącone „and the rest”.
+91226 | Wj 7,8-11,10 | inny | Ref obejmuje cały cykl plag (nie jeden werset); 91227 to ciąg dalszy tej samej homilii, ten sam zakres.
+91031 | Wj 10,13-15 | inny | Początek „But that mention is made of locusts in the eighth place” zakłada poprzedni fragment; cytat Prz 30,27 „leads forth its army arrayed” zniekształcony wobec Biblii (brak „Locust has no king”).
+91034 | Wj 11,3 | zły werset | Tekst (Hom. o Rdz 8.7) dotyczy zdjęcia sandałów Mojżesza „loose the strap of the sandal from your feet” (Wj 3,5), nie Wj 11,3.
+91036 | Wj 12,1-48 | inny | Zakres ref obejmuje cały rozdział; komentarz omawia tylko wyrażenie „passover of the Lord” (Wj 12,11.26-27.43.48).
+91045 | Wj 12,2 | urwane zdanie | „It is fitting to ask […] He could have said” – pominięcie oznaczone w źródle wielokropkiem w nawiasie.
+91047 | Wj 12,3 | urwane zdanie | Fragmenty rozdzielone „[…]” (m.in. „[…] Christ is the true lamb”, „…to come out of Egypt […]”); ostatni akapit („make them sit down in groups of guests”, Mk 6) nie dotyczy Wj 12,3 i jest niejasno powiązany („the passage that immediately follows is akin…”).
+91051 | Wj 12,4-5 | urwane zdanie | Cytat kończy się „…lambs and kids” […]; wielokropek w źródle.
+91055 | Wj 12,6-7 | urwane zdanie | „[…]” po cytacie i po „came into the world […]”.
+91057 | Wj 12,7-8 | zły werset | Komentarz omawia też Wj 12,9 (pieczenie na ogniu: „roast with fire”) i Pwt 9,9; ref obejmuje tylko 12,7-8.
+91062 | Wj 12,9 | urwane zdanie | Kilka „[…]”: „[…] If Christ is the lamb”, „…cooked with fire by the Spirit […]”; część o głowie, nogach itd. wyraźnie z innego miejsca.
+91038 | Wj 12,10 | urwane zdanie | „[…]” przed i po „Imperfectly we know”; zdanie „Imperfectly we know, imperfectly we prophesy” to 1 Kor 13,9-10 – brak łączności z cytatem.
+91052 | Wj 12,4-5 | inny | Tekst „The 'until the fourteenth day,' of the second week” odnosi się do Wj 12,6, nie do 12,4-5.
+91039 | Wj 12,10 | zły werset (możliwy) | Tekst o zstąpieniu do Hadesu i Ps 23(24) („Princes, lift up your portals”) nie dotyczy Wj 12,10; wygląda na wstęp do komentarza Paschy 2 (por. „the true lamb ... Pharaoh”).
+91041 | Wj 12,11 | urwane zdanie | „when we partake of the flesh of Christ […].” oraz zdanie „He who prepares himself for the contest...” wynikają z opuszczenia fragmentu; wielokropek w nawiasie […] zachowany.
+91042 | Wj 12,11 | urwane zdanie | Początek „Although they were under the Law, they did not carry out its prescriptions...” bez poprzednika (kto?); w środku „natural law […] Rather, those have consented” – pominięcie [...] bez kropki.
+91053 | Wj 12,46 | urwane zdanie | „We partake of the flesh of Christ, that is, of the divine Scriptures, […] we strive to follow” – opuszczenie w środku zdania; początek bez kontekstu.
+91054 | Wj 12,46 | inny | Niezamknięty cudzysłów: „...that the Scripture might be fulfilled, "A bone of Him ye shall not break."” (zagnieżdżony cytat bez zamknięcia zewnętrznego).
+91072 | Wj 14,2-3 | inny | Niespójne cudzysłowy: 'they are wandering astray,' he says, 'these people.' (apostrofy zamiast cudzysłowów); w przekładzie oddane jako «…».
