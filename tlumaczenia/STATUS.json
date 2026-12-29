@@ -160,6 +160,18 @@
    "znaki_zrobione": 386308
   },
   {
+   "id": "glosy-grecki",
+   "typ": "glosy",
+   "autor": "Strong",
+   "nazwa": "Krótkie polskie glosy do widoku interlinearnego: grecki (SBLGNT)",
+   "ksiegi": [],
+   "razem": 5088,
+   "przetlumaczone": 0,
+   "stan": "oczekuje",
+   "znaki_szac": 1169455,
+   "znaki_zrobione": 0
+  },
+  {
    "id": "orygenes-wj-pwt",
    "autor": "Origen of Alexandria",
    "nazwa": "Orygenes, Księgi Wyjścia – Powtórzonego Prawa",
@@ -174,18 +186,6 @@
    "stan": "w toku",
    "znaki_szac": 1740000,
    "znaki_zrobione": 1385997
-  },
-  {
-   "id": "glosy-grecki",
-   "typ": "glosy",
-   "autor": "Strong",
-   "nazwa": "Krótkie polskie glosy do widoku interlinearnego: grecki (SBLGNT)",
-   "ksiegi": [],
-   "razem": 5088,
-   "przetlumaczone": 0,
-   "stan": "oczekuje",
-   "znaki_szac": 1169455,
-   "znaki_zrobione": 0
   },
   {
    "id": "glosy-hebrajski",
