@@ -2491,6 +2491,7 @@ function AppInner() {
                   ))}
                 </span>
               )}
+              {!apoMode && <span className="phead-br" aria-hidden="true" />}
               {!apoMode && (
                 <span className="togbox" role="group" aria-label="Dodatkowe informacje pod słowami">
                   {([
