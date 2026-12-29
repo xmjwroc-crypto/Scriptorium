@@ -615,3 +615,10 @@ Format: `id | ref | rodzaj | opis`.
 93127 | Kpł 7,35-38 | inny | „from his eyes 'the veil of the old testament can be taken away…'” – niejasne.
 93012 | Kpł 14,8 | urwane zdanie | kończy się na „…made worthy "to enter the camp" of the Lord;” bez ciągu dalszego.
 92994 | Kpł 12,2-5 | inny | niezrównoważone cudzysłowy: „"the woman is said to be made "unclean" "who has borne…"".
+93034 | Kpł 19,2 | urwane zdania | „Concerning vessels, however, when in the tabernacle of testimony the vessels of the ministry ... are called „holy” „vessels”” oraz „Concerning vestments too, when the „robe” of the high priest Aaron ... are said to be „holy”” - zdania podrzędne bez zdania głównego (prawdopodobnie kalka łac. „Quod autem...”); przetłumaczone dosłownie.
+93059 | Kpł 24,2-4 | zdanie z błędem składni | „until the new day of the age to come and of the new light shines forth” (niezgodne gramatycznie, prawdopodobnie brakuje słowa); przetłumaczono dosłownie.
+93065 | Kpł 24,9 | urwane/uszkodzone zdanie | „to those it cannot be given: this priestly bread ... but in 'parables'” (cytat Łk 8,10 zniekształcony, brak spójnej składni); przetłumaczono dosłownie.
+93058 | Kpł 24,2-4 | zdanie rozpoczęte w środku | tekst zaczyna się od „First, concerning the 'lamp'...” bez zdania wprowadzającego (poprzedni fragment homilii poza komentarzem); przetłumaczono dosłownie.
+93056 | Kpł 24,10-14 | niespójność cytatu | „Cast out him who cursed” vs. później „Lead out the man who cursed” (dwa brzmienia tego samego zdania Kpł 24,14); przetłumaczono dosłownie.
+93066 | Kpł 25,2-12 | inny (obce dzieło) | Tekst pochodzi z dzieła „O modlitwie”, rozdz. 17 („Who has to such a degree received the mind of Christ...”), a nie z Homilii o Księdze Kapłańskiej; krótki fragment bez wyraźnego związku z podanym refem (tłumaczone dosłownie).
+93074 | Kpł 26,12 (O modlitwie 13) | inny / zły werset w źródle | „what is said by God in Deuteronomy: I will dwell in them and walk in them” — cytat to Kpł 26,12 (por. 2 Kor 6,16), a źródło podaje Księgę Powtórzonego Prawa; tłumaczone dosłownie.
