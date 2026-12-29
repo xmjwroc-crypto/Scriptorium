@@ -89,3 +89,11 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 - lampstand -> świecznik; lamp -> lampa; shewbread -> chleby pokładne; tabernacle of testimony -> przybytek świadectwa; holy of holies -> świętość świętych Salomith -> Salomit; Dabri -> Dabri(ego); Manasseh -> Manasses; Ephraim -> Efraim; Judah -> Juda; Levi -> Lewi; Benjamin -> Beniamin; Issachar -> Issachar; Zebulun -> Zabulon; Cain -> Kain; Solomon -> Salomon; John the Baptist -> Jan Chrzciciel; Isaiah -> Izajasz; Job -> Hiob; Dan -> Dan reviler -> złorzeczący; churchman -> człowiek Kościoła; synagogue (Kpł 24,14) -> synagoga; victim -> ofiara (hostia); frankincense -> kadzidłowiec / kadzidło 
 - births (genimina, Kpł 26,4) -> płody (ziemia wyda swoje płody) Reuben -> Ruben; Judah -> Juda; Benjamin -> Beniamin; Uriah the Hittite -> Uriasz Hetyta; netherworld -> otchłań (zgodnie z glosariuszem abyss) word-hunter -> łowca słów; the faithful and prudent servant -> wierny i roztropny sługa 
 - Księga Liczb -> Liczby; Przeciw Celsusowi; O modlitwie; O zasadach (De Principiis); Komentarz do Mateusza; nazirejczycy; ojcostwa (Ef 3,15); przybytek świadectwa; Amalek 
+
+## Dopisane w sesji 26 (Orygenes, Kpł–Lb, runda b) — formy przyjęte przez podagentów
+- Kehat; Gerszon; Merari; Amram; Sunamitka; Aszer; Neftali; Gad 
+- mieszana tłuszcza; woda sprzeciwu; Miriam; Etiopka; Kehat; Betel; Jesse; Micheasz; prezbiter; zaklinać (adjuro)
+- Chacerot; Paran; Kaleb; Jebusyta; Peryzyci; Chiwwici; Chananejczycy; Eklezjastes; Pasterz (Hermasa) 
+- Korach; kadzielnice z brązu; anioł niszczyciel; Bazylides; Pentapolis; przybytek świadectwa; laska orzechowa (orzechy); Anatot; Eleazar; Kaleb; Lot; Jesse -> Jesse 
+- Hamor; Sychem; Edomita; Izraelita; Lewita; usprawiedliwienia; przepisy; świadectwa; wyroki (Ps 18); uświęcone święte (sanctified holy); pierwociny; przaśniki; Pascha 
+- Illyricum -> Illyrik; Lucifer -> Lucyfer; mina (Łk 19) -> mina; Rebecca -> Rebeka; Zipporah -> Sefora; Philistines -> Filistyni; threshing-floor -> klepisko; Wisdom of Solomon quote -> cytat z Mdr 7,17-20

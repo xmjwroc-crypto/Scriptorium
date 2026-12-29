@@ -622,3 +622,7 @@ Format: `id | ref | rodzaj | opis`.
 93056 | Kpł 24,10-14 | niespójność cytatu | „Cast out him who cursed” vs. później „Lead out the man who cursed” (dwa brzmienia tego samego zdania Kpł 24,14); przetłumaczono dosłownie.
 93066 | Kpł 25,2-12 | inny (obce dzieło) | Tekst pochodzi z dzieła „O modlitwie”, rozdz. 17 („Who has to such a degree received the mind of Christ...”), a nie z Homilii o Księdze Kapłańskiej; krótki fragment bez wyraźnego związku z podanym refem (tłumaczone dosłownie).
 93074 | Kpł 26,12 (O modlitwie 13) | inny / zły werset w źródle | „what is said by God in Deuteronomy: I will dwell in them and walk in them” — cytat to Kpł 26,12 (por. 2 Kor 6,16), a źródło podaje Księgę Powtórzonego Prawa; tłumaczone dosłownie.
+94692 | Lb 10,2-10 | urwane zdanie | w tekście brak: „Lest, then, perhaps the silver trumpets (since silver is in many places taken for the word) … the great voice of the word is understood” (znak wielokropka, zdanie niepełne)
+94693 | Lb 11,16 | zły werset / inne | ref Lb 11,16 przy fragmencie Homilii o Księdze Rodzaju 3.3 (komentarz do tekstu z Lb, ale „work” podaje Genesis)
+94719 | Lb 16,5 | zły werset | tekst to Homilie o Rdz 4,6 (Orygenes, „God does not know all... Depart from me”), nie komentarz do Lb 16,5; wejście oznaczone jako HOMILIES ON GENESIS 4.6
+94725 | Lb 18,1 | inny | źle ustawiony cudzysłów w cytacie 2 Tm 4,6: „or of my dissolution, "is at hand.”
