@@ -23,6 +23,7 @@ export type Settings = {
   paper: Paper; // tło okna tekstu w jasnym motywie
   showStrong: boolean; // pod słowami greckimi i hebrajskimi numer Stronga
   showMorph: boolean; // pod słowami kod morfologiczny
+  interlinear: boolean; // widok interlinearny: pod słowem oryginału polska glosa i skrócony kod gramatyczny
   copyRefs: boolean; // kopiowanie zaznaczonego tekstu z odnośnikiem (Mt 1,3-5) na końcu
 };
 
@@ -69,6 +70,7 @@ export const DEFAULTS: Settings = {
   paper: "none",
   showStrong: false,
   showMorph: false,
+  interlinear: false,
   copyRefs: false,
 };
 
@@ -107,6 +109,7 @@ export function loadSettings(): Settings {
       paper: s.paper in PAPER_LABELS ? s.paper : "none",
       showStrong: s.showStrong === true,
       showMorph: s.showMorph === true,
+      interlinear: s.interlinear === true,
       copyRefs: s.copyRefs === true,
     };
   } catch {

@@ -4,6 +4,7 @@ import Database from "@tauri-apps/plugin-sql";
 import { Panel, PanelGroup, PanelResizeHandle } from "react-resizable-panels";
 import type { ImperativePanelHandle } from "react-resizable-panels";
 import { describeMorph } from "./morph";
+import { glosa, skrocMorph, wczytajGlosy, type Glosy } from "./interlinear";
 import SettingsDialog from "./SettingsDialog";
 import PackageMaker from "./PackageMaker";
 import AboutDialog from "./AboutDialog";
@@ -236,11 +237,35 @@ type TokensProps = {
   onPick: (tr: Translation, t: Token) => void;
   showStrong?: boolean;
   showMorph?: boolean;
+  glosy?: Glosy | null; // gdy podane: widok interlinearny (glosa i skrócony kod pod słowem)
 };
 
 // Werset złożony z klikalnych słów
-function Tokens({ tr, text, toks, selId, onHover, onLeave, onPick, showStrong, showMorph }: TokensProps) {
+function Tokens({ tr, text, toks, selId, onHover, onLeave, onPick, showStrong, showMorph, glosy }: TokensProps) {
   const after = afterTokens(text, toks);
+  if (glosy) {
+    return (
+      <span className="il">
+        {toks.map((t) => {
+          const full = describeMorph(tr.lang, t.morph)?.short ?? "";
+          return (
+            <span key={t.pos} className="il-w">
+              <span
+                className={`w il-o ${selId === tokId(t) ? "sel" : ""}`}
+                onMouseEnter={(e) => onHover(e, tr, t)}
+                onMouseLeave={onLeave}
+                onClick={() => onPick(tr, t)}
+              >
+                {t.text}
+              </span>
+              <span className="il-g" dir="ltr">{glosa(tr.lang, t.strong, t.lemma, t.morph, glosy) || "\u00a0"}</span>
+              <span className="il-m" dir="ltr" title={full}>{skrocMorph(tr.lang, t.morph) || "\u00a0"}</span>
+            </span>
+          );
+        })}
+      </span>
+    );
+  }
   return (
     <>
       {toks.map((t, i) => (
@@ -389,6 +414,8 @@ function AppInner() {
   const [teczkiOpen, setTeczkiOpen] = useState(false);
   const [odnOpen, setOdnOpen] = useState(false);
   const [statOpen, setStatOpen] = useState(false);
+  const [glosyHe, setGlosyHe] = useState<Glosy | null>(null);
+  const [glosyGrc, setGlosyGrc] = useState<Glosy | null>(null);
   const [przyp, setPrzyp] = useState<{ plan: string; dzien: number; ref: { bookId: number; chapter: number }[] }[]>([]);
   const przypRaz = useRef(false);
   const [nazwyWl, setNazwyWl] = useState<Record<string, string>>(wczytajNazwy);
@@ -438,6 +465,11 @@ function AppInner() {
   // Menu "Widok" (przełączniki paneli bocznych)
   const [settings, setSettings] = useState<Settings>(loadSettings);
   const [settingsOpen, setSettingsOpen] = useState(false);
+  useEffect(() => {
+    if (!settings.interlinear) return;
+    wczytajGlosy("he").then(setGlosyHe);
+    wczytajGlosy("grc").then(setGlosyGrc);
+  }, [settings.interlinear]);
   useEffect(() => saveSettings(settings), [settings]);
   // ostatnia rezerwa: czcionki dołączone do programu (hebrajski z samogłoskami i akcentami, polytoniczna greka)
   const fallbackOf = (sc: Script) => (sc === "he" ? '"Scriptorium Hebrew", serif' : sc === "grc" ? '"Scriptorium Greek", serif' : "serif");
@@ -1288,6 +1320,7 @@ function AppInner() {
             onPick={pickToken}
             showStrong={settings.showStrong}
             showMorph={settings.showMorph}
+            glosy={settings.interlinear ? (tr.lang === "he" ? glosyHe : tr.lang === "grc" ? glosyGrc : null) : null}
           />
         ) : (
           text
@@ -2457,6 +2490,9 @@ function AppInner() {
                   <button className={`modeseg ${settings.showMorph ? "on" : ""}`} aria-pressed={settings.showMorph}
                     onClick={() => setSettings((st) => ({ ...st, showMorph: !st.showMorph }))}
                     title="Kody morfologiczne pod słowami greckimi i hebrajskimi"><span>Morfologia</span></button>
+                  <button className={`modeseg ${settings.interlinear ? "on" : ""}`} aria-pressed={settings.interlinear}
+                    onClick={() => setSettings((st) => ({ ...st, interlinear: !st.interlinear }))}
+                    title="Widok interlinearny: pod słowem greckim lub hebrajskim polskie znaczenie i skrócony kod gramatyczny (pełny opis po najechaniu)"><span>Interlinear</span></button>
                 </span>
               )}
               {apoMode && (

@@ -988,3 +988,10 @@ span.hl-y, span.hl-g, span.hl-b, span.hl-p { border-radius: 4px; box-decoration-
 .ntpad .nttools { margin-bottom: 12px; }
 .ntpad .muted.small { margin-top: 14px; }
 .ntpad h3 { margin: 16px 0 8px; }
+
+/* widok interlinearny */
+.il { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: flex-start; margin: 4px 0 10px; line-height: 1.25; }
+.il-w { display: inline-flex; flex-direction: column; align-items: center; text-align: center; }
+.il-o { font-size: 1em; }
+.il-g { font-family: var(--ui-font, Inter, system-ui, sans-serif); font-size: 13px; color: var(--text); margin-top: 2px; white-space: nowrap; }
+.il-m { font-family: var(--ui-font, Inter, system-ui, sans-serif); font-size: 10.5px; color: var(--muted, #7a8190); margin-top: 1px; white-space: nowrap; cursor: help; letter-spacing: .1px; }
