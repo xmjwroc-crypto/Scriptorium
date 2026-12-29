@@ -388,3 +388,28 @@ Format: `id | ref | rodzaj | opis`.
 - 14445 | Wj 12,8 | inny (duplikat) | tekst identyczny z 14428 (Reply to Faustus, Book 32, Sect. 11: "And as to the feast of unleavened bread...") przypisany do Wj 12,8 i 12,15
 - 14432 | Wj 12,35-36 | inny (znak interpunkcyjny) | "with a mischievous intent?" - znak zapytania zamiast przecinka/kropki w środku zdania
 - 14457 | Wj 15,27 | artefakt OCR (literówka) | "mutiplied" zamiast "multiplied"
+- 14485 | Wj 20,17 | inny (urwany początek) | fragment zaczyna się od „Even a lion can be shooed off its prey…”, brak kontekstu
+- 14492 | Wj 20,19 | sklejone zdania | „not on the heart.Here, however”
+- 14501 | Wj 20,7-17 | inny (stare tłumaczenie) | „Thou shall not commit adultery” zamiast „shalt”
+- 14491 | Wj 20,18-21 | inny (urwane zdanie) | „(may the Lord cleanse … thoughts!) But indeed” — zdanie składniowo niedokończone
+- 14511 | Wj 21,24 | sklejone zdania / artefakt OCR | „and so on The old precept”; „we are further. from sin”; „in debted”
+- 14516 | Wj 23,20-21 | artefakt OCR | „not any many of the name of Jesus” (any man)
+- 14515 | Wj 23,20-21 | artefakt OCR | „angel,-a name”
+- 14530 | Wj 31,18 | artefakt OCR | „righteouness”; „Bride-groom-of whom”
+- 14518, 14519 | Wj 24,10 / 24,17 | zły werset / duplikat | tekst „De Trinitate II,15”; 14519 identyczny z 14528 (Wj 31,18)
+- 14543 | Wj 32,26-32 | inny (interpunkcja) | „the action of Moses. when, in his holy jealousy”
+- 14544 | Wj 32,27-28 | inny | niezamknięty cudzysłów po „Be ye angry and sin not.”
+- 14541 | Wj 32,20 | artefakt OCR | „strawed” (strewed)
+- 14552 | Wj 33,18-23 | artefakt OCR | „a clift of the rock”
+- 14553 | Wj 33,18 | urwane zdanie | „not what his nature formed … when he willed … not in his nature” (wyciąg z opuszczeniami; pole work puste)
+- 14551 | Wj 33,13 | zły werset (możliwy) | komentarz przytacza Wj 33,18 i 33,20
+- 18426 | Kpł 12,3 | artefakt OCR / sklejone zdania | „we shall all use again” (rise again); „on the third day. which we call”; „Sabbath-which”
+- 18425 | Kpł 12,3 | inny | „were circumcised;"now the rock was Christ.”
+- 18434 | Kpł 23,8 | sklejone zdania | brak kropki przed „These are God's words…”
+- 21585 | Lb 13,16 | artefakt OCR | „Why . then did he give him”; „whocame from Africa”
+- 21586 | Lb 13,16 | artefakt OCR | „not any many of the name of Jesus”
+- 21593 | Lb 16,31-35 | inny (tekst niejasny) | „and would without have sacrificed”
+- 21600 | Lb 20,8-12 | artefakt OCR | „afraid in the: midst of the waves”
+- 21583 | Lb 12,8 | zły werset (możliwy) | ostatnie zdanie dotyczy Wj 33
+- 14175 | Pwt 12,1-3 | inny (duplikat) | tekst identyczny z 14234 (Pwt 7,1-5), „Give no credit to their words”
+- 14194 | Pwt 1,15 | artefakt OCR | „γραμματεισαγωγεῖς” (zlepione słowo)
