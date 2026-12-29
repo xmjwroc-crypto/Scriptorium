@@ -75,3 +75,6 @@ Runda 3 (Orygenes): jednostka GOTOWA, 255/255.
 
 ## 2026-12-29, sesja 20: Augustyn, Wj–Pwt (augustyn-wj-pwt)
 Przygotowano źródło (326 komentarzy, ok. 448 tys. znaków). Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 135 komentarzy (ok. 190 tys. znaków), razem 135 z 326. Błędy źródła w BLEDY_ZRODLA.md (m.in. duplikaty 14445/14428, 14630/14634).
+
+## 2026-12-29, sesja 21: Augustyn Wj–Pwt (GOTOWA, +191), Hieronim Wj–Pwt (GOTOWA, 229), Tomasz Wj–Pwt (GOTOWA, 284)
+Razem 704 komentarze, ok. 660 tys. znaków; podagenci (6+2+6+6+6 paczek). add_repo niedostępne, repo już sklonowane (stan: gałąź tlumaczenia). Błędy źródła w BLEDY_ZRODLA.md (dużo duplikatów i „zły werset”), glosariusz uzupełniony. Uwaga: 120523 – podagent dodał w nawiasie „hernia” (do przeglądu). Następna: ambrozy-wj-pwt (wymaga tlum_przygotuj).

@@ -479,3 +479,23 @@ Format: `id | ref | rodzaj | opis`.
 - 115488 | Wj 28,2-43 | urwane zdanie | początek bez poprzednika („In order that they might be revered...”)
 - 115454 | Wj 20,8-11 | zły werset (możliwy) | STh I-II q.103 a.3
 - 115456, 115459, 115462 | Wj | duplikat (częściowy) | ten sam fragment Summy pod różnymi wersetami
+- 120514, 120555 | Kpł 1,14 / 5,7 | duplikat | ten sam tekst („The offering of turtledoves and doves…”)
+- 120545, 120554 | Kpł 2,1-14 / 5,7-11 | duplikat | odpowiedź na zarzut 12
+- 120549, 120559, 120564 | Kpł 3,16-17; 7,23-27; 9,9-10 | duplikat | trzy identyczne teksty
+- 120551, 120553 | Kpł 4,26 / 5,16 | duplikat | identyczne
+- 120519 | Kpł 1,9 | urwane zdanie | odpowiedź na zarzut 8 urwana (reszta w 120556, 120557)
+- 120485 | Kpł 10,19 | zły werset (możliwy) | STh I-II q.103 a.2
+- 120493, 120496 | Kpł 13,47-52 / 14,34-45 | duplikat | identyczne
+- 120530 | Kpł 23,27 | sklejone zdania / zły werset | początek o święcie Trąb (Kpł 23,24)
+- 120525, 120524 | Kpł 22,27 / 22,20-22 | duplikat | powtórzenie „Reply to Objection 7”
+- 120531, 120536, 120538 | Kpł 23,27 / 23,36 / 23,39-43 | duplikat | „The feast of Expiation signified…”
+- 120510 | Kpł 19,19 | sklejone | „Reply to Objection 9” wklejone w odpowiedź o zarzucie 6
+- 120523 | Kpł 21,17-20 | uwaga | „if he have a rupture” — dodano w nawiasie „hernia” (do przeglądu)
+- 121945 | Lb 4,5-15 | zły werset | tekst o Mt 13 (STh III q.42 a.3)
+- 121917 | Lb 19,15 | zły werset (częściowo) | drugi akapit o Kpł 13-14
+- 121927 | Lb 28,3-4 | artefakt | „Num. 28:0, Num. 29:0”
+- 121920, 121939 | Lb 27,8-11 / 33,53-54 | artefakt OCR | „regularity of possessions” (irregularity)
+- 121943 | Lb 36,6-8 | urwane zdanie | koniec „as stated in Num. 36:7, 8” bez kropki
+- 121934, 121936, 121938, 121931, 121937, 121925, 121924, 121921 | Lb 28-29, 27 | duplikat | powtórzone fragmenty o świętach i odpowiedziach na zarzuty
+- 115179/115180, 115187/115188, 115190/115199, 115205/115202, 115206/115223, 115212/115222/115220 | Pwt | duplikat | te same fragmenty Summy pod różnymi wersetami
+- 115181 | Pwt 19,4-5 | urwane zdanie | początek „There was, however...” bez kontekstu

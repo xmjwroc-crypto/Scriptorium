@@ -138,10 +138,10 @@
     5
    ],
    "razem": 284,
-   "przetlumaczone": 87,
-   "stan": "w toku",
+   "przetlumaczone": 284,
+   "stan": "gotowa",
    "znaki_szac": 370000,
-   "znaki_zrobione": 178400
+   "znaki_zrobione": 365714
   },
   {
    "id": "ambrozy-wj-pwt",
@@ -177,6 +177,6 @@
   }
  ],
  "znaki_na_sesje": 150000,
- "sesje_wykonane": 20,
- "sesje_pozostalo_szac": 16
+ "sesje_wykonane": 21,
+ "sesje_pozostalo_szac": 15
 }
