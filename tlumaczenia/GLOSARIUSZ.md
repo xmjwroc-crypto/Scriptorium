@@ -74,3 +74,4 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 
 ## Dopisane w sesji 24 (Orygenes, Wj, cd.)
 - Jetro, Madian, Refidim, Amalekici, Sziszak, Tafnes, Dozyteusz, Nod, Abiatar, Achimelech, Beelfegor, Hekate, Mara, Elim, Hades, Allofile (Filistyni), cherubini, petalon, logium (racjonał), naramiennik; „Jesus” = Jozue u Orygenesa tłumaczone „Jezus” zgodnie ze źródłem (formy przyjęte przez podagentów)
+- (Orygenes, Kpł) najczystsza mąka; święte świętych; lniana bielizna; pierwsze dary; naramiennik; szata sięgająca do ziemi; logium; racjonał; lampstand -> świecznik; peace offering -> ofiara biesiadna

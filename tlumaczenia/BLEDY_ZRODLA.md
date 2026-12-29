@@ -601,3 +601,12 @@ Format: `id | ref | rodzaj | opis`.
 91143 | Wj 20,4-5 | inny | „taking up the name God of the Lord God upon vain and lifeless matter” – prawdopodobnie błędny cytat Wj 20,7.
 91142, 91146 | Wj 20,3; 20,5 | zły werset (możliwy) | Treść obejmuje też Wj 20,4-5 (zakaz bożków).
 91161 | Wj 25,18 | urwane zdanie | „… that gold is to be referred…”; koniec urwany: „but silver … to the word and to oracles?”.
+93105 | Kpł 5,7 | inny | Pole work „Homilies on the Song of Songs, Homily 2” zamiast Homilii o Kpł; krótki fragment o gołębicy doczepiony do Kpł 5,7.
+93086 | Kpł 2,13 | inny | Pole work „HOMILIES ON NUMBERS 27.12” zamiast Kpł; komentarz o soli może pochodzić z Homilii o Lb.
+93104 | Kpł 5,4-6 | sklejone zdania | „There is in this something a marvelous secret…” – sklejone dwa warianty.
+93093 | Kpł 4,27-31 | inny | „This, then, he willed to be done, that he did not will” – brzmi sprzecznie.
+93087 | Kpł 2,14-16 | urwane zdanie | „the first fruits of the coming 'Holy Spirit' of the Apostles” – niejasne.
+93095 | Kpł 4,3-12 | inny | „a certain mediating re-propitiator”; początek „But these things have been said in general” bez kontekstu; kolejność 93097 przed 93094.
+93098 | Kpł 4,6-9 | inny | „it imposes the nature of the flesh, to be preserved with itself unto the heavens” – niejasne.
+91164 | Wj 26,33 | urwane zdanie | „…incense of composition“.… You have heard of two houses” – opuszczenie w cytacie.
+93101/93100 | Kpł 5,15 | inny | Kolejność źródła 93101 przed 93100.
