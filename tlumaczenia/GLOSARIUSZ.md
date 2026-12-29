@@ -71,3 +71,6 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 
 ## Dopisane w sesji 23 (Orygenes, Wj–Pwt)
 - Rameses -> Ramses; Succoth -> Sokot; Pithom -> Pitom; Marcion -> Marcjon; Valentinus -> Walentyn; Othon, Epauleum, Magdolum, Beelsephon bez zmian (formy z Homilii o Księdze Wyjścia); Passover -> Pascha
+
+## Dopisane w sesji 24 (Orygenes, Wj, cd.)
+- Jetro, Madian, Refidim, Amalekici, Sziszak, Tafnes, Dozyteusz, Nod, Abiatar, Achimelech, Beelfegor, Hekate, Mara, Elim, Hades, Allofile (Filistyni), cherubini, petalon, logium (racjonał), naramiennik; „Jesus” = Jozue u Orygenesa tłumaczone „Jezus” zgodnie ze źródłem (formy przyjęte przez podagentów)

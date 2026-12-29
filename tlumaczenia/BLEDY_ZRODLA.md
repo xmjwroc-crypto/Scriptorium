@@ -588,3 +588,16 @@ Format: `id | ref | rodzaj | opis`.
 91053 | Wj 12,46 | urwane zdanie | „We partake of the flesh of Christ, that is, of the divine Scriptures, […] we strive to follow” – opuszczenie w środku zdania; początek bez kontekstu.
 91054 | Wj 12,46 | inny | Niezamknięty cudzysłów: „...that the Scripture might be fulfilled, "A bone of Him ye shall not break."” (zagnieżdżony cytat bez zamknięcia zewnętrznego).
 91072 | Wj 14,2-3 | inny | Niespójne cudzysłowy: 'they are wandering astray,' he says, 'these people.' (apostrofy zamiast cudzysłowów); w przekładzie oddane jako «…».
+91086 | Wj 15,16 | artefakt OCR | Zniekształcona forma grecka „ἀπολιθούντωσαν” (spodziewane ἀπολιθωθήτωσαν), glosa „let them be petrified”.
+91076 | Wj 15,1-2 | urwane zdanie | Tekst zaczyna się od środka zdania: „Then, having passed through the Red Sea…”.
+91077 | Wj 15,1 | urwane zdanie | „in the midst of the sea …” – opuszczenie w cytacie, brak ciągu zdania.
+91085 | Wj 15,14-16 | inny | „the greatness of the arm of him which the Lord stretched out” – niegramatyczne „which”; zdanie „How… ‘be angry’?” pogmatwane.
+91080/91076/91081 | Wj 15 | inny | Kolejność id nierosnąca względem refów (91076 po 91080, 91081 po 91098).
+91118 | Wj 18,21-22 | urwane zdanie | „…and He did not say that we shall render an account to God…” – prawdopodobnie urwany tok myśli.
+91145 | Wj 20,5-6 | urwane zdanie | „The devil, then, who has already exceeded the measure of sinning—as the prophet says…” bez orzeczenia.
+91137 | Wj 20,12 | sklejone zdania | „how one ought to understand the which is the first commandment…” – cytat Ef 6,2 nieoznaczony.
+91125 | Wj 19,19 | urwane zdanie | „…” po „Make me hear your voice.” – opuszczony fragment.
+91149 | Wj 20,5 | inny | „in the seasons of those who summon us to the opposite courses”; „applying to her, as to a self-determining nature, words…” – niejasne.
+91143 | Wj 20,4-5 | inny | „taking up the name God of the Lord God upon vain and lifeless matter” – prawdopodobnie błędny cytat Wj 20,7.
+91142, 91146 | Wj 20,3; 20,5 | zły werset (możliwy) | Treść obejmuje też Wj 20,4-5 (zakaz bożków).
+91161 | Wj 25,18 | urwane zdanie | „… that gold is to be referred…”; koniec urwany: „but silver … to the word and to oracles?”.
