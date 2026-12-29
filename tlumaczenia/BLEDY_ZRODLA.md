@@ -626,3 +626,5 @@ Format: `id | ref | rodzaj | opis`.
 94693 | Lb 11,16 | zły werset / inne | ref Lb 11,16 przy fragmencie Homilii o Księdze Rodzaju 3.3 (komentarz do tekstu z Lb, ale „work” podaje Genesis)
 94719 | Lb 16,5 | zły werset | tekst to Homilie o Rdz 4,6 (Orygenes, „God does not know all... Depart from me”), nie komentarz do Lb 16,5; wejście oznaczone jako HOMILIES ON GENESIS 4.6
 94725 | Lb 18,1 | inny | źle ustawiony cudzysłów w cytacie 2 Tm 4,6: „or of my dissolution, "is at hand.”
+94751 | Lb 22,28 | zły werset / inny | komentarz pochodzi z Homilii o Ewangelii według św. Łukasza 14, nie z Homilii o Liczbach; „those birds blessed, which were offered for the birth of the Lord” – ref Lb 22,28 tylko z powodu wzmianki o oślicy Balaama
+94791 | Lb 24,3-4 | zmiana osoby / urwany koniec | w tekście angielskim „this will be the vision of God, which I saw in sleep” (zmiana osoby, „ujrzałem”) oraz zdanie końcowe „These things indeed concerning those which in his preface Balaam seemed to prophesy about himself” (niezgrabne, prawdopodobnie ucięte)

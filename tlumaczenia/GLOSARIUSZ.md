@@ -97,3 +97,11 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 - Korach; kadzielnice z brązu; anioł niszczyciel; Bazylides; Pentapolis; przybytek świadectwa; laska orzechowa (orzechy); Anatot; Eleazar; Kaleb; Lot; Jesse -> Jesse 
 - Hamor; Sychem; Edomita; Izraelita; Lewita; usprawiedliwienia; przepisy; świadectwa; wyroki (Ps 18); uświęcone święte (sanctified holy); pierwociny; przaśniki; Pascha 
 - Illyricum -> Illyrik; Lucifer -> Lucyfer; mina (Łk 19) -> mina; Rebecca -> Rebeka; Zipporah -> Sefora; Philistines -> Filistyni; threshing-floor -> klepisko; Wisdom of Solomon quote -> cytat z Mdr 7,17-20
+
+## Dopisane w sesji 26 (Orygenes, Kpł–Lb, runda c) — formy przyjęte przez podagentów
+- Sychon; Chesbon; Arnon; Jabbok; Jahaz; Mattana; Nachaliel; Bamot; Baszan; Og; Balak; Sippor; Balaam; Amoryci -> Amoryta (Amorytów); zagadkowicze (aenigmatistae, Lb 21,27); mina; Baszan = podłość; Og = ogrodzenie 
+- Beelzebul->Belzebub; Zippor->Sippor; oślica (ass/donkey); Tetragram; Balak; Balaam; magowie (Mt 2); Michał; Rafał; Gabriel; Józef 
+- Balaam; Balak; Pinchas; Gilgal; Zippor -> Sefor; Gad; Beer-Szeba; Niniwa; Jonasz; Amathi; przeklęcia/„przeprzekleństwa” (hyper-curse); Mezopotamia; Micheasz 
+- Balaam; Balak; Peor; Azot; Akaron; Dagon; Betsames; Gehennon; Manasses; Ezechiasz; Python (duch Pytona); jednorożec; haruspicyna; Księgi Królestw; brzuchomówca; wieszczek; augur 
+- Illyrik; Besaleel; Eklezjastyk; Gog (ponad dachami); Mędrcy; Oholiab; Set; Moabici; Achisamach; Zachariasz 
+- Amalek; Kenita (Kenit); Kittim; Aszur; Asyryjczycy; Elifaz; Timna; Chacazon; Kadesz; Figelus; Hermogenes; Beor; Balaam; Edom; Teman; Sofar; Gatam; Kenaz; Korach; Agag; Refidim 
