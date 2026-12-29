@@ -72,3 +72,6 @@ Runda 2 (Orygenes): razem 213 z 255.
 Runda 3 (Orygenes): jednostka GOTOWA, 255/255.
 
 ## 2026-12-29, sesja 19 (podsumowanie): Ambroży Rdz (139 kom., GOTOWA), Orygenes Rdz (255 kom., GOTOWA), Chryzostom Wj–Pwt (80 kom., GOTOWA). Razem 474 komentarze, ok. 700 tys. znaków źródła; podagenci (3 rundy). add_repo niedostępne, repo już sklonowane. Następna: augustyn-wj-pwt (wymaga tlum_przygotuj).
+
+## 2026-12-29, sesja 20: Augustyn, Wj–Pwt (augustyn-wj-pwt)
+Przygotowano źródło (326 komentarzy, ok. 448 tys. znaków). Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 135 komentarzy (ok. 190 tys. znaków), razem 135 z 326. Błędy źródła w BLEDY_ZRODLA.md (m.in. duplikaty 14445/14428, 14630/14634).

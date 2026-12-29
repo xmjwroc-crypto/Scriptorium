@@ -375,3 +375,16 @@ Format: `id | ref | rodzaj | opis`.
 - chryzostom-wj-pwt: 79701 | Pwt 16,5-6 | sklejone zdania | „accused for his impious action it is quite obvious that…”; brak zamknięcia cudzysłowu
 - chryzostom-wj-pwt: 79704 | Pwt 28,47-50 | urwane zdanie / zły werset | niezamknięte cudzysłowy; kończy się „…a shameless nation?”
 - chryzostom-wj-pwt: 79707 | Pwt 32,15 | zły werset | treść o świętych wytrwałych, nie o Pwt 32,15
+
+## Augustyn, Wj–Pwt (augustyn-wj-pwt), sesja 20
+- 14607 | Wj 4,2-3 | urwane zdanie | Exposition on Psalm 74: tekst kończy się "withdrew from that hope wherein they had been.…" (wielokropek, urwany fragment)
+- 14608 | Wj 4,20 | inny (niejasne/zepsute zdanie) | "after the killing of Moses or of the child that the angel was going to carry out" - niejasne (zapewne chodzi o zabicie Mojżesza lub dziecka); także "met him with them [in his company]"
+- 14603 | Wj 4,12 | inny (zepsute cudzysłowy) | "in what we read," It is man's part to prepare his heart;" and yet" oraz 'And," Open thy mouth."' - przestawione/zdublowane cudzysłowy
+- 14604 | Wj 4,14 | inny (składnia) | "Then it says a little later, ... he shows clearly enough" - zdanie z podwójnym orzeczeniem; "he says the same things that he had promised shortly before and afterward grown angry" - niejasne
+- 14625 | Wj 7,11 | artefakt OCR | przypis 15 wklejony po cytacie: „written in heaven."15”
+- 14625 | Wj 7,11 | inny (zniekształcone zdanie) | „in accord, the power of the most high God” - niejasna składnia
+- 14631 | Wj 8,19 | inny (niedomknięty cudzysłów / urwane zdanie) | cytat „This is the finger of God, … why can it not be said of it” — brak zamknięcia cudzysłowu i wielokropek w środku zdania
+- 14630 | Wj 8,18-19 | inny (duplikat) | tekst identyczny z id 14634 („I see here what may occur to a weak judgment…”)
+- 14445 | Wj 12,8 | inny (duplikat) | tekst identyczny z 14428 (Reply to Faustus, Book 32, Sect. 11: "And as to the feast of unleavened bread...") przypisany do Wj 12,8 i 12,15
+- 14432 | Wj 12,35-36 | inny (znak interpunkcyjny) | "with a mischievous intent?" - znak zapytania zamiast przecinka/kropki w środku zdania
+- 14457 | Wj 15,27 | artefakt OCR (literówka) | "mutiplied" zamiast "multiplied"
