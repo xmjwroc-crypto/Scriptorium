@@ -4,6 +4,15 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "3.7.0",
+    data: "2026-12-30",
+    punkty: [
+      "Widok interlinearny: pod każdym słowem tekstu hebrajskiego (Stary Testament) i greckiego (Nowy Testament) pojawia się polskie tłumaczenie słowa oraz skrócony kod gramatyczny. Pełny opis kodu pokazuje się po najechaniu myszą. Włączany przyciskiem „Interlinear” obok Stronga i Morfologii.",
+      "Tekst grecki jest czytany od lewej do prawej, hebrajski od prawej do lewej. Bez transliteracji i numerów Stronga, żeby nie zasłaniały tłumaczenia (numery Stronga są w tekście oryginalnym).",
+      "Glosy (5088 greckich i 8632 hebrajskich haseł) to krótkie znaczenia słownikowe, nie tłumaczenie kontekstowe. Przy hebrajskim przedrostki (i, w, do, jak, z, rodzajnik) i końcówki zaimkowe są dodawane automatycznie.",
+    ],
+  },
+  {
     wersja: "3.6.2",
     data: "2026-12-30",
     punkty: [
