@@ -430,3 +430,39 @@ Format: `id | ref | rodzaj | opis`.
 - 14204 | Pwt 25,5-10 | artefakt OCR | „disagree with Moses. if they agree”
 - 14208 | Pwt 25,9 | inny (niejasne) | „rather than by desire” (prawd. brak „carnal”)
 - 14212 | Pwt 31,6 | inny (niejasne) | „Without love, a measure of money is sufficient” (prawd. „avarice”)
+- 65608 | Wj 13,18 | inny (tekst zniekształcony) | tłumaczenie z łaciny: „the eagle properly translated”, „Amusim ... five or fortified”; wtrącony cytat Augustyna (Conf. VII,17,27)
+- 65701 | Wj 4,10-13 | inny | niezrównoważone cudzysłowy, „Ah, Lord”
+- 65696 | Wj 3,14 | sklejone zdania | drugi akapit („to touch a woman”, 1 Kor 7,1) obcy dla wersetu
+- 65616 | Wj 15,1 | inny | zaczyna się od „In the same:” bez poprzednika
+- 65648, 65649 | Wj 25,11 / 25,22 | inny (duplikat) | identyczny tekst (List 22, 24)
+- 65661 | Wj 28,5-39 | artefakt OCR / zniekształcona łacina | „But the evil pomegranates and bells”; „'Hiacynthus' means 'hyacinth' in English”
+- 65657 | Wj 28,4 | inny | „Samuel was girded with a bad ephod”; „epohod”; zdanie o Aquili
+- 65662 | Wj 28,6-12 | inny | „Soom”, „as I remember writing”
+- 65651, 65650, 65653, 65655, 65656 | Wj 28 | inny / OCR | „walks entirely vocally”; „Hosen”; „We are clothed in lines” (linen); „χετὼν” (χιτών)
+- 65659, 65660, 65658 | Wj 28,42 | inny / urwane zdanie | „female garments” (feminalia); „about seven (.....) are written”
+- 65663 | Wj 28,9-30 | inny | „In one [there are] four…”
+- 65670, 65674 | Wj 32,10 | inny | „the western letter”; urwany passus o Ez 13
+- 65680 | Wj 32,7 | urwane zdanie | kończy się „thy city...”
+- 65683 | Wj 33,20-23 | urwane zdanie | „interpreted as the rock...” urwane; tekst o Ps 92
+- 65678 = 65675, 65673 = 65677 | Wj 32 | inny (duplikaty) | te same teksty pod różnymi refami
+- 65681, 65679 | Wj 33,11 / 32,6 | zły werset (częściowo) | wers tylko pobocznie
+- 70653 | Kpł 7,30-34 | inny | tekst pomieszany; „Psalm 19” (Ps 20), „(Malachi 1:7)”
+- 70646 | Kpł 22,13 | zły werset / duplikat | identyczny z 70641 (Kpł 21,13-14)
+- 70639 | Kpł 21,11 | inny | odsyłacz „(Jn. 11.12)”
+- 70651 | Kpł 2,11 | inny | „Whatever happens... will be impure” — niejasne
+- 70648, 70642 | Kpł 22,4-13 / 21,13-15 | inny | zdania niejasne („feminine impulses died with Sarah”)
+- 70629 | Kpł 11,3 | inny | zdanie „pertains to the speaking of the divine mysteries” niejasne
+- 73810 | Lb 34,2-12 | sklejone zdania | opis granic niegramatyczny
+- 73802 | Lb 24,8 | zły werset | tekst o Mt 2,15
+- 73791, 73804 | Lb 20,11 / 27,14 | duplikat | ten sam tekst (Homily 90)
+- 73788, 65145 | Lb 15,38 / Pwt 6,8 | duplikat | ten sam tekst (Comm. Matthew)
+- 73787 | Lb 14,18 | zły werset (możliwy) | tekst o Koh 10,4, Ps 18
+- 65105 | Pwt 16,22 | inny | urwany kontekst
+- 65107 | Pwt 18,3 | inny (niejasny) | „into a drink of contemptuous superstition”
+- 65106, 65109 | Pwt 18,13 / 19,5 | zły werset | dialog „Przeciw pelagianom”
+- 65108 | Pwt 19,15 | sklejone zdania | cytat Iz 43,10 bez cudzysłowu
+- 65111, 65118 | Pwt 20,7 / 22,23-25 | duplikat | ten sam tekst
+- 65113, 65114 | Pwt 21,10-13 | urwane zdanie | „He had read in Deuteronomy…” bez kontekstu
+- 65120 | Pwt 23,3 | inny | „fifteenth generation” (Pwt: dziesiąte)
+- 65128 | Pwt 27,9 | zły werset | fragment Listu 125
+- 65129, 65137, 65138 | Pwt 29,5 / 34,6 | inny | brak kontekstu; „(it was here he stuck in the mud)”

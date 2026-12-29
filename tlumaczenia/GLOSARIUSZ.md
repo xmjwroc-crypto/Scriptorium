@@ -48,3 +48,10 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 - (Orygenes, cd.) Rebekah -> Rebeka; Isaac -> Izaak; Ishmael -> Izmael; Esau -> Ezaw; Keturah -> Ketura; Zipporah -> Sefora; Midian -> Madian; Jethro -> Jetro; Bethuel -> Batuel; Sabech -> Sabek; Zoar -> Segor; Ammonites/Moabites -> Ammonici/Moabici; Ebionites -> ebionici; burnt offering / holocaust -> całopalenie
 - (Orygenes, cd.) Achuzat, Pikol, Goszen, Zuzanna, Ananiasz, Nabuchodonozor, Bellerofont, Filon, Beniamin, Charan, Gerara — formy przyjęte w jednostce orygenes-rdz
 - (Chryzostom, Wj–Pwt) Passover/Pasch -> Pascha; Tent of Witness/Meeting -> Namiot Spotkania; Caiaphas -> Kajfasz; mercy seat -> przebłagalnia
+
+## Dopisane w sesji 21 (Hieronim, Wj–Pwt)
+- Bezaleel -> Besaleel; ephod -> efod; high priest/Pontiff -> arcykapłan; Rationale -> Racjonał; Superhumerale -> zostawione po łacinie; Holy of Holies -> Miejsce Najświętsze; hyacinth -> hiacynt; pomegranates -> granaty; breeches/feminalia -> spodnie (feminalia)
+- Josephus -> Józef Flawiusz; Symmachus -> Symmach; Aquila -> Akwila; Theodotion -> Teodocjon; the Seventy -> Siedemdziesięciu tłumaczy (Septuaginta); Elijah/Elias -> Eliasz; Jeremiah -> Jeremiasz; Ezekiel -> Ezechiel; Hosea -> Ozeasz; Canaan -> Kanaan; Ithamar -> Itamar; Joshua -> Jozue; Nebuchadnezzar -> Nabuchodonozor; Mordecai -> Mardocheusz; Vigilantius -> Wigilancjusz; Arius -> Ariusz
+- scapegoat -> kozioł ofiarny; tabernacle -> przybytek; Nazarites -> nazirejczycy; Jubilee -> jubileusz; stations (Lb 33) -> stacje; shew-bread -> chleby pokładne
+- Hebrew Names: forma Hieronima + polska w nawiasie kwadratowym, np. „Fithom [Pitom]”
+- Dialogi „Przeciw pelagianom”: C. i A. zostawione jako skróty
