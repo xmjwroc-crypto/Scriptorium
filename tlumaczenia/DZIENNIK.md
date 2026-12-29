@@ -78,3 +78,6 @@ Przygotowano źródło (326 komentarzy, ok. 448 tys. znaków). Tryb z podagentam
 
 ## 2026-12-29, sesja 21: Augustyn Wj–Pwt (GOTOWA, +191), Hieronim Wj–Pwt (GOTOWA, 229), Tomasz Wj–Pwt (GOTOWA, 284)
 Razem 704 komentarze, ok. 660 tys. znaków; podagenci (6+2+6+6+6 paczek). add_repo niedostępne, repo już sklonowane (stan: gałąź tlumaczenia). Błędy źródła w BLEDY_ZRODLA.md (dużo duplikatów i „zły werset”), glosariusz uzupełniony. Uwaga: 120523 – podagent dodał w nawiasie „hernia” (do przeglądu). Następna: ambrozy-wj-pwt (wymaga tlum_przygotuj).
+
+## 2026-12-29, sesja 22: Ambroży, Wj–Pwt (ambrozy-wj-pwt)
+Przygotowano źródło (315 komentarzy, ok. 386 tys. znaków). Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 174 komentarze (ok. 195 tys. znaków), razem 174 z 315. Błędy źródła w BLEDY_ZRODLA.md; duplikat 1551/1553.

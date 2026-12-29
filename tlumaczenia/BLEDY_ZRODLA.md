@@ -499,3 +499,13 @@ Format: `id | ref | rodzaj | opis`.
 - 121934, 121936, 121938, 121931, 121937, 121925, 121924, 121921 | Lb 28-29, 27 | duplikat | powtórzone fragmenty o świętach i odpowiedziach na zarzuty
 - 115179/115180, 115187/115188, 115190/115199, 115205/115202, 115206/115223, 115212/115222/115220 | Pwt | duplikat | te same fragmenty Summy pod różnymi wersetami
 - 115181 | Pwt 19,4-5 | urwane zdanie | początek „There was, however...” bez kontekstu
+
+## ambrozy-wj-pwt (sesja 22)
+- 1599 | Wj 3,2-14 | sklejone zdania / urwane zdanie | „It is of the Son, therefore, that we read, thy mind understandeth the reading, let thy tongue make confession.” (tekst urwany, brak ciągłości z poprzednim zdaniem)
+- 1598 | Wj 3,14 | inny | cytat „was not it is, and, it is not, but, it is was in Him” (zniekształcony cytat z 2 Kor 1,19)
+- 1617 | Wj 3,5 | inny | „Josh. 5:16” (powinno być Joz 5,15)
+1497 | Wj 12,5-6 | inny | brak interpunkcji przy wtrąceniu: „you shall slay it he says the whole multitude of the synagogue”
+1512 | Wj 14,22 | inny | pierwsze zdanie niejasne/prawdopodobnie zniekształcone: "What superiority is there over the people of the Jews having passed through the sea"
+1542 | Wj 20,12 | sklejone zdania | wtrącone "he says" w cytacie: "If any believing man he says or any believing woman has widows"
+- 1576 | Wj 32,20 | urwane zdanie / brak kontekstu | zdanie otwierające „And now hear the reason why it was small” odnosi się do nieobecnego poprzedzającego tekstu (brak antecedensu dla „it”)
+- 1551 / 1553 | duplikat | identyczny tekst źródłowy i tłumaczenie
