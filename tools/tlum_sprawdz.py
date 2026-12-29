@@ -32,6 +32,9 @@ def main():
             widziane.add(i)
             s = zr[i]["text"]
             if not t: print(f"[{u['id']}] puste tłumaczenie {i}"); bledy += 1; continue
+            if u.get("typ") == "glosy":
+                if "\n" in t or len(t) > 60: print(f"[{u['id']}] gloss za dlugi lub wieloliniowy {i}: {t[:70]}"); bledy += 1
+                continue
             if s.count("\n\n") != t.count("\n\n"): print(f"[{u['id']}] inna liczba akapitów {i}"); bledy += 1
             if not (0.6 * len(s) <= len(t) <= 1.8 * len(s)) and len(s) > 80: print(f"[{u['id']}] podejrzana długość {i}: {len(s)} -> {len(t)}"); bledy += 1
         u["razem"] = len(zr) or u.get("razem", 0)

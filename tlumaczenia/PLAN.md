@@ -60,3 +60,15 @@ Budowa zestawów „Autor – zakres (PL)” i obsługa ich w programie (osobna 
 
 ## Numeracja wydań (ustalenie użytkownika, 2026-12-29)
 Aktualizacje z nowymi tłumaczeniami wychodzą po zakończonych większych partiach jednostek i podnoszą trzecią cyfrę wersji (3.6.2, 3.6.3, ...). Druga cyfra rośnie przy większych nowych funkcjach programu.
+
+## Jednostki typu "glosy" (widok interlinearny)
+Jednostki z `"typ": "glosy"` (glosy-grecki, glosy-hebrajski) NIE są tłumaczeniem komentarzy. Każdy wiersz `zrodlo.jsonl` to jedno hasło Stronga:
+`H1254 lemat | EN: krótki gloss | KJV: użycie w KJV | PL(def.): początek definicji po polsku`.
+Wynik w `pl.jsonl`: `{"id": ..., "pl": "krótki polski gloss"}`. Zasady:
+1. Gloss = 1–3 słowa (do ok. 30 znaków), pisany małą literą, który stoi POD słowem oryginału w interlinearze. Najczęstsze znaczenie biblijne, nie pełna definicja.
+2. Czasowniki w bezokoliczniku (stwarzać), rzeczowniki w mianowniku l. poj. (niebo), przymiotniki w m.r. l. poj. Dwa znaczenia rozdzielaj średnikiem (maks. 2): `początek; pierwszy`.
+3. Imiona własne: polska forma biblijna (Bt/BG), np. Abraham, Dawid; miejscowości tak samo. Nie wymyślaj form, których nie znasz: wtedy transliteracja.
+4. Partykuły i słowa funkcyjne w zwięzłej formie: ὁ → `(rodzajnik)`, καί → `i`, ἐν → `w`, אֵת → `(znacznik dop.)`.
+5. Opieraj się na EN/KJV/PL(def.) z wiersza; nie dodawaj znaczeń, których tam nie ma. Walidator: niepusty, jedna linia, do 60 znaków.
+6. Gdy obie jednostki są gotowe: `python tools/glosy_buduj.py --db ... ` składa `public/interlinear/glosy_grc.json` i `glosy_he.json` (do wydania razem z widokiem interlinearnym).
+Sesja typu glosy: partie po ok. 150–250 haseł na podagenta, wiersze krótkie, więc na sesję przypada ok. 250 tys. znaków źródła.
