@@ -65,3 +65,6 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 - (Tomasz, cd.) peace-offering -> ofiara biesiadna; sin-offering -> ofiara za grzech; holocaust -> całopalenie; turtledove -> synogarlica; scapegoat -> kozioł ofiarny; red heifer/cow -> ruda jałówka; Rabbi Moses -> rabbi Mojżesz (Doct. Perplex. bez zmian)
 - (Tomasz, cd.) feast of Trumpets / Expiation / Tabernacles (Scenopegia) / Assembly -> święto Trąb / Przebłagania / Namiotów (Scenopegia) / Zgromadzenia; New Moon -> Nów; Pentecost -> Pięćdziesiątnica; city of refuge -> miasto schronienia; uncleanness -> nieczystość; leprosy -> trąd
 - (Tomasz, cd.) skróty: Syr, Jdt, Rt, Ba, 1–3 Krl, Ga, Ez; „Q[65], A[2]” -> „q. 65, a. 2”; Amalekites -> Amalekici; Idumeans -> Idumejczycy
+
+## Dopisane w sesji 23 (Ambroży, Wj–Pwt)
+- Sabellius -> Sabeliusz; Photius -> Focjusz; Famenoth -> Famenot; Pharmuthi -> Farmuti; Jesus Nave -> Jozue Nave (formy przyjęte przez podagentów)

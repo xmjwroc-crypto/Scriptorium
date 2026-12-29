@@ -509,3 +509,45 @@ Format: `id | ref | rodzaj | opis`.
 1542 | Wj 20,12 | sklejone zdania | wtrącone "he says" w cytacie: "If any believing man he says or any believing woman has widows"
 - 1576 | Wj 32,20 | urwane zdanie / brak kontekstu | zdanie otwierające „And now hear the reason why it was small” odnosi się do nieobecnego poprzedzającego tekstu (brak antecedensu dla „it”)
 - 1551 / 1553 | duplikat | identyczny tekst źródłowy i tłumaczenie
+
+## Sesja 23 (Ambroży, Wj–Pwt, dopisane)
+5056 | Lb 12,1-13 | inny (niezamknięty cudzysłów) | Cytat Rz 11,25-26 otwarty, niezamknięty: „...and so all Israel shall be saved." (koniec tekstu bez zamknięcia).
+5062 | Lb 16,47-48 | zły werset / urwane zdanie | Tekst o zastawie szaty dłużnika (Wj 22,26 / Pwt 24,12-13), nie o Lb 16,47-48; zaczyna się od „Let this pledge be returned in the night of this world" bez kontekstu; „for an emissary" (Kpł 16,8, Vulgata emissarius) oddane jako „dla wysłannika".
+5065 | Lb 17,8 | sklejone zdania / urwane zdanie | „Adultery was committed, murder was committed. This is what was said to the prophet: Take for yourself a staff of nut-wood." Niezwiązane zdania o cudzołóstwie i zabójstwie; zdanie o proroku bez wskazania (Jr 1,11 mowa o gałązce migdałowca).
+5066 | Lb 17,8 | inny (cytat z Jr, nie Lb) | „Take to thyself the rod of an almond tree" to Jr 1,11, nie Lb 17,8; niespójność z 5065 (nut-wood vs. almond).
+5075 / 5076 | Lb 20,17 | duplikat | Ten sam fragment w dwóch wersjach angielskich: Commentary on the Song of Songs „A good dwelling is that of wisdom" i Exposition of Psalm 118 „A good station is that of wisdom" (dwellings/stations).
+5079 | Lb 21,6-9 | inny (niezamknięte cudzysłowy) | „"So the world was crucified in its allurements..." cudzysłów otwarty i nigdy nieomknięty; niejasne końcowe zdanie „I, who accept the medicine of the Trinity, recognize in the wicked the offence against the Trinity."
+5082 | Lb 22,35 | sklejone zdania | „But you are not to wonder ... when you read in the Gospel ... that it is expedient that one man should die for the people?" — zdanie z pytajnikiem składniowo niedokończone (wstęp „you are not to wonder" kończy się pytaniem).
+5083 / 5090 | Lb 22,35 / 23,8 | inny | Oba z Letter 50, Section 8: jeden list rozbity na dwa komentarze (nie duplikat).
+5077 | Lb 20,26 | inny | „not recall a promise" — niejasne sformułowanie (prawdopodobnie „nie cofać obietnicy"), przetłumaczone dosłownie.
+5057 | Lb 13,23-24 | inny | „No man, truly, can understand the Cluster as a token of the Divine Generation—or if there be any who so understand it, they leave no conclusion open but..." — zdanie niejasne, przetłumaczone dosłownie.
+5100 | Lb 31,16 | inny (zły zakres/ref?) | Komentarz to List 50, 13-15 (rada Balaama, Ap 2,14); werset Lb 31,16 pasuje, lecz tekst zaczyna się od "Therefore also he met with a worthy reward", bez kontekstu; cytat otwarty z błędną spacją: "' Such is the utterance".
+5100 | Lb 31,16 | inny | zdanie "Wherefore it appears that from hence has flowed the impiety of the Manichees, like that of Manasseh" - niejasne (Manasseh/Manichees), tłumaczone dosłownie.
+5102 | Lb 35,13-14 | inny (niejasne zdanie) | "to propitiate the Godhead, obedience in following his precepts" i "nomothetic (law-giving) providence" - tekst łaciński sparafrazowany, składnia niejasna; tłumaczone dosłownie.
+5103 | Lb 35,28 | inny (niejasne zdanie) | "in which the interpretation, according to the letter, sticks fast" - niejasne; tłumaczone dosłownie.
+5106 | Lb 35,6 | inny (niejasne zdanie) | "they offer to one man the mentality of old age, corresponding to his own mature judgment and usefulness" - niejasne; tłumaczone dosłownie.
+5095 | Lb 25,11-13 | inny | cytat "did not intercede for the sons of Israel" (Ps 118 Wulgata/tekst Ambrożego) odbiega od Lb 25,13; tłumaczone dosłownie.
+1293 | Pwt 10,9 | duplikat | Ta sama treść co id 1294 (Ps 118), z drobnymi różnicami redakcyjnymi (np. „divide the settlements ... He shall have no portion”).
+1294 | Pwt 10,9 | duplikat | Równoległy do 1293 (Komentarz do Pieśni nad Pieśniami): „divide the sojournings for the people of the Jews”.
+1299 | Pwt 15,9 | duplikat | Prawie ta sama treść co 1300 (Ps 118): „What is it to know oneself...” / „Hence it is also written in the Law”.
+1300 | Pwt 15,9 | duplikat | Równoległy do 1299: „Attend to yourself, lest there be a hidden word”.
+1304 | Pwt 17,19 | inny | Składnia niejasna/zdanie urwane: „of him who reads Deuteronomy, he shall read, it says, it all the days”.
+1301 | Pwt 15,9 | zły werset | Treść dotyczy raczej Pwt 15,9 w wersji LXX/Wlg (ukryta niesprawiedliwość w sercu); zdanie niejasne: „when you see the proud glorying”.
+1302 | Pwt 16,1 | inny | Fragment niejasny/zniekształcony (daty, „nones”): „may begin with more than one of the nones, you perceive that the nones of May”; także „μήνη” – zachowane w oryginale.
+1370 | Pwt 6,4 | inny | Cytat o „ogniu od Pana” dotyczy Rdz 19,24, nie Pwt 6,4 (powiązanie tematyczne): „rained down fire from the Lord”.
+1373 | Pwt 6,7 | inny | Cytaty biblijne w tekście bez cudzysłowów (tłumaczenie angielskie komentarza), np. „Open your mouth to the word of God”.
+1306 | Pwt 21,10-13 | urwane zdanie / inny | Komentarz zaczyna się od „But she who is of prudent understanding…” bez poprzedzającego kontekstu; zdanie „her adversaries were conquered, and her husband… being dead” niejasne składniowo.
+1312 | Pwt 21,16 | duplikat / sklejone zdania | Czwarty akapit („This digression then of ours from one part of the Law…”) powtarza się dosłownie jako pierwszy akapit komentarza 1313 (Pwt 21,17).
+1313 | Pwt 21,17 | duplikat | Pierwszy akapit („This digression then of ours…”) jest identyczny z ostatnim akapitem komentarza 1312.
+1315 | Pwt 23,19 | inny | Nawias kwadratowy w źródle: „If it is lawful, [why do you shun the name,] why do you throw a cloak over it?” (zachowany).
+1311 | Pwt 21,15 | inny (kolejność) | Komentarz 1311 (List 33, 1-2) stoi przed 1310 (Kain i Abel); ref Pwt 21,15 obejmuje też treść wprowadzającą do dalszych wersetów.
+1318 | Pwt 24,10-13 | duplikat / zły werset | Tekst (O Tobiaszu, rozdz. 17: „Return therefore the pledges which you hold…”) jest identyczny z komentarzem 1323 (Pwt 24,6); w 1323 ref Pwt 24,6 jest zgodny z treścią, w 1318 powtórzony.
+1319 | Pwt 24,10-13 | inny | Nawiasy kwadratowe w źródle wokół uzupełnień: „[and shall bless thee]”, „[the sleep of the resurrection, which the rich man cannot sleep... He sleeps]” (zachowane); zdanie „is the lot of the Lord... emissary has transferred his lot to usurers” oraz „so that you may ... restore yourselves” niejasne.
+1328 | Pwt 28,12-18 | urwane zdanie | "to James it is said... to all of whom it is said" - wielokropek, urwana lista apostołów (przetłumaczono dosłownie: "do Jakuba powiedziano... do wszystkich im powiedziano")
+1331 | Pwt 28,43-44 | duplikat | pierwszy akapit ("Finally the mystery of the Church is clearly expressed...") jest identyczny z ostatnim akapitem komentarza 1328 (On Tobit, Chapters 18-19)
+1336 | Pwt 30,4 | zły werset | tekst komentuje Ps 18,7 (LXX) / Ps 19,6 ("From the highest heaven is his going forth"), nie Pwt 30,4 ("od krańców nieba"); możliwe, że ref wynika z podobieństwa fraz
+1343 | Pwt 32,35 | urwane zdanie / artefakt OCR | "But if you seek for you know that the unjust is more severely punished" - zdanie niegramatyczne, brak dopełnienia po "seek" (przetłumaczono dosłownie)
+1349, Pwt 33,17, duplikat: niemal identyczny fragment („Ten thousands, he says, of Ephraim and thousands of Manasseh, that is: that he may be lord both of the Jews and of the Gentiles...”) występuje też w komentarzu 1350 (Komentarz do Pieśni nad Pieśniami).
+1353, Pwt 33,23, duplikat: ten sam tekst („The holy patriarch Naphtali was an abounding branch...”) w wersji nieco innego tłumaczenia powtarza się w 1354.
+1345, Pwt 33,12, inny: „his grace in me was not needy” (zapewne „nie była próżna”) przetłumaczone dosłownie.
+1352, Pwt 33,22, inny: „the rider rising again” (niejasne), przetłumaczone dosłownie jako „zmartwychwstającego jeźdźca”.

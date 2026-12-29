@@ -81,3 +81,6 @@ Razem 704 komentarze, ok. 660 tys. znaków; podagenci (6+2+6+6+6 paczek). add_re
 
 ## 2026-12-29, sesja 22: Ambroży, Wj–Pwt (ambrozy-wj-pwt)
 Przygotowano źródło (315 komentarzy, ok. 386 tys. znaków). Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 174 komentarze (ok. 195 tys. znaków), razem 174 z 315. Błędy źródła w BLEDY_ZRODLA.md; duplikat 1551/1553.
+
+## 2026-12-29, sesja 23: Ambroży, Wj–Pwt (ambrozy-wj-pwt) — jednostka GOTOWA
+Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 141 komentarzy (ok. 190 tys. znaków), razem 315 z 315. Błędy źródła w BLEDY_ZRODLA.md. Następna: orygenes-wj-pwt (wymaga tlum_przygotuj).

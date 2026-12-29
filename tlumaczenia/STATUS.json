@@ -154,10 +154,10 @@
     5
    ],
    "razem": 315,
-   "przetlumaczone": 174,
-   "stan": "w toku",
+   "przetlumaczone": 315,
+   "stan": "gotowa",
    "znaki_szac": 390000,
-   "znaki_zrobione": 196422
+   "znaki_zrobione": 386308
   },
   {
    "id": "orygenes-wj-pwt",
@@ -177,6 +177,6 @@
   }
  ],
  "znaki_na_sesje": 150000,
- "sesje_wykonane": 22,
- "sesje_pozostalo_szac": 13
+ "sesje_wykonane": 23,
+ "sesje_pozostalo_szac": 12
 }
