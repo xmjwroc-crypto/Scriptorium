@@ -166,10 +166,10 @@
    "nazwa": "Krótkie polskie glosy do widoku interlinearnego: grecki (SBLGNT)",
    "ksiegi": [],
    "razem": 5088,
-   "przetlumaczone": 2160,
+   "przetlumaczone": 3600,
    "stan": "w toku",
    "znaki_szac": 1169455,
-   "znaki_zrobione": 294197
+   "znaki_zrobione": 502499
   },
   {
    "id": "orygenes-wj-pwt",
@@ -9316,5 +9316,5 @@
  ],
  "znaki_na_sesje": 250000,
  "sesje_wykonane": 26,
- "sesje_pozostalo_szac": 605
+ "sesje_pozostalo_szac": 604
 }
