@@ -351,3 +351,12 @@ Format: `id | ref | rodzaj | opis`.
 - orygenes-rdz: 91616 | Rdz 3,8-9 | urwane zdanie | „And how is it in their view that God inquires of Adam…”
 - orygenes-rdz: 91414 | Rdz 11,1-9 | inny (literówka) | „Come, let us made bricks”
 - orygenes-rdz: 91423 | Rdz 17,1 | sklejone zdania | „...so far as to suppose—because human frailty cannot hear otherwise...” (zdanie bez dokończenia)
+- orygenes-rdz: 91531 | Rdz 22,2 | urwane zdanie | „But all these things, because God was tempting Abraham.” (brak orzeczenia)
+- orygenes-rdz: 91516 | Rdz 21,8 | inny | oznaczenie dzieła „HOMILIES ON GENESIS 10.1” prawdopodobnie błędne (treść pasuje do hom. 7)
+- orygenes-rdz: 91450 | Rdz 19,26 | sklejone zdania | „who was entering in well as she went out from Sodom”… (okres bez orzeczenia głównego)
+- orygenes-rdz: 91454 | Rdz 19,31-38 | inny | „Is this to be accounted sound reasoning among the Greeks… ; but when young maidens…” (nieskładne pytania)
+- orygenes-rdz: 91445 | Rdz 19,17-22 | inny | „boiled down so far and her crimes purged” (prawdopodobnie nieudany przekład)
+- orygenes-rdz: 91446 | Rdz 19,17-22 | zły werset | komentarz w całości o Mt 24,37-39 i Łk 17
+- orygenes-rdz: 91556 | Rdz 25,25-26 | inny | „a making” jako znaczenie imienia Ezaw; „calling it 'enmity'” (kolejność studni)
+- orygenes-rdz: 91528 | Rdz 22,17 | zły werset | komentarz obejmuje też Rdz 22,12
+- orygenes-rdz: 91542 | Rdz 24,14 | zły werset (luźny) | treść: Komentarz do Ewangelii Jana 13.179
