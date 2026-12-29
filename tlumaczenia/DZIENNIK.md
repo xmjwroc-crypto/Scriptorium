@@ -92,3 +92,6 @@ Tryb z podagentami (2 rundy po 6 paczek; add_repo niedostępne, repo już sklono
 
 ## 2026-12-29, sesja 25: Orygenes, Wj–Pwt (orygenes-wj-pwt)
 Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 49 komentarzy (ok. 177 tys. znaków; komentarze długie), razem 295 z 676. Błędy źródła w BLEDY_ZRODLA.md; glosariusz uzupełniony.
+
+## 2026-12-29, sesja 26: Orygenes, Kpł–Lb (orygenes-wj-pwt)
+Tryb z podagentami (3 rundy po 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 193 komentarze (ok. 640 tys. znaków), razem 488 z 676. Błędy źródła w BLEDY_ZRODLA.md (m.in. zły werset/obce dzieło); glosariusz uzupełniony. Uwaga: refy w drugiej połowie to Lb, nie Kpł.
