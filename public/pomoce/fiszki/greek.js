@@ -346,7 +346,7 @@
     }
 
     function updateButtons() {
-        document.querySelector('.btn-check').style.display = isRevealed ? 'none' : 'inline-block';
+        document.getElementById('btn-check-card').style.display = isRevealed ? 'none' : 'inline-block';
         document.getElementById('btn-learn-master').style.display = (!isReviewMode && isRevealed) ? 'inline-block' : 'none';
         document.getElementById('btn-learn-notmaster').style.display = (!isReviewMode && isRevealed) ? 'inline-block' : 'none';
         document.getElementById('btn-master').style.display = (isReviewMode && isRevealed) ? 'inline-block' : 'none';
@@ -355,7 +355,7 @@
     }
 
     document.getElementById('flashcard').onclick = () => { if (!isRevealed) { document.getElementById('flashcard').classList.add('flipped'); isRevealed = true; updateButtons(); } };
-    document.querySelector('.btn-check').onclick = () => { if (!isRevealed) { document.getElementById('flashcard').classList.add('flipped'); isRevealed = true; updateButtons(); } };
+    document.getElementById('btn-check-card').onclick = () => { if (!isRevealed) { document.getElementById('flashcard').classList.add('flipped'); isRevealed = true; updateButtons(); } };
 
     function nextCard() {
         document.getElementById('flashcard').classList.remove('flipped');

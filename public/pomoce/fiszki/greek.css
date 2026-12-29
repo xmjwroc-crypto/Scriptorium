@@ -249,13 +249,7 @@
     .progress-bar { height: 20px; background: #e0e0e0; border-radius: 10px; overflow: hidden; margin: 15px 0; }
     .progress-fill { height: 100%; background: linear-gradient(90deg, var(--success), #2ecc71); width: 0%; transition: width 1.2s ease; }
 
-    @media (min-width: 768px) {
-        .grid, .quiz-options, .stats-grid { flex-direction: row; flex-wrap: wrap; justify-content: center; }
-        .btn-group { flex-direction: row; }
-        .flashcard { height: 70vh; max-height: 640px; }
-        h1 { font-size: 3rem; }
-        .archive-item { flex-direction: row; justify-content: space-between; align-items: center; }
-    }
+    /* usunięto układ „desktop” (min-width: 768px): aplikacja ma stałą szerokość 500 px i w oknie Pomocy rozjeżdżał układ */
     /* Przycisk Powrót wyżej */
     #bookScreen .btn-back,
     #lessonScreen .btn-back {
