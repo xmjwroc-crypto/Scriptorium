@@ -362,3 +362,16 @@ Format: `id | ref | rodzaj | opis`.
 - orygenes-rdz: 91542 | Rdz 24,14 | zły werset (luźny) | treść: Komentarz do Ewangelii Jana 13.179
 - orygenes-rdz: 91633 | Rdz 47,22 | urwane zdanie | „For first of all my own — mine, I say — I stand forth as my own accuser…” (brak rzeczownika)
 - orygenes-rdz: 91637 | Rdz 48,16 | urwane zdanie | „the angel who delivers me from all evil . . .” (wielokropek)
+- chryzostom-wj-pwt: 79969 / 79970 | Wj 20,10-11 / 20,13-15 | inny (duplikat) | ten sam tekst („For this reason, here dismissing this subject…”) pod dwoma refami; literówka „Thou shall not kill”
+- chryzostom-wj-pwt: 82384 | Kpł 17,1-4 | urwane zdanie | „Because he did not bring his sacrifices to the doors of the Tent of Witness, he then says.”
+- chryzostom-wj-pwt: 82389 | Kpł 8,1-33 | inny | niezbalansowane cudzysłowy („…complete.”'”)
+- chryzostom-wj-pwt: 79985 | Wj 4,2 | urwane zdanie | „Philip being asked, replied,” / „Two hundred pennyworth…” (podział akapitu)
+- chryzostom-wj-pwt: 83969 | Lb 5,12-28 | inny | cudzysłowy zastąpione apostrofami; „As the saying goes; May what happened…”
+- chryzostom-wj-pwt: 83972 | Lb 9,6-11 | urwane zdanie | „…in the second month.' ....” (niedomknięty cytat)
+- chryzostom-wj-pwt: 83954 | Lb 10,10 | inny | niedomknięte cudzysłowy „Make for yourself trumpets of beaten silver…”
+- chryzostom-wj-pwt: 83962 | Lb 17,1-10 | inny | wstawka „[error in text?]” po „he had again elected Aaron”
+- chryzostom-wj-pwt: 79697 | Pwt 13,1-3 | urwane zdanie | „So that no Jew may say will cure you” (brak słów)
+- chryzostom-wj-pwt: 79696 | Pwt 13,1-3 | inny | zagnieżdżony cytat tym samym cudzysłowem
+- chryzostom-wj-pwt: 79701 | Pwt 16,5-6 | sklejone zdania | „accused for his impious action it is quite obvious that…”; brak zamknięcia cudzysłowu
+- chryzostom-wj-pwt: 79704 | Pwt 28,47-50 | urwane zdanie / zły werset | niezamknięte cudzysłowy; kończy się „…a shameless nation?”
+- chryzostom-wj-pwt: 79707 | Pwt 32,15 | zły werset | treść o świętych wytrwałych, nie o Pwt 32,15

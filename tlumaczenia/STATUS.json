@@ -89,11 +89,11 @@
     4,
     5
    ],
-   "razem": 0,
-   "przetlumaczone": 0,
-   "stan": "oczekuje",
+   "razem": 80,
+   "przetlumaczone": 80,
+   "stan": "gotowa",
    "znaki_szac": 70000,
-   "znaki_zrobione": 0
+   "znaki_zrobione": 75838
   },
   {
    "id": "augustyn-wj-pwt",
@@ -177,6 +177,6 @@
   }
  ],
  "znaki_na_sesje": 150000,
- "sesje_wykonane": 18,
+ "sesje_wykonane": 19,
  "sesje_pozostalo_szac": 22
 }
