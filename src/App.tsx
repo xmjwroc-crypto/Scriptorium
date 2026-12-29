@@ -2503,7 +2503,6 @@ function AppInner() {
                       <span className="tog-sw" aria-hidden="true" /><span className="tog-l">{label}</span>
                     </button>
                   ))}
-                </span></button>
                 </span>
               )}
               {apoMode && (
