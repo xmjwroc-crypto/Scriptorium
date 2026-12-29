@@ -413,3 +413,20 @@ Format: `id | ref | rodzaj | opis`.
 - 21583 | Lb 12,8 | zły werset (możliwy) | ostatnie zdanie dotyczy Wj 33
 - 14175 | Pwt 12,1-3 | inny (duplikat) | tekst identyczny z 14234 (Pwt 7,1-5), „Give no credit to their words”
 - 14194 | Pwt 1,15 | artefakt OCR | „γραμματεισαγωγεῖς” (zlepione słowo)
+- 14185 | Pwt 13,5 | inny | „from God. that many” (mała litera po kropce), zbędny przecinek
+- 14186 | Pwt 14,6 | zły werset (możliwy) | komentarz o pokarmach, właściwie Pwt 14,3-8
+- 14187 | Pwt 14,8 | sklejone zdania | „fool may be called symbolically unclean” — brak przecinka/kropki przed „but”
+- 14189 | Pwt 18,18 | artefakt OCR | „Christ Himself,is clearly”
+- 14191 | Pwt 18,18 | artefakt OCR | „raise lip unto them”; „Why . then”; „whocame”; zdanie o prawie Mojżesza bez „was”
+- 14192 | Pwt 19,15 | inny | koniec „and convicted the two?” — pytanie urwane
+- 14197 | Pwt 21,23 | artefakt OCR | „hehung himself”
+- 14195 | Pwt 21,23 | inny (tekst niejasny) | „we enact the old man—the one who is cursed—on account of whom”
+- 14181 | Pwt 13,3 | zły werset (możliwy) | komentarz do Ps 5
+- 14198 | Pwt 21,23 | artefakt OCR | „For though the body. bows in worship”
+- 14202 | Pwt 24,1 | sklejone zdania | „would of course be written A wife might”
+- 14205 | Pwt 25,5-10 | artefakt OCR | „tidings ofgood”, „faith ofthe gospel”
+- 14209 | Pwt 28,66 | artefakt OCR | „with me. consider more closely”; „-that is, the Son of God -hanging”
+- 14218 | Pwt 32,49-51 | artefakt OCR | „afraid in the: midst of the waves”
+- 14204 | Pwt 25,5-10 | artefakt OCR | „disagree with Moses. if they agree”
+- 14208 | Pwt 25,9 | inny (niejasne) | „rather than by desire” (prawd. brak „carnal”)
+- 14212 | Pwt 31,6 | inny (niejasne) | „Without love, a measure of money is sufficient” (prawd. „avarice”)
