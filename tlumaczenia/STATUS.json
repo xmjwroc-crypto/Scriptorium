@@ -194,10 +194,10 @@
    "nazwa": "Krótkie polskie glosy do widoku interlinearnego: hebrajski (OSHB)",
    "ksiegi": [],
    "razem": 8632,
-   "przetlumaczone": 2250,
+   "przetlumaczone": 4500,
    "stan": "w toku",
    "znaki_szac": 2188251,
-   "znaki_zrobione": 365326
+   "znaki_zrobione": 749798
   },
   {
    "id": "john-chrysostom-ewangelie",
@@ -9316,5 +9316,5 @@
  ],
  "znaki_na_sesje": 250000,
  "sesje_wykonane": 26,
- "sesje_pozostalo_szac": 600
+ "sesje_pozostalo_szac": 599
 }
