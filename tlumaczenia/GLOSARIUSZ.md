@@ -75,3 +75,9 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 ## Dopisane w sesji 24 (Orygenes, Wj, cd.)
 - Jetro, Madian, Refidim, Amalekici, Sziszak, Tafnes, Dozyteusz, Nod, Abiatar, Achimelech, Beelfegor, Hekate, Mara, Elim, Hades, Allofile (Filistyni), cherubini, petalon, logium (racjonał), naramiennik; „Jesus” = Jozue u Orygenesa tłumaczone „Jezus” zgodnie ze źródłem (formy przyjęte przez podagentów)
 - (Orygenes, Kpł) najczystsza mąka; święte świętych; lniana bielizna; pierwsze dary; naramiennik; szata sięgająca do ziemi; logium; racjonał; lampstand -> świecznik; peace offering -> ofiara biesiadna
+
+## Dopisane w sesji 25 (Orygenes, Kpł)
+- victim -> ofiara (hostia); trespass offering -> ofiara za przewinienie; sacrifice of praise / thanksgiving -> ofiara uwielbienia / dziękczynna; gridiron -> ruszt; frying-pan -> patelnia; oven -> piec; basket of consecration -> kosz poświęcenia; tabernacle of testimony -> przybytek świadectwa
+- breastpiece -> napierśnik; mitre -> mitra; cidaris -> cidaris; golden plate -> złota tablica; linen breeches -> lniane spodnie; campestre -> po łacinie; sicera -> sicera (mocny napój)
+- little breast (pectusculum) -> mostek; arm -> ramię; arm of separation -> ramię oddzielenia; lobe of the liver -> płat wątroby; carrion -> padlina; common (=unclean) -> pospolity
+- Cornelius -> Korneliusz; Joppa; Gamaliel; Caesarea -> Cezarea; Gibeonites -> Gabaonici; Cretans -> Kreteńczycy; Job -> Hiob; Epicurus -> Epikur; Nadab and Abihu -> Nadab i Abihu; hyssop -> hizop; scarlet -> karmazyn; cyathus -> cyjatus; Day of Atonement -> Dzień Przebłagania; whited sepulchre -> grób pobielany

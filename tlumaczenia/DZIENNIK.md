@@ -89,3 +89,6 @@ Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowa
 
 ## 2026-12-29, sesja 24: Orygenes Wj–Pwt (orygenes-wj-pwt)
 Tryb z podagentami (2 rundy po 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 150 komentarzy (ok. 350 tys. znaków), razem 246 z 676. Błędy źródła w BLEDY_ZRODLA.md; glosariusz uzupełniony. Uwaga: podagenci współdzielili nazwy plików /tmp/w, po rundzie zweryfikowano zgodność id wej/wyj.
+
+## 2026-12-29, sesja 25: Orygenes, Wj–Pwt (orygenes-wj-pwt)
+Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 49 komentarzy (ok. 177 tys. znaków; komentarze długie), razem 295 z 676. Błędy źródła w BLEDY_ZRODLA.md; glosariusz uzupełniony.

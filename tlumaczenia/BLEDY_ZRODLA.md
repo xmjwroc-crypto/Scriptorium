@@ -610,3 +610,8 @@ Format: `id | ref | rodzaj | opis`.
 93098 | Kpł 4,6-9 | inny | „it imposes the nature of the flesh, to be preserved with itself unto the heavens” – niejasne.
 91164 | Wj 26,33 | urwane zdanie | „…incense of composition“.… You have heard of two houses” – opuszczenie w cytacie.
 93101/93100 | Kpł 5,15 | inny | Kolejność źródła 93101 przed 93100.
+93126 | Kpł 7,28-34 | inny | „what is your name? said: Legion, for we are many" – niedomknięty cudzysłów.
+93131 | Kpł 8,6 | inny | „there is not three tabernacles” – błąd gramatyczny.
+93127 | Kpł 7,35-38 | inny | „from his eyes 'the veil of the old testament can be taken away…'” – niejasne.
+93012 | Kpł 14,8 | urwane zdanie | kończy się na „…made worthy "to enter the camp" of the Lord;” bez ciągu dalszego.
+92994 | Kpł 12,2-5 | inny | niezrównoważone cudzysłowy: „"the woman is said to be made "unclean" "who has borne…"".
