@@ -314,3 +314,20 @@ Format: `id | ref | rodzaj | opis`.
 - ambrozy-rdz: 2092 | Rdz 31,33-35 | zły werset | tekst Ucieczki od świata 4 dotyczy w większości Rdz 30-32 (trzoda, zdrętwienie biodra), a nie Rdz 31,33-35; wspólny tekst z 2101
 - ambrozy-rdz: 2102 | Rdz 32,25 | zły werset | „the ladder from earth to heaven” odnosi się do Rdz 28,12; przy Rdz 32,25 tylko wzmianka o biodrze
 - ambrozy-rdz: 2093 | Rdz 31,34-35 | inny (brak kontekstu) | „because she sat while her father stood” - brak wyjaśnienia, o kim mowa („she”)
+- ambrozy-rdz: 2149 | Rdz 39,7-12 | sklejone zdania | „avoiding all unlawful intercourse, And that it were an impious deed…” (wielka litera po przecinku)
+- ambrozy-rdz: 2141 | Rdz 39,12 | urwane zdanie | „Indeed we have in the earlier passages that Adam…” (brak orzeczenia)
+- ambrozy-rdz: 2134 | Rdz 38,27-30 | zły werset (cytat) | „mountains of Bethel” w cytacie Pnp 2,8-9 (por. „góry Beter”)
+- ambrozy-rdz: 2204 | Rdz 41,1 | urwane zdanie / OCR | „the . . . . of kings are dreams” (brak rzeczownika)
+- ambrozy-rdz: 2213 | Rdz 41,56-42,2 | urwane zdanie | „did not know . . . . I shall see” (luka)
+- ambrozy-rdz: 2243 | Rdz 45,22 | inny | „And she sends Paul as her envoy” (zaimek bez poprzednika)
+- ambrozy-rdz: 2253 | Rdz 46,26 | urwane zdanie | „all the souls that went down into Egypt, said of men” (skrót bez czasownika)
+- ambrozy-rdz: 2260 | Rdz 47,28-48,2 | inny | „bound him by the future heir of his line” (prawdopodobnie przysięga)
+- ambrozy-rdz: 2271 | Rdz 48,22 | inny (urwany początek) | „This fact cannot be denied; yet we can interpret…”
+- ambrozy-rdz: 2274 | Rdz 49,1 | inny | „because earlier, in the two, he had blessed them all” (niejasne „w tych dwóch”)
+- ambrozy-rdz: 2312 | Rdz 49,6-7 | inny (skok myśli) | „Rightly is Peter chosen as priest…”
+- ambrozy-rdz: 2310 | Rdz 49,5-6 | inny | „the gain of grace, hamstrung the bull” (poplątana składnia)
+- ambrozy-rdz: 2300 | Rdz 49,25-26 | inny | „her saying in the Song of Songs” (zaimek bez odniesienia)
+- ambrozy-rdz: 2302 | Rdz 49,26 | inny | „For which of them was there to whom all things were subject…” (niejasna składnia)
+- ambrozy-rdz: 2287 | Rdz 49,16-18 | inny | „Antichrist, who, to come from the tribe of Dan, a savage judge…” (niegramatyczne)
+- ambrozy-rdz: 2286 | Rdz 49,16-18 | inny | „truly judgement, which is what the interpretation holds”
+- ambrozy-rdz: 2295 | Rdz 49,21 | inny (duplikat) | prawie identyczny z 2294 (Naftali, „vine let loose”)

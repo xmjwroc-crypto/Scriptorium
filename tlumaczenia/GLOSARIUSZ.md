@@ -38,3 +38,6 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 
 ## Dopisane w sesji 17 (Ambroży, Rdz)
 - Chanaanite -> Chananejczyk; Isaias -> Izajasz; first-fruits -> pierwociny; first-born -> pierworodny; Levite -> Lewita
+
+## Dopisane w sesji 19 (Ambroży, Rdz 44-49)
+- Ephraim -> Efraim; Manasses -> Manasses; Ruben -> Ruben; Simeon -> Symeon; Levi -> Lewi; Juda -> Juda; Bala -> Bilha; Sichem/Shechem -> Sychem (formy przyjęte przez podagentów dla spójności)
