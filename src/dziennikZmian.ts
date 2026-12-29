@@ -4,6 +4,16 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "3.6.2",
+    data: "2026-12-30",
+    punkty: [
+      "Słownik Thayera (1889, po angielsku, 5521 haseł) obok Stronga, Dodsona i Abbotta-Smitha. Hasła są powiązane numerami Stronga, a odnośniki do wersetów klikalne. Włączany w panelu słowników.",
+      "Polskie tłumaczenia komentarzy Ojców Kościoła do Księgi Rodzaju: Ambroży i Orygenes. Przełącznik „PL” w widoku komentarza pokazuje oryginał angielski obok tłumaczenia.",
+      "Polskie tłumaczenia komentarzy do Księgi Wyjścia, Kapłańskiej, Liczb i Powtórzonego Prawa: Jan Chryzostom, Augustyn, Hieronim, Tomasz z Akwinu i Ambroży.",
+      "Fiszki greckie: poprawione działanie przycisku „Sprawdź” i układ strony w oknie Pomocy. W Kursach fiszki są teraz pod kursami (po aramejskim).",
+    ],
+  },
+  {
     wersja: "3.6.1",
     data: "2026-12-29",
     punkty: [

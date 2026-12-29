@@ -148,6 +148,11 @@ export async function installDictPackage(db: Database, path: string, onProgress:
   onProgress("Wczytuję słownik…", 0.02);
   const buf = await invoke<ArrayBuffer>("read_scrmod", { path });
   const pkg = JSON.parse(new TextDecoder("utf-8").decode(buf)) as DictPkg;
+  return installDictFromPkg(db, pkg, onProgress, 1);
+}
+
+// user = 1: słownik doinstalowany przez użytkownika (przenoszony przy aktualizacji bazy); 0: wbudowany w program
+export async function installDictFromPkg(db: Database, pkg: DictPkg, onProgress: Progress, user: number) {
   if (pkg.format !== 1 || !pkg.dict?.code || !Array.isArray(pkg.entries)) throw new Error("To nie jest prawidłowy plik słownika.");
   const d = pkg.dict;
   await db.execute(`CREATE TABLE IF NOT EXISTS dicts(code TEXT PRIMARY KEY, name TEXT, lang TEXT, scope TEXT, license TEXT,
@@ -161,8 +166,8 @@ export async function installDictPackage(db: Database, path: string, onProgress:
   const ord = ((await db.select<{ m: number | null }[]>("SELECT MAX(ord) AS m FROM dicts"))[0]?.m ?? 0) + 1;
   await db.execute("DELETE FROM dicts WHERE code = $1", [d.code]);
   await db.execute(
-    "INSERT INTO dicts(code, name, lang, scope, license, credit, url, restricted, note, ord, user) VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,1)",
-    [d.code, d.name, d.lang, d.scope, d.license, d.credit, d.url, d.restricted ?? 0, d.note ?? "", ord]
+    "INSERT INTO dicts(code, name, lang, scope, license, credit, url, restricted, note, ord, user) VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11)",
+    [d.code, d.name, d.lang, d.scope, d.license, d.credit, d.url, d.restricted ?? 0, d.note ?? "", ord, user]
   );
   onProgress("Gotowe", 1);
   return { code: d.code, name: d.name, entries: rows.length };
