@@ -98,6 +98,17 @@ const KOMENTARZE_PL = ["chryzostom-rdz", "augustyn-rdz", "hieronim-rdz", "tomasz
   zestaw, url: `/pakiety/komentarze_${zestaw.replace(/-/g, "_")}.json`,
 }));
 
+// Wbudowany słownik Thayera (1889): instalowany przy pierwszym uruchomieniu (i po każdej wymianie bazy podstawowej)
+export async function zainstalujThayera(db: Database, onProgress?: (msg: string, frac: number) => void): Promise<void> {
+  try {
+    const ma = await db.select<{ n: number }[]>("SELECT COUNT(*) AS n FROM dicts WHERE code = 'thayer'");
+    if ((ma[0]?.n ?? 0) > 0) return;
+    const { installDictFromPkg } = await import("./modules");
+    const pkg = await fetch("/pakiety/slownik_thayer.json").then((r) => r.json());
+    await installDictFromPkg(db, pkg, (_msg, frac) => onProgress?.("Instaluję słownik Thayera…", frac), 0);
+  } catch { /* brak tabeli dicts albo pliku: pomijamy */ }
+}
+
 export async function zainstalujKomentarzePl(db: Database, onProgress?: (msg: string, frac: number) => void): Promise<void> {
   try {
     await db.execute("CREATE TABLE IF NOT EXISTS comments_pl(cid INTEGER PRIMARY KEY, pl TEXT NOT NULL, zestaw TEXT NOT NULL)");

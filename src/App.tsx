@@ -37,7 +37,7 @@ import TeczkiOkno, { type MiejsceT } from "./Teczki";
 import OdnosnikiOkno from "./Odnosniki";
 import StatystykiOkno from "./Statystyki";
 import { wczytajNazwy, zapiszNazwy } from "./nazwy";
-import { uzupelnijBgAp22, zainstalujWbudowane, zainstalujKomentarzePl, oznaczUsuniety } from "./poprawki";
+import { uzupelnijBgAp22, zainstalujWbudowane, zainstalujKomentarzePl, zainstalujThayera, oznaczUsuniety } from "./poprawki";
 import { Znaczniki, MenuWersetu, EdytorNotatki, NotatkiDialog } from "./NotatkiOkno";
 import "@fontsource/source-serif-4/latin-400.css";
 import "@fontsource/source-serif-4/latin-600.css";
@@ -302,7 +302,15 @@ function AppInner() {
   // Słowniki (wbudowane w bazę) i komentarze
   const [dicts, setDicts] = useState<DictInfo[]>([]);
   const [commSets, setCommSets] = useState<CommSet[]>([]);
-  const [dictOn, setDictOn] = useState<string[]>(() => loadList(DICT_KEY) ?? ["strong", "strong_pl", "dodson", "abbott"]);
+  const [dictOn, setDictOn] = useState<string[]>(() => loadList(DICT_KEY) ?? ["strong", "strong_pl", "dodson", "abbott", "thayer"]);
+  // Thayer (3.6.2): u dotychczasowych użytkowników włączamy go raz; potem wybór należy do użytkownika
+  useEffect(() => {
+    try {
+      if (localStorage.getItem("biblia.thayer.wlaczony")) return;
+      localStorage.setItem("biblia.thayer.wlaczony", "1");
+      setDictOn((cur) => { if (cur.includes("thayer")) return cur; const nx = [...cur, "thayer"]; saveList(DICT_KEY, nx); return nx; });
+    } catch { /* brak localStorage */ }
+  }, []);
   const [commOn, setCommOn] = useState<string[]>(() => loadList(COMM_KEY) ?? ["ojcowie"]);
   const [dictEntries, setDictEntries] = useState<Record<string, string>>({});
   const [comments, setComments] = useState<CommEntry[]>([]);
@@ -599,6 +607,7 @@ function AppInner() {
         }
         await zainstalujWbudowane(db, (msg, frac) => setMig({ msg, frac }));
         await zainstalujKomentarzePl(db, (msg, frac) => setMig({ msg, frac }));
+        await zainstalujThayera(db, (msg, frac) => setMig({ msg, frac }));
         setMig(null);
         const { tr, apoIds } = await loadCatalog(db);
         const apoSaved = tr.find((t) => t.code === SESSION.apo && apoIds.includes(t.id));
