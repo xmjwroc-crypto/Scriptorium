@@ -4,12 +4,14 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
-    wersja: "3.6.2",
+    wersja: "3.7.0",
     data: "2026-12-30",
     punkty: [
+      "Widok interlinearny: pod każdym słowem tekstu hebrajskiego (Stary Testament) i greckiego (Nowy Testament) pojawia się polskie tłumaczenie słowa oraz skrócony kod gramatyczny. Pełny opis kodu pokazuje się po najechaniu myszą. Włączany przyciskiem „Interlinear” obok Stronga i Morfologii.",
+      "Tekst grecki jest czytany od lewej do prawej, hebrajski od prawej do lewej. Bez transliteracji i numerów Stronga, żeby nie zasłaniały tłumaczenia (numery Stronga są w tekście oryginalnym).",
+      "Glosy (5088 greckich i 8632 hebrajskich haseł) to krótkie znaczenia słownikowe, nie tłumaczenie kontekstowe. Przy hebrajskim przedrostki (i, w, do, jak, z, rodzajnik) i końcówki zaimkowe są dodawane automatycznie.",
       "Słownik Thayera (1889, po angielsku, 5521 haseł) obok Stronga, Dodsona i Abbotta-Smitha. Hasła są powiązane numerami Stronga, a odnośniki do wersetów klikalne. Włączany w panelu słowników.",
-      "Polskie tłumaczenia komentarzy Ojców Kościoła do Księgi Rodzaju: Ambroży i Orygenes. Przełącznik „PL” w widoku komentarza pokazuje oryginał angielski obok tłumaczenia.",
-      "Polskie tłumaczenia komentarzy do Księgi Wyjścia, Kapłańskiej, Liczb i Powtórzonego Prawa: Jan Chryzostom, Augustyn, Hieronim, Tomasz z Akwinu i Ambroży.",
+      "Polskie tłumaczenia komentarzy Ojców Kościoła do Księgi Rodzaju (Ambroży i Orygenes) oraz do Księgi Wyjścia, Kapłańskiej, Liczb i Powtórzonego Prawa (Jan Chryzostom, Augustyn, Hieronim, Tomasz z Akwinu i Ambroży). Przełącznik „PL” w widoku komentarza pokazuje oryginał angielski obok tłumaczenia.",
       "Fiszki greckie: poprawione działanie przycisku „Sprawdź” i układ strony w oknie Pomocy. W Kursach fiszki są teraz pod kursami (po aramejskim).",
     ],
   },
