@@ -995,3 +995,21 @@ span.hl-y, span.hl-g, span.hl-b, span.hl-p { border-radius: 4px; box-decoration-
 .il-o { font-size: 1em; }
 .il-g { font-family: var(--ui-font, Inter, system-ui, sans-serif); font-size: 13px; color: var(--text); margin-top: 2px; white-space: nowrap; }
 .il-m { font-family: var(--ui-font, Inter, system-ui, sans-serif); font-size: 10.5px; color: var(--muted, #7a8190); margin-top: 1px; white-space: nowrap; cursor: help; letter-spacing: .1px; }
+
+/* przełączniki (suwaki) Strong / Morfologia / Interlinear */
+.togbox { display: inline-flex; align-items: center; gap: 12px; }
+.tog { display: inline-flex; align-items: center; gap: 6px; border: 0; background: none; padding: 3px 2px; color: var(--muted); font: 500 12px Inter, sans-serif; cursor: pointer; white-space: nowrap; }
+.tog:hover { color: var(--text, inherit); }
+.tog-sw { position: relative; width: 28px; height: 16px; border-radius: 8px; background: var(--line); transition: background .15s; flex: none; }
+.tog-sw::after { content: ""; position: absolute; top: 2px; left: 2px; width: 12px; height: 12px; border-radius: 50%; background: var(--surface); box-shadow: 0 1px 2px rgba(0,0,0,.35); transition: transform .15s; }
+.tog.on .tog-sw { background: var(--accent); }
+.tog.on .tog-sw::after { transform: translateX(12px); }
+.tog.on { color: inherit; }
+.tog:focus-visible .tog-sw { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* analiza słowa: każdy słownik w osobnym kontenerze */
+.p-an .dictsec { margin-top: 12px; padding: 0; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); overflow: hidden; }
+.p-an .dictsec h3 { margin: 0; padding: 7px 12px; font-size: 11.5px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--accent); background: var(--hover); border-bottom: 1px solid var(--line); }
+.p-an .dictsec .lexbody { padding: 10px 12px 12px; }
+.p-an .dictsec > .muted { padding: 8px 12px 10px; margin: 0; }
+.p-an .def { margin-top: 12px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }

@@ -2492,16 +2492,18 @@ function AppInner() {
                 </span>
               )}
               {!apoMode && (
-                <span className="modebox togbox" role="group" aria-label="Dodatkowe informacje pod słowami">
-                  <button className={`modeseg ${settings.showStrong ? "on" : ""}`} aria-pressed={settings.showStrong}
-                    onClick={() => setSettings((st) => ({ ...st, showStrong: !st.showStrong }))}
-                    title="Numery Stronga pod słowami greckimi i hebrajskimi"><span>Strong</span></button>
-                  <button className={`modeseg ${settings.showMorph ? "on" : ""}`} aria-pressed={settings.showMorph}
-                    onClick={() => setSettings((st) => ({ ...st, showMorph: !st.showMorph }))}
-                    title="Kody morfologiczne pod słowami greckimi i hebrajskimi"><span>Morfologia</span></button>
-                  <button className={`modeseg ${settings.interlinear ? "on" : ""}`} aria-pressed={settings.interlinear}
-                    onClick={() => setSettings((st) => ({ ...st, interlinear: !st.interlinear }))}
-                    title="Widok interlinearny: pod słowem greckim lub hebrajskim polskie znaczenie i skrócony kod gramatyczny (pełny opis po najechaniu)"><span>Interlinear</span></button>
+                <span className="togbox" role="group" aria-label="Dodatkowe informacje pod słowami">
+                  {([
+                    ["showStrong", "Strong", "Numery Stronga pod słowami greckimi i hebrajskimi"],
+                    ["showMorph", "Morfologia", "Kody morfologiczne pod słowami greckimi i hebrajskimi"],
+                    ["interlinear", "Interlinear", "Widok interlinearny: pod słowem greckim lub hebrajskim polskie znaczenie i skrócony kod gramatyczny (pełny opis po najechaniu)"],
+                  ] as const).map(([k, label, tip]) => (
+                    <button key={k} type="button" role="switch" aria-checked={!!settings[k]} className={`tog ${settings[k] ? "on" : ""}`}
+                      onClick={() => setSettings((st) => ({ ...st, [k]: !st[k] }))} title={tip}>
+                      <span className="tog-sw" aria-hidden="true" /><span className="tog-l">{label}</span>
+                    </button>
+                  ))}
+                </span></button>
                 </span>
               )}
               {apoMode && (
