@@ -69,3 +69,4 @@ Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowa
 ## 2026-12-29, sesja 19 (cd.): Orygenes, Księga Rodzaju (orygenes-rdz)
 Przygotowano źródło (255 komentarzy, ok. 450 tys. znaków). 1 runda, 6 paczek: 122 z 255. Błędy źródła w BLEDY_ZRODLA.md.
 Runda 2 (Orygenes): razem 213 z 255.
+Runda 3 (Orygenes): jednostka GOTOWA, 255/255.

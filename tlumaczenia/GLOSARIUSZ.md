@@ -46,3 +46,4 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 - firmament -> firmament; abyss -> otchłań; luminaries -> światła; Demiurge -> Demiurg; Tatian -> Tacjan
 - Phinehas -> Pinchas; Ahab -> Achab; Jezebel -> Izebel; Naboth -> Nabot; Noah -> Noe; Ham -> Cham; Shem -> Sem; Japheth -> Jafet; Shinar -> Szinear
 - (Orygenes, cd.) Rebekah -> Rebeka; Isaac -> Izaak; Ishmael -> Izmael; Esau -> Ezaw; Keturah -> Ketura; Zipporah -> Sefora; Midian -> Madian; Jethro -> Jetro; Bethuel -> Batuel; Sabech -> Sabek; Zoar -> Segor; Ammonites/Moabites -> Ammonici/Moabici; Ebionites -> ebionici; burnt offering / holocaust -> całopalenie
+- (Orygenes, cd.) Achuzat, Pikol, Goszen, Zuzanna, Ananiasz, Nabuchodonozor, Bellerofont, Filon, Beniamin, Charan, Gerara — formy przyjęte w jednostce orygenes-rdz

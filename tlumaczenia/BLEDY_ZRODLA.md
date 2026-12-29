@@ -360,3 +360,5 @@ Format: `id | ref | rodzaj | opis`.
 - orygenes-rdz: 91556 | Rdz 25,25-26 | inny | „a making” jako znaczenie imienia Ezaw; „calling it 'enmity'” (kolejność studni)
 - orygenes-rdz: 91528 | Rdz 22,17 | zły werset | komentarz obejmuje też Rdz 22,12
 - orygenes-rdz: 91542 | Rdz 24,14 | zły werset (luźny) | treść: Komentarz do Ewangelii Jana 13.179
+- orygenes-rdz: 91633 | Rdz 47,22 | urwane zdanie | „For first of all my own — mine, I say — I stand forth as my own accuser…” (brak rzeczownika)
+- orygenes-rdz: 91637 | Rdz 48,16 | urwane zdanie | „the angel who delivers me from all evil . . .” (wielokropek)
