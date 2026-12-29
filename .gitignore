@@ -33,5 +33,3 @@ zrodla/
 paczki/
 *.rtf
 __pycache__/
-# TYMCZASOWE glosy interlinearne (tools/glosy_tymczasowe.py); docelowe buduje tools/glosy_buduj.py - wtedy usunac wpis ponizej
-public/interlinear/glosy_*.json
