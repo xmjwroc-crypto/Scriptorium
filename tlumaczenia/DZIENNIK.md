@@ -86,3 +86,6 @@ Przygotowano źródło (315 komentarzy, ok. 386 tys. znaków). Tryb z podagentam
 Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 141 komentarzy (ok. 190 tys. znaków), razem 315 z 315. Błędy źródła w BLEDY_ZRODLA.md. Następna: orygenes-wj-pwt (wymaga tlum_przygotuj).
 
 ## 2026-12-29, sesja 23 (cd.): Orygenes Wj–Pwt (orygenes-wj-pwt): przygotowano źródło (676 komentarzy, ok. 1,74 mln znaków); runda 1 (6 paczek) dodała 96 komentarzy. Błędy źródła w BLEDY_ZRODLA.md.
+
+## 2026-12-29, sesja 24: Orygenes Wj–Pwt (orygenes-wj-pwt)
+Tryb z podagentami (2 rundy po 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 150 komentarzy (ok. 350 tys. znaków), razem 246 z 676. Błędy źródła w BLEDY_ZRODLA.md; glosariusz uzupełniony. Uwaga: podagenci współdzielili nazwy plików /tmp/w, po rundzie zweryfikowano zgodność id wej/wyj.
