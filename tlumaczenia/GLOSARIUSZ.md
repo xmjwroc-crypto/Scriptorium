@@ -55,3 +55,10 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 - scapegoat -> kozioł ofiarny; tabernacle -> przybytek; Nazarites -> nazirejczycy; Jubilee -> jubileusz; stations (Lb 33) -> stacje; shew-bread -> chleby pokładne
 - Hebrew Names: forma Hieronima + polska w nawiasie kwadratowym, np. „Fithom [Pitom]”
 - Dialogi „Przeciw pelagianom”: C. i A. zostawione jako skróty
+
+## Dopisane w sesji 21 (Tomasz z Akwinu, Wj–Pwt)
+- Summa Theologiae -> Summa teologiczna; Objection -> zarzut; Reply to Objection N -> Odpowiedź na zarzut N; I answer that -> Odpowiadam, że; On the contrary -> Natomiast przeciwnie
+- precept -> przepis; commandment -> przykazanie; decalogue -> dekalog; servile work -> praca niewolnicza; Lord's Day -> Dzień Pański; the Philosopher -> Filozof
+- irascible / concupiscible -> popędliwa / pożądliwa; concupiscence -> pożądliwość; covetousness -> chciwość; detraction -> oszczerstwo; mortal / venial sin -> grzech śmiertelny / powszedni (lekki)
+- propitiatory -> przebłagalnia; Holy Place -> Miejsce Święte; candlestick -> świecznik; table of proposition -> stół pokładny; altar of holocausts / incense -> ołtarz całopalenia / kadzenia; setim-wood -> drewno setim
+- skróty ksiąg biblijnych po polsku (Rdz, Wj, Kpł, Pwt, Hi, Ps, Prz, Syr, Mdr, Iz, Ez, Mt, J, Rz, 1 Kor, Hbr…); numeracja Ps wg Wulgaty jak w źródle

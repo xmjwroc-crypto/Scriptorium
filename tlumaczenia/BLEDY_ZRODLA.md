@@ -466,3 +466,16 @@ Format: `id | ref | rodzaj | opis`.
 - 65120 | Pwt 23,3 | inny | „fifteenth generation” (Pwt: dziesiąte)
 - 65128 | Pwt 27,9 | zły werset | fragment Listu 125
 - 65129, 65137, 65138 | Pwt 29,5 / 34,6 | inny | brak kontekstu; „(it was here he stuck in the mud)”
+- 115448 | Wj 20,3 | artefakt (urwany odnośnik) | „is not worthy of Me" [10]” — brak księgi i wersetu (Mt 10,37); niejasne „a traitor to the king is he who robs him”
+- 115434 | Wj 20,14 | inny (odnośniki) | zgubione oznaczenia ksiąg „[10]”, „[13]”; „their dishonor may go without shame” niejasne
+- 115433 | Wj 20,13 | inny | numery Ps (56:5, 48:21) wg LXX; „[Prov 27:4]” użyte dwa razy
+- 115455 | Wj 20,8 | inny (pusty odnośnik) | „[19]” po „may rest, even as thyself”
+- 115428 | Wj 20,12 | urwane zdanie | zamykający cudzysłów bez otwarcia „when they were young"
+- 115417, 115420 | Wj 12,46 / 12,7-11 | duplikat (częściowy) | dwa akapity powtórzone
+- 115441, 115444 | Wj | duplikat (częściowy) | odpowiedź na zarzut 2 powtórzona
+- 115480, 115478 | Wj 25,31-37 / 25,23-30 | duplikat | ten sam tekst o świeczniku
+- 115484, 115490, 115492 | Wj 26,36 / 28,42-43 / 30,1-3 | duplikat (fragment) | fragmenty komentarzy 115483 / 115485
+- 115494, 115500 | Wj 30,1-8 / 40,9 | duplikat | identyczne z 115486 / 115495
+- 115488 | Wj 28,2-43 | urwane zdanie | początek bez poprzednika („In order that they might be revered...”)
+- 115454 | Wj 20,8-11 | zły werset (możliwy) | STh I-II q.103 a.3
+- 115456, 115459, 115462 | Wj | duplikat (częściowy) | ten sam fragment Summy pod różnymi wersetami
