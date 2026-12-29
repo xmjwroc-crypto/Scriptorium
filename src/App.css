@@ -33,10 +33,10 @@
 
 
 * { box-sizing: border-box; }
-html, body, #root { height: 100%; margin: 0; }
+html, body, #root { height: 100%; margin: 0; overflow: hidden; overflow: clip; overscroll-behavior: none; }
 body { font-family: Inter, "Segoe UI", system-ui, sans-serif; font-size: 14px; color: var(--text); background: var(--bg); }
 
-.app { height: 100vh; display: flex; flex-direction: column; padding-left: 78px; }
+.app { height: 100vh; display: flex; flex-direction: column; padding-left: 78px; overflow: hidden; overflow: clip; }
 
 .menubar { display: flex; gap: 18px; align-items: center; padding: 6px 14px; background: var(--rail); color: #fff; font-size: 13px; }
 
