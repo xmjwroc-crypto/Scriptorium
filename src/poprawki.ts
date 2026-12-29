@@ -94,7 +94,7 @@ export async function zainstalujWbudowane(db: Database, onProgress: (msg: string
 
 // Tłumaczenia komentarzy na polski (tłumaczenie maszynowe), dołączone do programu. Zapisane w tabeli comments_pl
 // (cid = id komentarza angielskiego); oryginał w tabeli comments nie jest zmieniany.
-const KOMENTARZE_PL = ["chryzostom-rdz", "augustyn-rdz", "hieronim-rdz", "tomasz-rdz"].map((zestaw) => ({
+const KOMENTARZE_PL = ["chryzostom-rdz", "augustyn-rdz", "hieronim-rdz", "tomasz-rdz", "ambrozy-rdz", "orygenes-rdz", "chryzostom-wj-pwt", "augustyn-wj-pwt", "hieronim-wj-pwt", "tomasz-wj-pwt", "ambrozy-wj-pwt"].map((zestaw) => ({
   zestaw, url: `/pakiety/komentarze_${zestaw.replace(/-/g, "_")}.json`,
 }));
 
