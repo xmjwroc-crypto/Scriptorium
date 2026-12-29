@@ -73,11 +73,11 @@
    "ksiegi": [
     1
    ],
-   "razem": 0,
-   "przetlumaczone": 0,
-   "stan": "oczekuje",
+   "razem": 255,
+   "przetlumaczone": 122,
+   "stan": "w toku",
    "znaki_szac": 450000,
-   "znaki_zrobione": 0
+   "znaki_zrobione": 187778
   },
   {
    "id": "chryzostom-wj-pwt",
@@ -178,5 +178,5 @@
  ],
  "znaki_na_sesje": 150000,
  "sesje_wykonane": 18,
- "sesje_pozostalo_szac": 25
+ "sesje_pozostalo_szac": 24
 }

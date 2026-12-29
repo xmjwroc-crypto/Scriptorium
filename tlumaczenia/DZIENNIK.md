@@ -65,3 +65,6 @@ Tryb z podagentami (2 rundy po 6 paczek; add_repo niedostępne, repo już sklono
 
 ## 2026-12-29, sesja 19: Ambroży, Księga Rodzaju (ambrozy-rdz) — jednostka GOTOWA
 Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 139 komentarzy (ok. 176 tys. znaków), razem 655 z 655. Błędy źródła w BLEDY_ZRODLA.md.
+
+## 2026-12-29, sesja 19 (cd.): Orygenes, Księga Rodzaju (orygenes-rdz)
+Przygotowano źródło (255 komentarzy, ok. 450 tys. znaków). 1 runda, 6 paczek: 122 z 255. Błędy źródła w BLEDY_ZRODLA.md.

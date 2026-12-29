@@ -41,3 +41,7 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 
 ## Dopisane w sesji 19 (Ambroży, Rdz 44-49)
 - Ephraim -> Efraim; Manasses -> Manasses; Ruben -> Ruben; Simeon -> Symeon; Levi -> Lewi; Juda -> Juda; Bala -> Bilha; Sichem/Shechem -> Sychem (formy przyjęte przez podagentów dla spójności)
+
+## Dopisane w sesji 19 (Orygenes, Rdz)
+- firmament -> firmament; abyss -> otchłań; luminaries -> światła; Demiurge -> Demiurg; Tatian -> Tacjan
+- Phinehas -> Pinchas; Ahab -> Achab; Jezebel -> Izebel; Naboth -> Nabot; Noah -> Noe; Ham -> Cham; Shem -> Sem; Japheth -> Jafet; Shinar -> Szinear

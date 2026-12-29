@@ -331,3 +331,23 @@ Format: `id | ref | rodzaj | opis`.
 - ambrozy-rdz: 2287 | Rdz 49,16-18 | inny | „Antichrist, who, to come from the tribe of Dan, a savage judge…” (niegramatyczne)
 - ambrozy-rdz: 2286 | Rdz 49,16-18 | inny | „truly judgement, which is what the interpretation holds”
 - ambrozy-rdz: 2295 | Rdz 49,21 | inny (duplikat) | prawie identyczny z 2294 (Naftali, „vine let loose”)
+- orygenes-rdz: 91459 | Rdz 1,1 | inny (luki) | „many other things before […] All the things”; „third house, […] it is not one of these”
+- orygenes-rdz: 91500 | Rdz 1,3-5 | sklejone zdania | „what it is that, although God … also said … he did not say: the first day” (niegramatyczne)
+- orygenes-rdz: 91467 | Rdz 1,14-15 | inny | „For they themselves are „having no stain or wrinkle…” the true Church”
+- orygenes-rdz: 91501 | Rdz 1,3 | artefakt OCR | utracona kursywa: cytaty bez cudzysłowów; „Let the Earth grow . . .”
+- orygenes-rdz: 91465 | Rdz 1,12-13 | inny | „so that it may not be „along the way,” but may be sown in the very way”
+- orygenes-rdz: 91485 | Rdz 1,26 | zły werset | „Zechariah says, 'The messenger of the Lord, I am with you'” (to Ag 1,13)
+- orygenes-rdz: 91581 | Rdz 2,2-3 | inny | niezamknięty cudzysłów cytatu Celsusa „it is not in keeping with the fitness of things…”
+- orygenes-rdz: 91591 | Rdz 2,4 | inny | „makes the statements about the 'days of creation' ground of accusation” (brak przyimka)
+- orygenes-rdz: 91494 | Rdz 1,27 | inny | „…from its not possessing these qualities,—he maintains…” (zagmatwana składnia)
+- orygenes-rdz: 91593 | Rdz 2,7 | urwane zdanie | wielokropki „ … ” w środku (wyciąg z pominięciami)
+- orygenes-rdz: 91586 | Rdz 2,24 | urwane zdanie | „…is one spirit with Him.” … In turn, our Savior…” (wielokropek)
+- orygenes-rdz: 91594 | Rdz 2,7 | zły werset | komentarz głównie o Łk 17,21
+- orygenes-rdz: 91649 | Rdz 5,29 | zły werset | tekst głównie o Mt 24,20; Rdz 5,29 w jednym zdaniu
+- orygenes-rdz: 91645 | Rdz 4,16 | urwane zdanie | zaczyna się od „For as is His walk in saints…”; powtarza fragment 91616
+- orygenes-rdz: 91646 | Rdz 4,16 | inny | „certainly appears to thoughtful men as likely to lead the reader to inquire…”
+- orygenes-rdz: 91605 | Rdz 3,16-24 | inny | „of the souls losing its wings”; tekst kończy się w środku wątku
+- orygenes-rdz: 91650 | Rdz 5,5 | urwane zdanie | elipsa „…died.” … „By the death that is morally indifferent…”
+- orygenes-rdz: 91616 | Rdz 3,8-9 | urwane zdanie | „And how is it in their view that God inquires of Adam…”
+- orygenes-rdz: 91414 | Rdz 11,1-9 | inny (literówka) | „Come, let us made bricks”
+- orygenes-rdz: 91423 | Rdz 17,1 | sklejone zdania | „...so far as to suppose—because human frailty cannot hear otherwise...” (zdanie bez dokończenia)
