@@ -57,3 +57,6 @@ Dotychczasowe sesje tłumaczyły samodzielnie i kończyły się po 30–45 tys. 
 
 ## Po zakończeniu (poza sesjami automatycznymi)
 Budowa zestawów „Autor – zakres (PL)” i obsługa ich w programie (osobna funkcja) zostanie wykonana z użytkownikiem w zwykłej rozmowie.
+
+## Numeracja wydań (ustalenie użytkownika, 2026-12-29)
+Aktualizacje z nowymi tłumaczeniami wychodzą po zakończonych większych partiach jednostek i podnoszą trzecią cyfrę wersji (3.6.2, 3.6.3, ...). Druga cyfra rośnie przy większych nowych funkcjach programu.
