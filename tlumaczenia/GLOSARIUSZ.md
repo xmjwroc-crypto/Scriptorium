@@ -159,3 +159,51 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 - brood of vipers -> plemię żmijowe; adulterous generation -> plemię cudzołożne; sign of Jonas -> znak Jonasza; blasphemy against the Holy Ghost -> bluźnierstwo przeciw Duchowi Świętemu; idle word -> słowo próżne (zalecane); shameless -> bezwstydny; envy (phthonos) -> zawiść
 - Rechabites -> Rekabici; Vespasian / Titus -> Wespazjan / Tytus; Antiochus -> Antioch; Julian -> Julian Apostata; augurs -> augurowie; considerate mind (Hom. Mt 43) -> umysł rozważny (nie mylić z „względnością” Boga)
 - tares / reapers / barn / net -> kąkol / żniwiarze / spichlerz / sieć; mustard seed -> ziarno gorczycy; leaven -> zakwas; treasure / pearl / merchant / householder -> skarb / perła / kupiec / gospodarz; sower / wayside / thorns -> siewca / droga / ciernie; deceitfulness of riches -> ułuda bogactwa; Antichrist -> Antychryst; Husbandman -> Rolnik; luxury (tryphe) -> zbytek; Herod the tetrarch -> Herod tetrarcha; Herodias -> Herodiada; Greeks -> Grecy; Catena aurea Tomasza z Akwinu; O mocy demonów
+
+## Dopisane w sesji 32 (Chryzostom, Ewangelie, Mt 14–18) — formy przyjęte przez podagentów
+Herodias -> Herodiada; Herod -> Herod; charger -> misa; consideration (Jan wobec Heroda) -> rozwaga; Manichaeans -> manichejczycy; Marcion -> Marcjon; economy -> ekonomia; Godhead -> Bóstwo; Lawgiver (Chrystus/Bóg) -> prawodawca; boldness -> śmiałość; fourth watch -> czwarta straż; barley loaves -> chleby jęczmienne; baskets -> kosze; irrational pleasure -> nierozumna rozkosz
+
+Canaanitish woman -> Chananejka (Mt 15,22; zgodnie z Chananejczycy)
+Manichaean -> manichejski
+leper -> trędowaty
+cesspool -> dół kloaczny
+Corban -> Korban
+hem of His garment -> kraniec Jego płaszcza
+unwashen hands -> nieumyte ręce
+Scribes -> uczeni w Piśmie
+Elias/Jezebel/Bathsheba -> Eliasz/Izebel/Betsabea
+nobleman (J 4) -> dworzanin
+
+assiduity -> wytrwałość (gorliwa)
+woman of Chanaan -> kobieta chananejska (w 83143: Canaanite woman -> kobieta kananejska, jak w źródle)
+liberty of speech -> śmiałość mowy
+shamelessness (goodly) -> bezwstyd (dobry bezwstyd)
+perplexity -> bezradność
+benevolent and provident One -> łaskawy i troskliwy
+self-command -> samoopanowanie
+lenity -> łagodność
+the Seventy... (brak); Magdala/Magedan -> Magdala/Magedan
+
+Caesarea Stratonis -> Cezarea Stratona
+Barjona -> Bar-Jona; Jonas -> Jonasz; Cephas -> Kefas
+Nathanael -> Natanael
+Sadducees -> saduceusze
+Very God -> prawdziwy Bóg; Sonship -> synostwo
+gates of hell -> bramy piekieł
+Jeremias -> Jeremiasz
+economy -> ekonomia (zgodnie z glosariuszem)
+
+tabernacles (Mt 17,4) -> namioty
+Elias / Moses -> Eliasz / Mojżesz; Jeremias -> Jeremiasz; Ahab -> Achab
+approved and considerate (apostles) -> wypróbowani i rozważni
+severe goodness -> surowa dobroć
+champion (wrestler) -> zapaśnik
+Ninevites -> Niniwici; sackcloth -> wór pokutny
+hell -> piekło; judgment-seat -> trybunał
+
+Elias -> Eliasz; Eliseus -> Elizeusz; the Tishbite -> Tisbita; Scribes -> uczeni w Piśmie; Cornelius -> Korneliusz; Malachi -> Malachiasz
+didrachma -> didrachma; shekel -> szekel; firstborn -> pierworodny; Capernaum -> Kafarnaum
+tabernacle (Mt 17,4) -> przybytek (zgodnie z glosariuszem); lunatic -> lunatyk (argument o fazach księżyca)
+condescension -> łaskawa względność; want of consideration (o człowieku) -> brak rozwagi
+mustard seed -> ziarno gorczycy; luxury (Mt 17,21) -> zbytek
+

@@ -114,3 +114,6 @@ Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowa
 
 ## 2026-12-30, sesja 31: Chryzostom, Ewangelie (john-chrysostom-ewangelie)
 Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 111 komentarzy (ok. 184 tys. znaków; Mt 11–14,4), razem 537 z 2565. Błędy źródła w BLEDY_ZRODLA.md (dużo duplikatów/nakładek); glosariusz uzupełniony. Do ujednolicenia: „słowo próżne” (Mt 12,36), królowa Południa/południa.
+
+## 2026-12-30, sesja 32: Chryzostom, Ewangelie (john-chrysostom-ewangelie)
+Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 98 komentarzy (ok. 181 tys. znaków; Mt 14–18,1), razem 635 z 2565. Błędy źródła w BLEDY_ZRODLA.md; glosariusz uzupełniony.

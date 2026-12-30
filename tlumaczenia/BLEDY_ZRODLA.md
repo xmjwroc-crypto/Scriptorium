@@ -791,3 +791,35 @@ Format: `id | ref | rodzaj | opis`.
 - 83100, 83102 | Mt 13,55; 13,57 | zły werset / kolejność | ref Hom. 5 zamiast 48; 83102 przed 83101.
 - 83093, 83094 | Mt 13,44; 13,45-46 | inny (duplikat) | identyczny tekst.
 - 83081, 83082 | Mt 13,30; 13,31-32 | inny | granica cytatu niejasna; „three parts are lost, and but one saved”.
+
+## Sesja 32 (Chryzostom, Ewangelie, Mt 14–18)
+83116 | Mt 14,28 | zły werset | Komentarz pochodzi z Homilii o Ewangelii według św. Jana 43 i dotyczy J 6,19-20 („It is I, be not afraid”); sam autor zaznacza, że to inny cud niż w Mt 14, a przypisano go do Mt 14,28.
+83105 | Mt 14,12 | inny | Na początku tekstu pozostał odsyłacz „(Hom. xlix.)” z Catena aurea; tłumaczono dosłownie.
+
+83156 | Mt 15,4-6 | artefakt OCR | "Corban, by whatsoever thou mightest be profiled by me" (powinno być: profited); przetłumaczono "miał pożytek"
+83132 | Mt 15,14 | sklejone/zdublowane fragmenty | cały komentarz powtarza trzy ostatnie akapity komentarza 83131 ("And what follows also indicates... double and triple ground of censure"); przetłumaczono dosłownie
+83127 | Mt 15,11 | inny (źródło z innego dzieła) | komentarz pochodzi z "Concerning the Statues, Homily 3", a nie z Homilii o Mt; przetłumaczono dosłownie
+
+83137 | Mt 15,22-28 | urwane zdanie / niedomknięte nawiasy i cudzysłowy | po „(it says, "Have pity on me, Lord..." nawias nigdy się nie zamyka; wypowiedź Chrystusa „"Ye hear a voice, but I see the mind..." kończy się „make it manifest to all.” bez zamykającego cudzysłowu; tekst zaczyna się urwanym „But thou art unworthy.”
+83140 | Mt 15,24 | artefakt OCR / inny | „Why His silence were enough to drive her to despair” (zniekształcone zdanie); ostatni akapit („Yet nevertheless the woman was not perplexed...”) powtórzony jako pierwszy akapit 83141 (duplikat)
+83141 | Mt 15,25 | inny (duplikat) | pierwszy akapit „Yet nevertheless the woman was not perplexed...” identyczny z ostatnim akapitem 83140
+83148 | Mt 15,32 | zły werset | komentarz do Mt 15,32 obejmuje też treść do 15,34 („Whence should we have so many loaves”, „Are your hearts so hardened?”), powtórzoną w 83149–83151
+83150 | Mt 15,34 | sklejone zdania / zły werset | „sense of hunger.Observe in this instance” (brak spacji/akapitu); „Then disciples asked” (brak „the”); cały tekst jest parafrazą Mt 15,32-34, powtórzoną z 83148
+83154 | Mt 15,39-16,4 | inny | forma „Magedan” (w 83155 „Magdala”); fragment Catena aurea powtarza treść 83158
+83184 | Mt 16,4 | inny (duplikat) | pierwszy akapit „"And besides, how shall I give the great signs..." identyczny z ostatnim akapitem 83158
+83187 | Mt 16,8 | inny (duplikat) | pierwszy akapit „Wherefore also He works another miracle...” identyczny z całym 83186; ostatni akapit powtórzony jako cały 83188
+83188 | Mt 16,9-10 | inny (duplikat) | cały tekst „For not everywhere is lenity a good thing...” identyczny z ostatnim akapitem 83187
+
+83161 | Mt 16,14 | inny (duplikat) | tekst identyczny z 83162 (Mt 16,15); zaczyna się „Then, since they said, "Some John the Baptist...” i obejmuje oba wersety
+83162 | Mt 16,15 | inny (duplikat) | tekst identyczny z 83161 (Mt 16,14)
+83160 | Mt 16,13 | urwane zdanie | początek bez kontekstu: „Wherefore hath he mentioned the founder of the city?” (brak wzmianki o Cezarei Filipowej)
+83167 | Mt 16,18 | inny (interpunkcja) | „frying-pans, racks caldrons, ovens” (brak przecinka) oraz „unmentionable and unendurable?” (pytajnik zamiast kropki)
+83169 | Mt 16,20-21 | inny (zły werset) | fragment Catena Aurea powtarza treść z 83170 (Mt 16,20) i zaczyna się od „For what having once had root...”
+
+83200 | Mt 17,4 | zły cudzysłów / urwany | Na końcu drugiego akapitu zamykający cudzysłów bez otwierającego: „...and no one will even know where we are.\"" (otwarcie cytatu Piotra brak po „said undoubtingly”).
+83178 | Mt 16,25 | literówka | „thou shall deliver his soul” (zamiast shalt); drobny błąd, przetłumaczono zgodnie ze sensem.
+83193 | Mt 17,2-3 | możliwy błąd / niejasne | „their limitary lines” (zdanie końcowe: „surpass their limitary lines”) — niejasne wyrażenie, tłumaczono dosłownie jako „wytyczone granice”.
+
+83196 | Mt 17,22-23 | inny (powtórzenie / zły werset) | Pierwsze dwa akapity („Likewise shall also the Son of Man suffer of them. Seest thou how again He in due season reminds them...”) powtarzają niemal dosłownie końcówkę komentarza 83190 (Mt 17,10-13) i nie dotyczą Mt 17,22-23; tłumaczone dosłownie.
+83190 | Mt 17,10-13 | urwany początek | Komentarz zaczyna się od „Not then from the Scriptures did they know this...” bez wskazania, co „to” jest (brak poprzedzającego zdania z pytaniem uczniów o Eliasza); tłumaczone dosłownie.
+
