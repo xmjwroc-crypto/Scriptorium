@@ -117,3 +117,7 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 ## Dopisane w sesji 27 (Chryzostom, Ewangelie, Mt 1–3) — formy przyjęte przez podagentów
 - Fares; Zara; Tamar; Rut; Rahab; Booz; Ezechiasz; Archelaos; Piłat; Józef Flawiusz; Symeon i Lewi; Marcjon; Paweł z Samosaty
 - Saraceni; Izmaelici; wise men -> mędrcy; magi -> magowie; Gentiles -> poganie; Economy -> Ekonomia (zbawcza); condescension -> łaskawa względność; fan -> wiejadło; threshing floor -> klepisko
+
+## Dopisane w sesji 29 (Chryzostom, Ewangelie, Mt 6–8) — formy przyjęte przez podagentów
+- mammon -> mamona; Sun of Righteousness -> Słońce Sprawiedliwości; Lawgiver -> Prawodawca; irrational beings -> istoty nierozumne; self-command -> samoopanowanie; sloth/listlessness -> opieszałość; mote/beam -> drzazga/belka; dogs/swine -> psy/świnie; strait gate -> ciasna brama; false prophets -> fałszywi prorocy; mysteries -> misteria; uninitiated -> niewtajemniczeni; fellow-servant -> współsługa; font/laver -> obmycie (chrzcielnica); voluntary poverty -> dobrowolne ubóstwo; dispensation -> ekonomia
+- centurion -> setnik; nobleman (J 4) -> dworzanin; palsy -> paraliż; Syrophoenician woman -> kobieta syrofenicka; Esaias -> Izajasz; Martha -> Marta; condescension/consideration -> względność

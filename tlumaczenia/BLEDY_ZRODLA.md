@@ -691,3 +691,22 @@ Format: `id | ref | rodzaj | opis`.
 83775 | Mt 5,46 | zły werset | „Homily 27 on 2 Corinthians”, „Let us then also emulate this man!”
 83836, 83837 | Mt 6,7; 6,9-12 | zły werset | „Homily on John 43”, fragmenty bez kontekstu
 83789 | Mt 6,11 | inny | zdanie zniekształcone („intervals before which thou knowest not”), zmiana osoby He/he
+83793 | Mt 6,12 | duplikat | „But it is not so with God; if you remit a few things” = 83797
+83801 | Mt 6,19-20 | duplikat | „Saying, Lay not up for yourselves treasure on earth” zbieżny z 83805
+83803 | Mt 6,19 | urwane zdanie | „But even this cloud may be easily scattered”
+83798, 83795 | Mt 6,14; 6,13 | inny | sklejone zdanie „to overcome anger”; niedomknięty cudzysłów „Father if it be possible”
+83819 | Mt 6,27 | duplikat | dwa pierwsze akapity powtarzają koniec 83817
+83812 | Mt 6,24 | zły werset | Hom. Mt 28, o opętanych w grobach
+83808 | Mt 6,22-23 | zły werset | początek dotyczy Mt 6,19-21 („Bury not gold in the earth”)
+83815 | Mt 6,24 | artefakt OCR | „devlish tyranny”
+83817, 83810 | Mt 6,26; 6,24 | sklejone zdania / inny | „but to the devil not thus; but how?”; „the same thing were said twice over”
+83831, 83832 | Mt 6,34 | urwane zdanie / inny | „That to take no thought, doth not mean”; „Then does God these things saith one?”
+83839 | Mt 7,1-2 | inny | niedomknięte cudzysłowy; „they were bitter accusing their neighbors”
+83845, 83846 | Mt 7,12; 7,13-14 | inny | niezamknięte cudzysłowy; „unto life. and few there be”; „For not the passing away of our labors”
+83849, 83852, 83866 | Mt 7,16-18; 7,19-20; 7,6 | inny | niegramatyczne zdanie; „What theft do you think”; „Paul also … when He said”
+83850/83851 | Mt 7,16 / 7,18 | duplikat | Catena Aurea powtarza treść 83849
+83857, 83860 | Mt 7,24-27 | zły werset | fragmenty innej homilii („Thus Job builded up his soul”)
+83905, 83906, 83907 | Mt 8,4 | zły werset / sklejone zdania / duplikat | o setniku (Mt 8,5-10); brak kropki; powtórka cytatu Mt 8,4
+83884 | Mt 8,20 | duplikat | pierwszy akapit powtarza koniec 83882
+83873, 83874, 83875, 83880 | Mt 8,11-12; 8,16-17 | urwane zdanie / inny / sklejone zdania | brak zamknięcia cudzysłowu; zmiana podmiotu; „child of hell whereas the Ethiopian”; „we have no more”
+83909, 83912, 83913 | Mt 8,5-9; 8,8 | inny | brak cudzysłowów; „Come, saith one, if the centurion did suspect”; „describe his affliction”
