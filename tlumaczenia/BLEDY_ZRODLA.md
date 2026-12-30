@@ -823,3 +823,26 @@ Format: `id | ref | rodzaj | opis`.
 83196 | Mt 17,22-23 | inny (powtórzenie / zły werset) | Pierwsze dwa akapity („Likewise shall also the Son of Man suffer of them. Seest thou how again He in due season reminds them...”) powtarzają niemal dosłownie końcówkę komentarza 83190 (Mt 17,10-13) i nie dotyczą Mt 17,22-23; tłumaczone dosłownie.
 83190 | Mt 17,10-13 | urwany początek | Komentarz zaczyna się od „Not then from the Scriptures did they know this...” bez wskazania, co „to” jest (brak poprzedzającego zdania z pytaniem uczniów o Eliasza); tłumaczone dosłownie.
 
+
+## sesja 33 (john-chrysostom-ewangelie)
+83208 | Mt 18,11 | duplikat/sklejone | komentarz zawiera środkowy akapit z 83210 („Again, He is putting another reason stronger than the former... And by the angels again that are entrusted...”) z wielokropkami „...”, bez środka argumentu
+83210 | Mt 18,12-14 | inny | „it is not will before your Father” (brak „the” przy „will”; w moim tłumaczeniu „[waszego]” dodane jako uzupełnienie nawiasem)
+83230 | Mt 18,6 | artefakt OCR | „receivoth not me” zamiast „receiveth”; brak zamykającego cudzysłowu cytatu zaczętego „For as they,” saith He
+83234 | Mt 18,8-9 | artefakt OCR | „offend thee, & c.” (zamiast „etc.”)
+83211 | Mt 18,15 | urwane zdanie | pierwsze zdanie bez zdania głównego: „...seest thou how He again checks them also...”, oraz „soften in themselves”
+83233 | Mt 18,7 | inny | brak kończącego cudzysłowu/zamieszanie cudzysłowów w cytacie „Woe unto...”; zdanie „Thus also do those on the stage call them...distort their bodies” niejasne
+83218 | Mt 18,20 | inny | niezamknięty cudzysłów: „Where two or three are gathered ... in the midst of them?” (brak zamknięcia po „them”)
+83225 | Mt 18,23-35 | inny | zaburzona interpunkcja cytatu: „Remit,” He saith, “and I will remit unto thee! although...” (wykrzyknik wewnątrz zdania, brak zamknięcia cudzysłowu)
+83236 | Mt 19,1 | artefakt OCR | zapis „Jud'a” zamiast „Judæa/Judea”
+83214 | Mt 18,17 | inny | komentarz zaczyna się od urwanego nawiązania „That is, to those that are over the Church.” (fragment Catena Aurea bez poprzedzającego zdania)
+83251 | Mt 19,21 | inny | błąd gramatyczny: "Christ, who have the unutterable blessings" (zamiast has)
+83252 | Mt 19,22 | inny | zniekształcona składnia na końcu: "but silenced and become dejected and sullen to go away"
+83259 | Mt 19,27 | urwane zdanie | niejasne: "What then? if I learn, that thou art made in no respect inferior by this: Peter asks" (zdanie bez dokończenia)
+83257 | Mt 19,27-29 | zły werset | komentarz z Homilii 46 dołączony do Mt 19,27-29 (zakończenie homilii z doksologią "Amen"), możliwe złe przypisanie homilii/wersetu
+83264 | Mt 19,29 | inny (urwany początek / brak poprzednika) | Fragment z Homilii 90 zaczyna się od „And Christ again, in answering this apostle”, bez wskazania, o którym apostole mowa; „raise up the lame” odnosi się do pominiętego kontekstu (Piotr); ref Mt 19,29 przy fragmencie z innej homilii niż reszta
+83314 | Mt 21,14 | artefakt OCR | „the blind and the tame came unto Him” (zamiast „lame”)
+83355 | Mt 22,4 | duplikat | komentarz powtarza ostatni akapit i część komentarza 83349 (Mt 22,3): „For since on seeing the Son, they were wroth and slew Him...”
+83349 | Mt 22,3 | duplikat / zły podział | końcowe akapity („For since on seeing the Son... how great His munificence.”) należą do Mt 22,4 i powtarzają się w 83355
+83331 | Mt 22,1-14 | inny | zbyt krótki komentarz z Catena Aurea (autor Chryzostom): „(Hom. lxix.) Forasmuch as He had said...” - zbędny/powtórzony wstęp do 83332
+83329 | Mt 21,44 | artefakt OCR | „He cloth not plead” zamiast „doth”
+83316 | Mt 21,18-19 | inny | „the disciple's suspicion” (liczba pojedyncza; wcześniej „disciples”)

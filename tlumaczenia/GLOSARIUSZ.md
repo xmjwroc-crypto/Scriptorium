@@ -207,3 +207,41 @@ tabernacle (Mt 17,4) -> przybytek (zgodnie z glosariuszem); lunatic -> lunatyk (
 condescension -> łaskawa względność; want of consideration (o człowieku) -> brak rozwagi
 mustard seed -> ziarno gorczycy; luxury (Mt 17,21) -> zbytek
 
+
+## Dopisane w sesji 33 (Chryzostom, Mt 18–22)
+offense/offend (skandalon) -> zgorszenie / gorszyć
+little ones -> mali
+millstone -> kamień młyński
+publican -> celnik (zgodnie z glosariuszem)
+Manichaeans -> manichejczycy
+simplicity (artless) -> prostota (bez fałszu)
+vainglory -> próżna chwała
+writing of divorcement -> list rozwodowy
+unostentatious -> brak ostentacji (bez rozgłosu)
+refrain/lovingkindness (God's) -> miłość do ludzi (zgodnie z glosariuszem)
+ten thousand talents / hundred pence -> dziesięć tysięcy talentów / sto denarów
+unanimity -> jednomyślność
+Nicaea -> Nicea
+rich man / young man (Mt 19) -> bogacz / młodzieniec
+eunuchs -> eunuchowie
+virginity / continence -> dziewictwo / wstrzemięźliwość
+love of money -> chciwość pieniędzy
+camel / eye of a needle -> wielbłąd / ucho igielne
+judgment seat -> trybunał
+love towards man -> miłość do ludzi
+Manichaeans -> manichejczycy
+householder -> gospodarz; steward -> rządca; penny -> denar; eleventh hour -> godzina jedenasta
+Queen of the South -> królowa Południa; Ninevites -> Niniwici; regeneration (Mt 19,28) -> odrodzenie; Judas -> Judasz
+love to man / lovingkindness -> miłość do ludzi / łaskawa miłość
+master of the games -> przewodniczący igrzysk
+sit on the right hand -> zasiąść po prawicy
+vain-glorious -> próżny
+covetous -> chciwy
+babes and sucklings -> niemowlęta i ssące
+fig tree -> drzewo figowe / figowiec
+the Dispensation -> Ekonomia
+unreasonable obstinacy -> nierozumny upór
+long-suffering -> cierpliwość
+fatlings -> tuczne zwierzęta
+despitefully entreated -> znieważyć
+Vespasian and Titus -> Wespazjan i Tytus
