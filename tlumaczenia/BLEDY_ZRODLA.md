@@ -652,3 +652,25 @@ Format: `id | ref | rodzaj | opis`.
 90816 | Pwt | urwane zdanie | „…” po zdaniu o upadku i powstaniu
 90824 | Pwt 32,8-9 | zły werset | zawiera cytat Ps 77(78),52 („took away his people like sheep”)
 90818 | Pwt 32,39 | inne dzieło | Hom. o Psalmach 24 (Ps 77), cytat „I will kill” z Pwt 32,39
+83271 | Mt 1,1 | zły werset | treść o rodowodzie Józefa i Dziewicy należy raczej do Mt 1,16
+83273 | Mt 1 | inny | błąd gramatyczny w źródle „Wherefore he call it”
+83275 | Mt 1 | urwane zdanie | „Of which then is it necessary to speak first? How the Virgin is of David.”
+83289 | Mt 1,20 | duplikat | drugi akapit identyczny z pierwszym akapitem 83290
+83280 | Mt 1,18 | inne dzieło / zły ref | pole work „Homily on the Gospel of John 53”, tekst to wstęp do Mt 1,18
+83281 | Mt 1,19 | niejasne zdanie | „to whom these things are clearly known, 'For full of jealousy is the rage of a husband'”
+83652 | Mt 2,6 | artefakt OCR | „(he Ruler who shall govern My people Israel”
+83650 | Mt 2 | literówka | „do the same time alike”
+83648 | Mt 2,23 | zły werset / inne dzieło | work „Homily on the Gospel of John 20”, treść pasuje do Hom. o Mt 9
+83659 | Mt 2 | artefakt OCR | zaczyna się „(non occ.)”; fragment Catena Aurea
+83629 | Mt 2,13-15 | kolejność | stoi po 83632 i przed 83633
+83683 | Mt | literówka | „of forebodings things to come”
+83685 | Mt 3 | uszkodzony tekst | trzy miejsca urwane/sklejone („the guided by what they then beheld”, „For it be away all the ancient ills”, „Elijah too was thus strayed” zamiast „girded”)
+83662 | Mt 3,10 | uszkodzone zdanie | „it is neither removed from the root, nor applied as it is doth it cut at all”
+83693 | Mt 3,9-10 | duplikat | skrót z Catena Aurea powtarza 83694 i 83661
+83684 | Mt 3 | urwany początek | „Conceive, for example…”
+83687 | Mt 3 | urwany początek | „How then doth Christ say…”
+83680 | Mt 3,16 | duplikat | pierwszy akapit identyczny z końcem 83678
+83679 | Mt 3,16 | duplikat | pierwsze zdanie powtarza zdanie otwierające 83678
+83672 | Mt 3,12 | zły werset | tekst z Hom. 46 o Mt 13,30
+83669 | Mt 3 | urwane zdanie | „Whereas after baptism He works of their faith”
+83705 | Mt 3 | literówka | „wrestlets” zamiast „wrestlers”

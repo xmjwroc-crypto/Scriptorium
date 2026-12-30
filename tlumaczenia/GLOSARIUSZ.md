@@ -113,3 +113,7 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 ## Dopisane w sesji 27 (Orygenes, Lb 33–Pwt) — formy przyjęte przez podagentów
 - Irot; Elim; Zin; Rytma; Remmon-Peres; Libna; Synaj; Hazerot; Rissa; Kehelata; Szefer; Harada; Makhelot; Tachat; Terach; Mitka; Aszmona; Moserot; Bene-Jaakan; Hor-Hagidgad; Jotbata; Abrona; Esjon-Geber; Paran-Kadesz; Hor; Salmona; Punon; Oboth; Gaj; Dibon-Gad; Almon-Diblataim; Abarim; Nebo
 - Africus -> Afryk; Canaanites -> Kananejczycy (w jednostce użyto też Chananejczycy; do ujednolicenia); feast of atonement -> święto Przebłagania; cities of refuge -> miasta schronienia; goat-stag -> kozłojeleń; stele-inscription -> napis na steli; reciprocal -> zwrotne; zeal/jealousy -> zazdrość
+
+## Dopisane w sesji 27 (Chryzostom, Ewangelie, Mt 1–3) — formy przyjęte przez podagentów
+- Fares; Zara; Tamar; Rut; Rahab; Booz; Ezechiasz; Archelaos; Piłat; Józef Flawiusz; Symeon i Lewi; Marcjon; Paweł z Samosaty
+- Saraceni; Izmaelici; wise men -> mędrcy; magi -> magowie; Gentiles -> poganie; Economy -> Ekonomia (zbawcza); condescension -> łaskawa względność; fan -> wiejadło; threshing floor -> klepisko
