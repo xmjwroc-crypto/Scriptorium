@@ -4,6 +4,16 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "3.7.1",
+    data: "2026-12-30",
+    punkty: [
+      "Przełączniki Strong, Morfologia i Interlinear są teraz suwakami, w jednym rzędzie pod paskiem czytnika. Ten rząd ma stałe miejsce w każdym układzie, więc przyciski nie skaczą przy zmianie widoku (Pod sobą, Kolumny, Ciągły).",
+      "Panel „Analiza słowa”: każdy słownik (Strong, Dodson, Thayer i inne) ma osobny, wyraźnie oddzielony kontener z nagłówkiem.",
+      "Koniec z przesuwaniem się wnętrza okna przy przewijaniu gładzikiem dwoma palcami: przewijają się tylko panele z tekstem.",
+      "Polskie tłumaczenia komentarzy Ojców Kościoła: Orygenes do Księgi Wyjścia, Kapłańskiej, Liczb i Powtórzonego Prawa oraz Jan Chryzostom do Ewangelii Mateusza (rozdziały 1–22; resztę Ewangelii dodamy w kolejnych wydaniach).",
+    ],
+  },
+  {
     wersja: "3.7.0",
     data: "2026-12-30",
     punkty: [

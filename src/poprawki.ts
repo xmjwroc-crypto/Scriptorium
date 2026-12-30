@@ -94,8 +94,11 @@ export async function zainstalujWbudowane(db: Database, onProgress: (msg: string
 
 // Tłumaczenia komentarzy na polski (tłumaczenie maszynowe), dołączone do programu. Zapisane w tabeli comments_pl
 // (cid = id komentarza angielskiego); oryginał w tabeli comments nie jest zmieniany.
-const KOMENTARZE_PL = ["chryzostom-rdz", "augustyn-rdz", "hieronim-rdz", "tomasz-rdz", "ambrozy-rdz", "orygenes-rdz", "chryzostom-wj-pwt", "augustyn-wj-pwt", "hieronim-wj-pwt", "tomasz-wj-pwt", "ambrozy-wj-pwt"].map((zestaw) => ({
-  zestaw, url: `/pakiety/komentarze_${zestaw.replace(/-/g, "_")}.json`,
+// Numer rewizji zestawu: zestawy rozbudowywane w kolejnych wydaniach (jednostki w toku) dostają wyższy numer,
+// wtedy program dopisuje brakujące komentarze. Zestawy bez wpisu mają rewizję 1.
+const REWIZJE_KOMENTARZY: Record<string, number> = { "john-chrysostom-ewangelie": 1 };
+const KOMENTARZE_PL = ["chryzostom-rdz", "augustyn-rdz", "hieronim-rdz", "tomasz-rdz", "ambrozy-rdz", "orygenes-rdz", "chryzostom-wj-pwt", "augustyn-wj-pwt", "hieronim-wj-pwt", "tomasz-wj-pwt", "ambrozy-wj-pwt", "orygenes-wj-pwt", "john-chrysostom-ewangelie"].map((zestaw) => ({
+  zestaw, rev: REWIZJE_KOMENTARZY[zestaw] ?? 1, url: `/pakiety/komentarze_${zestaw.replace(/-/g, "_")}.json`,
 }));
 
 // Wbudowany słownik Thayera (1889): instalowany przy pierwszym uruchomieniu (i po każdej wymianie bazy podstawowej)
@@ -112,9 +115,11 @@ export async function zainstalujThayera(db: Database, onProgress?: (msg: string,
 export async function zainstalujKomentarzePl(db: Database, onProgress?: (msg: string, frac: number) => void): Promise<void> {
   try {
     await db.execute("CREATE TABLE IF NOT EXISTS comments_pl(cid INTEGER PRIMARY KEY, pl TEXT NOT NULL, zestaw TEXT NOT NULL)");
+    await db.execute("CREATE TABLE IF NOT EXISTS comments_pl_rev(zestaw TEXT PRIMARY KEY, rev INTEGER NOT NULL)");
     for (const k of KOMENTARZE_PL) {
       const ma = await db.select<{ n: number }[]>("SELECT COUNT(*) AS n FROM comments_pl WHERE zestaw = $1", [k.zestaw]);
-      if ((ma[0]?.n ?? 0) > 0) continue;
+      const rv = await db.select<{ rev: number }[]>("SELECT rev FROM comments_pl_rev WHERE zestaw = $1", [k.zestaw]);
+      if ((ma[0]?.n ?? 0) > 0 && (rv[0]?.rev ?? 1) >= k.rev) continue;
       const pak = (await fetch(k.url).then((r) => r.json())) as {
         autor: string; nazwa: string; wpisy: { b: number; k1: number; k2: number; t: string; pl: string }[];
       };
@@ -127,6 +132,7 @@ export async function zainstalujKomentarzePl(db: Database, onProgress?: (msg: st
           [pak.autor, w.b, w.k1, w.k2, w.t]);
         if (r[0]) await db.execute("INSERT OR REPLACE INTO comments_pl(cid, pl, zestaw) VALUES ($1, $2, $3)", [r[0].id, w.pl, k.zestaw]);
       }
+      await db.execute("INSERT OR REPLACE INTO comments_pl_rev(zestaw, rev) VALUES ($1, $2)", [k.zestaw, k.rev]);
     }
   } catch { /* bez tabeli comments w bazie lub brak pliku: pomijamy */ }
 }
