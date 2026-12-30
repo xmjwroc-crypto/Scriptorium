@@ -151,3 +151,11 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 - Elias -> Eliasz; Elias the Tishbite -> Eliasz Tisbita; Lamb of God -> Baranek Boży; Holy Ghost -> Duch Święty
 - considerately (reasons) -> łaskawie; condescension (82983) -> łaskawa względność
 - mysteries -> misteria (zgodnie z glosariuszem); fellow-servants -> współsłudzy; reed -> trzcina; world beneath -> świat podziemny
+
+## Dopisane w sesji 31 (Chryzostom, Ewangelie, Mt 11–14) — formy przyjęte przez podagentów
+- Chorazin -> Korozain; Bethsaida -> Betsaida; Sodomites/Tyrians/Ninevites -> Sodomici/Tyryjczycy/Niniwici; queen of the south -> królowa Południa; Tyre and Sidon -> Tyr i Sydon; Samaritans -> Samarytanie; Elisha -> Elizeusz; Naaman; Amos; Zacharias -> Zachariasz
+- babes -> prostaczkowie; yoke / burden -> jarzmo / brzemię; winebibber -> pijak; gluttonous -> żarłok; humility -> pokora; long-suffering -> cierpliwość; meekness -> cichość; gentleness -> łagodność; unanimity -> jednomyślność
+- Pharisees / scribes -> faryzeusze / uczeni w Piśmie; Herodians -> herodianie; Dathan, Abiram -> Datan, Abiram; Abiathar -> Abiatar; Sabbath -> szabat; Son of man -> Syn Człowieczy; show-bread -> chleby pokładne
+- brood of vipers -> plemię żmijowe; adulterous generation -> plemię cudzołożne; sign of Jonas -> znak Jonasza; blasphemy against the Holy Ghost -> bluźnierstwo przeciw Duchowi Świętemu; idle word -> słowo próżne (zalecane); shameless -> bezwstydny; envy (phthonos) -> zawiść
+- Rechabites -> Rekabici; Vespasian / Titus -> Wespazjan / Tytus; Antiochus -> Antioch; Julian -> Julian Apostata; augurs -> augurowie; considerate mind (Hom. Mt 43) -> umysł rozważny (nie mylić z „względnością” Boga)
+- tares / reapers / barn / net -> kąkol / żniwiarze / spichlerz / sieć; mustard seed -> ziarno gorczycy; leaven -> zakwas; treasure / pearl / merchant / householder -> skarb / perła / kupiec / gospodarz; sower / wayside / thorns -> siewca / droga / ciernie; deceitfulness of riches -> ułuda bogactwa; Antichrist -> Antychryst; Husbandman -> Rolnik; luxury (tryphe) -> zbytek; Herod the tetrarch -> Herod tetrarcha; Herodias -> Herodiada; Greeks -> Grecy; Catena aurea Tomasza z Akwinu; O mocy demonów

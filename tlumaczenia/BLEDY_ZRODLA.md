@@ -758,3 +758,36 @@ Format: `id | ref | rodzaj | opis`.
 - 82990 | Mt 11,2-3 | inny (brak początku / kontekstu) | tekst zaczyna się od „But this seems hardly reasonable” bez wskazania, o jakim wyjaśnieniu mowa (urwany początek Catena Aurea).
 - 82972 | Mt 10,42 | inny (niedomknięty cudzysłów) | ostatni akapit „Though a cup of cold water be thy gift...” ma otwierający cudzysłów bez zamykającego; zachowano jak w źródle (cudzysłów zamknięty na końcu tłumaczenia).
 
+
+## Sesja 31 (john-chrysostom-ewangelie, Mt 11,17–14,4)
+- 82992 | Mt 11,21 | inny (duplikat) | cały tekst („Then, to show thee that they are not such by nature...”) powtarza ostatni akapit 82991; tłumaczone dosłownie.
+- 82996 | Mt 11,27 | inny (błędny odsyłacz) | „(Matt. x. 27.)” zamiast xi; przetłumaczono „Mt 10,27” jak w źródle.
+- 83001 | Mt 11,29 | zły werset | treść dotyczy Mt 7,16 i Mt 12 („By their fruits ye shall know them”).
+- 83000 | Mt 11,29 | inny | numer homilii wygląda na błędny (zakończenie hom. 38).
+- 82995, 82994 | Mt 11,27; 11,25-26 | urwane zdanie / niejasna składnia | „for this too He covertly signifies...”; „Fourthly, by pointing out that whatsoever things...”.
+- 83002 | Mt 11,29 | zły werset / urwane zdania | Homily on Acts 6; lakuny „* * *”, wstawki greckie zostawione.
+- 83019 | Mt 12,2 | urwane zdanie | niezamknięty nawias „...consistent in them)-nevertheless”.
+- 83054 | Mt 12,5 | sklejone zdania | „in that both the work is twofold. that is done...”.
+- 83013 | Mt 12,13 | inny (duplikat) | pierwszy akapit powtarza koniec 83012.
+- 83021 | Mt 12,21 | inny (duplikat) | drugi akapit powtarza 83017.
+- 83012 | Mt 12,11-12 | inny | niezamknięty cudzysłów po „show-bread?”.
+- 83059, 83058, 83060, 83011 | Mt 12,7–12,10 | zły werset / kolejność | parafrazy bez wskazania miejsca; 83058 z Hom. J 13; 83011 leży po 83060.
+- 83024, 83030, 83035, 83037, 83026 | Mt 12,25–12,37 | artefakt OCR | „bad said”, „exhited”, „shall” zamiast „shalt”, „Belezebub”.
+- 83031, 83039, 83033, 83038 | Mt 12,31–12,39 | urwane zdanie | nawias „(for both here did they pay a penalty...)”, brak orzeczenia, ucięty koniec.
+- 83036, 83037, 83040, 83027, 83030 | Mt 12,27–12,39 | inny (duplikat / nakładanie) | 83036 = pierwsze 2 akapity 83035; 83037 powtarza 83035; 83040 to ciąg dalszy 83039.
+- 83052 | Mt 12,46 | artefakt OCR / urwane zdanie | „mart the loftiness of His brethrena”; „heartened with the crowd” bez czasownika.
+- 83061 | Mt 13,1-2 | urwane zdanie | „For to indicate that the cause...” bez zdania głównego.
+- 83044 | Mt 12,41-42 | inny (duplikat) | zawiera w całości akapity 83046 i 83047.
+- 83051, 83055 | Mt 12,46-50; 12,50 | inny | tautologia „the boldness wherewith they had been bold...”; zbędne „in it”.
+- 83041 | Mt 12,39 | zły werset | komentarz do J 8,28 / J 2,19 (Hom. J 23).
+- 83068 | Mt 13,16 | urwane zdanie | kończy się „And in another way too He assures them again...”.
+- 83067 | Mt 13,15 | inny (duplikat / urwane) | początek dubluje koniec 83066.
+- 83071 | Mt 13,19-22 | zły werset / OCR | kolejność 13,20-21 przed 13,19; „least” zamiast „lest”.
+- 83072 | Mt 13,22 | artefakt OCR | „the month” zamiast „mouth”.
+- 83073 | Mt 13,22 | zły werset | z Hom. J 24, związek tylko przez cytat.
+- 83065, 83078, 83076, 83090 | Mt 13,13–13,4-8 | niejasne zdanie / sklejone | m.in. „holden”, komentarz sklejony z wersetów 13,3, 13,9 i 13,47.
+- 83095 | Mt 13,47-50 | urwane zdanie | „...and those before this again, for not giving heed...”.
+- 83089 | Mt 13,39-40 | inny | „speaking of the Samaritans, Lift up your eyes...” (J 4,35) – błąd treści Katen.
+- 83100, 83102 | Mt 13,55; 13,57 | zły werset / kolejność | ref Hom. 5 zamiast 48; 83102 przed 83101.
+- 83093, 83094 | Mt 13,44; 13,45-46 | inny (duplikat) | identyczny tekst.
+- 83081, 83082 | Mt 13,30; 13,31-32 | inny | granica cytatu niejasna; „three parts are lost, and but one saved”.
