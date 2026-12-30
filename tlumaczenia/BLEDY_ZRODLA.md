@@ -710,3 +710,51 @@ Format: `id | ref | rodzaj | opis`.
 83884 | Mt 8,20 | duplikat | pierwszy akapit powtarza koniec 83882
 83873, 83874, 83875, 83880 | Mt 8,11-12; 8,16-17 | urwane zdanie / inny / sklejone zdania | brak zamknięcia cudzysłowu; zmiana podmiotu; „child of hell whereas the Ethiopian”; „we have no more”
 83909, 83912, 83913 | Mt 8,5-9; 8,8 | inny | brak cudzysłowów; „Come, saith one, if the centurion did suspect”; „describe his affliction”
+
+## Sesja 30 (john-chrysostom-ewangelie, Mt 8–10)
+# Błędy źródła (a1)
+- 83886, Mt 8,20: inny (niejasne zdanie) – „But then, the one, covetousness, urges to insult the other” (szyk zdania niejasny; przetłumaczone dosłownie).
+- 83894, Mt 8,28-29: inny (niejasne zdanie) – „as it by its calm was loudly uttering” (składnia niejasna; dosłownie).
+- 83896, Mt 8,28-32: inny (niejasna składnia, długie zdanie) – „and that they would have done to the possessed the things which they did to the swine, had not the demoniacs…” (zdanie urwane składniowo; dosłownie).
+- 83901, Mt 8,32-34: sklejone zdania / duplikat – komentarz składa się z całych akapitów identycznych z 83900 (Mt 8,30-32), 83902 (Mt 8,32) i 83904 (Mt 8,33-34); w akapicie „who would have “been choked” long before” cudzysłów w środku zdania.
+- 83889, Mt 8,21-22: inny – „on the one hand… on the other” po „Because” bez dopełnienia; zdanie „that because he that was dead…” („And that because he that was dead, was, at least as I suppose, of the unbelievers”) jest elipsą; dosłownie.
+
+# Błędy źródła (paczka a2)
+- 83927, Mt 9,2-3 (Homily on John 43): inny / urwany początek: tekst zaczyna się w środku wywodu („For in the case of him that had the palsy, Christ wished first...”), a ref wskazuje Mt 9,2-3, podczas gdy to fragment homilii o Ewangelii Jana (cytat „(Matt. ix. 2.)” sugeruje wyjęcie z kontekstu).
+- 83922, Mt 9,16-17 (Concerning the Statues, Homily 16, 9): inny / urwany początek i luźny ref: tekst zaczyna się od „For Paul acted thus, not from distress or fear...” bez antecedensu (mowa o kajdanach Pawła, Dz 26,29); związek z Mt 9,16-17 tylko przez przytoczone słowa Pana. Ponadto cudzysłów otwarty przy „If the Gentile hear of bonds...” nie jest zamknięty przed końcem cytatu wewnętrznego „I have heard the Lord saying, ...” (niejasny zasięg cytatu).
+- 83919, Mt 9,13: drobny błąd druku w cytacie: „Thou shall not muzzle the ox” (zamiast „shalt”); tłumaczone bez wpływu na sens.
+
+# Błędy źródła (a3)
+
+- 83932, Mt 9,24, inny (niezamknięty nawias): „(which same thing He did with respect to Lazarus also, ...” – nawias nigdy nie jest zamknięty, zdanie „As then on the sea He expels tumult...” urwane/niejasne (prawdopodobnie brak części zdania lub zły kontekst: „on the sea”); przetłumaczono dosłownie.
+- 83943, Mt 9,36, sklejone zdania / powtórzenie: pierwszy akapit („For this cause Christ, to teach us that of mere goodness...”) jest dosłownym powtórzeniem ostatniego akapitu komentarza 83942; po nim wstawka „...” i dopiero właściwy komentarz do Mt 9,36 („And contemplate Him here too...”).
+- 83944, Mt 9,37-38, urwane zdanie (niezamknięty cudzysłów): „Wherefore then did He say, "Pray ye the Lord of the harvest, that He would send forth laborers into His harvest; and made no addition to their number?” – brak zamknięcia cudzysłowu po „harvest”.
+- 83944, Mt 9,37-38, zły werset (częściowo): komentarz obejmuje i 9,37-38, a następny 83945 (ref 9,38) powtarza „Pray ye the Lord of the harvest”; ref 83945 wydaje się nakładać na 83944.
+- 82974, Mt 10,5-6, artefakt OCR: „and whining their mind to himself” (prawdopodobnie „winning”); także „four were fishermen and two publicans, Matthew and James” (niejasne – Jakub nie był celnikiem).
+- 82937, Mt 10,2, inny (niejasne): „or rather He sets before himself even Thomas who came far short of him” – zdanie niejasne (zmiana osoby He/himself); „Seest thou how He arranges them not according to their dignity” – przełączanie He/he dla ewangelisty.
+- 83941, Mt 9,34, brak interpunkcji: „impossible that a devil should cast out a devil for that being is wont to repair...” – brak kropki/średnika przed „for that being”.
+- 82923, Mt 10,1-8, zły werset/kontekst: komentarz pochodzi z Homilii o Ewangelii według św. Jana (51) i dotyczy Mt 12,27 oraz 10,1.8; ref Mt 10,1-8 jest przybliżony. Podobnie 82975/82976 (Homilie o J, 31 i 66) – cytaty Mt 10,5 z kontekstu J; 82976 to fragment urwany w środku wywodu („He had said...”).
+
+# Błędy źródła (a4)
+- 82935, Mt 10,17-18: urwany początek/niedomknięte cudzysłowy: tekst zaczyna się od „Did He not call the twelve…” bez otwarcia cytatu, a w środku „…'I told you not at the beginning'?"” zamyka cudzysłów, którego nie otwarto (fragment wyjęty z kontekstu Homilii o J).
+- 82929, Mt 10,15: urwany początek: „And if this were not so, but He have delivered all that were before Him from hell…” (zdanie zależne od brakującego poprzednika).
+- 82927, Mt 10,12-13: niepasujący cudzysłów: po „He saith,” następuje „"That is, do not," saith He…” (cytat otwarty bez właściwej wypowiedzi; brak werset-cytatu, prawdopodobnie sklejone zdania).
+- 82926, Mt 10,11: sklejone zdania/literówka: „by bringing in nothing with them. then by requiring…” (małą literą po kropce).
+- 82930, Mt 10,16: brak kropki: „preparing them for the war against the devil Yea, and many advantages…”.
+- 82932, Mt 10,16: przecinek zamiast kropki: „we are the happiest of men, Christ commended this when he said”.
+- 82938, Mt 10,21-22: niedomknięty cudzysłów po „…who of all other men will give heed to us?"” (zamknięcie bez otwarcia przy „How, then,” — cudzysłowy zagnieżdżone błędnie).
+
+# Błędy źródła (jednostka a5, Chryzostom, Mt 10,24-40)
+
+- 82959 | Mt 10,36 | inny (powielony fragment / zły zakres) | Pierwszy akapit („But if any think these things intolerable, let them be reminded of an ancient history…”) jest dosłownie powtórzony z końca komentarza 82958 (Mt 10,35); tłumaczono dosłownie.
+- 82961 | Mt 10,37 | urwane zdanie (brak kontekstu) | „For had she kept this law, she would not have transgressed so many laws…” – zaimek „she” bez poprzednika (fragment o Herodiadzie, bez wprowadzenia).
+- 82957 | Mt 10,34 | urwane zdanie (brak kontekstu) | Zaczyna się od „For it is possible to do well in separating.” – bez poprzedzającego kontekstu (fragment wyrwany ze środka homilii).
+- 82964 | Mt 10,38 | inny (niejasna składnia) | „Even so as Paul, that is, died daily, and laughed at death…” – zdanie niepełne/niezgrabne w przekładzie angielskim; przetłumaczono dosłownie.
+- 82945 | Mt 10,27 | inny (możliwy błąd w cytacie) | w źródle „the Master of the houses” (82942) / „Master of the house” – drobna niezgodność liczby; bez wpływu. (uwaga marginalna)
+
+# Błędy źródła (a6)
+- 82973 | Mt 10,42 | inny (powtórzenie / zły fragment) | pierwszy akapit („But who now is like this? one may say...”) jest identyczny z całym tekstem komentarza 82971 (Mt 10,41); tłumaczone dosłownie.
+- 82990 | Mt 11,2-3 | artefakt OCR | „Art Thou Ho that is coming to the world beneath?” (Ho zamiast He); przetłumaczono jako „Czy Ty jesteś tym”.
+- 82990 | Mt 11,2-3 | inny (brak początku / kontekstu) | tekst zaczyna się od „But this seems hardly reasonable” bez wskazania, o jakim wyjaśnieniu mowa (urwany początek Catena Aurea).
+- 82972 | Mt 10,42 | inny (niedomknięty cudzysłów) | ostatni akapit „Though a cup of cold water be thy gift...” ma otwierający cudzysłów bez zamykającego; zachowano jak w źródle (cudzysłów zamknięty na końcu tłumaczenia).
+

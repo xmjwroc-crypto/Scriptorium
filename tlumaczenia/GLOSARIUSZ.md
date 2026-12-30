@@ -121,3 +121,33 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 ## Dopisane w sesji 29 (Chryzostom, Ewangelie, Mt 6–8) — formy przyjęte przez podagentów
 - mammon -> mamona; Sun of Righteousness -> Słońce Sprawiedliwości; Lawgiver -> Prawodawca; irrational beings -> istoty nierozumne; self-command -> samoopanowanie; sloth/listlessness -> opieszałość; mote/beam -> drzazga/belka; dogs/swine -> psy/świnie; strait gate -> ciasna brama; false prophets -> fałszywi prorocy; mysteries -> misteria; uninitiated -> niewtajemniczeni; fellow-servant -> współsługa; font/laver -> obmycie (chrzcielnica); voluntary poverty -> dobrowolne ubóstwo; dispensation -> ekonomia
 - centurion -> setnik; nobleman (J 4) -> dworzanin; palsy -> paraliż; Syrophoenician woman -> kobieta syrofenicka; Esaias -> Izajasz; Martha -> Marta; condescension/consideration -> względność
+
+## Dopisane w sesji 30 (Chryzostom, Ewangelie, Mt 8–10) — formy przyjęte przez podagentów
+- Godhead -> Bóstwo; loving kindness -> miłość do ludzi (filanthropia); swine-herds -> świniopasi; demoniacs/possessed -> opętani; demons/devils -> demony
+- Capernaum -> Kafarnaum; Bethlehem -> Betlejem; Nazareth -> Nazaret; Stephen -> Szczepan
+- receipt of custom -> komora celna; publican -> celnik
+- Infinite Wisdom -> Mądrość nieskończona
+- children of the bride-chamber -> synowie izby weselnej; bridegroom -> oblubieniec
+- equal in honor -> równy w czci
+- condescension -> łaskawa względność (zgodnie z glosariuszem)
+- palsy / paralytic -> paraliż / paralityk; wine-skins/bottles -> bukłaki
+- Godhead -> Bóstwo; Zacchaeus -> Zacheusz; Gadara -> Gadara; Herodians -> herodianie
+- ruler of the synagogue -> przełożony synagogi
+- issue of blood -> krwotok (kobieta dotknięta krwotokiem)
+- damsel -> dziewczynka
+- vainglory -> próżna chwała
+- love to man (philanthropia) -> miłość do ludzi (zgodnie z glosariuszem)
+- Physician (Christ) -> Lekarz
+- Canaanite (Szymon) -> Kananejczyk (apostoł; w glosariuszu Chananejczyk dla ludów Kanaanu)
+- Lebbaeus/Thaddaeus -> Lebbeusz/Tadeusz; Alphaeus -> Alfeusz; Zebedee -> Zebedeusz; Bartholomew -> Bartłomiej
+- Cæsar -> cezar; unclean spirits -> duchy nieczyste; laborers -> robotnicy; harvest -> żniwo
+- Beelzebub -> Belzebub
+- Only-Begotten -> Jednorodzony
+- boldness of speech (parrhesia) -> śmiałość mowy
+- providence -> opatrzność
+- Baal Peor -> Baal-Peor (w Lb 25; w tej jednostce z łącznikiem)
+- Corah -> Korach; Naboth -> Nabot
+- consideration (Chryzostom, 82965) -> względność
+- Elias -> Eliasz; Elias the Tishbite -> Eliasz Tisbita; Lamb of God -> Baranek Boży; Holy Ghost -> Duch Święty
+- considerately (reasons) -> łaskawie; condescension (82983) -> łaskawa względność
+- mysteries -> misteria (zgodnie z glosariuszem); fellow-servants -> współsłudzy; reed -> trzcina; world beneath -> świat podziemny
