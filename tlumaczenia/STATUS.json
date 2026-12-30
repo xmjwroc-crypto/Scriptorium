@@ -182,10 +182,10 @@
     5
    ],
    "razem": 676,
-   "przetlumaczone": 480,
+   "przetlumaczone": 538,
    "stan": "w toku",
    "znaki_szac": 1740000,
-   "znaki_zrobione": 1385997
+   "znaki_zrobione": 1576844
   },
   {
    "id": "glosy-hebrajski",
@@ -9316,5 +9316,5 @@
  ],
  "znaki_na_sesje": 250000,
  "sesje_wykonane": 26,
- "sesje_pozostalo_szac": 593
+ "sesje_pozostalo_szac": 592
 }

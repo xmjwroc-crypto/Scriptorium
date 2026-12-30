@@ -98,3 +98,6 @@ Tryb z podagentami (3 rundy po 6 paczek; add_repo niedostępne, repo już sklono
 
 ## 2026-12-29 (rozszerzenie zakresu)
 Na polecenie użytkownika zakres obejmuje WSZYSTKIE komentarze z bazy. Dodano 454 jednostek (autor x grupa ksiąg: Ewangelie, Psalmy, Dz–Flm, Hbr–Ap, Prorocy, Mądrościowe, Historyczne, Pięcioksiąg dla pozostałych autorów, „pozostałe księgi”, drobni autorzy w jednostkach „wszystko”). Razem ok. 147,7 mln znaków, ok. 590 sesji (przy 250 tys. znaków na sesję). Kolejność w STATUS.json = kolejność pracy.
+
+## 2026-12-30, sesja 27: Orygenes, Lb 25–33 (orygenes-wj-pwt)
+Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 58 komentarzy (ok. 190 tys. znaków; długie), razem 538 z 676. Błędy źródła w BLEDY_ZRODLA.md; glosariusz uzupełniony.

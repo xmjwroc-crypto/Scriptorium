@@ -105,3 +105,7 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 - Balaam; Balak; Peor; Azot; Akaron; Dagon; Betsames; Gehennon; Manasses; Ezechiasz; Python (duch Pytona); jednorożec; haruspicyna; Księgi Królestw; brzuchomówca; wieszczek; augur 
 - Illyrik; Besaleel; Eklezjastyk; Gog (ponad dachami); Mędrcy; Oholiab; Set; Moabici; Achisamach; Zachariasz 
 - Amalek; Kenita (Kenit); Kittim; Aszur; Asyryjczycy; Elifaz; Timna; Chacazon; Kadesz; Figelus; Hermogenes; Beor; Balaam; Edom; Teman; Sofar; Gatam; Kenaz; Korach; Agag; Refidim 
+
+## Dopisane w sesji 27 (Orygenes, Lb 25–33) — formy przyjęte przez podagentów
+- Szittim; Madianici/Madianita/Madianitka; Baal-Peor (homilie), Beelfegor (94797); Pinchas; Balaam; Balak; Izebel; Selofchad (Zelophehad); Gerszom; Ramses; Sokot; Etam; Chirot; Beelsephon; Magdolum; Aggeusz; Eleazar; Kaleb; Sychon; Og; Manasses
+- Pentecost -> Pięćdziesiątnica; propitiation -> przebłaganie; gehenna; dry land -> suchy ląd; stages/stations (Lb 33) -> stacje; monad -> monada (jedni); rational man -> człowiek rozumny

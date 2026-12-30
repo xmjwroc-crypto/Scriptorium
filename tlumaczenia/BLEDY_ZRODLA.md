@@ -628,3 +628,10 @@ Format: `id | ref | rodzaj | opis`.
 94725 | Lb 18,1 | inny | źle ustawiony cudzysłów w cytacie 2 Tm 4,6: „or of my dissolution, "is at hand.”
 94751 | Lb 22,28 | zły werset / inny | komentarz pochodzi z Homilii o Ewangelii według św. Łukasza 14, nie z Homilii o Liczbach; „those birds blessed, which were offered for the birth of the Lord” – ref Lb 22,28 tylko z powodu wzmianki o oślicy Balaama
 94791 | Lb 24,3-4 | zmiana osoby / urwany koniec | w tekście angielskim „this will be the vision of God, which I saw in sleep” (zmiana osoby, „ujrzałem”) oraz zdanie końcowe „These things indeed concerning those which in his preface Balaam seemed to prophesy about himself” (niezgrabne, prawdopodobnie ucięte)
+94799 | Lb 25,10 | inny | pole work „HOMILIES ON GENESIS 1.17”, a tekst o Pinchasie z Lb 25 (prawdopodobnie tylko błędna etykieta)
+94797 | Lb 25 | urwany początek | „Exhortation to Martyrdom §6”; tekst zaczyna się w środku zdania („But if…”)
+94809 | Lb 28,1-3 | inny dzieło | komentarz z Commentary on John, Book 10 (inny styl przekładu, archaizujący), nie z Homilii o Liczbach
+94818 | Lb 29,1 | zły werset / inne dzieło | work „HOMILIES ON LEVITICUS 9” (o dniu przebłagania, Kpł 16), nie Liczby
+94815 | Lb 28,26 | luka | tekst mówi o „szóstym” święcie, brak komentarza o piątym (Pięćdziesiątnica, Lb 28,18-25) – prawdopodobnie brak fragmentu w 23.8
+94830 | Lb 31,15-16 | duplikat / zły werset | tekst identyczny z 94838 (ref Lb 31,7-8, „twelve thousand engage against the Midianites”)
+94861 | Lb 33,2 | inny | niespójność terminu hebr. w przekładzie angielskim: „settings-out” (94861) vs „completions” (94862); tłumaczone dosłownie
