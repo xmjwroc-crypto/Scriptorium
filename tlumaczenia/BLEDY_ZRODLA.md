@@ -674,3 +674,20 @@ Format: `id | ref | rodzaj | opis`.
 83672 | Mt 3,12 | zły werset | tekst z Hom. 46 o Mt 13,30
 83669 | Mt 3 | urwane zdanie | „Whereas after baptism He works of their faith”
 83705 | Mt 3 | literówka | „wrestlets” zamiast „wrestlers”
+83701 | Mt 4,15-16 | duplikat | początek identyczny z 83700, druga część powtórzona w 83702
+83700 | Mt 4,12 | zły werset | tekst o Galilei pogan pasuje do Mt 4,15-16
+83746 | Mt 5,3-10 | urwane zdanie | „Since therefore those who are scourged…” bez początku wywodu
+83748 | Mt 5,3 | zły werset | „Homily 47”, treść o pokorze („head of virtue? Humility”)
+83717 | Mt 5,11-12 | inny | zdanie niejasne składniowo („that they stoned some”)
+83716/83785 | Mt 5,10 / 5,9 | duplikat | nakładające się zdanie „Blessed are they which are persecuted”
+83735 | Mt 5,22 | zły werset | „Exod. ii. 22” zamiast Wj 2,12
+83736, 83738, 83741, 83752 | Mt 5,23-24; 5,32 | inny | niezamknięte cudzysłowy
+83737 | Mt 5,23-24 | urwane zdanie | „If she commits a transgression against you” bez poprzednika
+83732 | Mt 5,21 | literówka | „Thou shall not kill”
+83751, 83753 | Mt 5,32-34 | literówka | niespójna wielkość liter (It/He)
+83754 | Mt 5,34-35 | duplikat | powtarza dwa ostatnie akapity 83753
+83762 | Mt 5,39 | literówka | „shall thou”
+83768/83770/83772 | Mt 5,43-45 | duplikat | powtarzają ten sam tekst
+83775 | Mt 5,46 | zły werset | „Homily 27 on 2 Corinthians”, „Let us then also emulate this man!”
+83836, 83837 | Mt 6,7; 6,9-12 | zły werset | „Homily on John 43”, fragmenty bez kontekstu
+83789 | Mt 6,11 | inny | zdanie zniekształcone („intervals before which thou knowest not”), zmiana osoby He/he
