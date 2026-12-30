@@ -846,3 +846,31 @@ Format: `id | ref | rodzaj | opis`.
 83331 | Mt 22,1-14 | inny | zbyt krótki komentarz z Catena Aurea (autor Chryzostom): „(Hom. lxix.) Forasmuch as He had said...” - zbędny/powtórzony wstęp do 83332
 83329 | Mt 21,44 | artefakt OCR | „He cloth not plead” zamiast „doth”
 83316 | Mt 21,18-19 | inny | „the disciple's suspicion” (liczba pojedyncza; wcześniej „disciples”)
+83346 | Mt 22,24 | inny | artefakt „(non occ.)” na początku (zostawiono)
+83356 | Mt 22,40 | inny | poplątane zdanie „If therefore to love God is to love one's neighbor, 'For if thou lovest me'... O Peter, feed my sheep”
+83367 | Mt 22,8-9 | sklejone zdania / duplikat | zawiera tekst do Mt 22,10 (też w 83333); urwany okres „(for then He said to them...) We would say”; 83333/83334/83336/83357 powtarzają akapity sąsiednich komentarzy
+83361 | Mt 22,43-44 | duplikat | ostatni akapit „If David then call Him Lord...” powtarza wcześniejsze zdanie i 83362
+83363 | Mt 22,46 | urwane zdanie | „For those men gained nothing...” zaczyna się od „For” bez poprzednika
+83368 | Mt 23,1-3 | artefakt OCR | „by all thinks” (things); brak otwierającego cudzysłowu przed „and do not”; „the like for how was He”
+83399 | Mt 23,5 | artefakt OCR | „what cloth it profit thee” (doth); brak kropki przed „And he that wrestles”; mętne „since it hath become his study to please these”
+83374 | Mt 23,15 | urwane zdanie | „we are more sparing, but you not even this renders more gentle”
+83401 | Mt 23,8-10 | zły werset | odnośnik „(c. xii. 26.)” wątpliwy
+83384/83387 | Mt 23,33 / 23,32-36 | duplikat | 83387 w całości powtarza fragment 83384 („Ye serpents, ye generation of vipers...”)
+83386, 83393, 83395 | Mt 23,32 / 23,37 | urwane zdanie | początki bez kontekstu („Presently the prophet gave the reason”; „But if He will destroy them, as He will”; „So also Christ spoke. He called cities wretched”)
+83383 | Mt 23,31 | artefakt OCR | „to Call one the son of a murderer”
+83406 | Mt 24,1-2 | urwane zdanie | „together with its we would say another thing also”
+83409 | Mt 24,14 | urwane zdanie | „it is that I may be found to have done all my own part…” bez składni
+83412 | Mt 24,15 | inny | zepsuty szyk w nawiasie o burzy „and their being pirates, and those in the vessel plotting”
+83414 | Mt 24,15 | artefakt OCR | cudzysłów otwarty podwójny, zamknięty pojedynczym apostrofem
+83415 | Mt 24,16 | artefakt OCR | „Whence be seems to me” (he)
+83420 | Mt 24,21 | urwane zdanie | znaczniki „* * *” przy „probed them with their daggers!” i „tragic tale”
+83441/83442 | Mt 24,6-8 / 24,6 | artefakt OCR | „i.e which I foretold” (brak kropki); niejasna składnia
+83443, 83445, 83446, 83407, 83408 | Mt 24,7-14 | duplikat / sklejone zdania | fragmenty tego samego komentarza do Mt 24,9-14 w innej kolejności, powtórzenia między id
+83426 | Mt 24,29-30 | sklejone zdania | zdania bez orzeczenia („The very creation being then transfigured...”)
+83432 | Mt 24,36 | artefakt OCR | „thou shall not hear” (shalt)
+83436/83437/83438 | Mt 24,42-44 | duplikat | 83437 i 83438 to krótkie nakładające się fragmenty 83436
+83439 | Mt 24,45-51 | urwane zdanie | „in theirs due season”; „When then at the time that the teachers are scattering abroad...” bez zdania głównego
+83449 | Mt 25,1 | inny | „is cast out with the harlots” streszcza wątek przypowieści
+83451 | Mt 25,12 | inny | wtrącone „(Matt. xxv. 12.)”
+83447/83453/83452/83454 | Mt 25,14-30 | duplikat | komentarze sklejone/nakładające się; 83453-83454 „from one pound one brought five” miesza Łk 19 z Mt 25
+83458-83463 | Mt 25,24-30 | zły werset | kazania o statuach, przeciw Żydom, o mocy demonów — luźno związane z wersetem

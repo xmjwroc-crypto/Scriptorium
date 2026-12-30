@@ -245,3 +245,11 @@ long-suffering -> cierpliwość
 fatlings -> tuczne zwierzęta
 despitefully entreated -> znieważyć
 Vespasian and Titus -> Wespazjan i Tytus
+
+## Dopisane w sesji 34 (Chryzostom, Ewangelie, Mt 22,8–25,31)
+- phylacteries -> filakterie; borders (of garments) -> frędzle (szat); seat of Moses -> katedra Mojżesza; chief seats -> pierwsze miejsca; Rabbi -> Rabbi
+- proselyte -> prozelita; child of hell -> dziecko piekła; gnat -> komar; blind guides -> ślepi przewodnicy; mint and anise -> mięta i koper; tithe -> dziesięcina
+- whited sepulchers -> groby pobielane; hen / chickens -> kwoka / pisklęta; Zacharias son of Barachias -> Zachariasz, syn Barachiasza; Jehoiada -> Jojada
+- false Christs -> fałszywi Chrystusowie; abomination of desolation -> obrzydliwość spustoszenia; Maccabees -> Machabeusze; Antiochus Epiphanes -> Antioch Epifanes; Marcionites -> marcjonici; carcase -> padlina
+- virgins (Mt 25) -> panny / dziewice (do ujednolicenia; przeważa „panny”); bridechamber -> izba weselna (do ujednolicenia z „sala weselna”); talent -> talent; unprofitable servant -> sługa nieużyteczny; outer darkness -> ciemność zewnętrzna
+- Godhead -> Bóstwo; lawyer (Mt 22,35) -> uczony w Prawie; tribute money -> moneta podatku; mammon -> mamona; self restraint -> samoopanowanie
