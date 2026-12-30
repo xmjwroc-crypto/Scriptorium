@@ -105,3 +105,6 @@ Tryb z podagentami (2 rundy po 6 paczek; add_repo niedostępne, repo już sklono
 
 ## 2026-12-30, sesja 28: Chryzostom, Ewangelie (john-chrysostom-ewangelie)
 Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 99 komentarzy (ok. 190 tys. znaków), razem 200 z 2565. Błędy źródła w BLEDY_ZRODLA.md (duplikaty, zły werset, niezamknięte cudzysłowy).
+
+## 2026-12-30, sesja 29: Chryzostom, Ewangelie (john-chrysostom-ewangelie)
+Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 99 komentarzy (ok. 188 tys. znaków; Mt 6–8), razem 299 z 2565. Błędy źródła w BLEDY_ZRODLA.md; glosariusz uzupełniony.
