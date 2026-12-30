@@ -635,3 +635,20 @@ Format: `id | ref | rodzaj | opis`.
 94815 | Lb 28,26 | luka | tekst mówi o „szóstym” święcie, brak komentarza o piątym (Pięćdziesiątnica, Lb 28,18-25) – prawdopodobnie brak fragmentu w 23.8
 94830 | Lb 31,15-16 | duplikat / zły werset | tekst identyczny z 94838 (ref Lb 31,7-8, „twelve thousand engage against the Midianites”)
 94861 | Lb 33,2 | inny | niespójność terminu hebr. w przekładzie angielskim: „settings-out” (94861) vs „completions” (94862); tłumaczone dosłownie
+94900 | Lb 35,1-8 | duplikat | tekst identyczny z 94901 (ref Lb 35,9-15), Hom. o Lb 28.2
+94899 | Lb 34,13-29 | zły werset / luka | ten sam ref co 94898 (hom. 28.2); brak hom. 28.3; brak komentarzy do Lb 33,38-40
+90780 | Pwt 1,31 | inny | pole work tylko „HOMILY 18.3” bez nazwy cyklu
+90839 | Pwt | niejasne zdanie | niejasna składnia zdania o duszy i sercu; tłumaczone dosłownie
+90842 | Pwt | niejasne zdanie | ostatnie zdanie „lying with the tongue to God himself follows upon the love that is of the mouth” niejasne
+90802 | Pwt 30,15 | duplikat | tekst identyczny z 90797 (ref Pwt 28,66-67)
+90790 | Pwt 25,4 | sklejone zdania / inny | 90790 i 90791 cytują 1 Kor 9,9-10
+90799 | Pwt 29,23 | zły werset | tekst o Jr 18 nie odnosi się wprost do Pwt 29,23
+90764 | Pwt 14,12 | duplikat / zły werset | tekst identyczny z 90766 (Pwt 14,5, kozłojeleń i gryf)
+90783 | Pwt 21,10-13 | sklejone zdania | zawiera cały tekst 90782 (Pwt 21,10-11) poprzedzony cytatem i „.…”
+90758 | Pwt 10,22 | urwany początek | zaczyna się „And perhaps as those here…”, w środku „were called.…And these points”
+90761 | Pwt 12,23 | urwane zdanie | „…” w środku tekstu
+90827 | Pwt | artefakt | literówka „Come, let us made bricks”
+90815 | Pwt | urwane zdanie | „…” po „God of the universe”
+90816 | Pwt | urwane zdanie | „…” po zdaniu o upadku i powstaniu
+90824 | Pwt 32,8-9 | zły werset | zawiera cytat Ps 77(78),52 („took away his people like sheep”)
+90818 | Pwt 32,39 | inne dzieło | Hom. o Psalmach 24 (Ps 77), cytat „I will kill” z Pwt 32,39

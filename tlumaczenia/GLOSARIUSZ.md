@@ -109,3 +109,7 @@ Ustalone formy. Dopisuj nowe terminy w kolejności alfabetycznej (angielski -> p
 ## Dopisane w sesji 27 (Orygenes, Lb 25–33) — formy przyjęte przez podagentów
 - Szittim; Madianici/Madianita/Madianitka; Baal-Peor (homilie), Beelfegor (94797); Pinchas; Balaam; Balak; Izebel; Selofchad (Zelophehad); Gerszom; Ramses; Sokot; Etam; Chirot; Beelsephon; Magdolum; Aggeusz; Eleazar; Kaleb; Sychon; Og; Manasses
 - Pentecost -> Pięćdziesiątnica; propitiation -> przebłaganie; gehenna; dry land -> suchy ląd; stages/stations (Lb 33) -> stacje; monad -> monada (jedni); rational man -> człowiek rozumny
+
+## Dopisane w sesji 27 (Orygenes, Lb 33–Pwt) — formy przyjęte przez podagentów
+- Irot; Elim; Zin; Rytma; Remmon-Peres; Libna; Synaj; Hazerot; Rissa; Kehelata; Szefer; Harada; Makhelot; Tachat; Terach; Mitka; Aszmona; Moserot; Bene-Jaakan; Hor-Hagidgad; Jotbata; Abrona; Esjon-Geber; Paran-Kadesz; Hor; Salmona; Punon; Oboth; Gaj; Dibon-Gad; Almon-Diblataim; Abarim; Nebo
+- Africus -> Afryk; Canaanites -> Kananejczycy (w jednostce użyto też Chananejczycy; do ujednolicenia); feast of atonement -> święto Przebłagania; cities of refuge -> miasta schronienia; goat-stag -> kozłojeleń; stele-inscription -> napis na steli; reciprocal -> zwrotne; zeal/jealousy -> zazdrość
