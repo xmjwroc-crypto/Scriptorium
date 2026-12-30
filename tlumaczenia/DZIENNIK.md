@@ -102,3 +102,6 @@ Na polecenie użytkownika zakres obejmuje WSZYSTKIE komentarze z bazy. Dodano 45
 ## 2026-12-30, sesja 27: Orygenes, Lb 25–Pwt (orygenes-wj-pwt) — jednostka GOTOWA
 Tryb z podagentami (2 rundy po 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 196 komentarzy (ok. 354 tys. znaków), razem 676 z 676. Błędy źródła w BLEDY_ZRODLA.md; glosariusz uzupełniony (do ujednolicenia: Kananejczycy/Chananejczycy). Następna: kolejna jednostka w STATUS.json (wymaga tlum_przygotuj).
 ## 2026-12-30, sesja 27 (cd.): Chryzostom, Ewangelie (john-chrysostom-ewangelie): przygotowano źródło (2565 komentarzy, ok. 3,5 mln znaków); runda 1 (6 paczek) dodała 101 komentarzy (ok. 190 tys. znaków), razem 101 z 2565. Błędy źródła w BLEDY_ZRODLA.md.
+
+## 2026-12-30, sesja 28: Chryzostom, Ewangelie (john-chrysostom-ewangelie)
+Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 99 komentarzy (ok. 190 tys. znaków), razem 200 z 2565. Błędy źródła w BLEDY_ZRODLA.md (duplikaty, zły werset, niezamknięte cudzysłowy).
