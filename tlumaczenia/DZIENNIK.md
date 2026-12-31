@@ -147,3 +147,6 @@ Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowa
 
 ## 2026-12-31, sesja 42: Chryzostom, Ewangelie (john-chrysostom-ewangelie)
 Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 195 komentarzy (J 8,48–12,38; ok. 202 tys. znaków), razem 2184 z 2565. Błędy źródła w BLEDY_ZRODLA.md; glosariusz uzupełniony.
+
+## 2026-12-31, sesja 43: Chryzostom, Ewangelie (john-chrysostom-ewangelie) — jednostka ukończona
+Na wyraźną prośbę użytkownika dokończono jednostkę w jednej sesji: 11 paczek podagentów (add_repo niedostępne, repo już sklonowane). Dodano 381 komentarzy (J 12,38–21,25; ok. 349 tys. znaków), razem 2565 z 2565 (gotowa). Błędy źródła w BLEDY_ZRODLA.md; glosariusz uzupełniony (do ujednolicenia: książę/władca tego świata, chusta/płótna).

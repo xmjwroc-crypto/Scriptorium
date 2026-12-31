@@ -1110,3 +1110,23 @@ Format: `id | ref | rodzaj | opis`.
 81465, J 12,3-7: zły werset „(Matt. xxvi. 70.)” (chodzi o Mt 26,8-9)
 81456, J 12,22: ref/odsyłacz „(Hom. lxvii. 2)” zamiast lxvi; cytat „(Matt. 10:5)”
 81462, J 12,27: niejasna składnia „I have not what to say, when asking for deliverance”
+81488, J 13,1-: zły odsyłacz „(Eph. v. 2)”; urwany/niejasny tok i niespójne cudzysłowy („The action hath not natural possibility…”)
+81494, J 12,36-: zły werset „(c. xii. 26.)” (słowa z Mt 23,10); wstawiony cytat J 12,36 bez związku
+81495, J 13,: początek w pół zdania (Hom. 60), końcówka obca (sklejenie fragmentów z innej homilii)
+81503, 81516, J 13,21 i 13,27: zły numer homilii „(Hom. lxii. 1)” zamiast lxxii; 81511, J 13,23: pole work „Homily 33”, treść Hom. 72
+81515, J 13,27: urwane zdanie „Let no one … be a deceiver”; 81516: kończy się przecinkiem
+81540, 81541, J 13,6 / 13,36-37: odsyłacze „(Ver. 24.)”, „(Ver. 36/37.)” wstawione w środek zdań
+81563, J 14,16 i inne Catena Aurea: odsyłacz „(Hom. lxxiv)” bez paragrafu; 81592, J 14,4: „(Hom. xxiii. 2)” zamiast lxxiii
+81572, J 14,20: niedomknięty cudzysłów, wstawiony cytat J 20,21; 81573, J 14,21: urwany cytat; 81590, J 14,31: niezgodne cudzysłowy
+81591, J 14,31: zaimki o Chrystusie małą literą
+81556, J 14,12: znaczniki „(b)”, „(g)” z edycji Homilii o Dz 41
+81630, J 16,10-11: niejasny odsyłacz „(c. 9:24, 16)”; 81632, J 16,11: niejasne zdanie „mooteth the argument”; 81678, J 16,8-9: urwane zdanie „But the, "will convince,"”
+81657, J 16,27: sklejone zdania „hearts.Nor”; 81663, J 16,31-32: OCR „con descending”; 81677, J 16,7: sklejone zdania (kropka przed małą literą)
+81668, J 16,: odsyłacz „(Matt. x. 18, 17)” wersety w odwrotnej kolejności
+81684, J 17,11: zły odsyłacz „(c. xiv. 28)” (powinno być xvii, 12); 81711, J 17,6: „(c. xiv. 6)” przy cytacie z r. xvii; 81695, J 17,2: osierocone „(Phil. ii. 6.)”
+81710, J 17,6-8: niezamknięty nawias i cudzysłowy; 81689, J 17,15: urwane zdania z wielokropkami
+81719/81720, J 18,17: tekst bez cudzysłowów z wielokropkami; niezgrabne zdanie „The, ‘Art not thou also,’”
+81743/81744, J 18,38: dziwne sformułowania; 81768, J 19,20: OCR „bad come up”; 81784, J 19,34: niedomknięty nawias; 81796, J 19,7: niedomknięty cudzysłów
+81880, J 20,21: OCR „πατωρθωται”; 81881: pole work Hom. 75 (nie 86), zdanie zawieszone; 81884, J 20,22: fragment oderwany, odwrócona kolejność względem 81883
+81886, J 20,24-25: urwany cytat „Except I shall see in His hands —I will not believe”; 81895, J 20,5: OCR „slooping”; 81899, J 20,9: sklejone zdania „fly.Such”
+81918, J 21,: zdanie „John is only one who appeals…” niezgrabne; 81909: „rouse Him”; 81904: akapity oddzielone pojedynczym znakiem nowej linii

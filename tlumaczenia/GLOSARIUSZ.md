@@ -493,3 +493,11 @@ boldness and freedom of speech -> śmiałość i swoboda mowy
 - Feast of the Dedication -> święto Poświęcenia; Solomon's porch -> portyk Salomona; furlongs -> stadia; harlot -> nierządnica; the Resurrection and the Life -> Zmartwychwstanie i Życie; grave-clothes -> płótna grobowe; lowmindedness (tapeinophrosyne) -> niskość umysłu; humblemindedness -> pokora; Agony -> trwoga
 - Ephratah -> Efrata; Hosannah -> Hosanna; Zion -> Syjon; proselytes -> prozelici; Greeks (J 12,20) -> Grecy; ruler of this world -> książę tego świata; the Head / Body (Christ / Church) -> Głowa / Ciało
 - odsyłacze: „c. iv. 26” -> „r. iv, 26”; „Ver.” -> „w.”; „Matt. xxii. 17” -> „Mt xxii, 17”; „It saith” (Pismo) -> „mówi” bez dopisywania podmiotu
+
+## Dopisane w sesji 43 (Chryzostom, J 12–21) — formy przyjęte przez podagentów
+- sop -> omoczony kęs; bag/purse -> sakiewka; scrip -> torba; Lord and Master -> Pan i Nauczyciel; fellow-servants -> współsługi; Cross -> Krzyż; basin -> miednica (J 13); towel -> prześcieradło/ręcznik wg kontekstu; Cherubim/Seraphim -> Cherubini/Serafini
+- Paraclete -> Parakletos / Pocieszyciel; Persons (Trójcy) -> Osoby; Vine/branch/Husbandman -> Winorośl/latorośl/Rolnik; mansions -> mieszkania; Condignity -> Współgodność; Consubstantiality -> Współistotność; Dignity -> Godność; Equality of Honor -> Równość Czci
+- despondency -> przygnębienie; advocate -> orędownik; champion -> zapaśnik; trophy -> trofeum; Spirit of Truth -> Duch Prawdy; the Supper -> Wieczerza; prince of this world -> książę tego świata (ujednolicić z „władca”); author of our faith -> Sprawca naszej wiary
+- Cedron; Annasz; Kajfasz; Piłat; Barabasz; Preparation -> dzień Przygotowania; judgment-hall -> pretorium (w cytacie J 18,28) / sala sądowa; band of men -> oddział żołnierzy; place of a skull -> Miejsce Czaszki; gave up the ghost -> oddał ducha
+- napkin (J 20,7) -> chusta; linen clothes/grave-clothes -> płótna (grobowe); Tiberias -> Tyberiada; Didymus -> Didymos; Cana -> Kana; sons of Zebedee -> synowie Zebedeusza; Name (Boże) -> Imię; Sacrifice -> Ofiara; son of perdition -> syn zatracenia
+- odsyłacze: „Acts” -> Dz; „Heb.” -> Hbr; „Zech.” -> Za; „Dan.” -> Dn; „Ex.”/„Num.” -> Wj/Lb; „Hom. lxxxvii” bez zmian

@@ -210,10 +210,10 @@
     50
    ],
    "razem": 2565,
-   "przetlumaczone": 2184,
-   "stan": "w toku",
+   "przetlumaczone": 2565,
+   "stan": "gotowa",
    "znaki_szac": 3526517,
-   "znaki_zrobione": 3177471
+   "znaki_zrobione": 3526517
   },
   {
    "id": "augustine-of-hippo-ewangelie",
@@ -9315,6 +9315,6 @@
   }
  ],
  "znaki_na_sesje": 250000,
- "sesje_wykonane": 42,
- "sesje_pozostalo_szac": 579
+ "sesje_wykonane": 43,
+ "sesje_pozostalo_szac": 577
 }
