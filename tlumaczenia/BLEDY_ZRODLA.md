@@ -1130,3 +1130,28 @@ Format: `id | ref | rodzaj | opis`.
 81880, J 20,21: OCR „πατωρθωται”; 81881: pole work Hom. 75 (nie 86), zdanie zawieszone; 81884, J 20,22: fragment oderwany, odwrócona kolejność względem 81883
 81886, J 20,24-25: urwany cytat „Except I shall see in His hands —I will not believe”; 81895, J 20,5: OCR „slooping”; 81899, J 20,9: sklejone zdania „fly.Such”
 81918, J 21,: zdanie „John is only one who appeals…” niezgrabne; 81909: „rouse Him”; 81904: akapity oddzielone pojedynczym znakiem nowej linii
+
+## Augustyn, Ewangelie (augustine-of-hippo-ewangelie), sesja 44 (Mt 1,1–3,1)
+20333 | Mt 1,1 | artefakt OCR (znaczniki przypisów wklejone w tekst) | "preaching of Christc, in which" (litera "c" po "Christ"); "flesh of the flesh of the Virgind" (litera "d" po "Virgin"). W tłumaczeniu zachowano jako "Chrystusac" i "Dziewicyd".
+20382 | Mt 1,6 | niejasne zdanie źródła | "That is it, must be said, through a prophet of the same name" (urwany/zniekształcony początek odpowiedzi z Retraktacji; przetłumaczone dosłownie)
+20386 | Mt 1,8 | zły fragment/ucięty cytat | tekst Hilarego (Ambrozjastera) dotyczy Ochozjasza, Joasza, Amazjasza, ale kończy się cytatem wersetu "And Ozias begat Joatham..." wklejonym bez oddzielenia, jak część komentarza
+20364 | Mt 1,2-16 | niejasne zdanie źródła (możliwe zniekształcenie tłumaczenia) | "Of merit, too, He has sustained in Himself the origination of our adoption" (tłumaczone dosłownie)
+20357 | Mt 1,18 | zły werset | na końcu: "(Mat. 1:10.)" zamiast Mt 1,18 (cytat "She was found with child of the Holy Ghost" jest w Mt 1,18); zachowano dosłownie jako Mt 1,10.
+20361 | Mt 1,19 | zły werset | odnośnik „(Mat. 1:10.)” przy słowach „She was found with child of the Holy Ghost”; powinno być Mt 1,18.
+20368 i 20370 | Mt 1,20 / Mt 1,21 | inny (duplikat) | identyczny tekst („(Enchir. 38.) But shall we therefore say that the Holy Spirit is the Father...”) pod dwoma różnymi ref.
+20377 | Mt 1,23 | artefakt OCR | „the child horn of the Virgin” (zamiast „born”)
+20848 | Mt 2,1-2 | artefakt OCR | „at Christ s birth according to the flesh” (brak apostrofu: „Christ's”)
+20848 | Mt 2,1-2 | inny (interpunkcja) | „And, according, to Faustus” (zbędny przecinek)
+20870 | Mt 2,2-9 | sklejone słowa | „so,if the star in the Gospel” (brak spacji)
+20881 | Mt 2,4-6 | błąd tekstu | „the Christ who has born there” (zamiast „was born”)
+20887 | Mt 2,9 | urwane zdanie | zaczyna się od „To perform its due service to the Lord, it advanced slowly” — brak poprzednika zaimka „it” (gwiazda), początek fragmentu Catena Aurea ucięty
+20888 | Mt 2,9 | zły werset / duplikat | tekst identyczny z 20886 (Mt 2,5-6): „The star that guided the Magi to the spot...” — dotyczy zaprowadzenia do miejsca, więc pasuje do Mt 2,9, ale to dokładne powtórzenie
+20889 | Mt 2,9 | duplikat/fragment | to końcowa część drugiego akapitu 20872 („Hence, Christ appeared as the Master with power over the star...”), urwana w połowie akapitu
+20881 | Mt 2,4-6 | duplikat | pierwsze zdania („The Magi see a star in the East...”) powtarzają 20871 (Sermon 199, Section 1)
+20868 | Mt 2,18 | artefakt OCR / brak tytułu dzieła | sklejone słowa: „aneighbour”; pole work puste, tekst zaczyna się od skrótu „Hil. Quaest. N. and N. Test.9. 62” (skrót zniekształcony, prawdopodobnie Pseudo-Hilary/Ambrosiaster, Quaest. Vet. et Nov. Test.)
+20863 | Mt 2,16 | uszkodzone zdanie | „might transform His appearance to greater or under that of His own age, or might conceal all those of that age” (niejasne); także „(Serm. 132. App.) ... This caused him to fix two years old and under; as it follows, according to the time he had enquired” (urwana konstrukcja)
+20863 | Mt 2,16 | niejasne zdanie | „Or, disturbed by pressure of still more imminent dangers, Herod's thoughts are drawn to other thoughts than the slaughter of children, he might suppose...” (skrócone, niegramatyczne)
+20864 | Mt 2,16 | uszkodzone zdanie | „Would that he too had adored the King with the Magi: not by ill-seeking the kingdom, slain the Innocents, and perished guilty.” (składnia zepsuta)
+20865 | Mt 2,16 | zły werset / duplikat | tekst identyczny z 20861 (Harmony II, 11, „Hereby also we see how another question is solved...”), dotyczy powrotu z Egiptu i oczyszczenia, nie rzezi niemowląt z Mt 2,16
+20862 | Mt 2,14 | zły werset | komentarz dotyczy J 7,3-4 („Pass from hence into Judæa”) i tylko pośrednio ucieczki do Egiptu; „He avoided this snare” bez poprzedzającego kontekstu
+20856 | Mt 2,12 | niejasne zdanie (w źródle) | „the Mediator of life, making it plain that death is not to be feared ... meets us at the end to which we have come” (zdanie bez orzeczenia głównego, dosłownie)

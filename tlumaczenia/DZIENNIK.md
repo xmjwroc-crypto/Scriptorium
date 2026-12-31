@@ -150,3 +150,6 @@ Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowa
 
 ## 2026-12-31, sesja 43: Chryzostom, Ewangelie (john-chrysostom-ewangelie) — jednostka ukończona
 Na wyraźną prośbę użytkownika dokończono jednostkę w jednej sesji: 11 paczek podagentów (add_repo niedostępne, repo już sklonowane). Dodano 381 komentarzy (J 12,38–21,25; ok. 349 tys. znaków), razem 2565 z 2565 (gotowa). Błędy źródła w BLEDY_ZRODLA.md; glosariusz uzupełniony (do ujednolicenia: książę/władca tego świata, chusta/płótna).
+
+## 2026-12-31, sesja 44: Augustyn, Ewangelie (augustine-of-hippo-ewangelie) — nowa jednostka
+Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Przygotowano zrodlo.jsonl (5320 komentarzy, ok. 9,1 mln znaków; Catena Aurea). Dodano 102 komentarze (Mt 1,1–3,1; ok. 193 tys. znaków), razem 102 z 5320. Błędy źródła w BLEDY_ZRODLA.md; glosariusz uzupełniony.

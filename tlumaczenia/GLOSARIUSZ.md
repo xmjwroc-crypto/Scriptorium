@@ -501,3 +501,33 @@ boldness and freedom of speech -> śmiałość i swoboda mowy
 - Cedron; Annasz; Kajfasz; Piłat; Barabasz; Preparation -> dzień Przygotowania; judgment-hall -> pretorium (w cytacie J 18,28) / sala sądowa; band of men -> oddział żołnierzy; place of a skull -> Miejsce Czaszki; gave up the ghost -> oddał ducha
 - napkin (J 20,7) -> chusta; linen clothes/grave-clothes -> płótna (grobowe); Tiberias -> Tyberiada; Didymus -> Didymos; Cana -> Kana; sons of Zebedee -> synowie Zebedeusza; Name (Boże) -> Imię; Sacrifice -> Ofiara; son of perdition -> syn zatracenia
 - odsyłacze: „Acts” -> Dz; „Heb.” -> Hbr; „Zech.” -> Za; „Dan.” -> Dn; „Ex.”/„Num.” -> Wj/Lb; „Hom. lxxxvii” bez zmian
+
+## Dopisane w sesji 44 (Augustyn, Ewangelie, Mt 1–3) — formy przyjęte przez podagentów
+Catena Aurea -> Złoty łańcuch (Catena aurea)
+Cerinthus -> Cerynt; Photinus -> Fotyn; Noetus -> Noetus; Nestorius -> Nestoriusz; Sabellius -> Sabeliusz
+Apollinarians -> apolinaryści; Arians -> ariusze
+Faustus (Manichaean) -> Faustus; Verbidium/Genesidium bez zmian
+Phares/Zara/Thamar -> Fares/Zara/Tamar; Judas (Mt 1) -> Juda; Urias -> Uriasz; Ozias -> Ozjasz; Josias -> Józjasz; Joatham -> Joatam; Josaphat -> Jozafat
+Hilary Ambrosiaster (Hilar. Amast.) -> Hilary Ambrozjaster; Ochozias, Joash, Amasias -> Ochozjasz, Joasz, Amazjasz
+Harmony of the Gospels -> O zgodności Ewangelistów; Retractations -> Retraktacje; City of God -> O państwie Bożym; Reply to Faustus -> Przeciw Faustusowi; De Trinitate -> O Trójcy
+chrism -> krzyżmo; sackcloth/haircloth -> włosiennica; expiation -> przebłaganie; atonement -> przebłaganie
+Jechonias -> Jechoniasz
+Heli -> Heli
+Nathan -> Natan
+Zacharias -> Zachariasz
+Sarah -> Sara
+Ishmael -> Izmael
+Valentinus -> Walentyn
+adoption -> adopcja / przysposobienie (w cytatach z Pawła: przysposobienie)
+begat / begotten -> zrodził / zrodzony
+next of kin (lewirat) -> najbliższy krewny
+Jeconiah / Jechonias -> Jechoniasz
+corner-stone -> kamień węgielny
+rod of iron -> żelazna laska
+Aquilo / Meridian -> Akwilon / Meridian (zostawione jak w źródle)
+Three Children -> Trzej Młodzieńcy
+aliquot part -> część mierząca
+Zacharias -> Zachariasz; Elisabeth -> Elżbieta; Abia -> Abiasz; Phanuel -> Fanuel; Aser -> Aser; Simeon (Łk 2) -> Symeon; Archelaus -> Archelaos; Syrinus (źródło; = Cyrynus) -> Syrinus; Cæsar Augustus -> cezar Augustus; wise men -> mędrcy; Magi -> magowie; Emmanuel -> Emmanuel
+Salvator -> zostawione po łacinie; Saviour -> Zbawiciel; Healing One -> Uzdrawiający
+Magi -> magowie; wise men -> mędrcy; Gentiles/pagans -> poganie; Corner-stone -> Kamień węgielny; Epiphany -> Epifania; Manifestation -> Objawienie; fate -> fatum; astrologers -> astrologowie; Antidicomarites -> antydykomaryci; Faustus the Manichaean -> Faust Manichejczyk; Manichaeus -> Manichajos; Cont. Faust. -> Przeciw Faustowi; De Civ. Dei -> O państwie Bożym; De Cons. Evang. -> O zgodności ewangelistów; Pasch -> Pascha; first-fruits -> pierwociny
+snare -> sidło (zastawiać sidła); tetrarch -> tetrarcha; Epiphany -> Epifania; wise men -> mędrcy; magi -> magowie; Innocents -> Niewiniątka; Archelaus -> Archelaos; Herod -> Herod; Simeon -> Symeon; Pilate -> Piłat; Tiberius -> Tyberiusz; Judaea -> Judea; Egypt -> Egipt
