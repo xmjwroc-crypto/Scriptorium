@@ -441,3 +441,28 @@ boldness and freedom of speech -> śmiałość i swoboda mowy
 - friend of the Bridegroom -> przyjaciel Oblubieńca
 - Tiglath-Pileser / Shalmaneser / Pekah / Elah / Hoshea -> Tiglat-Pileser / Salmanasar / Pekach / Ela / Ozeasz
 - Theudas -> Teudas; Gamaliel -> Gamaliel
+
+## Dopisane w sesji 40 (Chryzostom, J)
+- tentmakers -> wytwórcy namiotów, uzasadnienie: J 4 (Chryzostom), apostołowie jako rybacy i wytwórcy namiotów
+- well (J 4) -> studnia; living water -> woda żywa; spring up -> tryskać
+- (Hom. xxxii. 2) na początku komentarza -> zostawione bez zmian jako „Hom. xxxii. 2”
+- ruler/nobleman (J 4,46) -> dworzanin (zgodnie z glosariuszem); palsy -> paraliż
+- true worshipers -> prawdziwi czciciele; worship -> oddawać cześć
+- water pot -> dzban (J 4,28); Samaritan woman -> niewiasta (w tekście Chryzostoma: niewiasta/kobieta)
+- sheep pool (J 5,2) -> sadzawka Owcza, jedna forma w jednostce
+- impotent folk -> niemocni; halt -> ułomni/kulawi; withered -> uschnięci
+- Passion -> Męka (Chrystusa)
+- Angel (J 5,4) -> Anioł (wielką literą jak w źródle); Lord of Angels -> Pan Aniołów
+- Dispensation / Dignity / Equality / Godhead (J 5) -> Ekonomia / Godność / Równość / Bóstwo (zgodnie z glosariuszem)
+- Anomians -> anomejczycy, (sekta ariańska anomejczyków; Przeciw Żydom, Hom. 1)
+- Dispensation -> Ekonomia (zgodnie z wpisem Economy -> Ekonomia zbawcza)
+- Equality (of Son with Father) -> Równość (wielką literą jak w źródle); Essence -> Istota; Life Impersonate -> Życie uosobione
+- Against the Jews, Homily 1 -> Przeciw Żydom, Homilia 1
+- Paul of Samosata -> Paweł z Samosaty; Sabellius -> Sabeliusz (zgodnie z glosariuszem)
+- Unanimity and Identity (of decision) -> Jednomyślność i Tożsamość (Chryzostom, J 5,30)
+- the unveiled Godhead -> odsłonięte Bóstwo; herald (Jan Chrzciciel) -> herold
+- candle/torch/lamp (J 5,35) -> lampa / pochodnia (zgodnie ze źródłem: lampa w 82078 i 82080, pochodnia w 82081)
+- Judgment-seat -> trybunał sądowy
+- Lawgiver -> Prawodawca (Mojżesz, J 5,45), zgodnie z glosariuszem
+- nobleman -> dworzanin; pennyworth -> denar (J 6,7: „dwieście denarów”)
+- baskets (J 6) -> kosze; fragments -> ułamki

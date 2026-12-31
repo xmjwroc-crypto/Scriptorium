@@ -1045,3 +1045,24 @@ Format: `id | ref | rodzaj | opis`.
 81966, J 3,22: niejasna składnia: „guards... those who fly to her by her own exceeding might, who avoids secret lurking places” (zaimek względny odnosi się do prawdy; przetłumaczono dosłownie)
 82001, J 4,2: inny: pozostałość aparatu katen w tekście: "(non occ.)" po zdaniu o chrzcie; przetłumaczone dosłownie bez zmian
 82033, J 4,5-6: zły werset: odsyłacz "(1 Kings xvi. 24)" przy "Somor"; przetłumaczone dosłownie jako 1 Krl 16,24
+
+## Sesja 40 (john-chrysostom-ewangelie)
+82007, J 4,24: artefakt interpunkcji: cudzysłów zamykający na końcu akapitu bez otwarcia („...evil desires.\"”)
+82014, J 4,31: interpunkcja: znak zapytania po zdaniu oznajmującym („loving affection for their Teacher? What then saith Christ?”)
+82020, J 4,36: interpunkcja: cudzysłów otwierający „Yet not on this account are they deprived...” bez wprowadzenia i odpowiedniego rozgraniczenia mowy Chrystusa
+82019, J 4,36-37: możliwy zły autor: „This also Daniel did, for he too makes mention of a proverb, \"Wickedness proceedeth from the wicked\"” (przysłowie to występuje u Dawida, 1 Sm 24,13)
+82031, J 4,48: zły werset/autor: „another man in Luke, who says, \"Lord, I believe,\" ... \"help Thou mine unbelief\"” (to Mk 9,24, nie Łukasz)
+82021, J 4,38: urwane zdanie/niejasne: „and the words seen (true) by the event” (nawias „true” wstawiony w źródle)
+82047, J 5,16-17: zły werset: odsyłacz „(Matt. xii. 2.)” przy cytacie „Have ye not read what David did when He was an hungered?” (właściwie Mt 12,3); przetłumaczono dosłownie „Mt 12,2”.
+82047, J 5,16-17: inny: spacja przed znakiem zapytania „at Jericho ?” (drobny artefakt składu).
+82057, J 5,22-23: sklejone zdania / nawiasy: „(for "his ways are always defiled"— Ps. x. 5, ... far away out of his sight";)” (niezamknięty nawias, zbędny średnik, cytat zamykany nawiasem)
+82057, J 5,22-23: niezamknięty cudzysłów: „"What then? Did he first beget and then give Him life? ... Was He then begotten without life?"” (pytanie przeciwnika bez wyraźnego wprowadzenia, brak otwarcia cudzysłowu przed „Shall we then”/niejasna granica)
+82064, J 5,26: zły werset: tekst dotyczy J 18,37 („Art thou a king then? ... To this end was I born”), a nie J 5,26 (komentarz zaczyna się cytatem spoza J 5)
+82065, J 5,27-28: zły werset / urwany cytat: „"That He is the Son of Man (v. 28), marvel not at this."” (lemat wymieszany z komentarzem; w. 27 w całości podany dopiero dalej)
+82061, J 5,26: urwane zdanie / zły werset: komentarz zaczyna się od „But when you hear that "In Him was Life,"” (J 1,4), a odnosi się do J 5,26
+82052, J 5,19: urwane zdanie: kończy się na „but universally,” (ciąg dalszy w następnym komentarzu)
+82049, J 5,18: inny: odwołanie do „For He Himself knew what He would do” (J 6,6) bez wskazania miejsca; „his meaning is … and immovable decree” (nieczytelne „he knew that this was His meaning, and immovable decree”)
+82084, J 5,37: zły werset: „This is My beloved Son, in whom I am well pleased” podane jako (Matt. iii. 16); właściwie Mt 3,17 (przetłumaczono dosłownie: Mt iii, 16)
+82098, J 5,45-47: artefakt: „and (so that He ) caused accomplishment to follow His predictions” (puste miejsce w nawiasie, brak słowa)
+82172, J 6,6: artefakt: „as when (the Psalmist ) saith” (spacja przed nawiasem zamykającym, ślad po wstawce)
+82109, J 6,12-13: zły werset/kontekst: „Do ye not yet understand—how many baskets ye took up?” (cytat Mt 16,9 skrócony wielokropkiem pomijającym urwany początek)
