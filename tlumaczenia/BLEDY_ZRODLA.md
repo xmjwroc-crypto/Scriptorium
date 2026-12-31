@@ -1001,3 +1001,27 @@ Format: `id | ref | rodzaj | opis`.
 - 81801, J 1,1: inny: nawias kwadratowy „[as though just arrived from the very heavens; ... as I said before.]” w środku zdania, możliwa wstawka wydawcy.
 - 81803, J 1,1: inny: niespójna pisownia w źródle, „Ramathaim Zophim" (1 Sm 1,1) i dalej „Armathaim Zophim"; tłumaczone dosłownie (Ramataim-Sofim / Armataim-Sofim).
 - 81804, J 1,1: inny (zepsuty szyk zdania): „Neither had it been so would the Only-Begotten Himself have let it pass unmentioned" (zamiast „Neither, had it been so, would...").
+
+## Sesja 38 (john-chrysostom-ewangelie)
+81846 | J 1,4 | artefakt OCR | przypis „life1” po „In Him was life” (cyfra przypisu wklejona w tekst)
+81846 | J 1,4 | artefakt OCR | „which wan made” (zamiast „which was made”), „be includes” (zamiast „he includes”), „Where fore” (rozdzielone słowo)
+81847 | J 1,4 | zły werset | „In Him we live and move and have our being” podane jako „(Col. i. 16, 17)”; to Dz 17,28 (Kol 1,16-17 dotyczy następnego cytatu „By Him were all things created”)
+81821 | J 1,2 | artefakt OCR | „the Apostle. writes” (zbędna kropka); „τδ δημιουργικὸν” (zamiast τὸ)
+81832 | J 1,3-4 | inny | zdanie „Since even God (the Father) is called Spirit...” i dalsze: nawiasy wstawione przez redaktora; „not always where Spirit (is mentioned is) the Comforter (meant)” – składnia z nawiasów redakcyjnych
+81808 | J 1,11 | zły werset | "(Isa. xlv. 1, as quoted Rom. x. 20.)" - cytat „I was made manifest unto them that asked not after me” to Iz 65,1 (Rz 10,20), nie Iz 45,1; tłumaczono dosłownie (Iz 45,1). Także „I was found of them that sought Me not” podpisano „Isa. lii. 15” (to Iz 65,1), a „They to whom it had not been told” to Iz 52,15.
+81863 | J 1,9 | niejasne / uszkodzone | "heard from the Spirit the was, enquired no farther" - brak rzeczownika (prawdopodobnie 'the "was"'); przetłumaczono „owo «była»”.
+81812 | J 1,13 | zły werset | komentarz do cytatu „Walk in the light, that ye may become children of the light” (J 12,36, Hom. 68), a ref wskazuje J 1,13
+81815 | J 1,15 | powtórzone zdanie / sklejone zdania | akapit 2: „Are we sowing upon the rocks? Does the seed fall upon the rocks? Does the seed fall without our knowing it...” - zdanie o ziarnie padającym na skały powtórzone (prawdopodobnie błąd wydania); przetłumaczono dosłownie
+81815 | J 1,15 | urwany koniec | akapit 8 kończy się w połowie homilii: „...we cause you to fall back.” - brak dalszego ciągu homilii 13 (możliwe uszkodzenie lub podział komentarza)
+81814 | J 1,14 | niejasne zdanie | akapit 8: „One might see eyes fashioned (John ix. 6, 7), (might see) Him showing to all in short space...” - składnia nieczytelna (brak orzeczenia); przetłumaczono dosłownie
+81817 | J 1,17 | zły werset | po „Truth came by Jesus Christ” stoi odsyłacz „(Ex. xvii. 12.)”, który należy do następnego akapitu (typ Mojżesza i Amaleka); dla Paschy powinno być Wj 12,3 (podane wcześniej).
+81817 | J 1,17 | zły werset / nazwa | „Amalekites warred in Mount Sinai” (Wj 17 mówi o Refidim, nie o górze Synaj).
+81817 | J 1,17 | inny | „Matt. ix. 2 ... (Ibid. v. 6.)” – odsyłacz do tego samego rozdziału, przetłumaczony jako „tamże, w. 6”.
+81818 | J 1,17 | urwany cytat / niesparowane cudzysłowy | „'In holocausts and sin offerings you had no pleasure, and then continued: 'Then I said...” – brak zamknięcia cudzysłowu; ponadto komentarz zaczyna się od „David, then, foresaw all this” (fragment wyjęty z kontekstu, Przeciw Żydom 7).
+81819 | J 1,18 | zły werset | „(Ps. xxxii. 42, &c.; cxix. 18.)” – Ps 32,42 nie istnieje (zapewne Ps 42/119,18).
+81819 | J 1,18 | zły odsyłacz | „(Prov. ii. 4 and iii. 14 [partially quoted]; John v. 39.)” i „(Rev. i. 15.)” po zdaniu o uwolnieniu od niestosowności – odsyłacze wstawione w niewłaściwych miejscach.
+81819 | J 1,18 | zły werset | „Ex. xxxiii. 13, partly from LXX” – cytat „Ukaż mi Swoją Chwałę” to raczej Wj 33,18; „Ps. ciii. 6, 7”, „Ps. xxv. 8” (81816) – numeracja LXX/MT bez wyjaśnienia (zachowana jak w źródle).
+81823 | J 1,21 | zły werset | dwukrotnie „(Matt. xvii. 10)”; pytanie „Art thou that prophet? ... No” to J 1,21, nie Mt 17,10 (tłumaczone dosłownie)
+81831 | J 1,29 | zły werset | „(Matt. xiv. 13)” przy „Jesus having heard that John was betrayed” (powinno być Mt 4,12); także „Jesus coming to him” z J 1,29 (tłumaczone dosłownie)
+81831 | J 1,29 | urwane zdanie/brak cudzysłowu | „And wherefore, says one, does Jesus now come to him?” – brak otwarcia cytatu, pytanie wtrącone bez zaznaczenia (tłumaczone dosłownie)
+81827/81828 | J 1,26-27 | kolejność | id 81828 (J 1,26) stoi przed 81827 (J 1,26-27) w wejściu; cytaty „burning light” i „He that seeketh not his own glory” bez odsyłaczy (J 5,35; 7,18)

@@ -380,3 +380,33 @@ Vespasian and Titus -> Wespazjan i Tytus
 - Dispensation (Chryzostom, J) -> Ekonomia (zbawcza); Divinity -> Boskość; Godhead -> Bóstwo; Incarnation -> Wcielenie; son of thunder -> syn gromu
 - Elkanah -> Elkana; Ramathaim Zophim -> Ramataim-Sofim; Paul of Samosata -> Paweł z Samosaty
 - subsistence (hypostasis) -> istnienie; Being with subsistence -> Byt posiadający własne istnienie; without affection -> bez doznań; passible -> podlegający cierpieniu
+
+## Dopisane w sesji 38 (Chryzostom, J 1)
+Unbegotten -> Nie-zrodzony (przeciwieństwo Jednorodzonego; Chryzostom J 1,3)
+Co-eternal / Co-eternity -> współwieczny / współwieczność
+Essence -> Istota; Nature (Boska) -> Natura; Substance -> Substancja
+article (gr. rodzajnik) -> rodzajnik
+Comforter -> Pocieszyciel
+Brightness (Hbr 1,3) -> Odblask
+Life Impersonate -> Życie Osobowe (dosłownie z ang.)
+Effulgence (Hbr 1,3) -> Odblask; express image of His Person -> odbicie Jego Osoby (powtarzalne w J 1)
+witness / bear witness -> świadectwo / dawać świadectwo (J 1,7-8)
+Only-Begotten -> Jednorodzony; really-Begotten Son -> prawdziwie Zrodzony Syn
+Sabellians / Marcellus' followers -> sabelianie / zwolennicy Marcelego
+Unbegotten / Begotten -> Niezrodzony / Zrodzony
+Greeks (pogańscy oponenci) -> Grecy
+tabernacle (J 1,14; Am 9,11) -> przybytek; Essence (Bóg) -> Istota; Dispensation -> Ekonomia; Union/Conjoining -> Zjednoczenie/Złączenie; Birth (mystical) -> Narodzenie misteryjne; sluggards -> leniuchy; herald -> heroldem
+Essence (of God) -> Istota (wielka litera, o Bogu; ousia)
+dispensations (types, new covenant) -> ekonomie (liczba mnoga; zgodnie z glosariuszem: ekonomia)
+the senseless -> nierozumni
+types / realities -> typy / rzeczywistości
+Baptist -> Chrzciciel (Jan Chrzciciel)
+chief priest -> arcykapłan
+officiousness -> nadgorliwość / dociekliwość (zależnie od kontekstu)
+perplexity -> bezradność (zgodnie z glosariuszem)
+Bethabara -> Betabara; Bethany -> Betania
+laver -> kąpiel (chrzest Jana)
+Comforter -> Pocieszyciel
+Esaias -> Izajasz; Elias -> Eliasz; Zacharias -> Zachariasz; Nathanael -> Natanael
+Paul of Samosata -> Paweł z Samosaty
+boldness and freedom of speech -> śmiałość i swoboda mowy
