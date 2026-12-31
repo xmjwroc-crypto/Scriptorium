@@ -10,7 +10,7 @@ export const CO_NOWEGO: Wydanie[] = [
       "Słowniki: gdy słowo nie ma numeru Stronga (zdarza się w tekście greckim), program szuka hasła po jego postaci słownikowej (lemacie). Dzięki temu słowniki działają także dla tych słów, a słowniki bez numerów Stronga, np. grecko-polski Popowskiego (paczka prywatna), pokazują się w analizie.",
       "W oknie „Słowniki i komentarze” strzałki ↑ ↓ zmieniają kolejność słowników; ta sama kolejność obowiązuje w „Analizie słowa”.",
       "Fiszki (grecki i hebrajski): czcionka sama dopasowuje się do rozmiaru karty, więc nawet długie tłumaczenia mieszczą się w całości.",
-      "Polskie tłumaczenie komentarzy Jana Chryzostoma do Ewangelii: dodane kolejne księgi i rozdziały.",
+      "Polskie tłumaczenie komentarzy Jana Chryzostoma do wszystkich czterech Ewangelii (Mateusza, Marka, Łukasza i Jana) jest już kompletne.",
     ],
   },
   {
