@@ -96,7 +96,7 @@ export async function zainstalujWbudowane(db: Database, onProgress: (msg: string
 // (cid = id komentarza angielskiego); oryginał w tabeli comments nie jest zmieniany.
 // Numer rewizji zestawu: zestawy rozbudowywane w kolejnych wydaniach (jednostki w toku) dostają wyższy numer,
 // wtedy program dopisuje brakujące komentarze. Zestawy bez wpisu mają rewizję 1.
-const REWIZJE_KOMENTARZY: Record<string, number> = { "john-chrysostom-ewangelie": 1 };
+const REWIZJE_KOMENTARZY: Record<string, number> = { "john-chrysostom-ewangelie": 2 };
 const KOMENTARZE_PL = ["chryzostom-rdz", "augustyn-rdz", "hieronim-rdz", "tomasz-rdz", "ambrozy-rdz", "orygenes-rdz", "chryzostom-wj-pwt", "augustyn-wj-pwt", "hieronim-wj-pwt", "tomasz-wj-pwt", "ambrozy-wj-pwt", "orygenes-wj-pwt", "john-chrysostom-ewangelie"].map((zestaw) => ({
   zestaw, rev: REWIZJE_KOMENTARZY[zestaw] ?? 1, url: `/pakiety/komentarze_${zestaw.replace(/-/g, "_")}.json`,
 }));
