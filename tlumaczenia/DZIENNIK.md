@@ -129,3 +129,6 @@ Tryb z podagentami (2 rundy po 6 paczek; add_repo niedostępne, repo już sklono
 
 ## 2026-12-31, sesja 36: Chryzostom, Ewangelie (john-chrysostom-ewangelie)
 Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 73 komentarze (Łk 11,41–16,25; ok. 179 tys. znaków, w tym 3 bardzo długie), razem 1446 z 2565. Usunięto z 82446 dopisek podagenta „[dosł. …]”. Błędy źródła w BLEDY_ZRODLA.md; glosariusz uzupełniony (do ujednolicenia: mamona niegodziwa/niesprawiedliwości).
+
+## 2026-12-31, sesja 37: Chryzostom, Ewangelie (john-chrysostom-ewangelie)
+Tryb z podagentami (1 runda, 6 paczek; add_repo niedostępne, repo już sklonowane). Dodano 112 komentarzy (Łk 16,25–J 1,1; ok. 160 tys. znaków), razem 1558 z 2565. Błędy źródła w BLEDY_ZRODLA.md; glosariusz uzupełniony.

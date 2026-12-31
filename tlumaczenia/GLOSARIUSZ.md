@@ -357,3 +357,26 @@ Vespasian and Titus -> Wespazjan i Tytus
 - Tempter: Kusiciel; the Enemy: Nieprzyjaciel; Providence: Opatrzność; tax-gatherers: celnicy; wise virgins: roztropne panny; strait gate: ciasna brama; fellow-servants: współsłudzy
 - fared sumptuously: wystawnie ucztował; guardian angels: aniołowie stróże; boldness before God: śmiałość wobec Boga
 - Do ujednolicenia: mamona niegodziwa / niesprawiedliwości
+- Conc. (Catena Aurea odsyłacz) -> Konf.
+- world below (Riches ... below) -> w świecie podziemnym
+- gulf/chasm (Łk 16,26) -> przepaść / otchłań (jak w tekście: „great chasm” -> wielka otchłań, cytat „gulf” -> przepaść)
+- conscience -> sumienie; self-condemnation -> samopotępienie; confession -> wyznanie; fellow-servant -> współsługa (zgodnie z glosariuszem); Physician -> Lekarz
+- tempter -> kusiciel; the ministers (of Satan) -> słudzy; Providence -> Opatrzność; recompense/retribution -> odpłata
+- Babylas -> Babylas; Hades -> Hades; Benjamin -> Beniamin; Joseph -> Józef
+- pound (Łk 19) -> mina; talent -> talent
+- unprofitable servants -> słudzy nieużyteczni (nieużyteczni)
+- mulberry tree -> morwa
+- Marcionists -> marcjonici; Manichæus -> Manicheusz
+- Laconian hangings -> lakońskie kotary
+- publican -> celnik (zgodnie z glosariuszem); robber/thief -> łotr
+- humility / humbleness of mind -> pokora / pokora umysłu; vain-glory -> próżna chwała
+- the Economy of God (dispensation) -> boska ekonomia
+- Chief Priests -> arcykapłani; captains -> dowódcy; pitcher -> dzban; scrip -> torba; purse -> sakiewka
+- dispensation -> ekonomia (zgodnie z glosariuszem); mystery -> misterium; Passion -> Męka
+- thief/robber (Łk 23) -> łotr / zbójca; Paradise -> raj
+- spectacles/pageant of Satan -> widowiska / pochód szatana (pompa diaboli)
+- sophist -> sofista; rhetorician -> retor; principalities and powers -> zwierzchności i władze; Comforter -> Pocieszyciel
+- lovingkindness -> miłość do ludzi (zgodnie z glosariuszem); mysteries -> misteria
+- Dispensation (Chryzostom, J) -> Ekonomia (zbawcza); Divinity -> Boskość; Godhead -> Bóstwo; Incarnation -> Wcielenie; son of thunder -> syn gromu
+- Elkanah -> Elkana; Ramathaim Zophim -> Ramataim-Sofim; Paul of Samosata -> Paweł z Samosaty
+- subsistence (hypostasis) -> istnienie; Being with subsistence -> Byt posiadający własne istnienie; without affection -> bez doznań; passible -> podlegający cierpieniu

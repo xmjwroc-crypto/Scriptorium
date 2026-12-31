@@ -982,3 +982,22 @@ Format: `id | ref | rodzaj | opis`.
 - 82496 | Łk 16,24 | urwane zdanie | „His tongue too had spoken…” bez antecedensu
 - 82497 | Łk 16,24 | niejasne | „which from pride he did not do”
 - 82498 | Łk 16,25 | zły werset | „Matt. vii. 4” (Mt 7,14); „John xvii. 33” (J 16,33); OCR: „cars” (ears), „philosphers”, „wordly”, „Prom”; niezamknięte cudzysłowy; osierocone znaczniki przypisów
+- 82499, Łk 16,25: inny (niejasne zdanie źródła) - „Riches can not be true both on earth and below” (przetłumaczone dosłownie)
+- 82505, Łk 16,27 (Chryzostom, Cztery rozmowy o bogaczu i Łazarzu, 4): artefakty OCR: „talcing up” (= taking), „hear,them” (brak spacji), „puff- up”, „having: risen”, „beeause”, „adulturer”, „stretched forth. His hand” (błędna kropka; sens: „stretched forth His hand”).
+- 82505: znaczniki stron wklejone w tekst: „|92”, „|94”, „|95”, „|96”, „|103”, „|106” (jeden w środku zdania: „depart |92 this life”); w tłumaczeniu zachowane. Przypis „Babylas,1” — znak przypisu „1” sklejony z tekstem (zachowany).
+- 82532, Łk 19,1: artefakt OCR / sklejone słowa: „isa sinner", „Ithe constant guest" (am Ithe), „afornicator"; „defilement of blood. kind so it happened" (urwany/wtrącony fragment „kind"); komentarz łączy dwa fragmenty bez oznaczenia (od „Why do you accuse me" osobny akapit oddzielony pojedynczym znakiem nowej linii).
+- 82507, Łk 16,28-31: inny / niejasny sens: „Those brethren have sent thee into these torments, they cannot be saved unless they die" oraz „those brethren have risen again" (alegoryczny, prawdopodobnie zniekształcony tekst kateny).
+- 82509, Łk 16,31: niejasne zdanie: „or contriving, that is, setting up some to pretend death" (dublet tłumaczeniowy).
+- 82526, Łk 18,22: literówka: „ye are my, disciples".
+- 82592, Łk 21,3-4: literówka: „emptying, herself of her whole substance".
+- 82588, Łk 21,24: literówka: „crucified him. so how am I" (brak wielkiej litery).
+- 82514, Łk 17,10: możliwy zły werset/dzieło: źródło podaje „HOMILY ON GENESIS 31.4" dla komentarza do Łk 17,10.
+- 82594, Łk 22,1-2: inny — brak otwierającego nawiasu w „Chrys. Hom. 79. in Matt.)”; pierwszy akapit urywa się średnikiem („...by the Son of God;”), brak przypisania autorstwa.
+- 82596, Łk 22,15: inny — tekst nie jest z Kateny (cytat z homilii, brak oznaczenia źródła); „this Pasch” / „Passion” w różnych formach.
+- 82632, Łk 23,43: sklejone zdania — pierwszy akapit i dalsze fragmenty to prawdopodobnie różne cytaty; „Lord... Wickedness” itp. bez oznaczenia zmiany źródła.
+- 82630, Łk 23,42: inny — „saying, But I discover thy hidden kingdom” (mowa łotra wplątana bez cudzysłowu; zdanie niejasne).
+- 81801, J 1,1: artefakt/urwane zdanie: „For from the time that he (was) and the other fishermen, since then...” (brak orzeczenia po „he (was)”).
+- 81801, J 1,1: sklejone/uszkodzone zdanie: „those who have been among them in greater esteem than the rest ... are so more than the others” (niejasna składnia).
+- 81801, J 1,1: inny: nawias kwadratowy „[as though just arrived from the very heavens; ... as I said before.]” w środku zdania, możliwa wstawka wydawcy.
+- 81803, J 1,1: inny: niespójna pisownia w źródle, „Ramathaim Zophim" (1 Sm 1,1) i dalej „Armathaim Zophim"; tłumaczone dosłownie (Ramataim-Sofim / Armataim-Sofim).
+- 81804, J 1,1: inny (zepsuty szyk zdania): „Neither had it been so would the Only-Begotten Himself have let it pass unmentioned" (zamiast „Neither, had it been so, would...").
