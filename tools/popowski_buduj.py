@@ -41,6 +41,7 @@ def main():
     db = sqlite3.connect(a.db)
     ex, st = collections.defaultdict(set), collections.defaultdict(set)
     src = list(db.execute("SELECT lemma, strong FROM tokens WHERE translation_id=4 AND strong LIKE 'G%' GROUP BY lemma, strong"))
+    src += list(db.execute("SELECT lemma, strong FROM tokens WHERE translation_id=18 AND strong LIKE 'G%' GROUP BY lemma, strong"))
     src += list(db.execute("SELECT lemma, strong FROM lexicon WHERE strong LIKE 'G%' AND lemma IS NOT NULL"))
     for lem, s in src:
         ex[norm(lem)].add(s)
@@ -54,7 +55,12 @@ def main():
         n_ok += 1
         for k in keys:
             groups[k].append(e)
+    lem = collections.defaultdict(list)          # zapasowe klucze po lemacie (bez akcentów), jak lemmaKey() w programie
+    for e in d["hasla"]:
+        lem["L:" + norm(e["haslo"], True)].append(e)
     entries = []
+    for k in sorted(lem):
+        entries.append([k, "<hr>".join(body(e) for e in lem[k])])
     for k in sorted(groups, key=lambda x: int(re.sub(r"\D", "", x))):
         entries.append([k, "<hr>".join(body(e) for e in groups[k])])
     legend = "Skróty: " + "; ".join(f"{x[0]} = {', '.join(x[1:])}" for x in d["skroty"])
@@ -67,7 +73,7 @@ def main():
         f.write(json.dumps({"format": 1, "dict": meta, "entries": entries}, ensure_ascii=False).encode("utf-8"))
     with open(os.path.join(a.out, "popowski_niedopasowane.txt"), "w", encoding="utf-8") as f:
         f.write("\n".join(f'{e["numer"]}\t{e["haslo"]}' for e in miss))
-    print(f"{path}: {os.path.getsize(path)/1e6:.1f} MB, {len(entries)} wpisów Stronga; haseł dopasowanych {n_ok}/{len(d['hasla'])}, niedopasowanych {len(miss)}")
+    print(f"{path}: {os.path.getsize(path)/1e6:.1f} MB, {len(entries)} wpisów (Strong + lemat); haseł dopasowanych {n_ok}/{len(d['hasla'])}, niedopasowanych {len(miss)}")
 
 
 if __name__ == "__main__":

@@ -205,7 +205,14 @@ function lexKeys(tr: Translation, t: Token): string[] {
     if (!last) return [];
     return last[2] ? [`H${last[1]}${last[2]}`, `H${last[1]}`] : [`H${last[1]}`];
   }
-  return t.strong ? [t.strong] : [];
+  const keys = t.strong ? [t.strong] : [];
+  // zapasowy klucz po lemacie (bez akcentów): dla słów bez numeru Stronga i dla słowników bez numerów (np. Popowski)
+  if (t.lemma) keys.push(lemmaKey(t.lemma));
+  return keys;
+}
+
+export function lemmaKey(lemma: string): string {
+  return "L:" + lemma.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ς/g, "σ").toLowerCase().normalize("NFC");
 }
 
 const tokId = (t: Token) => `${t.translation_id}:${t.chapter}:${t.verse}:${t.pos}`;
@@ -327,6 +334,7 @@ function AppInner() {
   // Słowniki (wbudowane w bazę) i komentarze
   const [dicts, setDicts] = useState<DictInfo[]>([]);
   const [commSets, setCommSets] = useState<CommSet[]>([]);
+  const [dictOrder, setDictOrder] = useState<string[]>(() => loadList("biblia.dictOrder") ?? []);
   const [dictOn, setDictOn] = useState<string[]>(() => loadList(DICT_KEY) ?? ["strong", "strong_pl", "dodson", "abbott", "thayer"]);
   // Thayer (3.6.2): u dotychczasowych użytkowników włączamy go raz; potem wybór należy do użytkownika
   useEffect(() => {
@@ -857,7 +865,7 @@ function AppInner() {
       setDictEntries({});
       return;
     }
-    const keys = lexKeys(sel.tr, sel.tok).filter((k) => /^[HG]\d+[a-z]?$/.test(k));
+    const keys = lexKeys(sel.tr, sel.tok).filter((k) => /^[HG]\d+[a-z]?$/.test(k) || (k.startsWith("L:") && !k.includes("'")));
     const on = dicts.filter((d) => dictOn.includes(d.code)).map((d) => d.code);
     if (keys.length === 0 || on.length === 0) {
       setDictEntries({});
@@ -1257,6 +1265,20 @@ function AppInner() {
       setDictBusy(false);
     }
   }
+  // słowniki w kolejności wybranej przez użytkownika (nowe, bez zapisanej pozycji, na końcu)
+  const dictsOrdered = [...dicts].sort((a, b) => {
+    const ia = dictOrder.indexOf(a.code), ib = dictOrder.indexOf(b.code);
+    return (ia < 0 ? 1e6 : ia) - (ib < 0 ? 1e6 : ib);
+  });
+  function moveDict(code: string, dir: -1 | 1) {
+    const codes = dictsOrdered.map((d) => d.code);
+    const i = codes.indexOf(code), j = i + dir;
+    if (i < 0 || j < 0 || j >= codes.length) return;
+    [codes[i], codes[j]] = [codes[j], codes[i]];
+    setDictOrder(codes);
+    saveList("biblia.dictOrder", codes);
+  }
+
   function toggleDict(code: string) {
     setDictOn((cur) => {
       const nx = cur.includes(code) ? cur.filter((c) => c !== code) : [...cur, code];
@@ -2096,12 +2118,16 @@ function AppInner() {
                 <p className="muted small">Brak słowników w bazie. Uruchom tools\build_dicts.py (instrukcja w opisie wersji).</p>
               )}
               <div className="dictlist">
-                {dicts.map((d) => (
+                {dictsOrdered.map((d, di) => (
                   <label key={d.code} className="dictopt" title={`${d.license}${d.note ? "\n" + d.note : ""}`}>
                     <input type="checkbox" checked={dictOn.includes(d.code)} onChange={() => toggleDict(d.code)} />
                     <span>{d.name}</span>
                     <span className="dscope">{d.scope === "G" ? "grecki" : d.scope === "H" ? "hebrajski" : "grecki + hebrajski"}</span>
                     {d.restricted ? <span className="dwarn" title={d.note ?? ""}>⚠ użytek prywatny</span> : null}
+                    <span className="dmove" onClick={(e) => e.preventDefault()}>
+                      <button type="button" className="iconbtn" disabled={di === 0} onClick={() => moveDict(d.code, -1)} aria-label="Przesuń w górę" title="W górę (wyżej w Analizie słowa)">↑</button>
+                      <button type="button" className="iconbtn" disabled={di === dictsOrdered.length - 1} onClick={() => moveDict(d.code, 1)} aria-label="Przesuń w dół" title="W dół">↓</button>
+                    </span>
                   </label>
                 ))}
               </div>
@@ -2717,7 +2743,7 @@ function AppInner() {
                       <tr><th>Kod</th><td className="code">{sel.tok.morph}</td></tr>
                     </tbody>
                   </table>
-                  {dicts
+                  {dictsOrdered
                     .filter((d) => dictOn.includes(d.code) && d.scope.includes(selScript))
                     .map((d) => (
                       <section key={d.code} className="lexfull dictsec">
