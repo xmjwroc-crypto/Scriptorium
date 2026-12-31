@@ -874,3 +874,61 @@ Format: `id | ref | rodzaj | opis`.
 83451 | Mt 25,12 | inny | wtrącone „(Matt. xxv. 12.)”
 83447/83453/83452/83454 | Mt 25,14-30 | duplikat | komentarze sklejone/nakładające się; 83453-83454 „from one pound one brought five” miesza Łk 19 z Mt 25
 83458-83463 | Mt 25,24-30 | zły werset | kazania o statuach, przeciw Żydom, o mocy demonów — luźno związane z wersetem
+## sesja 35, paczka 1 (jednostka john-chrysostom-ewangelie)
+- 83478, Mt 25,40: inny / zły werset. Źródło cytuje „inasmuch as ye have done it unto one of the least of these” z odnośnikiem „(Matt. xxv. 45.)”, a słowa te są z Mt 25,40 (ref komentarza: 25,40). Przetłumaczono dosłownie, z „25,45”.
+- 83470, Mt 25,34-40: niejasne zdanie. „And here, however, it is of an equal; for he compares rich with rich” — brak rzeczownika po „of an equal”. Przetłumaczono dosłownie („chodzi o równego”).
+- 83466, Mt 25,31-46: ostatnie zdanie akapitu 1 urwane/niejasne składniowo: „All things were alike to those and to these.” oraz „Both these and those were alike men” (powtórzenie, możliwe sklejone zdania). Przetłumaczono dosłownie.
+## sesja 35, paczka 2 (jednostka john-chrysostom-ewangelie)
+
+- 83498, Mt 26,14, artefakt OCR: znacznik przypisu „merit1” (cyfra 1 doklejona do słowa na końcu); w tłumaczeniu zachowano „zasług1”.
+- 83498, Mt 26,14, inny (duplikat): tekst Catena Aurea jest skrótem początku 83497 („Then, when, that is, he heard that this Gospel should be preached…”, „One of the twelve…”).
+- 83517, Mt 26,33, inny (duplikat): tekst Catena Aurea jest skrótem fragmentów 83516 („What sayest thou, Peter? The Prophet says, The sheep shall be scattered abroad…”).
+- 83505, Mt 26,22, inny: w tekście wstawiony nawias z odsyłaczem „(Matt. xxvi. 22)”, pochodzący od wydawcy; poza tym komentarz powtarza materiał z 83504 (ten sam werset) i zawiera dwa nakładające się fragmenty homilii.
+- 83499, Mt 26,15, zły werset / sklejone: tekst zaczyna się od „For what would the madman do like this?” (rozważania o szaleństwie Judasza, ciąg dalszy rozważań poprzedzających); brak kontekstu początku zdania.
+- 83516, Mt 26,33-35, sklejone zdania: kilka akapitów to fragmenty z różnych miejsc homilii, np. „Is not what passed before enough, when Thou saidst, 'Far be it from Thee,'” (zwrot do Piotra z „Thou” z wielką literą, jak do Chrystusa), „And He said sharply reproving him” (brak podmiotu).
+- 83516, Mt 26,33-35, inny: „Matt. 26,33” brak odniesień; „for the cause which I mentioned” oraz dalsze „Wherefore I entreat you” dotyczą Mt 26,33 i są ciągłym tekstem; w akapicie „For indeed fear had driven out all else, for it was beyond measure…” zdanie mało spójne (możliwy uszkodzony przekład).
+- 83510, Mt 26,28, urwane/niejasne zdanie: początek „Wherefore that He establishes no more, for they had heard it sufficiently” (niejasna składnia); także „that of the undertaking, the promise, the new law” (niejasne, prawdopodobnie błąd przekładu).
+- 83500, Mt 26,17, inny: „And this one calls the day before the feast of unleavened bread… and another saith on this wise” oraz „the fifth day of the week” (czwartek) — treść niejasna, tłumaczono dosłownie.
+## sesja 35, paczka 3 (jednostka john-chrysostom-ewangelie)
+
+- 83520, Mt 26,37-38, zły werset / duplikat: cały komentarz („But these proofs alone did not suffice, but even when He had come…”) jest identyczny z drugim akapitem komentarza 83526 (Mt 26,39, Against Marcionists, Sections 3-4) i nie dotyczy Mt 26,37-38.
+- 83523, Mt 26,39, niezamknięty cudzysłów: „Esaias… and as a lamb before his shearer is dumb, so openeth he not his mouth." In his humiliation…" oraz „…for the transgressions of my people is He brought to death," and because all have strayed… therefore is he sacrificed."" – brak otwierającego cudzysłowu (cytat z Iz 53 rozbity).
+- 83525, Mt 26,39, niezamknięty cudzysłów: „For having said "Let this cup pass from me He added…" – brak zamknięcia po „me”.
+- 83522, Mt 26,39-41, niezamknięty cudzysłów: „saying "Father if it be possible, let this cup pass away from me, thus teaching…" – brak zamknięcia po „me”.
+- 83526, Mt 26,39, drobny: „unto us a child is born, unto us a son is given?"” – zbędny znak zapytania wewnątrz cudzysłowu (Iz 9,6).
+- 83525, Mt 26,39, urwany początek/skok: komentarz zaczyna się od „And the sentence which follows this is yet more perplexing” bez wyraźnego łącznika z poprzednimi (fragmenty tej samej mowy poszatkowane między różne komentarze; kolejność 83523-83526 przeplata się z 83521/83522).
+## sesja 35, paczka 4 (jednostka john-chrysostom-ewangelie)
+
+- 83540, Mt 26,53, duplikat: dwa ostatnie akapity („And wherefore did He not say, Think ye that I cannot destroy them all?...”) są identyczne z ostatnimi dwoma akapitami komentarza 83538.
+- 83553, Mt 26,64, duplikat: cały tekst („But He said, Thou hast said... ”) powtarza dwa ostatnie akapity 83552.
+- 83543, Mt 26,54, artefakt OCR: „shall the Scriptures he fulfilled” (he zamiast be).
+- 83530, Mt 26,42-44, zły werset: komentarz dotyczy powtórzenia modlitwy, cytat Rdz 41,32; sam werset zasadniczo pasuje, bez uszkodzenia (uwaga drobna: cytat Rdz bez cudzysłowu).
+- 83556, Mt 26,69-75, urwane/sklejone zdanie: „and not so much as before judges, for it was without for „when he had gone out into the porch”” (niejasna składnia); także „Christ looked on him showing that...” bez przecinka.
+- 83574, Mt 27,3-5, sklejone zdania: „that is surely shameless” oraz „having taking counsel” (83599) – błędy składniowe źródła; w 83574 „having got a bad character even with those very men, so hanged himself”.
+- 83599, Mt 27,6-10, błąd gramatyczny: „These almsgiving are Judaical” (zapewne „These almsgivings”).
+- 83558, Mt 27,1-2, inny: na początku zbędny odsyłacz „(Hom. lxxxiv.)” w tekście Catena Aurea.
+- 83575/83574: kolejność id niezgodna z kolejnością wersetów (83575 przed 83574) – tylko uwaga porządkowa.
+## sesja 35, paczka 5 (jednostka john-chrysostom-ewangelie)
+
+- 83571, Mt 27,26: sklejone zdania / urwane zdanie: „the great patience thirdly, he persuaded him to slay and to deny his murder; and did not leave him...” (po „patience” przeskok do innego tekstu, o diable i Judaszu; brak środkowego fragmentu). Przetłumaczone dosłownie.
+- 83561, Mt 27,12-14: niezamknięte cudzysłowy: „...he was silent... In his humiliation his legal trial was taken away.” oraz „Do you hear what witness... against you?”; sklejone cytaty (Izajasz/Mateusz). Dosłownie.
+- 83568, Mt 27,22: niezamknięty cudzysłów w „Crucify Him. But he said, why, what evil hath He done?... I am innocent.”; cytat z Mt zmieszany z komentarzem. Dosłownie.
+- 83569, Mt 27,25 (ref homilii 87) i 83573, Mt 27,27-30: duplikat. Trzeci akapit 83573 („For as though they were afraid lest they should seem to fall short...”) jest identyczny z całym komentarzem 83569; ponadto w 83573 artefakt „nail Him to the cross. and revile Him” (kropka zamiast przecinka).
+- 83584, Mt 27,42-43 i 83585, Mt 27,43: duplikat. Cały 83585 („O execrable; most execrable!...”) powtarza akapit 2 z 83584.
+- 83584, Mt 27,42-43 i 83587, Mt 27,44: duplikat. Akapit 3 z 83584 („Yet nevertheless, even when these things were said...”) = cały 83587; ponadto zły werset (rozbójnik jest w Mt 27,44, nie 42-43).
+- 83592, Mt 27,51: urwane zdanie / niezamknięty nawias: „(for how should He, who saith, "Make not my Father's house a house of merchandise,” nawias się nie zamyka; brak orzeczenia („nie jako znieważając świątynię...”).
+- 83576 (Mt 27,33) i 83580 (Mt 27,35): ten sam cytat Hom. de Cruc. et Lat. ii, a w 83580 kolejność id (83580 przed 83578-79) odbiega od kolejności werset­ów; 83572/83576/83580: skróty „Hom. iii. in Cæna Dom.”, „Hom. de Cruc. et Lat(r).” zostawione bez zmian.
+- 83560, Mt 27,11-12: fragment „Wherefore then did he not bring forward these things... when accused of usurpation?” (Mt 27,14, o milczeniu) i zdanie „why were they not pricked with remorse.” zakończone kropką zamiast znaku zapytania (artefakt interpunkcji).
+- 83588, Mt 27,45: drobne: „and it was over all the world, which had never before happened, but in Egypt only” (dosłownie); brak błędu merytorycznego.
+- 83590, Mt 27,48: zły werset: przebicie boku włócznią to J 19,34 (nie Mt 27,48), a w tekście mieszanie z Mt 27,47-48. Dosłownie.
+## sesja 35, paczka 6 (jednostka john-chrysostom-ewangelie)
+- 83605, Mt 28,13: duplikat (zły zakres) – tekst „How did they steal Him? O most foolish of all men!…” do „…incontrovertible” jest identyczny z akapitami 2–6 komentarza 83603.
+- 83606, Mt 28,14: duplikat – akapit „Nevertheless, these shameless and audacious men…” jest identyczny z przedostatnim akapitem 83603.
+- 83608, Mt 28,15: duplikat – akapit „And this saying is commonly reported…” jest identyczny z ostatnim akapitem 83603.
+- 83603, Mt 28,11-13: ref obejmuje całą homilię 90 (też wersety 14–15), a część początkowa pokrywa się z 83604 (Catena aurea, Hom. xc: „Of the signs which were shown…”) – nakładanie się treści.
+- 83614, Mt 28,20 (Hom. 50): zły werset/homilia – tekst o upomnieniu uczniów i wierze kobiety („the rebuke of the disciples might not wither the faith of the woman”) pochodzi z homilii o Mt 15 (Chananejka), ucięty fragment z wtrąconym „Lo, I am with you alway”.
+- 83620, Mt 28,9-10: sklejone/zepsute zdanie – „Therefore after then they had departed with fear and joy”.
+- 83607, Mt 28,15 (Catena): literówka OCR – „And they look the money” (zamiast „took”).
+- 83610, Mt 28,18-19 (Hom. in Jo. 80): ref Mt 28,18-19, lecz tekst to homilia o Ewangelii Jana, z odsyłaczami do Rdz/J wewnątrz tekstu; początek urwany bez kontekstu („I will ask the heretics…”).
+- 83613, Mt 28,2: ref wskazuje tylko 28,2, a cytat obejmuje Mt 28,1-3.
+- 83618, Mt 28,7: „And He said well „in Galilee”” – podmiot zmieniony na „Him” (anioł mówi), niespójność zaimków.

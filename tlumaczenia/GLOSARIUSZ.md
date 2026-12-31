@@ -253,3 +253,57 @@ Vespasian and Titus -> Wespazjan i Tytus
 - false Christs -> fałszywi Chrystusowie; abomination of desolation -> obrzydliwość spustoszenia; Maccabees -> Machabeusze; Antiochus Epiphanes -> Antioch Epifanes; Marcionites -> marcjonici; carcase -> padlina
 - virgins (Mt 25) -> panny / dziewice (do ujednolicenia; przeważa „panny”); bridechamber -> izba weselna (do ujednolicenia z „sala weselna”); talent -> talent; unprofitable servant -> sługa nieużyteczny; outer darkness -> ciemność zewnętrzna
 - Godhead -> Bóstwo; lawyer (Mt 22,35) -> uczony w Prawie; tribute money -> moneta podatku; mammon -> mamona; self restraint -> samoopanowanie
+
+## Dopisane w sesji 35 (Chryzostom, Ewangelie, Mt 25,31–28,20)
+- the Bridegroom -> Oblubieniec
+- bridechamber -> izba weselna
+- Gehenna -> Gehenna
+- kids (Mt 25,32) -> koziołki
+- fellow-servants -> współsłużący (w 83466/83470; glosariusz: współsługa)
+- alms-doing -> jałmużna
+- ointment/oil (Mt 26,7) -> olejek
+- whole burnt offerings -> całopalenia
+- manslaughter (involuntary) -> zabójstwo (mimowolne)
+- furlongs -> stadia
+- issue of blood -> krwotok (kobieta, która miała krwotok)
+- Canaanite (woman) -> Chananejka; Samaritan (woman) -> Samarytanka; Bethany -> Betania; Abia -> Abiasz
+- pence (Mt 26,9) -> denary
+- mysteries -> misteria (zgodnie z glosariuszem); sacrament -> sakramentalne misterium (tam gdzie źródło ma sacrament)
+- passover -> Pascha; feast of unleavened bread -> święto Przaśników
+- Marcionists -> marcjoniści; Valentinians -> walentynianie; Manichaeans -> manichejczycy; Marcion -> Marcjon
+- dispensation -> ekonomia
+- Godhead -> Bóstwo; the traitor -> zdrajca
+- bottle (1 Sm 10,3) -> bukłak; pitcher -> dzban; ass -> oślica
+- Rabbi -> Rabbi; chief apostle -> pierwszy z apostołów
+- self-will -> uporczywe trwanie przy swojej woli; supine -> leniwy
+- Manichaeus of Persia -> Mani z Persji
+- Valentinus -> Walentyn; Marcion of Pontus -> Marcjon z Pontu
+- the Incarnation -> Wcielenie (wielką literą w odniesieniu do nauki); incarnation -> wcielenie
+- lovingkindness -> miłość do ludzi; condescension -> łaskawa względność (zgodnie z glosariuszem)
+- Passover -> Pascha; Esaias -> Izajasz; Jonas -> Jonasz; Jesse -> Jesse; Pilate -> Piłat; Amalek -> Amalek
+- self-command -> samoopanowanie; vainglory -> próżna chwała; Godhead -> Bóstwo; Demons -> demony
+- lowly-minded / lowliness of mind -> pokorny / pokora (umysłu)
+- chief priests -> arcykapłani; high priest -> arcykapłan
+- judgment hall (J 18,28) -> pretorium
+- conventicle of ruffians -> zebranie opryszków
+- Hom. lxxxiv. -> Hom. lxxxiv. (odsyłacz zostawiony)
+- Joseph's repeated dream (Rdz 41,32) -> „dwa razy / po raz drugi i trzeci”
+- self command -> samoopanowanie (zgodnie z glosariuszem)
+- the field of blood -> Pole Krwi; potter's field -> pole garncarza
+- self-condemned -> potępiony przez własne sumienie / sam dla siebie potępieniem
+- dispensation -> ekonomia (zgodnie z glosariuszem); condescension -> łaskawa względność (83542), względność (83541)
+- Sabbaths -> szabaty; Stephen -> Szczepan; Jeremy -> Jeremiasz; Caiaphas -> Kajfasz; Pilate -> Piłat
+- the lover of man -> Miłujący ludzi (filanthropia; zgodnie z glosariuszem)
+- usurpation -> uzurpacja
+- tribunal -> trybunał
+- governor -> namiestnik
+- dispensation / mysterious dispensations -> plany zbawienia (ekonomia)
+- Holy of Holies (true) -> Miejsce Najświętsze (zgodnie z glosariuszem)
+- Passover -> Pascha
+- ruler (Pilate) -> władca / sędzia
+- impostor/deceiver -> oszust / zwodziciel
+- Hom. de Cruc. et Lat. -> bez zmian
+- centurion -> setnik; watch (straż) -> straż; napkins -> płótna; sepulchre -> grób
+- opprobrious language -> słowa obelżywe; deceiver -> zwodziciel
+- mysteries -> misteria; condescension -> łaskawa względność; Chief Priests -> arcykapłani
+- Holy Ghost -> Duch Święty; Sabbath -> szabat
