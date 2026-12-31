@@ -410,3 +410,34 @@ Comforter -> Pocieszyciel
 Esaias -> Izajasz; Elias -> Eliasz; Zacharias -> Zachariasz; Nathanael -> Natanael
 Paul of Samosata -> Paweł z Samosaty
 boldness and freedom of speech -> śmiałość i swoboda mowy
+
+## Dopisane w sesji 39 (Chryzostom, J)
+- Messias -> Mesjasz, Chrystus; the article (the Messias, the Lamb) -> rodzajnik (jak w J 1)
+- Samaritan woman -> Samarytanka; Nathaniel/Nathanael -> Natanael; Cephas -> Kefas; sons of thunder -> synowie gromu
+- Catechumens -> katechumeni; the Gift -> Dar (wielką literą, o odpuszczeniu grzechów)
+- "c. iii. 29" (odsyłacz do rozdziału J) -> „r. iii, 29”
+- governor/ruler of the feast -> przełożony uczty (J 2,8-10; architriklinos)
+- waterpots -> stągwie; firkins -> miary
+- Canaanitish woman -> kobieta kananejska
+- Evangelist -> Ewangelista; the Dispensation -> Ekonomia (zgodnie z glosariuszem); wise dispensation -> mądra ekonomia
+- Maker/Creator of seasons -> Twórca czasów / Stwórca pór i wieków
+- Very Son of God -> prawdziwy Syn Boży (Chryzostom, J 2–3)
+- Regeneration (Tt 3,5) -> Odrodzenie
+- Dignity (Chrystusa) -> Godność; Equality (z Ojcem) -> Równość
+- ruler of the feast -> przełożony uczty
+- the natural man (1 Kor 2,14) -> człowiek zwierzęcy (cytat autora)
+- unilluminated / watchword (of the royal token) -> nieoświeceni / hasło (królewskie)
+- creeping thing that hath life (Rdz 1,20 LXX) -> płaz, istota żywa
+- subject material -> materia podległa
+- Regeneration (washing of) -> Odrodzenie (obmycie Odrodzenia), wielką literą jak w źródle; Righteousness and Sanctification -> Sprawiedliwość i Uświęcenie
+- Initiation -> Wtajemniczenie; conversation (= conduct, sound conversation) -> postępowanie
+- Advent (of Christ) -> przyjście
+- busybody / over-curious -> wścibski / nadmiernie ciekawski
+- Baptist (John) -> Chrzciciel; brazen serpent -> spiżowy wąż
+- Dispensation (J 3, rozmowa z Nikodemem) -> Ekonomia (zgodnie z glosariuszem)
+- Dispensation of the Flesh -> Ekonomia Ciała (Ekonomia zbawcza, zgodnie z glosariuszem)
+- Ineffable Generation -> Niewypowiedziane Zrodzenie
+- vainglory/love of glory -> próżna chwała / żądza chwały
+- friend of the Bridegroom -> przyjaciel Oblubieńca
+- Tiglath-Pileser / Shalmaneser / Pekah / Elah / Hoshea -> Tiglat-Pileser / Salmanasar / Pekach / Ela / Ozeasz
+- Theudas -> Teudas; Gamaliel -> Gamaliel

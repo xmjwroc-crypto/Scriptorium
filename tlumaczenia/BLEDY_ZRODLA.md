@@ -1025,3 +1025,23 @@ Format: `id | ref | rodzaj | opis`.
 81831 | J 1,29 | zły werset | „(Matt. xiv. 13)” przy „Jesus having heard that John was betrayed” (powinno być Mt 4,12); także „Jesus coming to him” z J 1,29 (tłumaczone dosłownie)
 81831 | J 1,29 | urwane zdanie/brak cudzysłowu | „And wherefore, says one, does Jesus now come to him?” – brak otwarcia cytatu, pytanie wtrącone bez zaznaczenia (tłumaczone dosłownie)
 81827/81828 | J 1,26-27 | kolejność | id 81828 (J 1,26) stoi przed 81827 (J 1,26-27) w wejściu; cytaty „burning light” i „He that seeketh not his own glory” bez odsyłaczy (J 5,35; 7,18)
+
+## Sesja 39 (john-chrysostom-ewangelie)
+81841, J 1,35-37: urwane zdanie / zniekształcenie: „It was His friend, John, who put into His the bride's right hand” (brak rzeczownika po „into His”, prawdopodobnie „into His hand the bride's right hand”); przetłumaczono dosłownie jako „włożył w Jego prawą rękę oblubienicę”
+81941, J 2,3: zły werset: odnośnik „(c. xvii. 4)” przy „Show thyself to the world” (powinno być J vii. 4); przetłumaczono dosłownie
+81924, J 2,1-2: zły werset: „(Matt. ix. 13)” przy „with publicans and sinners” (wg Mt ix. 10–11); przetłumaczono dosłownie
+81926, J 2,11: urwany odnośnik: „(c. 1)” po „therefore have I come baptizing” (brak numeru wersetu); przetłumaczono dosłownie
+81933, J 2,17-18: inny błąd: cytat „(Ps. lxix. 9)” stoi po „What sign showest Thou unto us?” zamiast po „The zeal of thine house hath eaten me up”.
+81975, J 3,3: niejasne zdanie: „Had He not spoken from a desire to establish this, His answer would have been suitable to what had been said.” (prawdopodobnie sens odwrócony/uszkodzony).
+81931, J 2,16: urwany początek: komentarz zaczyna się od „This cry rent the veil...” bez antecedensu.
+81955, J 3,14-15: zły werset: odsyłacz „(Acts xxviii. 4)” po „must be lifted up” (Dz 28,4 nie ma związku; przetłumaczono dosłownie)
+81955, J 3,14-15: zły werset: „(Col. ii. 16.)” przy „having spoiled principalities and powers” (właściwie Kol 2,15; przetłumaczono dosłownie jako Kol ii, 16)
+81958, J 3,16: brak zamknięcia cudzysłowu: „John put it like this: "God so loved the world. Tell me, how did God love the world?” (cudzysłów otwarty, niezamknięty; zachowano)
+81958, J 3,16: tekst obcy do tego wersetu: fragment o poście i Paschy to cytat z innej homilii, nie z komentarza do J 3,16 (możliwy błąd przypisania; tłumaczono dosłownie)
+81959, J 3,17: zły werset/odsyłacz: „(Matt. xxv. 31 and 46.)” przy cytacie, który zlewa Mt 25,31 z 25,33 („set the sheep on His right hand...”; zachowano)
+81968, J 3,24-25: sklejone zdania: „...inferior to that of John's; And there arose a question from some of John's disciples...” (wielka litera po średniku, cytat J 3,25 wtopiony w zdanie)
+81969, J 3,25: niejasne: „a question (between some) of John's disciples” (nawias w cytacie; zachowano)
+81962, J 3,19-20: niegramatyczne/niejasne: „(yet) be temperate” oraz „does not say 'He that hath done evil cometh not to the light,' but 'he that doeth it always'” (nawiasy źródła zachowano)
+81966, J 3,22: niejasna składnia: „guards... those who fly to her by her own exceeding might, who avoids secret lurking places” (zaimek względny odnosi się do prawdy; przetłumaczono dosłownie)
+82001, J 4,2: inny: pozostałość aparatu katen w tekście: "(non occ.)" po zdaniu o chrzcie; przetłumaczone dosłownie bez zmian
+82033, J 4,5-6: zły werset: odsyłacz "(1 Kings xvi. 24)" przy "Somor"; przetłumaczone dosłownie jako 1 Krl 16,24
