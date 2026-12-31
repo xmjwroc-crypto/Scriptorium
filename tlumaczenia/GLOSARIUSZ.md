@@ -466,3 +466,23 @@ boldness and freedom of speech -> śmiałość i swoboda mowy
 - Lawgiver -> Prawodawca (Mojżesz, J 5,45), zgodnie z glosariuszem
 - nobleman -> dworzanin; pennyworth -> denar (J 6,7: „dwieście denarów”)
 - baskets (J 6) -> kosze; fragments -> ułamki
+
+## Dopisane w sesji 41 (Chryzostom, J)
+- Transfiguration -> Przemienienie (Hom. J 43)
+- tentmakers -> wytwórcy namiotów (zgodnie z glosariuszem; Dz 18,3)
+- Master (Nauczyciel, uczniowie/tłum, J 6,25) -> Nauczycielu / Mistrz (uczniowie)
+- "c." / "Ver." (odsyłacz) -> „r.” / „w.” (jak w glosariuszu)
+- Mysteries (Eucharystia, Hom. J 46-47) -> Misteria (wielka litera, zgodnie z glosariuszem „mysteries”)
+- initiated / uninitiated -> wtajemniczeni / niewtajemniczeni
+- Only-begotten (Hom. J) -> Jednorodzony
+- Table / Altar (Eucharystii) -> stół / Ołtarz
+- Passover/Pasch -> Pascha (J 6–7); Feast of Tabernacles -> Święto Namiotów; Jewry -> Judea; Dispensation -> Ekonomia (zbawcza); Evangelist -> Ewangelista; Paul of Samosata -> Paweł z Samosaty; Jesse -> Jesse (Jessego)
+- Catena Aurea (Aquinas) -> Catena Aurea (Tomasz z Akwinu); odnośniki „Hom. XLIX, 3” zachowane w tej formie
+- the dispersion of the Gentiles (J 7,35) -> rozproszenie pogan
+- Sabbath -> szabat; the pool (J 5) -> sadzawka; circumcision -> obrzezanie; palsy -> paraliż (paralityk: sparaliżowany)
+- Substance (Syn i Ojciec, J 8) -> Substancja (zgodnie z glosariuszem, wielką literą jak w źródle: „same Substance”)
+- officers (J 7,45) -> słudzy (strażnicy świątynni); Chief Priests -> arcykapłani
+- Simple/Invisible (o Duchu) -> Prosty / Niewidzialny
+- Dispensation -> Ekonomia (zbawienia), zgodnie z glosariuszem (Economy)
+- Substance (Chryzostom, J 8,28) -> Substancja
+- Very Son of God -> prawdziwy Syn Boży

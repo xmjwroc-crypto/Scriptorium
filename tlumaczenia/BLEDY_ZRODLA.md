@@ -1066,3 +1066,23 @@ Format: `id | ref | rodzaj | opis`.
 82098, J 5,45-47: artefakt: „and (so that He ) caused accomplishment to follow His predictions” (puste miejsce w nawiasie, brak słowa)
 82172, J 6,6: artefakt: „as when (the Psalmist ) saith” (spacja przed nawiasem zamykającym, ślad po wstawce)
 82109, J 6,12-13: zły werset/kontekst: „Do ye not yet understand—how many baskets ye took up?” (cytat Mt 16,9 skrócony wielokropkiem pomijającym urwany początek)
+
+## Sesja 41 (john-chrysostom-ewangelie)
+82133, J 6,35: zły werset/odniesienie: komentarz to Hom. 32 o Samarytance (J 4), nie Hom. 45 do J 6,35; tekst: „He that drinketh of this Water shall never thirst”
+82119, J 6,20-21: artefakt OCR / literówka: „whereas here they doh” (zamiast „do”)
+82120, J 6,21: nietypowy odsyłacz: „(Hom. xliii. s. 1)” (zamiast „xliii. 1”)
+82141, J 6,39: zły werset: ref „J 6,39”, lecz komentowany cytat „Those that Thou gavest Me I have kept…” to J 17,12 (Homily on John 81)
+82166, J 6,57: artefakt OCR: „I lice by the Father” (zamiast „I live by the Father”)
+82168, J 6,58-59: sklejone/wtrącone odsyłacze: w tekście Catena Aurea występują losowe, niepasujące odsyłacze „(Exod. 20:12)”, „(Deut. 22:7)”, „(1 Kings 3:14)”, „(Ps. 21:4; 91:16)”, „(Prov. 3:2)” wstawione w środek zdań
+82139, J 6,38-40: inny: cytat „I and My Father 'will come, and will make Our abode with him'” (J 14,23) z dziwnymi cudzysłowami; przetłumaczone dosłownie
+82147, J 6,44: zły werset: „I will draw all men to Myself. (c. vi. 44.)” to J 12,32, odsyłacz do c. vi. 44 pochodzi ze źródła
+82248, J 7,7: inny: cudzysłów otwierający akapit „"That is, because I upbraid and rebuke it, therefore I am hated."” stoi poza cytatem ewangelicznym (wyjaśnienie autora w cudzysłowie, bez pary otwierającej)
+82190, J 7,11: inny: tekst zaczyna się w środku wywodu („For ye must all know, that this is a mark of intimate friendship”), brak antecedensu; a w cytacie „Where is David? but, 'Where is the son of Jesse?'” niedomknięte cudzysłowy
+82196, J 7,16: inny: nagła zmiana osoby w cytowanej uwadze („it is not thine, that other assertion is false, for according to that it ought to be thine”), prawdopodobnie zniekształcony fragment dialogu
+82188, J 7,1: inny: cytat „He had not power to walk in Jewry” różni się od lematu „He would not walk in Jewry” (wariant tekstu, nie błąd tłumacza)
+82211, J 7,27: zły werset: odnośnik „(Matt. ii. 4.)” po słowach „When Christ cometh, no man knoweth whence He is” (Mt 2,4 dotyczy pytania Heroda o miejsce narodzenia, nie tych słów; powinno być J 7,27).
+82202, J 7,21-22: zły werset: odnośnik „(Matt. xii. 5.)” po „Ye marvel” (Mt 12,5 mówi o kapłanach znieważających szabat; słowa „Ye marvel” są z J 7,21).
+82212, J 7,28: urwane zdanie / sklejone zdania: „For to say, "I am not come of Myself," intimateth…” oraz nawias „(hath sent Me)” i „[As Paul saith…]” – wtrącenia redaktora w tekście.
+82236, J 7,39: inny: niedomknięty cudzysłów w cytacie: „God "promised that He would give the earth to Abraham..." (otwarcie bez zamknięcia przed „On account of this came in faith")
+82242, J 7,45-46: inny: niejasne zdanie, prawdopodobnie przekręcone słowo: „for when the long mind is impartial, there is no need of long arguments"
+82238, J 7,40-42: inny: składnia urwana/niejasna: „Because they wished to conceal even this fact by that question, saying all that they said with malicious intent" (brak orzeczenia głównego)
