@@ -486,3 +486,10 @@ boldness and freedom of speech -> śmiałość i swoboda mowy
 - Dispensation -> Ekonomia (zbawienia), zgodnie z glosariuszem (Economy)
 - Substance (Chryzostom, J 8,28) -> Substancja
 - Very Son of God -> prawdziwy Syn Boży
+
+## Dopisane w sesji 42 (Chryzostom, J 8–12) — formy przyjęte przez podagentów
+- Siloam -> Siloe; Architect (of creation) -> Budowniczy; Benefactor -> Dobroczyńca; Fountain of salvation -> Źródło zbawienia; the Door (J 10) -> Drzwi; I Am (J 8,58) -> Ja Jestem; born blind -> niewidomy od urodzenia; Crucifixion -> Ukrzyżowanie
+- fold -> owczarnia; porter -> odźwierny; hireling -> najemnik; thief and robber -> złodziej i zbójca; movers of sedition -> podżegacze do buntu; false apostles -> fałszywi apostołowie; Good Shepherd -> Dobry Pasterz
+- Feast of the Dedication -> święto Poświęcenia; Solomon's porch -> portyk Salomona; furlongs -> stadia; harlot -> nierządnica; the Resurrection and the Life -> Zmartwychwstanie i Życie; grave-clothes -> płótna grobowe; lowmindedness (tapeinophrosyne) -> niskość umysłu; humblemindedness -> pokora; Agony -> trwoga
+- Ephratah -> Efrata; Hosannah -> Hosanna; Zion -> Syjon; proselytes -> prozelici; Greeks (J 12,20) -> Grecy; ruler of this world -> książę tego świata; the Head / Body (Christ / Church) -> Głowa / Ciało
+- odsyłacze: „c. iv. 26” -> „r. iv, 26”; „Ver.” -> „w.”; „Matt. xxii. 17” -> „Mt xxii, 17”; „It saith” (Pismo) -> „mówi” bez dopisywania podmiotu

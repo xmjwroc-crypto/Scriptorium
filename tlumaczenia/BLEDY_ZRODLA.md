@@ -1086,3 +1086,27 @@ Format: `id | ref | rodzaj | opis`.
 82236, J 7,39: inny: niedomknięty cudzysłów w cytacie: „God "promised that He would give the earth to Abraham..." (otwarcie bez zamknięcia przed „On account of this came in faith")
 82242, J 7,45-46: inny: niejasne zdanie, prawdopodobnie przekręcone słowo: „for when the long mind is impartial, there is no need of long arguments"
 82238, J 7,40-42: inny: składnia urwana/niejasna: „Because they wished to conceal even this fact by that question, saying all that they said with malicious intent" (brak orzeczenia głównego)
+82306, J 8,57: zły werset/liczba: tekst ma „forty years old”, w J 8,57 jest „fifty”
+82330, J 9,3: urwane zdanie na końcu („He added,”); zniekształcona wypowiedź zarzucającego („For both this man hath sinned and his parents”)
+82302, J 8,56: możliwy błąd numeru odsyłacza „(Hom. liv. 2)” (sąsiednio Hom. lv)
+82315, J 9,15: artefakt OCR: „Ho is more brief”
+81338, J 10,1: artefakt OCR: „self-chosen1” (cyfra przypisu)
+82346, J 9,40: duplikat treści z 82344/82345 (Catena Aurea)
+82338/82339, J 9,38: odwrócona kolejność w pliku
+81340, J 10,10: artefakt OCR „movers of seditiona”; urwane zdanie „But came, He saith”
+81366, J 10,3 i 81374, J 10,5: zły odsyłacz „Hom. xlix” (powinno być lix); w 81366 wetknięte „c. 7, 48”
+81349, J 10,15: zły werset „(Luke 10:23)” (w 81348 Łk x, 22); 81351, J 10,16: przesunięty odsyłacz „(Gal. v. 6)”
+81352, J 10,17 / 81354, J 10,18: niejasne/zniekształcone zdania („This if nothing else would persuade Me”, „He hath said preventing the”)
+81355/81356, J 10,19-21: ciągłe fragmenty podzielone na osobne komentarze; 81353 i 81345: ref przypadkowy (treść z Hom. Mt 88 / O posągach 3)
+81342, J 10,11-18: możliwy błąd „avoid crucifixion” zamiast „be it far from thee”
+81391, J 11,17: niezgrabne zdanie „on the day before those two one had come”
+81408, J 11,28: wtręt „(non occ.)”, odsyłacz „(Hom. lxii)” bez paragrafu
+81418, J 11,38-39: artefakt OCR „stop the months” (mouths)
+81422/81423, J 11,40: cytat „Son of God” vs „Son of Man”
+81424, J 11,41-42: liczne błędne odsyłacze ((Matt. ix. 3), (c. x. 20), (c. viii. 51), (c. v. 30), „Ps. lxxx. 29”), literówki, uszkodzony cytat; 81424/81425: wywód przecięty na dwa komentarze
+81430/81431, 81432/81433, 81417/81416, 81418/81420: duplikaty treści (Catena Aurea i homilia); 81433: sklejone zdania
+81410, J 11,29-31: urwana konstrukcja po „Evangelist has said”
+81467, J 12,32: duplikat cytatu z błędnym odsyłaczem „(c. vi. 44.)”
+81465, J 12,3-7: zły werset „(Matt. xxvi. 70.)” (chodzi o Mt 26,8-9)
+81456, J 12,22: ref/odsyłacz „(Hom. lxvii. 2)” zamiast lxvi; cytat „(Matt. 10:5)”
+81462, J 12,27: niejasna składnia „I have not what to say, when asking for deliverance”
