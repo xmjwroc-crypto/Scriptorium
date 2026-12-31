@@ -307,3 +307,46 @@ Vespasian and Titus -> Wespazjan i Tytus
 - opprobrious language -> słowa obelżywe; deceiver -> zwodziciel
 - mysteries -> misteria; condescension -> łaskawa względność; Chief Priests -> arcykapłani
 - Holy Ghost -> Duch Święty; Sabbath -> szabat
+
+## Dopisane w sesji 35, runda 2 (Chryzostom, Mk 1–Łk 11)
+- Victim (Christ, Hostia) -> Ofiara
+- precursor / Fore-runner (Jan Chrzciciel) -> Poprzednik
+- wild beasts... (brak)
+- dispensation (historic) -> ekonomia (dziejowa)
+- leper / leprosy -> trędowaty / trąd
+- damsel -> dziewczynka (zgodnie z glosariuszem)
+- thong of sandal -> rzemyk sandała
+- chief of the priests (Mk 1,44) -> najwyższy spośród kapłanów
+- Mammon (personifikacja, Hom. Flp 6) -> Mamona (wielką literą)
+- panoply -> wszechmocny oręż (pełna zbroja)
+- Passion (Chrystusa) -> Męka (wielką literą)
+- Syrophoenician woman -> kobieta syrofenicka
+- first fruits (Chrystus jako pierwociny ludzkości) -> pierwociny
+- fellow servants -> współsłudzy
+- Godhead -> Bóstwo; Scribes -> uczeni w Piśmie; vain glory -> próżna chwała
+- mites / two small copper coins (Mk 12,42) -> drobne pieniążki / dwa pieniążki
+- collection box (Mk 12,41) -> skarbona
+- Zacharias/Zechariah -> Zachariasz; Elisabeth/Elizabeth -> Elżbieta; Sarah -> Sara; Rebecca -> Rebeka; Rachel -> Rachela
+- Simon the Cyrenian -> Szymon Cyrenejczyk; Praetorium -> pretorium; Ananias and Sapphira -> Ananiasz i Safira; Nicodemus -> Nikodem
+- Holy of Holies -> Miejsce Najświętsze (zgodnie z glosariuszem); Sun of Righteousness -> Słońce Sprawiedliwości; Lamb of God -> Baranek Boży
+- tetrarch -> tetrarcha; unleavened bread -> Przaśniki; Passover -> Pascha; covetousness -> chciwość / pożądliwość (Judasz)
+- Judas the zealot -> Judasz Zelota; ubi sup. / sup. -> bez zmian (odsyłacze zostawione)
+- dayspring from on high -> Wschodzące Słońce z wysoka
+- Elias / Elisabeth / Zacharias / Sarepta -> Eliasz / Elżbieta / Zachariasz / Sarepta; Thara -> Tara; Sarah -> Sara
+- Only-begotten -> Jednorodzony; condescension -> łaskawa względność; wise men -> mędrcy
+- Pasch -> Pascha; Pentecost -> Pięćdziesiątnica; theophany -> teofania (Objawienie)
+- Publicans -> celnicy; generation of vipers -> plemię żmijowe; Bridegroom -> Oblubieniec
+- dispensation -> ekonomia zbawienia; palsied/paralytic -> paraliż / paralityk
+- ubi sup. / ut sup. / contra Anom. -> bez zmian (odsyłacze łacińskie)
+- publicans -> celnicy; lawyers (Łk 7,30) -> uczeni w Prawie; harlot -> nierządnica; centurion -> setnik
+- vain-glory -> próżna chwała; fellow servant -> współsługa; condescending (do słabości) -> okazuje względność
+- bride-chambers -> izby weselne; Bridegroom -> Oblubieniec; Only-begotten -> Jednorodzony
+- husbandman -> rolnik; way side -> droga; thorns -> ciernie; wine-skins -> bukłaki
+- ruler of the synagogue -> przełożony synagogi
+- maid (Łk 8,54) -> dziewczynka
+- Lord of the harvest / labourers -> Pan żniwa / robotnicy
+- listlessness -> opieszałość
+- chrism -> krzyżmo; Inn (Łk 10,34) -> gospoda
+- Samaritans -> Samarytanie; Levite -> lewita
+- Ninevites -> Niniwici; Beelzebub -> Belzebub; Vespasian and Titus -> Wespazjan i Tytus
+- prophets/babes -> prostaczkowie

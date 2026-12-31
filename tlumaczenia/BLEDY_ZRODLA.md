@@ -932,3 +932,40 @@ Format: `id | ref | rodzaj | opis`.
 - 83610, Mt 28,18-19 (Hom. in Jo. 80): ref Mt 28,18-19, lecz tekst to homilia o Ewangelii Jana, z odsyłaczami do Rdz/J wewnątrz tekstu; początek urwany bez kontekstu („I will ask the heretics…”).
 - 83613, Mt 28,2: ref wskazuje tylko 28,2, a cytat obejmuje Mt 28,1-3.
 - 83618, Mt 28,7: „And He said well „in Galilee”” – podmiot zmieniony na „Him” (anioł mówi), niespójność zaimków.
+## sesja 35 runda 2, paczka 1 (john-chrysostom-ewangelie)
+- 82845, Mk 3,35, artefakt OCR: „preaching Himq; for He” (zbędna litera „q” po „Him”); przetłumaczono dosłownie jako „Himq”.
+- 82868, Mk 5,34, inny (literówka w odsyłaczu): „Vict. Ant. e Cat. in Macr. v. Chrys.” (zamiast „Marc.”); zostawiono jak w źródle.
+- 82857, Mk 4,31-32, inny (niejasne zdanie, prawdopodobnie zła składnia lub zły tekst): „expands, to an extent greater than all other sayings, that which was told to men in short discourses”; przetłumaczono dosłownie.
+- 82838, Mk 2,21-22, urwany cudzysłów: cytat „I have heard the Lord saying, "No man putteth…” otwarty bez zamknięcia po „Therefore, saith he, "Except these bonds."”; zachowano jak w źródle.
+## sesja 35 runda 2, paczka 2 (john-chrysostom-ewangelie)
+- 82920, Mk 9,5-6, artefakt OCR / inny: początek „CHRYSOSTOM.f Again, Peter...”, resztka nagłówka z przypisem (przetłumaczone dosłownie, „CHRYSOSTOM.f” zostawione).
+- 82891, Mk 8,30-32, artefakt OCR: „began to rebuke hime” (rebuke him).
+- 82907, Mk 9,23-24, artefakt OCR: „where fore if thou canst believe”, „sed v. Chrys.” (rozbite słowo).
+- 82784, Mk 10,32-33, artefakt OCR: „suddenly seing it” (seeing).
+- 82782, Mk 10,27, artefakt OCR: „follow the 1discipline of Christ” (przypis „1” wklejony w słowo; zostawione „1dyscypliną”).
+- 82904, Mk 9,2, zły odsyłacz (prawdopodobnie): „(Hom. in Matt. 65)” przy Przemienieniu; Przemienienie to Hom. 56 (por. 82916, 82921).
+## sesja 35 runda 2, paczka 3 (john-chrysostom-ewangelie)
+- 82817, Mk 14,9: inny (zły wyraz): „Samaratians” (prawdopodobnie Sarmatians, Sarmaci); przetłumaczono dosłownie „Samaratowie”.
+- 82567, Łk 1,5: artefakt OCR: odsyłacz „(noc occ.)” (prawdopodobnie „non occ.” jak w 82556); zostawiono bez zmian.
+- 82548, Łk 1,18: sklejone zdania: „thought by some a thing unpardonable. in the priest, that he raises” (kropka i mała litera w środku zdania).
+- 82552, Łk 1,20: urwane zdanie: akapit zaczyna się od „(sup.) That the bonds might be transferred…” (brak głównego zdania).
+- 82809, Mk 14,18-20: urwane zdanie: „(ubi sup.) Where it is evident that He did not proclaim him…” (brak poprzedzającego zdania).
+- 82546, Łk 1,13: urwane zdanie: „(sup.) Or it means, that this was to be the proof…” oraz „Which must be the meaning here” (brak kontekstu).
+- 82553, Łk 1,24-25: niejasne odniesienie: „Homil. de Anna.” oraz urwany początek „Truly He has loosed her barrenness”.
+## sesja 35 runda 2, paczka 4 (john-chrysostom-ewangelie)
+- 82574, Łk 1,74, artefakt OCR: „which arc his very words” (zapewne „are”).
+- 82571, Łk 1,67-68, inny: urwany początek, „That is, "with the working of the Holy Spirit;"” bez poprzedzającego zdania.
+- 82651, Łk 2,6-7, sklejone zdania: „in the flesh.It is from this day”; „with fire."For this reason” w 82656 (brak spacji między zdaniami).
+- 82656, Łk 3,16, sklejone zdania: „and with fire."For this reason”.
+- 82665, Łk 3,5, artefakt OCR: „wreckless” (zapewne „reckless”).
+- 82664, Łk 3,5-6, inny: „the prophet hath anticipated all by his words; the concourse of the people.” (zdanie urwane/niejasne).
+- 82675, Łk 4,26, artefakt OCR: „I wall command a widow woman” (zapewne „will”).
+- 82687, Łk 5,19, uszkodzony tekst: „let him down through the things. Some one may say, that the place was let down, from which they lowered the couch ... through the things” (zapewne „tiles”; tłumaczone dosłownie z adnotacją).
+- 82677, Łk 4,34, urwane zdanie: „to incline the many to obey Him” (niejasne, kto komu).
+- 82660, Łk 3,23, urwany początek: „Or, He waited accomplishing the whole law until that age” (brak poprzedzającego kontekstu).
+## sesja 35 runda 2, paczka 5 (john-chrysostom-ewangelie)
+- 82729, Łk 7,22 (Demonstration against the Pagans 8-9): sklejone zdania — „had been foretold.Isaiah went on" (brak spacji/podziału między zdaniami; przetłumaczono dosłownie, z zachowaniem sklejenia „przepowiedziane.Izajasz”).
+## sesja 35 runda 2, paczka 6 (john-chrysostom-ewangelie)
+- 82414, Łk 11,2, urwane zdanie: „so likewise when He beholds a man's virtuous actions, seeing that the virtue of man glorifies God…” (brak orzeczenia / podmiotu); także „Glory be thee” (brak „to”).
+- 82432, Łk 11,9, niejasne/zepsute zdanie: „as the door shut makes you knock, therefore he did not at once consent that you might entreat”.
+- 82761, Łk 9,16, sklejone zdania / artefakt: „Let the earth bring forth, &c.He makes also the fishes”; oraz wtrącenie „(ἀλλοτριούντων. κτίσιν.)”.
