@@ -350,3 +350,10 @@ Vespasian and Titus -> Wespazjan i Tytus
 - Samaritans -> Samarytanie; Levite -> lewita
 - Ninevites -> Niniwici; Beelzebub -> Belzebub; Vespasian and Titus -> Wespazjan i Tytus
 - prophets/babes -> prostaczkowie
+
+## Sesja 36 (Chryzostom, Łk 11–16)
+- Four Discourses on the Rich Man and Lazarus: Cztery mowy o bogaczu i Łazarzu; Lazarus: Łazarz; Abraham's bosom: łono Abrahama; purple and fine linen: purpura i bisior
+- husks: łuski strąków; fatted calf: tuczne cielę; piece of silver: srebrna moneta; steward: zarządca; ruler of the synagogue: przełożony synagogi
+- Tempter: Kusiciel; the Enemy: Nieprzyjaciel; Providence: Opatrzność; tax-gatherers: celnicy; wise virgins: roztropne panny; strait gate: ciasna brama; fellow-servants: współsłudzy
+- fared sumptuously: wystawnie ucztował; guardian angels: aniołowie stróże; boldness before God: śmiałość wobec Boga
+- Do ujednolicenia: mamona niegodziwa / niesprawiedliwości

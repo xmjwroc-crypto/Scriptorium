@@ -969,3 +969,16 @@ Format: `id | ref | rodzaj | opis`.
 - 82414, Łk 11,2, urwane zdanie: „so likewise when He beholds a man's virtuous actions, seeing that the virtue of man glorifies God…” (brak orzeczenia / podmiotu); także „Glory be thee” (brak „to”).
 - 82432, Łk 11,9, niejasne/zepsute zdanie: „as the door shut makes you knock, therefore he did not at once consent that you might entreat”.
 - 82761, Łk 9,16, sklejone zdania / artefakt: „Let the earth bring forth, &c.He makes also the fishes”; oraz wtrącenie „(ἀλλοτριούντων. κτίσιν.)”.
+
+## Jan Chryzostom, Ewangelie (john-chrysostom-ewangelie), sesja 36 (Łk 11,41–16,25)
+- 82438 | Łk 12,33 | artefakt OCR | „ever wound” zamiast „every”
+- 82458 | Łk 14,13-14 | artefakt OCR | „thou shall” zamiast „shalt”
+- 82455 | Łk 13,4-5 | interpunkcja | „Nay, For he does not punish” – sklejone zdanie
+- 82446 | Łk 12,8-9 | niejasne | „Whosoever shall confess in Me”
+- 82484 | Łk 16,19 | artefakt OCR | znaczniki stron (|6, |7 …) w środku zdań; przypisy bez treści; „bo able”, „Pie himself”, „it the mariner”; brak numeracji „7.”
+- 82490 | Łk 16,22 | zły werset | „John vii. 44” (J 8,44); „Luke iv. 24” (Łk 4,34); „Matt. viii. 2” (Mt 7,2); brak numeracji „4.”; niezamknięty cudzysłów; „Prom him”, „e1laqon”, „ἀπέαβες”
+- 82493 | Łk 16,23 | niejasne | zdanie „feeling not only by the nature…”; „Many angels earned Lazarus” (zapewne „carried”); cytat biblijny zdublowany
+- 82492 | Łk 16,23-25 | niejasne | „We shall take the state which was theirs…”
+- 82496 | Łk 16,24 | urwane zdanie | „His tongue too had spoken…” bez antecedensu
+- 82497 | Łk 16,24 | niejasne | „which from pride he did not do”
+- 82498 | Łk 16,25 | zły werset | „Matt. vii. 4” (Mt 7,14); „John xvii. 33” (J 16,33); OCR: „cars” (ears), „philosphers”, „wordly”, „Prom”; niezamknięte cudzysłowy; osierocone znaczniki przypisów
