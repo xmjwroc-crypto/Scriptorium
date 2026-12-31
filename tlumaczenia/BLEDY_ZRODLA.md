@@ -1155,3 +1155,21 @@ Format: `id | ref | rodzaj | opis`.
 20865 | Mt 2,16 | zły werset / duplikat | tekst identyczny z 20861 (Harmony II, 11, „Hereby also we see how another question is solved...”), dotyczy powrotu z Egiptu i oczyszczenia, nie rzezi niemowląt z Mt 2,16
 20862 | Mt 2,14 | zły werset | komentarz dotyczy J 7,3-4 („Pass from hence into Judæa”) i tylko pośrednio ucieczki do Egiptu; „He avoided this snare” bez poprzedzającego kontekstu
 20856 | Mt 2,12 | niejasne zdanie (w źródle) | „the Mediator of life, making it plain that death is not to be feared ... meets us at the end to which we have come” (zdanie bez orzeczenia głównego, dosłownie)
+augustine-of-hippo-ewangelie | 20925 | Mt 3,2-3 | błędna interpunkcja: średnik przed cudzysłowem zamykającym (wygładzono)
+augustine-of-hippo-ewangelie | 20931 | Mt 3,7-9 | sklejone słowa „worship God,what do they hear”
+augustine-of-hippo-ewangelie | 20932 | Mt 3,7-9 | niejasne zdanie „because at all events to be baptized” (dosłownie)
+augustine-of-hippo-ewangelie | 20907 | Mt 3,13 | artefakt OCR „for ush”; nagłówek „(non occ. ...)”
+augustine-of-hippo-ewangelie | 20910 | Mt 3,14-15 | urwane zdanie „who had no defilement.…”
+augustine-of-hippo-ewangelie | 20908, 20906 | Mt 3,14-15 / 3,13-17 | zła interpunkcja i cudzysłowy (artefakty OCR)
+augustine-of-hippo-ewangelie | 20923 | Mt 3,17 | artefakt OCR „the child horn of the Virgin” (born)
+augustine-of-hippo-ewangelie | 20924, 20921 | Mt 3,17 | artefakty OCR: źle ustawione cudzysłowy
+augustine-of-hippo-ewangelie | 20920 | Mt 3,17 | sklejone/powtórzone zdania i „…” w środku
+augustine-of-hippo-ewangelie | 20940 | Mt 4,1 | urwane zdanie „we overcome the devil.…”
+augustine-of-hippo-ewangelie | 20959 | Mt 4,2 | artefakt OCR „reigned” (feigned?), „senseof”
+augustine-of-hippo-ewangelie | 20956, 20973 | Mt 4,2-4 / 4,6-7 | urwane zdania z „…” (skróty Catena)
+augustine-of-hippo-ewangelie | 20963 | Mt 4,2 | błędne przypisanie „Peter [sic]” (Dz 1,3)
+augustine-of-hippo-ewangelie | 20947, 20951 | Mt 4,13 / 4,18 | duplikat: ten sam fragment przy dwóch wersetach
+augustine-of-hippo-ewangelie | 20948 | Mt 4,18-22 | artefakt OCR „call d rom”; zaimek „he” bez podmiotu (dodano [Jan])
+augustine-of-hippo-ewangelie | 20968 | Mt 4,24 | możliwy zły werset (cytat o demonach, Państwo Boże XXI,6)
+augustine-of-hippo-ewangelie | 20976, 21035 | Mt 5,1-2 | sklejone słowa „libertyto”; „& c.”
+augustine-of-hippo-ewangelie | 21089, 21086 | Mt 5,3 | urwany początek („Wherefore a few witnesses…”); ucięty koniec „…”

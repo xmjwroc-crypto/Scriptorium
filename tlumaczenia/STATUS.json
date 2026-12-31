@@ -226,10 +226,10 @@
     50
    ],
    "razem": 5320,
-   "przetlumaczone": 102,
+   "przetlumaczone": 205,
    "stan": "w toku",
    "znaki_szac": 9133458,
-   "znaki_zrobione": 192789
+   "znaki_zrobione": 378729
   },
   {
    "id": "jerome-ewangelie",
@@ -9315,6 +9315,6 @@
   }
  ],
  "znaki_na_sesje": 250000,
- "sesje_wykonane": 44,
- "sesje_pozostalo_szac": 577
+ "sesje_wykonane": 45,
+ "sesje_pozostalo_szac": 576
 }
