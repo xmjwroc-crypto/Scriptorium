@@ -314,6 +314,7 @@ function backToBooks() { showScreen('book'); renderBooks(); }
             ${w.translit ? `<div class="hebrew-translit">${w.translit}</div>` : ''}
         `;
         document.getElementById('back').innerHTML = `<div>${w.polish}</div>`;
+        if (window.fitFlashcard) window.fitFlashcard();
         isRevealed = false;
         updateButtons();
     }

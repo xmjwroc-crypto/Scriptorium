@@ -341,6 +341,7 @@
             ${w.translit ? `<div style="font-size: clamp(1.6rem, 5vw, 2.4rem); margin-top: 20px;">${w.translit}</div>` : ''}
                     `;
         document.getElementById('back').innerHTML = `<div>${w.polish}</div>`;
+        if (window.fitFlashcard) window.fitFlashcard();
         isRevealed = false;
         updateButtons();
     }
