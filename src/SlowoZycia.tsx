@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { kandydaci, kluczDnia, MAX_ZNAKOW } from "./slowoZycia";
+import { kandydaci, kluczDnia, MAX_ZNAKOW } from "./slowoZyciaPula";
 
 type Db = { select: <T,>(sql: string, args?: unknown[]) => Promise<T> };
 type Book = { id: number; bw: string; short_pl: string };
