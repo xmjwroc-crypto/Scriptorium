@@ -78,6 +78,17 @@ export default function SettingsDialog({ settings, onChange, onClose, cssFont }:
               </select>
             </p>
             <p className="muted small">Tło działa w jasnym motywie; w ciemnym okno tekstu zostaje ciemne.</p>
+            <h3>Słowo życia</h3>
+            <p>
+              <label>
+                <input
+                  type="checkbox"
+                  checked={settings.slowoZycia}
+                  onChange={(e) => onChange({ ...settings, slowoZycia: e.target.checked })}
+                />{" "}
+                Pokazuj w górnym pasku werset dnia (codziennie inny)
+              </label>
+            </p>
             <h3>Kopiowanie</h3>
             <p>
               <label>

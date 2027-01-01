@@ -13,6 +13,7 @@ import { CO_NOWEGO, wydaniaDoPokazania, type Wydanie } from "./dziennikZmian";
 import { getVersion } from "@tauri-apps/api/app";
 import Pomoce from "./Pomoce";
 import WyborMiejsca from "./WyborMiejsca";
+import SlowoZycia from "./SlowoZycia";
 import PrzekladyMenedzer from "./PrzekladyMenedzer";
 import Biblioteka from "./Biblioteka";
 import { zawartoscSchowka } from "./kopiuj";
@@ -1861,7 +1862,10 @@ function AppInner() {
             <input ref={topSearchRef} value={topQ} onChange={(e) => setTopQ(e.target.value)}
               placeholder="Szukaj w tekście (Ctrl K)" aria-label="Szukaj w tekście" />
           </form>
-          <span className="tabspacer" />
+          {settings.slowoZycia
+            ? <SlowoZycia db={dbRef.current} books={books} trId={(translations.find((t) => active.includes(t.id) && t.lang === "pl") ?? translations.find((t) => t.code === "BT"))?.id ?? null}
+                onOpen={(b2, c2, v2) => { setBookId(b2); setChapter(c2); setVerse(v2); }} />
+            : <span className="tabspacer" />}
           <button className={`topbtn ${analysisOpen ? "on" : ""}`} onClick={() => togglePanel(analysisRef)} aria-pressed={analysisOpen} title="Panel analizy słowa">Analiza</button>
           <button className={`topbtn ${showComm ? "on" : ""}`} onClick={() => setCommOpen((o) => !o)} aria-pressed={showComm}
             title={commOn.length === 0 ? "Najpierw włącz zestaw komentarzy w Słownikach" : "Komentarze"}>Komentarze</button>

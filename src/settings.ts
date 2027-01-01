@@ -24,6 +24,7 @@ export type Settings = {
   showStrong: boolean; // pod słowami greckimi i hebrajskimi numer Stronga
   showMorph: boolean; // pod słowami kod morfologiczny
   interlinear: boolean; // widok interlinearny: pod słowem oryginału polska glosa i skrócony kod gramatyczny
+  slowoZycia: boolean; // w górnym pasku codziennie inny krótki werset („Słowo życia”)
   copyRefs: boolean; // kopiowanie zaznaczonego tekstu z odnośnikiem (Mt 1,3-5) na końcu
 };
 
@@ -71,6 +72,7 @@ export const DEFAULTS: Settings = {
   showStrong: false,
   showMorph: false,
   interlinear: false,
+  slowoZycia: true,
   copyRefs: false,
 };
 
@@ -110,6 +112,7 @@ export function loadSettings(): Settings {
       showStrong: s.showStrong === true,
       showMorph: s.showMorph === true,
       interlinear: s.interlinear === true,
+      slowoZycia: s.slowoZycia !== false,
       copyRefs: s.copyRefs === true,
     };
   } catch {
