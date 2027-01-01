@@ -4,6 +4,14 @@ export type Wydanie = { wersja: string; data: string; punkty: string[] };
 
 export const CO_NOWEGO: Wydanie[] = [
   {
+    wersja: "3.7.3",
+    data: "2027-01-01",
+    punkty: [
+      "Słowo życia: w górnym pasku, między wyszukiwarką a przyciskiem „Analiza”, codziennie pojawia się inny krótki werset z myślą, zachętą lub napomnieniem. Werset jest ten sam przez cały dzień, a kliknięcie przenosi do niego w czytniku. Tekst pochodzi z Twojego polskiego przekładu.",
+      "Słowo życia można wyłączyć w Ustawieniach (sekcja „Słowo życia”).",
+    ],
+  },
+  {
     wersja: "3.7.2",
     data: "2026-12-31",
     punkty: [
