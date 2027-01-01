@@ -166,7 +166,7 @@ async fn pick_scrdict(app: AppHandle, allowed: State<'_, Allowed>) -> Result<Opt
     let file = app
         .dialog()
         .file()
-        .add_filter("Słownik Scriptorium", &["scrdict"])
+        .add_filter("Słownik lub komentarz Scriptorium", &["scrdict", "scrcom"])
         .blocking_pick_file();
     let path = file.and_then(|f| f.into_path().ok()).map(|p| p.to_string_lossy().to_string());
     if let Some(p) = &path {

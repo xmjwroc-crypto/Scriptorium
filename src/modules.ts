@@ -144,11 +144,52 @@ export type DictPkg = {
 };
 export const pickDictPackage = () => invoke<string | null>("pick_scrdict");
 
-export async function installDictPackage(db: Database, path: string, onProgress: Progress) {
-  onProgress("Wczytuję słownik…", 0.02);
+// Zestawy komentarzy dodawane po instalacji (.scrcom: gzip + JSON), np. komentarz współczesny tylko do własnego użytku
+export type ComPkg = {
+  format: number;
+  cset: { code: string; name: string; descr?: string; license: string; credit: string; url: string; restricted?: number };
+  entries: [string, number, number, string, string, string][];   // [kod księgi BW, k1, k2, autor, dzieło, tekst]
+};
+
+export async function installDictPackage(db: Database, path: string, onProgress: Progress): Promise<{ code: string; name: string; entries: number; komentarz?: boolean }> {
+  onProgress("Wczytuję paczkę…", 0.02);
   const buf = await invoke<ArrayBuffer>("read_scrmod", { path });
-  const pkg = JSON.parse(new TextDecoder("utf-8").decode(buf)) as DictPkg;
-  return installDictFromPkg(db, pkg, onProgress, 1);
+  const pkg = JSON.parse(new TextDecoder("utf-8").decode(buf)) as DictPkg | ComPkg;
+  if ((pkg as ComPkg).cset) return { ...(await installComFromPkg(db, pkg as ComPkg, onProgress, 1)), komentarz: true };
+  return installDictFromPkg(db, pkg as DictPkg, onProgress, 1);
+}
+
+async function ensureCommTables(db: Database) {
+  await db.execute("CREATE TABLE IF NOT EXISTS comm_sets(code TEXT PRIMARY KEY, name TEXT, descr TEXT, license TEXT, credit TEXT, url TEXT, ord INTEGER)");
+  await db.execute(`CREATE TABLE IF NOT EXISTS comments(id INTEGER PRIMARY KEY, cset TEXT, book_id INTEGER, k1 INTEGER, k2 INTEGER,
+                    author TEXT, work TEXT, url TEXT, text TEXT)`);
+  await db.execute("CREATE INDEX IF NOT EXISTS idx_comments ON comments(book_id, k1)");
+  try { await db.execute("ALTER TABLE comm_sets ADD COLUMN user INTEGER DEFAULT 0"); } catch { /* kolumna już jest */ }
+  try { await db.execute("ALTER TABLE comm_sets ADD COLUMN restricted INTEGER DEFAULT 0"); } catch { /* kolumna już jest */ }
+}
+
+// user = 1: zestaw doinstalowany przez użytkownika (przenoszony przy aktualizacji bazy)
+export async function installComFromPkg(db: Database, pkg: ComPkg, onProgress: Progress, user: number) {
+  if (pkg.format !== 1 || !pkg.cset?.code || !Array.isArray(pkg.entries)) throw new Error("To nie jest prawidłowy plik komentarza.");
+  const c = pkg.cset;
+  await ensureCommTables(db);
+  const bid = new Map<string, number>();
+  for (const r of await db.select<{ id: number; bw: string }[]>("SELECT id, bw FROM books")) bid.set(r.bw, r.id);
+  await db.execute("DELETE FROM comments WHERE cset = $1", [c.code]);
+  await db.execute("DELETE FROM comm_sets WHERE code = $1", [c.code]);
+  const rows = pkg.entries.filter((e) => bid.has(e[0])).map(([b, k1, k2, au, wk, tx]) => [c.code, bid.get(b), k1, k2, au, wk, "", tx]);
+  await insertRows(db, "comments", "cset, book_id, k1, k2, author, work, url, text", 8, rows, (n) =>
+    onProgress("Zapisuję komentarz…", 0.05 + 0.9 * (n / (rows.length || 1))));
+  const ord = ((await db.select<{ m: number | null }[]>("SELECT MAX(ord) AS m FROM comm_sets"))[0]?.m ?? 0) + 1;
+  await db.execute("INSERT INTO comm_sets(code, name, descr, license, credit, url, ord, user, restricted) VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9)",
+    [c.code, c.name, c.descr ?? "", c.license, c.credit, c.url ?? "", ord, user, c.restricted ?? 0]);
+  onProgress("Gotowe", 1);
+  return { code: c.code, name: c.name, entries: rows.length };
+}
+
+export async function removeComm(db: Database, code: string) {
+  await db.execute("DELETE FROM comments WHERE cset = $1", [code]);
+  await db.execute("DELETE FROM comm_sets WHERE code = $1", [code]);
 }
 
 // user = 1: słownik doinstalowany przez użytkownika (przenoszony przy aktualizacji bazy); 0: wbudowany w program
@@ -299,6 +340,28 @@ export async function migrateUserData(db: Database, oldPath: string, onProgress:
             [d.code, d.name, d.lang, d.scope, d.license, d.credit, d.url, d.restricted, d.note, ord]);
           result.dicts.push(String(d.code));
         }
+      }
+    }
+
+    // --- własne zestawy komentarzy użytkownika (dodane z plików .scrcom)
+    if (await has("comm_sets")) {
+      let cs: Row[] = [];
+      try { cs = await old.select<Row[]>("SELECT code, name, descr, license, credit, url, restricted FROM comm_sets WHERE user = 1"); } catch { /* brak kolumny */ }
+      for (const c of cs) {
+        onProgress(`Przenoszę komentarz ${c.name}…`, 0.95);
+        const bw = new Map<number, string>();
+        for (const r of await old.select<{ id: number; bw: string }[]>("SELECT id, bw FROM books")) bw.set(r.id, r.bw);
+        const entries: ComPkg["entries"] = [];
+        let off = 0;
+        for (;;) {
+          const rows = await old.select<Row[]>("SELECT book_id, k1, k2, author, work, text FROM comments WHERE cset = $1 ORDER BY id LIMIT 2000 OFFSET $2", [c.code, off]);
+          if (!rows.length) break;
+          off += rows.length;
+          for (const r of rows) entries.push([bw.get(r.book_id as number) ?? "", r.k1 as number, r.k2 as number, String(r.author), String(r.work), String(r.text)]);
+        }
+        await installComFromPkg(db, { format: 1, cset: { code: String(c.code), name: String(c.name), descr: String(c.descr ?? ""), license: String(c.license ?? ""),
+          credit: String(c.credit ?? ""), url: String(c.url ?? ""), restricted: Number(c.restricted ?? 0) }, entries }, () => {}, 1);
+        result.dicts.push(String(c.code));
       }
     }
     onProgress("Gotowe", 1);
