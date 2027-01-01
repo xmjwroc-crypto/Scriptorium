@@ -27,7 +27,7 @@ import { UpdateBanner } from "./Updater";
 import { sanitizeHtml } from "./sanitize";
 import { PSA_BW, gToMt, mtSegments, segWhere } from "./psalms";
 import Splash from "./Splash";
-import { finishMigration, getDbPath, installDictPackage, installPackage, migrateUserData, pendingMigration, pickDictPackage, pickPackage, pickScrmodFolder, removeTranslation } from "./modules";
+import { finishMigration, getDbPath, installDictPackage, installPackage, migrateUserData, pendingMigration, pickDictPackage, pickPackage, pickScrmodFolder, removeComm, removeTranslation } from "./modules";
 import MultiImport from "./MultiImport";
 import { GREEK_MAP, HEBREW_MAP, toScript } from "./translit";
 import { cssFamily, loadSettings, saveSettings, ZOOM_MAX, ZOOM_MIN, type Script, type Settings } from "./settings";
@@ -72,7 +72,7 @@ type LexEntry = {
   gloss_en: string | null; definition: string | null;
 };
 type DictInfo = { code: string; name: string; lang: string; scope: string; license: string; restricted: number; note: string | null };
-type CommSet = { code: string; name: string; descr: string | null };
+type CommSet = { code: string; name: string; descr: string | null; user?: number; restricted?: number };
 type CommEntry = { id: number; cset: string; k1: number; k2: number; author: string; work: string; url: string; text: string };
 const DICT_KEY = "biblia.dicts";
 const COMM_KEY = "biblia.comm";
@@ -666,7 +666,8 @@ function AppInner() {
           setDicts(await db.select<DictInfo[]>("SELECT code, name, lang, scope, license, restricted, note FROM dicts ORDER BY ord"));
         } catch { setDicts([]); }
         try {
-          setCommSets(await db.select<CommSet[]>("SELECT code, name, descr FROM comm_sets ORDER BY ord"));
+          try { setCommSets(await db.select<CommSet[]>("SELECT code, name, descr, user, restricted FROM comm_sets ORDER BY ord")); }
+          catch { setCommSets(await db.select<CommSet[]>("SELECT code, name, descr FROM comm_sets ORDER BY ord")); }
         } catch { setCommSets([]); }
         setReady(true);
       } catch (e) {
@@ -1251,6 +1252,12 @@ function AppInner() {
     setDictMsg("Dodaję słownik…");
     try {
       const r = await installDictPackage(db, path, () => {});
+      if (r.komentarz) {
+        setCommSets(await db.select<CommSet[]>("SELECT code, name, descr, user, restricted FROM comm_sets ORDER BY ord"));
+        setCommOn((cur) => { const nx = cur.includes(r.code) ? cur : [...cur, r.code]; saveList(COMM_KEY, nx); return nx; });
+        setDictMsg(`Dodano komentarz „${r.name}” (${r.entries} wpisów). Jest włączony w zakładce Komentarze.`);
+        return;
+      }
       await reloadDicts();
       setDictOn((cur) => {
         const nx = cur.includes(r.code) ? cur : [...cur, r.code];
@@ -1286,6 +1293,13 @@ function AppInner() {
       saveList(DICT_KEY, nx);
       return nx;
     });
+  }
+  async function usunKomentarz(c: CommSet) {
+    const db = dbRef.current;
+    if (!db || !window.confirm(`Usunąć z programu komentarz „${c.name}”? Możesz go później dodać z pliku.`)) return;
+    await removeComm(db, c.code);
+    setCommSets((cur) => cur.filter((x) => x.code !== c.code));
+    setCommOn((cur) => { const nx = cur.filter((x) => x !== c.code); saveList(COMM_KEY, nx); return nx; });
   }
   function toggleComm(code: string) {
     setCommOn((cur) => {
@@ -2137,10 +2151,10 @@ function AppInner() {
               </div>
             </div>
             <div className="rgroup">
-              <div className="rgtitle"><strong>Dodaj własny słownik</strong></div>
+              <div className="rgtitle"><strong>Dodaj własny słownik lub komentarz</strong></div>
               <div className="dictadd">
-                <button className="btn" onClick={addDictFlow} disabled={dictBusy}>Dodaj słownik z pliku…</button>
-                <span className="muted small">plik .scrdict (np. słownik o ograniczonej licencji, tylko dla siebie)</span>
+                <button className="btn" onClick={addDictFlow} disabled={dictBusy}>Dodaj z pliku…</button>
+                <span className="muted small">plik .scrdict (słownik) lub .scrcom (komentarz), np. o ograniczonej licencji, tylko dla siebie</span>
               </div>
               {dictMsg && <p className="small">{dictMsg}</p>}
             </div>
@@ -2153,7 +2167,9 @@ function AppInner() {
                 {commSets.map((c) => (
                   <label key={c.code} className="dictopt" title={c.descr ?? ""}>
                     <input type="checkbox" checked={commOn.includes(c.code)} onChange={() => toggleComm(c.code)} />
-                    <span>{c.name}</span>
+                    <span>{c.name}{c.restricted ? " ⚠ użytek prywatny" : ""}</span>
+                    {c.user ? <button type="button" className="dmove" title="Usuń ten komentarz z programu"
+                      onClick={(e) => { e.preventDefault(); void usunKomentarz(c); }}>usuń</button> : null}
                   </label>
                 ))}
               </div>
